@@ -115,7 +115,7 @@ function getAdminApiBaseUrl() {
   if (typeof window !== 'undefined' && window.location) {
     const loc = window.location;
     if (loc.protocol === 'file:' || !loc.hostname) {
-      return 'https://asbimart.pages.dev';
+      return 'https://asbimart.mahmod.workers.dev';
     }
   }
   return '';
