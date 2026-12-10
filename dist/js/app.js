@@ -568,6 +568,11 @@ function getAsbiMartBanner3Html() {
 }
 
 // মূল রেন্ডার ফাংশন
+function sortPromoVideosFirst(list) {
+  const hasVid = p => !!(p && p.video && String(p.video).trim());
+  return list.slice().sort((a, b) => (hasVid(b) ? 1 : 0) - (hasVid(a) ? 1 : 0));
+}
+
 function renderProductGrid(customProducts = null, bannerText = null) {
   const container = document.getElementById('categoryRowsContainer') || document.getElementById('ourProductsGrid');
   const banner = document.getElementById('searchFilterBanner');
@@ -609,7 +614,7 @@ function renderProductGrid(customProducts = null, bannerText = null) {
   if (banner) banner.classList.add('hidden');
 
   container.innerHTML = CATEGORY_DEFINITIONS.map((cat, index) => {
-    const catProducts = PRODUCTS_DATA.filter(cat.filter);
+    const catProducts = sortPromoVideosFirst(PRODUCTS_DATA.filter(cat.filter));
     const isExpanded = !!expandedCategories[cat.id];
     const displayProducts = isExpanded ? catProducts : catProducts.slice(0, 5);
 
@@ -825,6 +830,8 @@ function getCategoryProductsSorted(catId, sortBy = 'featured') {
     list.sort((a, b) => getPrice(b) - getPrice(a));
   } else if (sortBy === 'discount' || (catId === 'offers' && sortBy === 'featured')) {
     list.sort((a, b) => (b.discountPercent || 0) - (a.discountPercent || 0));
+  } else {
+    return sortPromoVideosFirst(list);
   }
   return list;
 }

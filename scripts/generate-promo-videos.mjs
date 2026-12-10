@@ -12,6 +12,8 @@ const videosDir = path.join(rootDir, 'frontend', 'assets', 'videos');
 const tmpDir = path.join(rootDir, '.tmp-promo-frames');
 
 const forceRegen = process.argv.includes('--force');
+const regenNew3D = process.argv.includes('--regen-new-3d');
+const NEW_3D_CATEGORIES = new Set(['dress', 'accessories', 'home_living', 'gadgets_essentials']);
 
 if (!fs.existsSync(videosDir)) {
   fs.mkdirSync(videosDir, { recursive: true });
@@ -33,7 +35,8 @@ for (const product of targets) {
   const filename = path.basename(product.video);
   const outMp4 = path.join(videosDir, filename);
 
-  if (!forceRegen && fs.existsSync(outMp4) && fs.statSync(outMp4).size > 10000) {
+  const isNew3D = NEW_3D_CATEGORIES.has(product.category) || (product.category === 'personalcare' && /^care-(facewash|hairoil|serum|beard)-/.test(product.id));
+  if (!forceRegen && !(regenNew3D && isNew3D) && fs.existsSync(outMp4) && fs.statSync(outMp4).size > 10000) {
     skipped++;
     continue;
   }
@@ -70,26 +73,29 @@ for (const product of targets) {
       fs.copyFileSync(localImg, tmpImg);
     }
 
-    // Generate 5-second 720p H.264 muted loopable promo video with smooth Ken Burns zoom
-    const vf = [
-      'scale=2560:1440:force_original_aspect_ratio=increase',
-      'crop=2560:1440',
-      "zoompan=z='min(zoom+0.0012,1.18)':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=150:s=1280x720:fps=30",
-      'fade=t=in:st=0:d=0.35',
-      'fade=t=out:st=4.65:d=0.35',
-      'format=yuv420p'
-    ].join(',');
+    // Generate 5-second 720p High-Quality 3D Studio Parallax & Floating Shadow Promo Video
+    const filterComplex = [
+      '[0:v]split=3[bg][sh][fg]',
+      "[bg]scale=2560:1440:force_original_aspect_ratio=increase,crop=2560:1440,zoompan=z='1.18-0.0012*on':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=150:s=1280x720:fps=30,gblur=sigma=28,eq=brightness=-0.20:saturation=1.25,vignette=PI/4[bg_out]",
+      "[sh]scale=900:540:force_original_aspect_ratio=increase,crop=900:540,format=rgba,colorchannelmixer=rr=0:gg=0:bb=0:aa=0.55,pad=980:620:40:40:color=0x00000000,gblur=sigma=18[sh_out]",
+      "[fg]scale=2560:1440:force_original_aspect_ratio=increase,crop=2560:1440,zoompan=z='min(zoom+0.0013,1.20)':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=150:s=900x540:fps=30,unsharp=5:5:0.8:3:3:0.3,format=rgba,rotate='0.022*sin(2*PI*t/5)':c=0x00000000:ow=980:oh=620[fg_out]",
+      "[bg_out][sh_out]overlay=x='(W-w)/2':y='(H-h)/2+16+10*sin(2*PI*t/5)'[stage]",
+      "[stage][fg_out]overlay=x='(W-w)/2':y='(H-h)/2-4+10*sin(2*PI*t/5)',fade=t=in:st=0:d=0.3,fade=t=out:st=4.7:d=0.3,format=yuv420p[out]"
+    ].join(';');
 
     execFileSync(
       'ffmpeg',
       [
         '-y',
         '-i', tmpImg,
-        '-vf', vf,
+        '-filter_complex', filterComplex,
+        '-map', '[out]',
         '-t', '5',
+        '-r', '30',
         '-c:v', 'libx264',
+        '-profile:v', 'high',
+        '-crf', '17',
         '-preset', 'medium',
-        '-crf', '23',
         '-an',
         '-movflags', '+faststart',
         outMp4
