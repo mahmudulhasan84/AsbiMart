@@ -10,7 +10,9 @@
     "role": "customer",
     "createdAt": "2026-11-17T16:44:09.649Z",
     "division": "Dhaka",
-    "updatedAt": "2026-11-23T06:46:47.449Z"
+    "updatedAt": "2026-12-10T01:53:06.007Z",
+    "district": "",
+    "upazila": ""
   },
   {
     "id": "usr_1794999907107_27",

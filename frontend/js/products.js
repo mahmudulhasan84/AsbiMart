@@ -1,58 +1,47 @@
 const FEATURED_CATEGORIES = [
   {
-    "id": "honey",
-    "name": "Raw Honey & Sweets",
-    "count": "7 Products",
+    "id": "organic_grocery",
+    "name": "Organic Foods & Grocery",
+    "count": "37 Products",
     "image": "https://images.unsplash.com/photo-1558642452-9d2a7deb7f62?auto=format&fit=crop&w=300&q=80",
     "bgClass": "bg-amber-50 text-amber-900 border-amber-200"
   },
   {
-    "id": "ghee",
-    "name": "Traditional Cow Ghee",
-    "count": "3 Products",
-    "image": "../assets/products/ghee-buffalo-07.jpg",
-    "bgClass": "bg-yellow-50 text-yellow-900 border-yellow-200"
+    "id": "fashion_dress",
+    "name": "Dress & Fashion",
+    "count": "20 Products",
+    "image": "https://images.unsplash.com/photo-1777439083951-14c6ea960d1f?auto=format&fit=crop&w=300&q=80",
+    "bgClass": "bg-indigo-50 text-indigo-900 border-indigo-200"
   },
   {
-    "id": "oil",
-    "name": "Pure Ghani Oils",
-    "count": "4 Products",
-    "image": "https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?auto=format&fit=crop&w=300&q=80",
-    "bgClass": "bg-emerald-50 text-emerald-900 border-emerald-200"
-  },
-  {
-    "id": "nuts",
-    "name": "Nuts & Dry Fruits",
-    "count": "9 Products",
-    "image": "https://images.unsplash.com/photo-1514537193821-ed4955693802?auto=format&fit=crop&w=300&q=80",
+    "id": "accessories",
+    "name": "Bags, Watches & Accessories",
+    "count": "15 Products",
+    "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=300&q=80",
     "bgClass": "bg-stone-50 text-stone-900 border-stone-200"
   },
   {
     "id": "personalcare",
-    "name": "Organic Personal Care",
-    "count": "5 Products",
+    "name": "Beauty & Personal Care",
+    "count": "15 Products",
     "image": "https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=300&q=80",
     "bgClass": "bg-cyan-50 text-cyan-900 border-cyan-200"
   },
   {
-    "id": "superfood",
-    "name": "Organic Superfood",
-    "count": "5 Products",
-    "image": "../assets/products/chia-seed-organic-24.jpg",
-    "bgClass": "bg-teal-50 text-teal-900 border-teal-200"
+    "id": "home_living",
+    "name": "Home, Kitchen & Living",
+    "count": "15 Products",
+    "image": "https://images.unsplash.com/photo-1592156328757-ae2941276b2c?auto=format&fit=crop&w=300&q=80",
+    "bgClass": "bg-emerald-50 text-emerald-900 border-emerald-200"
   },
   {
-    "id": "spices",
-    "name": "Organic Spices & Tea",
-    "count": "6 Products",
-    "image": "https://images.unsplash.com/photo-1596040033229-a9821ebd058d?auto=format&fit=crop&w=300&q=80",
-    "bgClass": "bg-red-50 text-red-900 border-red-200"
+    "id": "gadgets_essentials",
+    "name": "Gadgets & Electronics",
+    "count": "15 Products",
+    "image": "https://images.unsplash.com/photo-1606220588913-b3aacb4d2f46?auto=format&fit=crop&w=300&q=80",
+    "bgClass": "bg-teal-50 text-teal-900 border-teal-200"
   }
 ];
-
-if (typeof window !== 'undefined') {
-  window.PRODUCTS_DATA = PRODUCTS_DATA;
-}
 
 var PRODUCTS_DATA = [
   {
@@ -1786,6 +1775,2160 @@ var PRODUCTS_DATA = [
     ],
     "video": "../assets/videos/spices-green-cardamom-31.mp4",
     "videoFallback": "https://assets.mixkit.co/videos/32058/32058-360.mp4"
+  },
+  {
+    "id": "ghee-deshi-a2-40",
+    "name": "Deshi A2 Gir Cow Pure Ghee",
+    "banglaName": "দেশি গরুর খাঁটি এ২ ঘি",
+    "category": "ghee",
+    "categoryBangla": "ঐতিহ্যবাহী গাওয়া ঘি",
+    "isBestSeller": false,
+    "rating": 4.9,
+    "reviewsCount": 64,
+    "discountPercent": 10,
+    "image": "https://images.unsplash.com/photo-1589985270826-4b7bb135bc9d?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1589985270826-4b7bb135bc9d?auto=format&fit=crop&w=800&q=80"
+    ],
+    "description": "দেশি গির গরুর খাঁটি এ২ দুধ থেকে সনাতন পদ্ধতিতে তৈরি সুগন্ধি দানাদার ঘি। শিশু, বয়স্ক ও স্বাস্থ্যসচেতন সবার জন্য অত্যন্ত উপকারী ও সহজপাচ্য।",
+    "benefits": [
+      "১০০% খাঁটি এ২ দুধের মাখন থেকে প্রস্তুত",
+      "রোগ প্রতিরোধ ক্ষমতা ও হজমশক্তি বাড়ায়",
+      "কোনো কৃত্রিম রঙ বা ফ্লেভার ছাড়া"
+    ],
+    "variants": [
+      { "size": "৫০০ গ্রাম", "price": 1050, "originalPrice": 1170, "stock": 30 },
+      { "size": "১ কেজি", "price": 2050, "originalPrice": 2280, "stock": 15 }
+    ],
+    "reviews": [
+      { "name": "রাশেদুল ইসলাম", "rating": 5, "date": "৩ দিন আগে", "comment": "অসাধারণ ঘ্রাণ ও দানাদার খাঁটি ঘি।" }
+    ]
+  },
+  {
+    "id": "ghee-special-shahi-41",
+    "name": "Shahi Special Danadar Cow Ghee",
+    "banglaName": "শাহী স্পেশাল দানাদার ঘি",
+    "category": "ghee",
+    "categoryBangla": "ঐতিহ্যবাহী গাওয়া ঘি",
+    "isBestSeller": false,
+    "rating": 4.9,
+    "reviewsCount": 52,
+    "discountPercent": 12,
+    "image": "https://images.unsplash.com/photo-1589985270826-4b7bb135bc9d?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1589985270826-4b7bb135bc9d?auto=format&fit=crop&w=800&q=80"
+    ],
+    "description": "সিরাজগঞ্জের চরাঞ্চলের খাঁটি গরুর দুধের সর থেকে ধীর আঁচে তৈরি শাহী স্পেশাল দানাদার ঘি। বিরিয়ানি, পোলাও, পরোটা ও মিষ্টান্নে আনে অতুলনীয় স্বাদ।",
+    "benefits": [
+      "প্রাকৃতিক সোনালী রঙ ও খাঁটি দুধের সুবাস",
+      "পোলাও ও শাহী রান্নার জন্য উপযুক্ত",
+      "ল্যাব টেস্টেড ও প্রিজারভেটিভ মুক্ত"
+    ],
+    "variants": [
+      { "size": "৫০০ গ্রাম", "price": 990, "originalPrice": 1125, "stock": 28 },
+      { "size": "১ কেজি", "price": 1920, "originalPrice": 2180, "stock": 14 }
+    ],
+    "reviews": [
+      { "name": "নাসির উদ্দিন", "rating": 5, "date": "৫ দিন আগে", "comment": "বিরিয়ানিতে ব্যবহার করে দারুণ স্বাদ পেয়েছি।" }
+    ]
+  },
+  {
+    "id": "oil-olive-extra-virgin-42",
+    "name": "Spanish Extra Virgin Olive Oil",
+    "banglaName": "স্প্যানিশ এক্সট্রা ভার্জিন অলিভ অয়েল",
+    "category": "oil",
+    "categoryBangla": "ঘানিভাঙা খাঁটি তেল",
+    "isBestSeller": false,
+    "rating": 4.9,
+    "reviewsCount": 81,
+    "discountPercent": 10,
+    "image": "https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?auto=format&fit=crop&w=800&q=80"
+    ],
+    "description": "স্পেন থেকে আমদানিকৃত কোল্ড-প্রেসড এক্সট্রা ভার্জিন অলিভ অয়েল। সালাদ ড্রেসিং, হেলদি কুকিং এবং ত্বক ও চুলের যত্নে অনন্য।",
+    "benefits": [
+      "১০০% কোল্ড-প্রেসড এক্সট্রা ভার্জিন অলিভ অয়েল",
+      "হার্টের সুস্থতা ও কোলেস্টেরল নিয়ন্ত্রণে সহায়ক",
+      "অ্যান্টিঅক্সিডেন্ট ও ভিটামিন-ই সমৃদ্ধ"
+    ],
+    "variants": [
+      { "size": "৫০০ মিলি", "price": 890, "originalPrice": 990, "stock": 35 },
+      { "size": "১ লিটার", "price": 1680, "originalPrice": 1870, "stock": 18 }
+    ],
+    "reviews": [
+      { "name": "ফারজানা আক্তার", "rating": 5, "date": "৪ দিন আগে", "comment": "সালাদ ও শিশুর ম্যাসাজের জন্য একদম খাঁটি।" }
+    ]
+  },
+  {
+    "id": "dress-panjabi-white-43",
+    "name": "Premium White Cotton Panjabi",
+    "banglaName": "প্রিমিয়াম সাদা কটন পাঞ্জাবি",
+    "category": "dress",
+    "categoryBangla": "ড্রেস ও ফ্যাশন কালেকশন",
+    "isBestSeller": false,
+    "rating": 4.9,
+    "reviewsCount": 112,
+    "discountPercent": 15,
+    "image": "https://images.unsplash.com/photo-1777439083951-14c6ea960d1f?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1777439083951-14c6ea960d1f?auto=format&fit=crop&w=800&q=80"
+    ],
+    "description": "শতভাগ খাঁটি ইজিপশিয়ান কটন কাপড়ে তৈরি আরামদায়ক ও অভিজাত সাদা পাঞ্জাবি। জুমা, ঈদ ও যেকোনো সামাজিক অনুষ্ঠানে পরার জন্য আদর্শ।",
+    "benefits": [
+      "১০০% সফট ও বাতাস চলাচলযোগ্য কটন ফেব্রিক",
+      "নিখুঁত সেলাই ও প্রিমিয়াম বাটন ফিনিশিং",
+      "গরমে পরার জন্য অত্যন্ত আরামদায়ক"
+    ],
+    "variants": [
+      { "size": "M (38-40)", "price": 1450, "originalPrice": 1700, "stock": 25 },
+      { "size": "L (42)", "price": 1450, "originalPrice": 1700, "stock": 30 },
+      { "size": "XL (44)", "price": 1490, "originalPrice": 1750, "stock": 20 }
+    ],
+    "reviews": [
+      { "name": "তানভীর আহমেদ", "rating": 5, "date": "২ দিন আগে", "comment": "কাপড়ের মান ও ফিটিং অসাধারণ!" }
+    ]
+  },
+  {
+    "id": "dress-panjabi-maroon-44",
+    "name": "Festive Patterned Maroon Panjabi",
+    "banglaName": "উৎসব স্পেশাল মেরুন পাঞ্জাবি",
+    "category": "dress",
+    "categoryBangla": "ড্রেস ও ফ্যাশন কালেকশন",
+    "isBestSeller": false,
+    "rating": 4.8,
+    "reviewsCount": 78,
+    "discountPercent": 12,
+    "image": "https://plus.unsplash.com/premium_photo-1691030255354-e272effdb0b9?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://plus.unsplash.com/premium_photo-1691030255354-e272effdb0b9?auto=format&fit=crop&w=800&q=80"
+    ],
+    "description": "ঈদ, বিয়ে ও উৎসবের জন্য বিশেষভাবে ডিজাইন করা মেরুন রঙের প্যাটার্নড কটন-সিল্ক পাঞ্জাবি। আকর্ষণীয় ডিজাইন ও উজ্জ্বল রঙ দীর্ঘদিন অটুট থাকে।",
+    "benefits": [
+      "প্রিমিয়াম কটন-সিল্ক ব্লেন্ড ফেব্রিক",
+      "রঙ পাকা ও ধোয়ার পর সংকুচিত হয় না",
+      "আধুনিক স্লিম-কম্ফোর্ট ফিট"
+    ],
+    "variants": [
+      { "size": "M (38-40)", "price": 1790, "originalPrice": 2050, "stock": 20 },
+      { "size": "L (42)", "price": 1790, "originalPrice": 2050, "stock": 25 },
+      { "size": "XL (44)", "price": 1850, "originalPrice": 2100, "stock": 18 }
+    ],
+    "reviews": [
+      { "name": "সাকিবুল হাসান", "rating": 5, "date": "৪ দিন আগে", "comment": "উৎসবে পরার জন্য দারুণ একটি পাঞ্জাবি।" }
+    ]
+  },
+  {
+    "id": "dress-panjabi-navy-45",
+    "name": "Royal Navy Blue Cotton Panjabi",
+    "banglaName": "রয়্যাল নেভি ব্লু পাঞ্জাবি",
+    "category": "dress",
+    "categoryBangla": "ড্রেস ও ফ্যাশন কালেকশন",
+    "isBestSeller": false,
+    "rating": 4.9,
+    "reviewsCount": 91,
+    "discountPercent": 15,
+    "image": "https://plus.unsplash.com/premium_photo-1691030256214-dc57034ec935?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://plus.unsplash.com/premium_photo-1691030256214-dc57034ec935?auto=format&fit=crop&w=800&q=80"
+    ],
+    "description": "গভীর নেভি ব্লু রঙের ক্লাসিক স্ট্রেইট-কাট কটন পাঞ্জাবি। কলার ও প্লেটে নিখুঁত সেলাইয়ের কাজ এটিকে দিয়েছে স্মার্ট ও মার্জিত লুক।",
+    "benefits": [
+      "হাই-কোয়ালিটি ১০০% কম্বড কটন",
+      "সাইড পকেট ও আরামদায়ক কাটিং",
+      "যেকোনো ক্যাজুয়াল বা ফরমাল অনুষ্ঠানে মানানসই"
+    ],
+    "variants": [
+      { "size": "M (38-40)", "price": 1650, "originalPrice": 1940, "stock": 24 },
+      { "size": "L (42)", "price": 1650, "originalPrice": 1940, "stock": 28 },
+      { "size": "XL (44)", "price": 1690, "originalPrice": 1990, "stock": 15 }
+    ],
+    "reviews": [
+      { "name": "নাঈমুর রহমান", "rating": 5, "date": "১ সপ্তাহ আগে", "comment": "কালারটা একদম ছবির মতোই সুন্দর।" }
+    ]
+  },
+  {
+    "id": "dress-panjabi-ivory-46",
+    "name": "Classic Ivory Linen Panjabi",
+    "banglaName": "ক্লাসিক আইভরি লিনেন পাঞ্জাবি",
+    "category": "dress",
+    "categoryBangla": "ড্রেস ও ফ্যাশন কালেকশন",
+    "isBestSeller": false,
+    "rating": 4.8,
+    "reviewsCount": 59,
+    "discountPercent": 10,
+    "image": "https://images.unsplash.com/photo-1777439083951-14c6ea960d1f?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1777439083951-14c6ea960d1f?auto=format&fit=crop&w=800&q=80"
+    ],
+    "description": "প্রাকৃতিক লিনেন ও কটনের সংমিশ্রণে তৈরি আইভরি শেডের এলিগ্যান্ট পাঞ্জাবি। গরমের দিনে আরাম ও স্টাইলের সেরা সমন্বয়।",
+    "benefits": [
+      "ব্রিদেবল লিনেন-কটন ফেব্রিক",
+      "হালকা ও ঘাম শোষণে কার্যকর",
+      "অফিস বা দাওয়াতের জন্য পারফেক্ট"
+    ],
+    "variants": [
+      { "size": "M (38-40)", "price": 1850, "originalPrice": 2050, "stock": 18 },
+      { "size": "L (42)", "price": 1850, "originalPrice": 2050, "stock": 22 },
+      { "size": "XL (44)", "price": 1890, "originalPrice": 2100, "stock": 14 }
+    ],
+    "reviews": [
+      { "name": "জাহিদুল ইসলাম", "rating": 5, "date": "৩ দিন আগে", "comment": "লিনেন কাপড় হওয়ায় পরে খুব আরাম।" }
+    ]
+  },
+  {
+    "id": "dress-panjabi-black-47",
+    "name": "Slim-Fit Black Cotton Panjabi",
+    "banglaName": "স্লিম-ফিট ব্ল্যাক কটন পাঞ্জাবি",
+    "category": "dress",
+    "categoryBangla": "ড্রেস ও ফ্যাশন কালেকশন",
+    "isBestSeller": false,
+    "rating": 4.9,
+    "reviewsCount": 84,
+    "discountPercent": 14,
+    "image": "https://plus.unsplash.com/premium_photo-1691030256214-dc57034ec935?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://plus.unsplash.com/premium_photo-1691030256214-dc57034ec935?auto=format&fit=crop&w=800&q=80"
+    ],
+    "description": "জেট ব্ল্যাক রঙের আধুনিক স্লিম-ফিট পাঞ্জাবি। তরুণদের পছন্দের কথা মাথায় রেখে তৈরি স্মার্ট ম্যান্ডারিন কলার ডিজাইন।",
+    "benefits": [
+      "১০০% প্রিমিয়াম সফট কটন",
+      "স্মার্ট ম্যান্ডারিন কলার ও মেটাল বাটন",
+      "রঙ ফ্যাকাসে হয় না"
+    ],
+    "variants": [
+      { "size": "M (38-40)", "price": 1590, "originalPrice": 1850, "stock": 26 },
+      { "size": "L (42)", "price": 1590, "originalPrice": 1850, "stock": 30 },
+      { "size": "XL (44)", "price": 1650, "originalPrice": 1920, "stock": 18 }
+    ],
+    "reviews": [
+      { "name": "আশরাফুল আলম", "rating": 5, "date": "২ দিন আগে", "comment": "ফিটিং একদম পারফেক্ট হয়েছে।" }
+    ]
+  },
+  {
+    "id": "dress-shirt-white-formal-48",
+    "name": "Crisp White Formal Dress Shirt",
+    "banglaName": "হোয়াইট ফরমাল ড্রেস শার্ট",
+    "category": "dress",
+    "categoryBangla": "ড্রেস ও ফ্যাশন কালেকশন",
+    "isBestSeller": false,
+    "rating": 4.9,
+    "reviewsCount": 95,
+    "discountPercent": 15,
+    "image": "https://images.unsplash.com/photo-1619447998478-8d09f6a4948b?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1619447998478-8d09f6a4948b?auto=format&fit=crop&w=800&q=80"
+    ],
+    "description": "অফিস, মিটিং ও ফরমাল প্রেজেন্টেশনের জন্য নিখুঁত ক্রিস্প হোয়াইট ফরমাল শার্ট। রিঙ্কেল-ফ্রি প্রিমিয়াম কটন ফেব্রিক সারাদিন সতেজ রাখে।",
+    "benefits": [
+      "সহজে কুঁচকে যায় না (Easy-Iron Cotton)",
+      "শক্তিশালী কলার ও কাফ ডিজাইন",
+      "এক্সপোর্ট কোয়ালিটি টেইলরিং"
+    ],
+    "variants": [
+      { "size": "M (39)", "price": 1250, "originalPrice": 1470, "stock": 32 },
+      { "size": "L (41)", "price": 1250, "originalPrice": 1470, "stock": 28 },
+      { "size": "XL (43)", "price": 1290, "originalPrice": 1520, "stock": 20 }
+    ],
+    "reviews": [
+      { "name": "ইমরান হোসেন", "rating": 5, "date": "৩ দিন আগে", "comment": "অফিসের জন্য দারুণ শার্ট।" }
+    ]
+  },
+  {
+    "id": "dress-shirt-oxford-blue-49",
+    "name": "Classic Oxford Blue Casual Shirt",
+    "banglaName": "অক্সফোর্ড ব্লু ক্যাজুয়াল শার্ট",
+    "category": "dress",
+    "categoryBangla": "ড্রেস ও ফ্যাশন কালেকশন",
+    "isBestSeller": false,
+    "rating": 4.8,
+    "reviewsCount": 73,
+    "discountPercent": 12,
+    "image": "https://plus.unsplash.com/premium_photo-1679056835084-7f21e64a3402?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://plus.unsplash.com/premium_photo-1679056835084-7f21e64a3402?auto=format&fit=crop&w=800&q=80"
+    ],
+    "description": "ক্লাসিক অক্সফোর্ড উইভ কটনে তৈরি ক্যাজুয়াল ও স্মার্ট-ফরমাল শার্ট। জিন্স বা চিনো প্যান্টের সাথে দারুণ মানানসই।",
+    "benefits": [
+      "১০০% অক্সফোর্ড কটন ফেব্রিক",
+      "বাটন-ডাউন কলার ও চেস্ট পকেট",
+      "টেকসই এবং আরামদায়ক"
+    ],
+    "variants": [
+      { "size": "M", "price": 1190, "originalPrice": 1350, "stock": 30 },
+      { "size": "L", "price": 1190, "originalPrice": 1350, "stock": 25 },
+      { "size": "XL", "price": 1250, "originalPrice": 1420, "stock": 18 }
+    ],
+    "reviews": [
+      { "name": "ফাহাদ করিম", "rating": 5, "date": "৬ দিন আগে", "comment": "কাপড়টা বেশ মোটা ও টেকসই।" }
+    ]
+  },
+  {
+    "id": "dress-shirt-check-casual-50",
+    "name": "Stylish Checkered Cotton Shirt",
+    "banglaName": "স্টাইলিশ চেক কটন শার্ট",
+    "category": "dress",
+    "categoryBangla": "ড্রেস ও ফ্যাশন কালেকশন",
+    "isBestSeller": false,
+    "rating": 4.8,
+    "reviewsCount": 65,
+    "discountPercent": 15,
+    "image": "https://plus.unsplash.com/premium_photo-1678218594563-9fe0d16c6838?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://plus.unsplash.com/premium_photo-1678218594563-9fe0d16c6838?auto=format&fit=crop&w=800&q=80"
+    ],
+    "description": "প্রতিদিনের ক্যাজুয়াল ব্যবহার, ক্যাম্পাস বা আড্ডার জন্য ট্রেন্ডি চেক প্যাটার্নের সফট কটন শার্ট।",
+    "benefits": [
+      "নরম ব্রাশড কটন ফেব্রিক",
+      "স্লিম ফিট ও ট্রেন্ডি চেক ডিজাইন",
+      "রঙ ও সাইজ গ্যারান্টি"
+    ],
+    "variants": [
+      { "size": "M", "price": 1090, "originalPrice": 1280, "stock": 35 },
+      { "size": "L", "price": 1090, "originalPrice": 1280, "stock": 30 },
+      { "size": "XL", "price": 1150, "originalPrice": 1350, "stock": 20 }
+    ],
+    "reviews": [
+      { "name": "সৌরভ মিয়া", "rating": 5, "date": "৪ দিন আগে", "comment": "দামের তুলনায় দারুণ মান।" }
+    ]
+  },
+  {
+    "id": "dress-shirt-linen-olive-51",
+    "name": "Breathable Linen Summer Shirt",
+    "banglaName": "সামার লিনেন ক্যাজুয়াল শার্ট",
+    "category": "dress",
+    "categoryBangla": "ড্রেস ও ফ্যাশন কালেকশন",
+    "isBestSeller": false,
+    "rating": 4.9,
+    "reviewsCount": 54,
+    "discountPercent": 10,
+    "image": "https://plus.unsplash.com/premium_photo-1679056835084-7f21e64a3402?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://plus.unsplash.com/premium_photo-1679056835084-7f21e64a3402?auto=format&fit=crop&w=800&q=80"
+    ],
+    "description": "গরমের আবহাওয়ায় সর্বোচ্চ আরামের জন্য তৈরি পিওর লিনেন ক্যাজুয়াল শার্ট। হালকা ওজন ও ন্যাচারাল টেক্সচার আপনাকে দেবে রিল্যাক্সড লুক।",
+    "benefits": [
+      "প্রাকৃতিক লিনেন ও কটন মিশ্রণ",
+      "অতিরিক্ত গরমেও ঠান্ডা অনুভূতি",
+      "স্মার্ট ক্যাজুয়াল স্টাইল"
+    ],
+    "variants": [
+      { "size": "M", "price": 1350, "originalPrice": 1500, "stock": 22 },
+      { "size": "L", "price": 1350, "originalPrice": 1500, "stock": 26 },
+      { "size": "XL", "price": 1390, "originalPrice": 1550, "stock": 15 }
+    ],
+    "reviews": [
+      { "name": "আরিফ চৌধুরী", "rating": 5, "date": "১ সপ্তাহ আগে", "comment": "গরমে পরার জন্য সেরা শার্ট।" }
+    ]
+  },
+  {
+    "id": "dress-shirt-denim-52",
+    "name": "Casual Denim Button-Down Shirt",
+    "banglaName": "ক্যাজুয়াল ডেনিম শার্ট",
+    "category": "dress",
+    "categoryBangla": "ড্রেস ও ফ্যাশন কালেকশন",
+    "isBestSeller": false,
+    "rating": 4.8,
+    "reviewsCount": 61,
+    "discountPercent": 12,
+    "image": "https://plus.unsplash.com/premium_photo-1678218594563-9fe0d16c6838?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://plus.unsplash.com/premium_photo-1678218594563-9fe0d16c6838?auto=format&fit=crop&w=800&q=80"
+    ],
+    "description": "সফট-ওয়াশড লাইটওয়েট ডেনিম কাপড়ে তৈরি স্টাইলিশ ফুল-স্লিভ শার্ট। টি-শার্টের উপর ওভারশার্ট হিসেবেও পরা যায়।",
+    "benefits": [
+      "সফট-ওয়াশড স্টোন ডেনিম ফেব্রিক",
+      "ডাবল স্টিচিং ও মজবুত স্ন্যাপ বাটন",
+      "সব ঋতুতে পরার উপযোগী"
+    ],
+    "variants": [
+      { "size": "M", "price": 1420, "originalPrice": 1620, "stock": 24 },
+      { "size": "L", "price": 1420, "originalPrice": 1620, "stock": 24 },
+      { "size": "XL", "price": 1480, "originalPrice": 1680, "stock": 16 }
+    ],
+    "reviews": [
+      { "name": "রাকিবুল ইসলাম", "rating": 5, "date": "৫ দিন আগে", "comment": "ডেনিমের সফটনেস ও ফিনিশিং খুব সুন্দর।" }
+    ]
+  },
+  {
+    "id": "dress-saree-jamdani-53",
+    "name": "Traditional Handloom Jamdani Saree",
+    "banglaName": "ঐতিহ্যবাহী তাঁতের জামদানি শাড়ি",
+    "category": "dress",
+    "categoryBangla": "ড্রেস ও ফ্যাশন কালেকশন",
+    "isBestSeller": false,
+    "rating": 5,
+    "reviewsCount": 118,
+    "discountPercent": 15,
+    "image": "https://images.unsplash.com/photo-1702943547525-3bd48e89588e?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1702943547525-3bd48e89588e?auto=format&fit=crop&w=800&q=80"
+    ],
+    "description": "নারায়ণগঞ্জের দক্ষ তাঁতিদের হাতে বোনা ঐতিহ্যবাহী হাফ-সিল্ক জামদানি শাড়ি। সূক্ষ্ম বুটি ও আকর্ষণীয় পাড়ের কাজ যেকোনো উৎসবে আপনাকে করবে অনন্য।",
+    "benefits": [
+      "হাতে বোনা আসল ঢাকাই জামদানি ডিজাইন",
+      "১২ হাত শাড়ি ও ম্যাচিং ব্লাউজ পিস সহ",
+      "হালকা ও সারাদিন পরার জন্য আরামদায়ক"
+    ],
+    "variants": [
+      { "size": "১২ হাত (ব্লাউজ পিস সহ)", "price": 3200, "originalPrice": 3760, "stock": 15 }
+    ],
+    "reviews": [
+      { "name": "তাসনিম জান্নাত", "rating": 5, "date": "২ দিন আগে", "comment": "শাড়িটা হাতে পাওয়ার পর মন ভরে গেছে, একদম নিখুঁত কাজ।" }
+    ]
+  },
+  {
+    "id": "dress-saree-silk-54",
+    "name": "Festive Katan Silk Saree",
+    "banglaName": "উৎসব স্পেশাল কাতান সিল্ক শাড়ি",
+    "category": "dress",
+    "categoryBangla": "ড্রেস ও ফ্যাশন কালেকশন",
+    "isBestSeller": false,
+    "rating": 4.9,
+    "reviewsCount": 86,
+    "discountPercent": 14,
+    "image": "https://images.unsplash.com/photo-1793867146898-f5c8086859e9?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1793867146898-f5c8086859e9?auto=format&fit=crop&w=800&q=80"
+    ],
+    "description": "বিয়ে ও পার্টিতে পরার জন্য গর্জিয়াস জরি পাড়ের কাতান সিল্ক শাড়ি। সিল্কের প্রাকৃতিক উজ্জ্বলতা ও আরামদায়ক ড্র্যাপ।",
+    "benefits": [
+      "প্রিমিয়াম কাতান সিল্ক ও জরি বুনন",
+      "আকর্ষণীয় আঁচল ও ব্লাউজ পিস",
+      "উপহার দেওয়ার জন্য প্রিমিয়াম বক্স প্যাকেজিং"
+    ],
+    "variants": [
+      { "size": "১২ হাত (ব্লাউজ পিস সহ)", "price": 3850, "originalPrice": 4480, "stock": 12 }
+    ],
+    "reviews": [
+      { "name": "নুসরাত জাহান", "rating": 5, "date": "৪ দিন আগে", "comment": "বিয়ের দাওয়াতে পরেছিলাম, সবাই খুব প্রশংসা করেছে।" }
+    ]
+  },
+  {
+    "id": "dress-kurti-cotton-55",
+    "name": "Floral Embroidered Cotton Kurti",
+    "banglaName": "ফ্লোরাল এমব্রয়ডারি কটন কুর্তি",
+    "category": "dress",
+    "categoryBangla": "ড্রেস ও ফ্যাশন কালেকশন",
+    "isBestSeller": false,
+    "rating": 4.8,
+    "reviewsCount": 74,
+    "discountPercent": 12,
+    "image": "https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=800&q=80"
+    ],
+    "description": "প্রতিদিনের অফিস, ভার্সিটি বা ক্যাজুয়াল ব্যবহারের জন্য সফট কটন ফেব্রিকের উপর সূক্ষ্ম ফ্লোরাল এমব্রয়ডারি করা স্টাইলিশ কুর্তি।",
+    "benefits": [
+      "১০০% সফট পিওর কটন",
+      "হাতের ও বুকের কাছে নিখুঁত সুতার কাজ",
+      "গরমে অত্যন্ত আরামদায়ক"
+    ],
+    "variants": [
+      { "size": "M (38)", "price": 1290, "originalPrice": 1465, "stock": 25 },
+      { "size": "L (40)", "price": 1290, "originalPrice": 1465, "stock": 28 },
+      { "size": "XL (42)", "price": 1350, "originalPrice": 1530, "stock": 18 }
+    ],
+    "reviews": [
+      { "name": "মেহজাবিন রহমান", "rating": 5, "date": "৩ দিন আগে", "comment": "কাপড় ও এমব্রয়ডারি খুবই সুন্দর।" }
+    ]
+  },
+  {
+    "id": "dress-salwar-3piece-56",
+    "name": "Premium Cotton 3-Piece Salwar Kameez",
+    "banglaName": "প্রিমিয়াম কটন থ্রি-পিস ড্রেস",
+    "category": "dress",
+    "categoryBangla": "ড্রেস ও ফ্যাশন কালেকশন",
+    "isBestSeller": false,
+    "rating": 4.9,
+    "reviewsCount": 92,
+    "discountPercent": 15,
+    "image": "https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=800&q=80"
+    ],
+    "description": "প্রিমিয়াম লন কটন কামিজ, ম্যাচিং সালোয়ার ও বড় ওড়না (দুপাট্টা) সহ সম্পূর্ণ ৩-পিস ড্রেস কালেকশন। রঙ ও ডিজাইনের ১০০% নিশ্চয়তা।",
+    "benefits": [
+      "১০০% পিওর লন কটন থ্রি-পিস সেট",
+      "৫ হাতের প্রশস্ত ওড়না ও আরামদায়ক সালোয়ার",
+      "রঙ ওঠা বা সঙ্কুচিত হওয়ার ভয় নেই"
+    ],
+    "variants": [
+      { "size": "Free Size (Unstitched)", "price": 2150, "originalPrice": 2530, "stock": 30 },
+      { "size": "Stitched (L / 40)", "price": 2450, "originalPrice": 2880, "stock": 18 }
+    ],
+    "reviews": [
+      { "name": "সাদিয়া ইসলাম", "rating": 5, "date": "২ দিন আগে", "comment": "ওড়না আর কামিজের প্রিন্ট অসাধারণ।" }
+    ]
+  },
+  {
+    "id": "dress-abaya-modest-57",
+    "name": "Elegant Black Modest Abaya & Hijab Set",
+    "banglaName": "এলিগ্যান্ট ব্ল্যাক আবায়া ও হিজাব সেট",
+    "category": "dress",
+    "categoryBangla": "ড্রেস ও ফ্যাশন কালেকশন",
+    "isBestSeller": false,
+    "rating": 4.9,
+    "reviewsCount": 104,
+    "discountPercent": 14,
+    "image": "https://images.unsplash.com/photo-1772474500365-c2c520545f44?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1772474500365-c2c520545f44?auto=format&fit=crop&w=800&q=80"
+    ],
+    "description": "দুবাই চেরি নিদা ফেব্রিকে তৈরি মার্জিত ও ঢিলেঢালা ব্ল্যাক আবায়া সাথে ম্যাচিং জর্জেট হিজাব। হালকা, বাতাস চলাচলযোগ্য এবং অত্যন্ত আরামদায়ক।",
+    "benefits": [
+      "অরিজিনাল দুবাই চেরি নিদা ফেব্রিক",
+      "ম্যাচিং হিজাব সেট সহ সম্পূর্ণ পর্দাশীল ডিজাইন",
+      "সহজে ভাঁজ পড়ে না ও ধোয়া সহজ"
+    ],
+    "variants": [
+      { "size": "52 (M)", "price": 2450, "originalPrice": 2850, "stock": 22 },
+      { "size": "54 (L)", "price": 2450, "originalPrice": 2850, "stock": 25 },
+      { "size": "56 (XL)", "price": 2450, "originalPrice": 2850, "stock": 18 }
+    ],
+    "reviews": [
+      { "name": "আয়েশা সিদ্দিকা", "rating": 5, "date": "১ দিন আগে", "comment": "কাপড়টা খুবই সফট এবং ফলিং দারুণ।" }
+    ]
+  },
+  {
+    "id": "dress-shoes-red-sneaker-58",
+    "name": "Pro Sport Athletic Running Sneakers",
+    "banglaName": "স্পোর্টস রানিং স্নিকার্স জুতা",
+    "category": "dress",
+    "categoryBangla": "ড্রেস ও ফ্যাশন কালেকশন",
+    "isBestSeller": false,
+    "rating": 4.9,
+    "reviewsCount": 127,
+    "discountPercent": 18,
+    "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=800&q=80"
+    ],
+    "description": "দৌড়ানো, জিম ও প্রতিদিনের স্পোর্টি লুকের জন্য তৈরি কুশন সোলযুক্ত অ্যাথলেটিক স্নিকার্স। বাতাস চলাচলযোগ্য মেশ আপার পাকে রাখে ঘামমুক্ত।",
+    "benefits": [
+      "শক-অ্যাবজর্বিং ইভা কুশন সোল",
+      "অ্যান্টি-স্লিপ গ্রিপ ও হালকা ওজন",
+      "রানিং ও ক্যাজুয়াল ব্যবহারের জন্য আদর্শ"
+    ],
+    "variants": [
+      { "size": "40", "price": 2250, "originalPrice": 2750, "stock": 18 },
+      { "size": "41", "price": 2250, "originalPrice": 2750, "stock": 24 },
+      { "size": "42", "price": 2250, "originalPrice": 2750, "stock": 25 },
+      { "size": "43", "price": 2250, "originalPrice": 2750, "stock": 15 }
+    ],
+    "reviews": [
+      { "name": "সাব্বির হোসেন", "rating": 5, "date": "২ দিন আগে", "comment": "খুবই হালকা আর দৌড়ানোর জন্য দারুণ।" }
+    ]
+  },
+  {
+    "id": "dress-shoes-white-sneaker-59",
+    "name": "Classic White Casual Leather Sneakers",
+    "banglaName": "হোয়াইট ক্যাজুয়াল স্নিকার্স",
+    "category": "dress",
+    "categoryBangla": "ড্রেস ও ফ্যাশন কালেকশন",
+    "isBestSeller": false,
+    "rating": 4.9,
+    "reviewsCount": 143,
+    "discountPercent": 15,
+    "image": "https://images.unsplash.com/photo-1600269452121-4f2416e55c28?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1600269452121-4f2416e55c28?auto=format&fit=crop&w=800&q=80"
+    ],
+    "description": "জিন্স, চিনো বা যেকোনো ক্যাজুয়াল আউটফিটের সাথে মানানসই মিনিমালিস্ট হোয়াইট স্নিকার্স। নরম ইনসোল সারাদিন হাঁটলেও পা ব্যথা হতে দেয় না।",
+    "benefits": [
+      "সহজে পরিষ্কারযোগ্য প্রিমিয়াম আপার",
+      "সফট মেমোরি ফোম ইনসোল",
+      "এভারগ্রিন হোয়াইট স্টাইল"
+    ],
+    "variants": [
+      { "size": "40", "price": 1950, "originalPrice": 2300, "stock": 20 },
+      { "size": "41", "price": 1950, "originalPrice": 2300, "stock": 25 },
+      { "size": "42", "price": 1950, "originalPrice": 2300, "stock": 25 },
+      { "size": "43", "price": 1950, "originalPrice": 2300, "stock": 18 }
+    ],
+    "reviews": [
+      { "name": "মাশরাফি আহমেদ", "rating": 5, "date": "৩ দিন আগে", "comment": "যেকোনো ড্রেসের সাথে খুব সুন্দর মানায়।" }
+    ]
+  },
+  {
+    "id": "dress-shoes-running-60",
+    "name": "Lightweight Breathable Walking Shoes",
+    "banglaName": "হালকা ও আরামদায়ক ওয়াকিং জুতা",
+    "category": "dress",
+    "categoryBangla": "ড্রেস ও ফ্যাশন কালেকশন",
+    "isBestSeller": false,
+    "rating": 4.8,
+    "reviewsCount": 68,
+    "discountPercent": 12,
+    "image": "https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?auto=format&fit=crop&w=800&q=80"
+    ],
+    "description": "সকালের হাঁটাহাঁটি, ট্রাভেলিং ও দীর্ঘক্ষণ দাঁড়িয়ে থাকার কাজের জন্য আরামদায়ক ওয়াকিং শু।",
+    "benefits": [
+      "আল্ট্রা-লাইটওয়েট ফ্লেক্সিবল সোল",
+      "ব্রিদেবল নিটেড আপার",
+      "দীর্ঘস্থায়ী সেলাই"
+    ],
+    "variants": [
+      { "size": "40", "price": 1850, "originalPrice": 2100, "stock": 22 },
+      { "size": "41", "price": 1850, "originalPrice": 2100, "stock": 25 },
+      { "size": "42", "price": 1850, "originalPrice": 2100, "stock": 20 }
+    ],
+    "reviews": [
+      { "name": "কামরুজ্জামান", "rating": 5, "date": "৫ দিন আগে", "comment": "বাবার জন্য কিনেছি, উনি খুব আরাম পেয়েছেন।" }
+    ]
+  },
+  {
+    "id": "dress-shoes-black-leather-61",
+    "name": "Classic Black Formal Leather Shoes",
+    "banglaName": "ক্লাসিক ব্ল্যাক ফরমাল লেদার জুতা",
+    "category": "dress",
+    "categoryBangla": "ড্রেস ও ফ্যাশন কালেকশন",
+    "isBestSeller": false,
+    "rating": 4.9,
+    "reviewsCount": 89,
+    "discountPercent": 15,
+    "image": "https://images.unsplash.com/photo-1629937757554-84e1271f0507?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1629937757554-84e1271f0507?auto=format&fit=crop&w=800&q=80"
+    ],
+    "description": "১০০% খাঁটি গরুর চামড়ায় তৈরি ক্লাসিক ব্ল্যাক ফরমাল জুতা। অফিস, কর্পোরেট মিটিং ও অনুষ্ঠানের জন্য পারফেক্ট।",
+    "benefits": [
+      "১০০% জেনুইন লেদার আপার ও লাইনিং",
+      "মজবুত রাবার আউটসোল",
+      "অফিস ও পার্টির জন্য এলিগ্যান্ট লুক"
+    ],
+    "variants": [
+      { "size": "40", "price": 2650, "originalPrice": 3120, "stock": 15 },
+      { "size": "41", "price": 2650, "originalPrice": 3120, "stock": 20 },
+      { "size": "42", "price": 2650, "originalPrice": 3120, "stock": 20 },
+      { "size": "43", "price": 2650, "originalPrice": 3120, "stock": 12 }
+    ],
+    "reviews": [
+      { "name": "মোস্তফা কামাল", "rating": 5, "date": "৪ দিন আগে", "comment": "আসল চামড়ার জুতা, ফিনিশিং খুব সুন্দর।" }
+    ]
+  },
+  {
+    "id": "dress-shoes-brown-leather-62",
+    "name": "Handcrafted Brown Leather Loafers",
+    "banglaName": "ব্রাউন লেদার লোফার্স জুতা",
+    "category": "dress",
+    "categoryBangla": "ড্রেস ও ফ্যাশন কালেকশন",
+    "isBestSeller": false,
+    "rating": 4.8,
+    "reviewsCount": 71,
+    "discountPercent": 12,
+    "image": "https://images.unsplash.com/photo-1595388710140-e7b90300ec73?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1595388710140-e7b90300ec73?auto=format&fit=crop&w=800&q=80"
+    ],
+    "description": "হাতে সেলাই করা ব্রাউন লেদার লোফার্স। পাঞ্জাবি বা চিনো প্যান্টের সাথে পরার জন্য অত্যন্ত স্টাইলিশ ও আরামদায়ক।",
+    "benefits": [
+      "হ্যান্ডক্রাফটেড সফট লেদার",
+      "স্লিপ-অন ইজি ওয়্যার ডিজাইন",
+      "দীর্ঘদিন টেকসই"
+    ],
+    "variants": [
+      { "size": "40", "price": 2490, "originalPrice": 2830, "stock": 16 },
+      { "size": "41", "price": 2490, "originalPrice": 2830, "stock": 22 },
+      { "size": "42", "price": 2490, "originalPrice": 2830, "stock": 18 }
+    ],
+    "reviews": [
+      { "name": "আদনান শাকিল", "rating": 5, "date": "৬ দিন আগে", "comment": "পাঞ্জাবির সাথে পরার জন্য দারুণ হয়েছে।" }
+    ]
+  },
+  {
+    "id": "acc-watch-minimalist-63",
+    "name": "Minimalist Classic Analog Wristwatch",
+    "banglaName": "মিনিমালিস্ট ক্লাসিক এনালগ ঘড়ি",
+    "category": "accessories",
+    "categoryBangla": "ব্যাগ, ঘড়ি ও অ্যাক্সেসরিজ",
+    "isBestSeller": false,
+    "rating": 4.9,
+    "reviewsCount": 98,
+    "discountPercent": 15,
+    "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=800&q=80"
+    ],
+    "description": "স্লিম ডায়াল ও জাপানিজ কোয়ার্টজ মুভমেন্ট সমৃদ্ধ মিনিমালিস্ট রিস্টওয়াচ। ফরমাল এবং ক্যাজুয়াল উভয় পোশাকের সাথেই অসাধারণ মানায়।",
+    "benefits": [
+      "সঠিক সময়ের জন্য জাপানিজ কোয়ার্টজ মুভমেন্ট",
+      "ওয়াটার রেজিস্ট্যান্ট ও স্ক্র্যাচ-প্রতিরোধী গ্লাস",
+      "গিফট বক্স সহ ডেলিভারি"
+    ],
+    "variants": [
+      { "size": "40mm Dial", "price": 1490, "originalPrice": 1750, "stock": 30 }
+    ],
+    "reviews": [
+      { "name": "আসিফ মাহমুদ", "rating": 5, "date": "২ দিন আগে", "comment": "খুবই স্লিম এবং এলিগ্যান্ট লুকের ঘড়ি।" }
+    ]
+  },
+  {
+    "id": "acc-watch-chronograph-64",
+    "name": "Luxury Stainless Steel Chronograph Watch",
+    "banglaName": "লাক্সারি ক্রোনোগ্রাফ হাতঘড়ি",
+    "category": "accessories",
+    "categoryBangla": "ব্যাগ, ঘড়ি ও অ্যাক্সেসরিজ",
+    "isBestSeller": false,
+    "rating": 4.9,
+    "reviewsCount": 76,
+    "discountPercent": 15,
+    "image": "https://images.unsplash.com/photo-1792552728426-01971d490df1?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1792552728426-01971d490df1?auto=format&fit=crop&w=800&q=80"
+    ],
+    "description": "মাল্টি-ফাংশন ক্রোনোগ্রাফ ডায়াল ও স্টেইনলেস স্টিল চেইন সমৃদ্ধ লাক্সারি হাতঘড়ি। ব্যক্তিত্বে যোগ করে আভিজাত্যের ছোঁয়া।",
+    "benefits": [
+      "মরিচারোধী স্টেইনলেস স্টিল কেস ও ব্যান্ড",
+      "ডেট ও ক্রোনোগ্রাফ সাব-ডায়াল",
+      "৩০ মিটার ওয়াটার প্রুফ"
+    ],
+    "variants": [
+      { "size": "42mm Dial", "price": 2850, "originalPrice": 3350, "stock": 20 }
+    ],
+    "reviews": [
+      { "name": "শরিফুল ইসলাম", "rating": 5, "date": "৫ দিন আগে", "comment": "হাতে দিলে অনেক প্রিমিয়াম ফিল হয়।" }
+    ]
+  },
+  {
+    "id": "acc-watch-leather-strap-65",
+    "name": "Vintage Brown Leather Strap Watch",
+    "banglaName": "ভিন্টেজ লেদার স্ট্র্যাপ ঘড়ি",
+    "category": "accessories",
+    "categoryBangla": "ব্যাগ, ঘড়ি ও অ্যাক্সেসরিজ",
+    "isBestSeller": false,
+    "rating": 4.8,
+    "reviewsCount": 62,
+    "discountPercent": 12,
+    "image": "https://images.unsplash.com/photo-1780337092515-2ca475d4a86a?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1780337092515-2ca475d4a86a?auto=format&fit=crop&w=800&q=80"
+    ],
+    "description": "সফট জেনুইন লেদার স্ট্র্যাপ ও ভিন্টেজ রোমান ডায়ালের ক্লাসিক ঘড়ি। প্রতিদিনের অফিস ও আড্ডার জন্য চমৎকার।",
+    "benefits": [
+      "আরামদায়ক চামড়ার বেল্ট",
+      "অ্যান্টি-গ্লেয়ার মিনারেল গ্লাস",
+      "১ বছরের ব্যাটারি ওয়ারেন্টি"
+    ],
+    "variants": [
+      { "size": "40mm Dial", "price": 1650, "originalPrice": 1880, "stock": 25 }
+    ],
+    "reviews": [
+      { "name": "রাহাত কবির", "rating": 5, "date": "৪ দিন আগে", "comment": "বেল্টটা খুব নরম, হাতে পরতে আরাম।" }
+    ]
+  },
+  {
+    "id": "acc-watch-black-dial-66",
+    "name": "Executive Black Dial Quartz Watch",
+    "banglaName": "এক্সিকিউটিভ ব্ল্যাক ডায়াল ঘড়ি",
+    "category": "accessories",
+    "categoryBangla": "ব্যাগ, ঘড়ি ও অ্যাক্সেসরিজ",
+    "isBestSeller": false,
+    "rating": 4.9,
+    "reviewsCount": 84,
+    "discountPercent": 15,
+    "image": "https://images.unsplash.com/photo-1780337092515-2ca475d4a86a?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1780337092515-2ca475d4a86a?auto=format&fit=crop&w=800&q=80"
+    ],
+    "description": "ম্যাট ব্ল্যাক ডায়াল ও স্লিম মেটাল বডির এক্সিকিউটিভ ঘড়ি। স্যুট বা ফরমাল শার্টের সাথে দারুণ মানায়।",
+    "benefits": [
+      "ম্যাট ব্ল্যাক ফিনিশিং ও লুমিনাস হ্যান্ডস",
+      "হালকা ওজন ও টেকসই বিল্ড",
+      "উপহারের জন্য আদর্শ"
+    ],
+    "variants": [
+      { "size": "41mm Dial", "price": 1990, "originalPrice": 2340, "stock": 22 }
+    ],
+    "reviews": [
+      { "name": "মাহবুব আলম", "rating": 5, "date": "৩ দিন আগে", "comment": "ব্ল্যাক ডায়ালটা অসাধারণ দেখতে।" }
+    ]
+  },
+  {
+    "id": "acc-watch-rosegold-67",
+    "name": "Women's Rose Gold Mesh Wristwatch",
+    "banglaName": "উইমেন্স রোজ গোল্ড ঘড়ি",
+    "category": "accessories",
+    "categoryBangla": "ব্যাগ, ঘড়ি ও অ্যাক্সেসরিজ",
+    "isBestSeller": false,
+    "rating": 4.9,
+    "reviewsCount": 79,
+    "discountPercent": 12,
+    "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=800&q=80"
+    ],
+    "description": "নারীদের জন্য বিশেষভাবে ডিজাইন করা রোজ গোল্ড মেশ স্ট্র্যাপের স্টাইলিশ হাতঘড়ি। শাড়ি, কুর্তি বা ওয়েস্টার্ন সব ড্রেসের সাথেই মানানসই।",
+    "benefits": [
+      "অ্যাডজাস্টেবল ম্যাগনেটিক মেশ স্ট্র্যাপ",
+      "কালার ফেড-প্রুফ রোজ গোল্ড কোটিং",
+      "হালকা ও আরামদায়ক"
+    ],
+    "variants": [
+      { "size": "34mm Dial", "price": 1750, "originalPrice": 1990, "stock": 24 }
+    ],
+    "reviews": [
+      { "name": "লামিয়া তাবাসসুম", "rating": 5, "date": "২ দিন আগে", "comment": "গিফট দেওয়ার জন্য নিয়েছিলাম, খুব পছন্দ করেছে।" }
+    ]
+  },
+  {
+    "id": "acc-bag-laptop-backpack-68",
+    "name": "Waterproof Anti-Theft Laptop Backpack",
+    "banglaName": "ওয়াটারপ্রুফ ল্যাপটপ ব্যাকপ্যাক",
+    "category": "accessories",
+    "categoryBangla": "ব্যাগ, ঘড়ি ও অ্যাক্সেসরিজ",
+    "isBestSeller": false,
+    "rating": 4.9,
+    "reviewsCount": 135,
+    "discountPercent": 16,
+    "image": "https://images.unsplash.com/photo-1523469202498-5aca1ea1184b?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1523469202498-5aca1ea1184b?auto=format&fit=crop&w=800&q=80"
+    ],
+    "description": "১৫.৬ ইঞ্চি ল্যাপটপ কম্পার্টমেন্ট, ইউএসবি চার্জিং পোর্ট এবং ওয়াটারপ্রুফ অক্সফোর্ড কাপড়ের আধুনিক ব্যাকপ্যাক। অফিস, ভার্সিটি ও ট্রাভেলের জন্য সেরা।",
+    "benefits": [
+      "বৃষ্টি প্রতিরোধী ওয়াটারপ্রুফ ফেব্রিক",
+      "প্যাডেড ল্যাপটপ স্লিভ ও আরামদায়ক ব্যাক সাপোর্ট",
+      "এক্সটার্নাল ইউএসবি চার্জিং পোর্ট"
+    ],
+    "variants": [
+      { "size": "25L (15.6\" Laptop)", "price": 1550, "originalPrice": 1850, "stock": 35 }
+    ],
+    "reviews": [
+      { "name": "সায়েম চৌধুরী", "rating": 5, "date": "১ দিন আগে", "comment": "ল্যাপটপ ও বইপত্র নিয়ে যাতায়াতের জন্য খুব মজবুত।" }
+    ]
+  },
+  {
+    "id": "acc-bag-leather-tote-69",
+    "name": "Women's Classic Leather Tote Handbag",
+    "banglaName": "উইমেন্স লেদার টোট হ্যান্ডব্যাগ",
+    "category": "accessories",
+    "categoryBangla": "ব্যাগ, ঘড়ি ও অ্যাক্সেসরিজ",
+    "isBestSeller": false,
+    "rating": 4.9,
+    "reviewsCount": 94,
+    "discountPercent": 14,
+    "image": "https://images.unsplash.com/photo-1605733513597-a8f8341084e6?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1605733513597-a8f8341084e6?auto=format&fit=crop&w=800&q=80"
+    ],
+    "description": "উচ্চমানের পিইউ লেদার ও প্রশস্ত ভেতরের জায়গাসহ নারীদের এলিগ্যান্ট টোট হ্যান্ডব্যাগ। অফিস ও শপিংয়ের জন্য স্টাইলিশ সঙ্গী।",
+    "benefits": [
+      "সফট ও টেকসই প্রিমিয়াম লেদার ফিনিশ",
+      "মাল্টিপল জিপার পকেট ও ট্যাবলেট স্লিভ",
+      "মজবুত শোল্ডার স্ট্র্যাপ"
+    ],
+    "variants": [
+      { "size": "Standard Tote", "price": 1890, "originalPrice": 2200, "stock": 26 }
+    ],
+    "reviews": [
+      { "name": "তাহিয়া নূর", "rating": 5, "date": "৩ দিন আগে", "comment": "খুবই সুন্দর ও প্রশস্ত ব্যাগ।" }
+    ]
+  },
+  {
+    "id": "acc-bag-travel-backpack-70",
+    "name": "Outdoor Multi-Pocket Travel Backpack",
+    "banglaName": "আউটডোর ট্রাভেল ব্যাকপ্যাক",
+    "category": "accessories",
+    "categoryBangla": "ব্যাগ, ঘড়ি ও অ্যাক্সেসরিজ",
+    "isBestSeller": false,
+    "rating": 4.8,
+    "reviewsCount": 67,
+    "discountPercent": 15,
+    "image": "https://images.unsplash.com/photo-1523469202498-5aca1ea1184b?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1523469202498-5aca1ea1184b?auto=format&fit=crop&w=800&q=80"
+    ],
+    "description": "৩৫ লিটার ধারণক্ষমতাসম্পন্ন মাল্টি-পকেট ট্রাভেল ব্যাকপ্যাক। ভ্রমণ ও ট্যুরের জন্য ২-৩ দিনের কাপড় ও প্রয়োজনীয় জিনিস সহজেই রাখা যায়।",
+    "benefits": [
+      "বড় ৩৫ লিটার ক্যাপাসিটি",
+      "হেভি-ডিউটি জিপার ও ওয়াটার-রেপেলেন্ট কোটিং",
+      "ব্রিদেবল মেস শোল্ডার স্ট্র্যাপ"
+    ],
+    "variants": [
+      { "size": "35L Large", "price": 1790, "originalPrice": 2100, "stock": 20 }
+    ],
+    "reviews": [
+      { "name": "হাবিবুর রহমান", "rating": 5, "date": "৫ দিন আগে", "comment": "সাজেক ট্যুরে ব্যবহার করেছি, দারুণ ব্যাগ।" }
+    ]
+  },
+  {
+    "id": "acc-bag-crossbody-71",
+    "name": "Stylish Leather Crossbody Sling Bag",
+    "banglaName": "স্টাইলিশ লেদার ক্রসবডি ব্যাগ",
+    "category": "accessories",
+    "categoryBangla": "ব্যাগ, ঘড়ি ও অ্যাক্সেসরিজ",
+    "isBestSeller": false,
+    "rating": 4.8,
+    "reviewsCount": 58,
+    "discountPercent": 12,
+    "image": "https://images.unsplash.com/photo-1605733513597-a8f8341084e6?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1605733513597-a8f8341084e6?auto=format&fit=crop&w=800&q=80"
+    ],
+    "description": "ফোন, ওয়ালেট, চাবি ও পাওয়ার ব্যাংক বহনের জন্য কমপ্যাক্ট ও স্টাইলিশ ক্রসবডি স্লিং ব্যাগ।",
+    "benefits": [
+      "হালকা ও সহজে বহনযোগ্য",
+      "অ্যাডজাস্টেবল ক্রসবডি স্ট্র্যাপ",
+      "অ্যান্টি-স্ক্র্যাচ লেদার টেক্সচার"
+    ],
+    "variants": [
+      { "size": "Compact", "price": 1250, "originalPrice": 1420, "stock": 30 }
+    ],
+    "reviews": [
+      { "name": "নাফিসা তাসনিম", "rating": 5, "date": "৪ দিন আগে", "comment": "ডেইলি ইউজের জন্য খুব কিউট ও কাজের।" }
+    ]
+  },
+  {
+    "id": "acc-bag-office-briefcase-72",
+    "name": "Executive Leather Office Bag",
+    "banglaName": "অফিস লেদার মেসেঞ্জার ব্যাগ",
+    "category": "accessories",
+    "categoryBangla": "ব্যাগ, ঘড়ি ও অ্যাক্সেসরিজ",
+    "isBestSeller": false,
+    "rating": 4.9,
+    "reviewsCount": 63,
+    "discountPercent": 15,
+    "image": "https://images.unsplash.com/photo-1605733513597-a8f8341084e6?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1605733513597-a8f8341084e6?auto=format&fit=crop&w=800&q=80"
+    ],
+    "description": "কর্পোরেট ও অফিসিয়াল কাজের জন্য ল্যাপটপ ও ডকুমেন্টস বহনের প্রিমিয়াম লেদার মেসেঞ্জার ব্যাগ।",
+    "benefits": [
+      "১৫ ইঞ্চি ল্যাপটপ ও ফাইল হোল্ডার",
+      "হ্যান্ডেল ও ডিটাচেবল শোল্ডার স্ট্র্যাপ",
+      "প্রফেশনাল ক্লাসিক ফিনিশ"
+    ],
+    "variants": [
+      { "size": "15\" Briefcase", "price": 2350, "originalPrice": 2760, "stock": 18 }
+    ],
+    "reviews": [
+      { "name": "তৌহিদুল ইসলাম", "rating": 5, "date": "১ সপ্তাহ আগে", "comment": "অফিসে নিয়ে যাওয়ার জন্য খুব স্ট্যান্ডার্ড।" }
+    ]
+  },
+  {
+    "id": "acc-wallet-leather-73",
+    "name": "Genuine Full-Grain Leather Men's Wallet",
+    "banglaName": "খাঁটি চামড়ার পুরুষদের মানিব্যাগ",
+    "category": "accessories",
+    "categoryBangla": "ব্যাগ, ঘড়ি ও অ্যাক্সেসরিজ",
+    "isBestSeller": false,
+    "rating": 4.9,
+    "reviewsCount": 115,
+    "discountPercent": 15,
+    "image": "https://images.unsplash.com/photo-1579014135336-204aa2f9a7b5?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1579014135336-204aa2f9a7b5?auto=format&fit=crop&w=800&q=80"
+    ],
+    "description": "১০০% খাঁটি গরুর চামড়ায় তৈরি স্লিম বাই-ফোল্ড মানিব্যাগ। ৮টি কার্ড স্লট, ২টি নোট কম্পার্টমেন্ট ও আরএফআইডি প্রোটেকশন সমৃদ্ধ।",
+    "benefits": [
+      "১০০% অরিজিনাল ফুল-গ্রেইন লেদার",
+      "RFID কার্ড প্রোটেকশন প্রযুক্তি",
+      "গিফট বক্স সহ প্যাকিং"
+    ],
+    "variants": [
+      { "size": "Black / Brown", "price": 750, "originalPrice": 880, "stock": 45 }
+    ],
+    "reviews": [
+      { "name": "আরিফুর রহমান", "rating": 5, "date": "২ দিন আগে", "comment": "চামড়াটা আসল, হাতে নিলেই বোঝা যায়।" }
+    ]
+  },
+  {
+    "id": "acc-sunglasses-aviator-74",
+    "name": "Polarized UV400 Aviator Sunglasses",
+    "banglaName": "পোলারাইজড এভিয়েটর সানগ্লাস",
+    "category": "accessories",
+    "categoryBangla": "ব্যাগ, ঘড়ি ও অ্যাক্সেসরিজ",
+    "isBestSeller": false,
+    "rating": 4.8,
+    "reviewsCount": 82,
+    "discountPercent": 15,
+    "image": "https://images.unsplash.com/photo-1577803645773-f96470509666?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1577803645773-f96470509666?auto=format&fit=crop&w=800&q=80"
+    ],
+    "description": "চোখকে রোদের ক্ষতিকর UV রশ্মি থেকে সুরক্ষিত রাখতে পোলারাইজড লেন্সযুক্ত ক্লাসিক এভিয়েটর সানগ্লাস। ড্রাইভিং ও আউটডোরের জন্য সেরা।",
+    "benefits": [
+      "১০০% UV400 প্রোটেকশন ও পোলারাইজড লেন্স",
+      "হালকা মেটাল ফ্রেম",
+      "হার্ড কেস ও ক্লিনিং ক্লথ ফ্রি"
+    ],
+    "variants": [
+      { "size": "Standard Fit", "price": 850, "originalPrice": 1000, "stock": 40 }
+    ],
+    "reviews": [
+      { "name": "সালমান শাহ", "rating": 5, "date": "৩ দিন আগে", "comment": "বাইক চালানোর সময় রোদের ঝলক একদম আটকায়।" }
+    ]
+  },
+  {
+    "id": "acc-sunglasses-classic-75",
+    "name": "Retro Square UV Protection Sunglasses",
+    "banglaName": "রেট্রো স্কয়ার সানগ্লাস",
+    "category": "accessories",
+    "categoryBangla": "ব্যাগ, ঘড়ি ও অ্যাক্সেসরিজ",
+    "isBestSeller": false,
+    "rating": 4.8,
+    "reviewsCount": 56,
+    "discountPercent": 12,
+    "image": "https://images.unsplash.com/photo-1577803645773-f96470509666?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1577803645773-f96470509666?auto=format&fit=crop&w=800&q=80"
+    ],
+    "description": "আধুনিক রেট্রো স্কয়ার ফ্রেমের সানগ্লাস, যা ছেলে ও মেয়ে উভয়ের চেহারাতেই চমৎকার মানিয়ে যায়।",
+    "benefits": [
+      "অ্যান্টি-রিফ্লেক্টিভ UV400 লেন্স",
+      "টেকসই অ্যাসিটেট ফ্রেম",
+      "স্টাইলিশ প্রোটেক্টিভ পাউচ সহ"
+    ],
+    "variants": [
+      { "size": "Unisex Fit", "price": 790, "originalPrice": 900, "stock": 35 }
+    ],
+    "reviews": [
+      { "name": "তানজিম আহমেদ", "rating": 5, "date": "৫ দিন আগে", "comment": "খুবই স্টাইলিশ লুক দেয়।" }
+    ]
+  },
+  {
+    "id": "acc-perfume-oud-76",
+    "name": "Royal Oud & Musk Long-Lasting Perfume",
+    "banglaName": "রয়্যাল উদ ও মাস্ক পারফিউম",
+    "category": "accessories",
+    "categoryBangla": "ব্যাগ, ঘড়ি ও অ্যাক্সেসরিজ",
+    "isBestSeller": false,
+    "rating": 4.9,
+    "reviewsCount": 109,
+    "discountPercent": 15,
+    "image": "https://images.unsplash.com/photo-1744367848791-90dd0fcafd66?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1744367848791-90dd0fcafd66?auto=format&fit=crop&w=800&q=80"
+    ],
+    "description": "এরাবিয়ান উদ, অ্যাম্বার ও হোয়াইট মাস্কের মিশ্রণে তৈরি দীর্ঘস্থায়ী রাজকীয় পারফিউম। একবার স্প্রে করলে ১২-১৬ ঘণ্টা ঘ্রাণ স্থায়ী থাকে।",
+    "benefits": [
+      "১২+ ঘণ্টা স্থায়ী প্রিমিয়াম সুবাস",
+      "অ্যালকোহল-ফ্রি ও ত্বকবান্ধব ফর্মুলা",
+      "লাক্সারি গ্লাস বোতল"
+    ],
+    "variants": [
+      { "size": "৫০ মিলি", "price": 1290, "originalPrice": 1520, "stock": 30 },
+      { "size": "১০০ মিলি", "price": 2250, "originalPrice": 2650, "stock": 18 }
+    ],
+    "reviews": [
+      { "name": "জুনায়েদ আল হাবিব", "rating": 5, "date": "২ দিন আগে", "comment": "ঘ্রাণটা একদম রাজকীয় এবং অনেকক্ষণ থাকে।" }
+    ]
+  },
+  {
+    "id": "acc-perfume-signature-77",
+    "name": "Classic Fresh Aqua Eau de Parfum",
+    "banglaName": "ক্লাসিক ফ্রেশ অ্যাকুয়া পারফিউম",
+    "category": "accessories",
+    "categoryBangla": "ব্যাগ, ঘড়ি ও অ্যাক্সেসরিজ",
+    "isBestSeller": false,
+    "rating": 4.8,
+    "reviewsCount": 77,
+    "discountPercent": 12,
+    "image": "https://images.unsplash.com/photo-1784822041170-a4268e371062?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1784822041170-a4268e371062?auto=format&fit=crop&w=800&q=80"
+    ],
+    "description": "সতেজ সাইট্রাস, সি ব্রিজ ও উডি নোটের সমন্বয়ে তৈরি ফ্রেশ অ্যাকুয়া পারফিউম। প্রতিদিনের অফিস ও গরমের দিনের জন্য পারফেক্ট।",
+    "benefits": [
+      "রিফ্রেশিং ও মৃদু অভিজাত ঘ্রাণ",
+      "উচ্চ কনসেনট্রেশনের Eau de Parfum",
+      "কাপড়ে দাগ ফেলে না"
+    ],
+    "variants": [
+      { "size": "৫০ মিলি", "price": 1450, "originalPrice": 1650, "stock": 28 },
+      { "size": "১০০ মিলি", "price": 2490, "originalPrice": 2850, "stock": 15 }
+    ],
+    "reviews": [
+      { "name": "ফয়সাল মাহমুদ", "rating": 5, "date": "৪ দিন আগে", "comment": "অফিসে যাওয়ার আগে ব্যবহার করি, খুব ফ্রেশ লাগে।" }
+    ]
+  },
+  {
+    "id": "care-facewash-charcoal-78",
+    "name": "Activated Charcoal Deep Clean Face Wash",
+    "banglaName": "চারকোল ডিপ ক্লিন ফেসওয়াশ",
+    "category": "personalcare",
+    "categoryBangla": "বিউটি ও পার্সোনাল কেয়ার",
+    "isBestSeller": false,
+    "rating": 4.9,
+    "reviewsCount": 92,
+    "discountPercent": 15,
+    "image": "https://plus.unsplash.com/premium_photo-1679046948909-ab47e96082e7?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://plus.unsplash.com/premium_photo-1679046948909-ab47e96082e7?auto=format&fit=crop&w=800&q=80"
+    ],
+    "description": "অ্যাক্টিভেটেড ব্যাম্বু চারকোল ও নিম এক্সট্র্যাক্ট সমৃদ্ধ ডিপ ক্লিনজিং ফেসওয়াশ। মুখের অতিরিক্ত তেল, ধুলাবালি ও ব্ল্যাকহেডস দূর করে।",
+    "benefits": [
+      "লোমকূপের গভীর থেকে ময়লা ও তেল পরিষ্কার করে",
+      "প্যারাবেন ও সালফেট মুক্ত নিরাপদ ফর্মুলা",
+      "সব ধরনের ত্বকের জন্য উপযোগী"
+    ],
+    "variants": [
+      { "size": "১০০ মিলি", "price": 320, "originalPrice": 380, "stock": 45 },
+      { "size": "২০০ মিলি", "price": 580, "originalPrice": 680, "stock": 25 }
+    ],
+    "reviews": [
+      { "name": "সাব্বির আহমেদ", "rating": 5, "date": "২ দিন আগে", "comment": "মুখ একদম ফ্রেশ ও তেলমুক্ত রাখে।" }
+    ]
+  },
+  {
+    "id": "care-facewash-vitaminc-79",
+    "name": "Vitamin C Brightening Gel Face Wash",
+    "banglaName": "ভিটামিন সি ব্রাইটেনিং ফেসওয়াশ",
+    "category": "personalcare",
+    "categoryBangla": "বিউটি ও পার্সোনাল কেয়ার",
+    "isBestSeller": false,
+    "rating": 4.9,
+    "reviewsCount": 84,
+    "discountPercent": 12,
+    "image": "https://plus.unsplash.com/premium_photo-1674739375749-7efe56fc8bbb?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://plus.unsplash.com/premium_photo-1674739375749-7efe56fc8bbb?auto=format&fit=crop&w=800&q=80"
+    ],
+    "description": "প্রাকৃতিক ভিটামিন-সি ও অরেঞ্জ পিল এক্সট্র্যাক্ট সমৃদ্ধ জেল ফেসওয়াশ। ত্বকের রোদে পোড়া কালচে ভাব দূর করে প্রাকৃতিক উজ্জ্বলতা ফিরিয়ে আনে।",
+    "benefits": [
+      "ত্বকের উজ্জ্বলতা বাড়ায় ও দাগ হালকা করে",
+      "ত্বক শুষ্ক না করেই ময়েশ্চার ধরে রাখে",
+      "কৃত্রিম কেমিক্যাল ও ব্লিচ মুক্ত"
+    ],
+    "variants": [
+      { "size": "১০০ মিলি", "price": 350, "originalPrice": 400, "stock": 40 }
+    ],
+    "reviews": [
+      { "name": "মিম আক্তার", "rating": 5, "date": "৩ দিন আগে", "comment": "ব্যবহার করে স্কিন অনেক গ্লো করছে।" }
+    ]
+  },
+  {
+    "id": "care-facewash-teatree-80",
+    "name": "Tea Tree Oil Control Face Wash",
+    "banglaName": "টি ট্রি অ্যাকনে কন্ট্রোল ফেসওয়াশ",
+    "category": "personalcare",
+    "categoryBangla": "বিউটি ও পার্সোনাল কেয়ার",
+    "isBestSeller": false,
+    "rating": 4.8,
+    "reviewsCount": 69,
+    "discountPercent": 10,
+    "image": "https://plus.unsplash.com/premium_photo-1679046948909-ab47e96082e7?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://plus.unsplash.com/premium_photo-1679046948909-ab47e96082e7?auto=format&fit=crop&w=800&q=80"
+    ],
+    "description": "অস্ট্রেলিয়ান টি ট্রি অয়েল ও স্যালিসিলিক সমৃদ্ধ অ্যান্টি-অ্যাকনে ফেসওয়াশ। ব্রণ ও র‍্যাশ কমাতে দারুণ কার্যকর।",
+    "benefits": [
+      "ব্রণ ও ত্বকের প্রদাহ কমায়",
+      "অতিরিক্ত সিবাম নিয়ন্ত্রণ করে",
+      "দৈনন্দিন ব্যবহারের জন্য মৃদু ফর্মুলা"
+    ],
+    "variants": [
+      { "size": "১০০ মিলি", "price": 340, "originalPrice": 380, "stock": 35 }
+    ],
+    "reviews": [
+      { "name": "তানজিলা হক", "rating": 5, "date": "৫ দিন আগে", "comment": "ব্রণের সমস্যা অনেকটাই কমে গেছে।" }
+    ]
+  },
+  {
+    "id": "care-facewash-honey-81",
+    "name": "Organic Honey & Oat Gentle Face Wash",
+    "banglaName": "মধু ও ওটস জেন্টল ফেসওয়াশ",
+    "category": "personalcare",
+    "categoryBangla": "বিউটি ও পার্সোনাল কেয়ার",
+    "isBestSeller": false,
+    "rating": 4.9,
+    "reviewsCount": 57,
+    "discountPercent": 12,
+    "image": "https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=800&q=80"
+    ],
+    "description": "খাঁটি মধু ও ওটমিলের নির্যাসে তৈরি সেন্সিটিভ ও শুষ্ক ত্বকের জন্য মোলায়েম ফেসওয়াশ।",
+    "benefits": [
+      "শুষ্ক ও সংবেদনশীল ত্বকের জন্য আদর্শ",
+      "ত্বককে নরম ও কোমল রাখে",
+      "সোপ-ফ্রি ও পিএইচ ব্যালেন্সড"
+    ],
+    "variants": [
+      { "size": "১০০ মিলি", "price": 310, "originalPrice": 350, "stock": 38 }
+    ],
+    "reviews": [
+      { "name": "ফারহানা ইয়াসমিন", "rating": 5, "date": "৪ দিন আগে", "comment": "মুখ ধোয়ার পর একদম টান ধরে না।" }
+    ]
+  },
+  {
+    "id": "care-shampoo-herbal-82",
+    "name": "Herbal Amla & Shikakai Anti-Hairfall Shampoo",
+    "banglaName": "হার্বাল আমলা ও শিকাকাই শ্যাম্পু",
+    "category": "personalcare",
+    "categoryBangla": "বিউটি ও পার্সোনাল কেয়ার",
+    "isBestSeller": false,
+    "rating": 4.9,
+    "reviewsCount": 103,
+    "discountPercent": 15,
+    "image": "https://plus.unsplash.com/premium_photo-1679106764781-1387196b5945?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://plus.unsplash.com/premium_photo-1679106764781-1387196b5945?auto=format&fit=crop&w=800&q=80"
+    ],
+    "description": "আমলকি, শিকাকাই, রিঠা ও ভৃঙ্গরাজের প্রাকৃতিক নির্যাসে তৈরি সালফেট-মুক্ত হার্বাল শ্যাম্পু। চুল পড়া রোধ করে চুলকে করে ঘন ও মজবুত।",
+    "benefits": [
+      "চুল পড়া কমায় ও গোড়া শক্ত করে",
+      "খুশকি দূর করে ও চুল সিল্কি রাখে",
+      "SLS এবং প্যারাবেন মুক্ত"
+    ],
+    "variants": [
+      { "size": "২০০ মিলি", "price": 420, "originalPrice": 495, "stock": 40 },
+      { "size": "৪০০ মিলি", "price": 780, "originalPrice": 920, "stock": 20 }
+    ],
+    "reviews": [
+      { "name": "রিপা আক্তার", "rating": 5, "date": "২ দিন আগে", "comment": "চুল পড়া অনেক কমেছে এবং চুল বেশ ঝরঝরে থাকে।" }
+    ]
+  },
+  {
+    "id": "care-shampoo-onion-83",
+    "name": "Red Onion & Black Seed Hair Growth Shampoo",
+    "banglaName": "পেঁয়াজ ও কালোজিরা শ্যাম্পু",
+    "category": "personalcare",
+    "categoryBangla": "বিউটি ও পার্সোনাল কেয়ার",
+    "isBestSeller": false,
+    "rating": 4.8,
+    "reviewsCount": 88,
+    "discountPercent": 14,
+    "image": "https://plus.unsplash.com/premium_photo-1679106764781-1387196b5945?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://plus.unsplash.com/premium_photo-1679106764781-1387196b5945?auto=format&fit=crop&w=800&q=80"
+    ],
+    "description": "লাল পেঁয়াজের সালফার ও কালোজিরা তেলের পুষ্টিগুণে সমৃদ্ধ হেয়ার গ্রোথ শ্যাম্পু। নতুন চুল গজাতে ও চুলের স্বাস্থ্য ফেরাতে সহায়ক।",
+    "benefits": [
+      "নতুন চুল গজাতে সাহায্য করে",
+      "চুলের আগা ফাটা রোধ করে",
+      "কোনো তীব্র গন্ধ নেই"
+    ],
+    "variants": [
+      { "size": "২৫০ মিলি", "price": 450, "originalPrice": 525, "stock": 35 }
+    ],
+    "reviews": [
+      { "name": "নাঈমা সুলতানা", "rating": 5, "date": "৬ দিন আগে", "comment": "দারুণ শ্যাম্পু, চুল বেশ নরম হয়।" }
+    ]
+  },
+  {
+    "id": "care-hairoil-rosemary-84",
+    "name": "Pure Rosemary & Almond Hair Oil",
+    "banglaName": "রোজমেরি ও আমন্ড হেয়ার অয়েল",
+    "category": "personalcare",
+    "categoryBangla": "বিউটি ও পার্সোনাল কেয়ার",
+    "isBestSeller": false,
+    "rating": 4.9,
+    "reviewsCount": 95,
+    "discountPercent": 15,
+    "image": "https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?auto=format&fit=crop&w=800&q=80"
+    ],
+    "description": "কোল্ড-প্রেসড রোজমেরি এসেনশিয়াল অয়েল, সুইট আমন্ড ও নারিকেল তেলের মিশ্রণ। চুলের ফলিকল সক্রিয় করে দ্রুত চুল বড় করতে সাহায্য করে।",
+    "benefits": [
+      "১০০% খাঁটি ভেষজ তেলের সমন্বয়",
+      "মাথার ত্বকে রক্ত সঞ্চালন বাড়ায়",
+      "হালকা ও চটচটে ভাবহীন"
+    ],
+    "variants": [
+      { "size": "১০০ মিলি", "price": 390, "originalPrice": 460, "stock": 40 },
+      { "size": "২০০ মিলি", "price": 740, "originalPrice": 870, "stock": 22 }
+    ],
+    "reviews": [
+      { "name": "শামীমা আক্তার", "rating": 5, "date": "৩ দিন আগে", "comment": "বেবি হেয়ার গজাচ্ছে, অসাধারণ তেল।" }
+    ]
+  },
+  {
+    "id": "care-serum-vitaminc-85",
+    "name": "20% Vitamin C & Hyaluronic Glow Serum",
+    "banglaName": "ভিটামিন সি গ্লো সিরাম",
+    "category": "personalcare",
+    "categoryBangla": "বিউটি ও পার্সোনাল কেয়ার",
+    "isBestSeller": false,
+    "rating": 4.9,
+    "reviewsCount": 76,
+    "discountPercent": 15,
+    "image": "https://plus.unsplash.com/premium_photo-1674739375749-7efe56fc8bbb?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://plus.unsplash.com/premium_photo-1674739375749-7efe56fc8bbb?auto=format&fit=crop&w=800&q=80"
+    ],
+    "description": "হায়ালুরনিক অ্যাসিড ও ২০% ভিটামিন-সি সমৃদ্ধ ফেস সিরাম। ত্বকের বলিরেখা ও কালচে দাগ দূর করে তারুণ্য ধরে রাখে।",
+    "benefits": [
+      "কোলাজেন উৎপাদন বাড়ায় ও ত্বক টানটান করে",
+      "গভীর হাইড্রেশন ও প্রাকৃতিক গ্লো",
+      "দ্রুত ত্বকে মিশে যায়"
+    ],
+    "variants": [
+      { "size": "৩০ মিলি", "price": 550, "originalPrice": 650, "stock": 30 }
+    ],
+    "reviews": [
+      { "name": "অর্পিতা সেন", "rating": 5, "date": "২ দিন আগে", "comment": "দুই সপ্তাহ ব্যবহারেই দাগ অনেকটা হালকা হয়েছে।" }
+    ]
+  },
+  {
+    "id": "care-sunscreen-spf50-86",
+    "name": "Broad Spectrum Matte Sunscreen SPF 50+",
+    "banglaName": "ম্যাট সানস্ক্রিন SPF 50+",
+    "category": "personalcare",
+    "categoryBangla": "বিউটি ও পার্সোনাল কেয়ার",
+    "isBestSeller": false,
+    "rating": 4.8,
+    "reviewsCount": 82,
+    "discountPercent": 12,
+    "image": "https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=800&q=80"
+    ],
+    "description": "কোনো হোয়াইট কাস্ট ছাড়া আল্ট্রা-লাইট ম্যাট সানস্ক্রিন। UVA ও UVB রশ্মি থেকে ত্বককে ৮ ঘণ্টা পর্যন্ত সুরক্ষা দেয়।",
+    "benefits": [
+      "নো হোয়াইট কাস্ট ও নন-গ্রিজি ফর্মুলা",
+      "SPF 50+ PA++++ সুরক্ষা",
+      "ঘাম ও পানি প্রতিরোধী"
+    ],
+    "variants": [
+      { "size": "৫০ গ্রাম", "price": 480, "originalPrice": 545, "stock": 40 }
+    ],
+    "reviews": [
+      { "name": "সুমাইয়া বিনতে", "rating": 5, "date": "৪ দিন আগে", "comment": "একদম হালকা ও অয়েলি ফিল হয় না।" }
+    ]
+  },
+  {
+    "id": "care-beard-oil-87",
+    "name": "Organic Cedarwood & Argan Beard Oil",
+    "banglaName": "অর্গানিক বিয়ার্ড গ্রোথ অয়েল",
+    "category": "personalcare",
+    "categoryBangla": "বিউটি ও পার্সোনাল কেয়ার",
+    "isBestSeller": false,
+    "rating": 4.8,
+    "reviewsCount": 61,
+    "discountPercent": 10,
+    "image": "https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?auto=format&fit=crop&w=800&q=80"
+    ],
+    "description": "আর্গান অয়েল, জোজোবা অয়েল ও সিডারউড নির্যাসে তৈরি প্রিমিয়াম বিয়ার্ড অয়েল। দাড়ি নরম, ঘন ও সুগন্ধিযুক্ত রাখে।",
+    "benefits": [
+      "দাড়ির রুক্ষতা ও চুলকানি দূর করে",
+      "১০০% ন্যাচারাল কোল্ড-প্রেসড অয়েল",
+      "মসৃণ ও স্বাস্থ্যকর দাড়ি বৃদ্ধিতে সহায়ক"
+    ],
+    "variants": [
+      { "size": "৩০ মিলি", "price": 360, "originalPrice": 400, "stock": 32 }
+    ],
+    "reviews": [
+      { "name": "জোবায়ের হোসেন", "rating": 5, "date": "৫ দিন আগে", "comment": "সুন্দর উডি ঘ্রাণ, দাড়ি খুব সফট থাকে।" }
+    ]
+  },
+  {
+    "id": "home-pan-granite-88",
+    "name": "Non-Stick Granite Frying Pan 26cm",
+    "banglaName": "নন-স্টিক গ্রানাইট ফ্রাইং প্যান",
+    "category": "home_living",
+    "categoryBangla": "হোম, কিচেন ও লিভিং",
+    "isBestSeller": false,
+    "rating": 4.9,
+    "reviewsCount": 114,
+    "discountPercent": 15,
+    "image": "https://images.unsplash.com/photo-1592156328757-ae2941276b2c?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1592156328757-ae2941276b2c?auto=format&fit=crop&w=800&q=80"
+    ],
+    "description": "PFOA-মুক্ত জার্মান গ্রানাইট কোটিংযুক্ত ২৬ সেমি নন-স্টিক ফ্রাইং প্যান। খুব কম তেলে স্বাস্থ্যকর রান্নার জন্য গ্যাস ও ইন্ডাকশন উভয় চুলায় ব্যবহারযোগ্য।",
+    "benefits": [
+      "৫-লেয়ার ডাই-কাস্ট গ্রানাইট নন-স্টিক কোটিং",
+      "গ্যাস ও ইন্ডাকশন কুকার কম্প্যাটিবল",
+      "হিট-রেজিস্ট্যান্ট বাকেলাইট হ্যান্ডেল"
+    ],
+    "variants": [
+      { "size": "26cm (Lid Free)", "price": 1350, "originalPrice": 1590, "stock": 25 },
+      { "size": "28cm (With Glass Lid)", "price": 1690, "originalPrice": 1990, "stock": 18 }
+    ],
+    "reviews": [
+      { "name": "রেহানা পারভীন", "rating": 5, "date": "২ দিন আগে", "comment": "মাছ ভাজি একদমই লেগে যায় না, দারুণ প্যান।" }
+    ]
+  },
+  {
+    "id": "home-cookware-set-89",
+    "name": "5-Piece Copper Base Cookware Set",
+    "banglaName": "৫-পিস কপার বেস কুকওয়্যার সেট",
+    "category": "home_living",
+    "categoryBangla": "হোম, কিচেন ও লিভিং",
+    "isBestSeller": false,
+    "rating": 4.9,
+    "reviewsCount": 68,
+    "discountPercent": 16,
+    "image": "https://images.unsplash.com/photo-1705591937119-f7d178b60887?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1705591937119-f7d178b60887?auto=format&fit=crop&w=800&q=80"
+    ],
+    "description": "নতুন সংসার বা আধুনিক রান্নাঘরের জন্য ৫-পিসের সম্পূর্ণ কপার-বেস কুকওয়্যার সেট। দ্রুত ও সমানভাবে তাপ ছড়িয়ে রান্না সহজ করে।",
+    "benefits": [
+      "কড়াই, সসপ্যান, ফ্রাইপ্যান ও গ্লাস ঢাকনা সহ ৫ পিস",
+      "তাপ সাশ্রয়ী কপার-বেস তলা",
+      "সহজে পরিষ্কারযোগ্য"
+    ],
+    "variants": [
+      { "size": "5-Piece Full Set", "price": 4200, "originalPrice": 5000, "stock": 12 }
+    ],
+    "reviews": [
+      { "name": "শিরিন আক্তার", "rating": 5, "date": "৫ দিন আগে", "comment": "বিয়েতে গিফট দেওয়ার জন্য নিয়েছিলাম, সবাই পছন্দ করেছে।" }
+    ]
+  },
+  {
+    "id": "home-pan-castiron-90",
+    "name": "Heavy Duty Cast Iron Skillet Pan",
+    "banglaName": "হেভি ডিউটি কাস্ট আয়রন প্যান",
+    "category": "home_living",
+    "categoryBangla": "হোম, কিচেন ও লিভিং",
+    "isBestSeller": false,
+    "rating": 4.8,
+    "reviewsCount": 53,
+    "discountPercent": 12,
+    "image": "https://images.unsplash.com/photo-1696777540160-b0004f3d5db4?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1696777540160-b0004f3d5db4?auto=format&fit=crop&w=800&q=80"
+    ],
+    "description": "প্রাকৃতিক প্রি-সিজনড কাস্ট আয়রন স্কিলেট প্যান। কোনো কৃত্রিম কোটিং ছাড়াই আজীবন ব্যবহারযোগ্য ও খাবারে আয়রন পুষ্টি যোগায়।",
+    "benefits": [
+      "১০০% কেমিক্যাল-ফ্রি পিওর কাস্ট আয়রন",
+      "স্টেক, পরোটা ও ভাজাপোড়ার জন্য সেরা",
+      "প্রজন্মের পর প্রজন্ম টেকসই"
+    ],
+    "variants": [
+      { "size": "10 Inch (25cm)", "price": 1650, "originalPrice": 1880, "stock": 18 }
+    ],
+    "reviews": [
+      { "name": "তানজিল করিম", "rating": 5, "date": "১ সপ্তাহ আগে", "comment": "অনেক ভারি ও মজবুত আসল লোহার প্যান।" }
+    ]
+  },
+  {
+    "id": "home-dinnerware-ceramic-91",
+    "name": "12-Piece Floral Ceramic Dinnerware Set",
+    "banglaName": "১২-পিস সিরামিক ডিনার সেট",
+    "category": "home_living",
+    "categoryBangla": "হোম, কিচেন ও লিভিং",
+    "isBestSeller": false,
+    "rating": 4.9,
+    "reviewsCount": 79,
+    "discountPercent": 15,
+    "image": "https://images.unsplash.com/photo-1760124056943-eb64936d3d2a?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1760124056943-eb64936d3d2a?auto=format&fit=crop&w=800&q=80"
+    ],
+    "description": "অতিথি আপ্যায়ন ও ডাইনিং টেবিলের শোভা বাড়াতে ফ্লোরাল ডিজাইনের ১২-পিস হাই-গ্রেড সিরামিক প্লেট ও বাটি সেট।",
+    "benefits": [
+      "মাইক্রোওয়েভ ও ডিশওয়াশার সেফ",
+      "স্ক্র্যাচ-প্রতিরোধী গ্লেজড ফিনিশ",
+      "৬টি প্লেট + ৬টি বাটির সম্পূর্ণ সেট"
+    ],
+    "variants": [
+      { "size": "12-Piece Set", "price": 2850, "originalPrice": 3350, "stock": 15 }
+    ],
+    "reviews": [
+      { "name": "নাজমুন নাহার", "rating": 5, "date": "৩ দিন আগে", "comment": "প্যাকেজিং খুব নিরাপদ ছিল, একটিও ভাঙেনি।" }
+    ]
+  },
+  {
+    "id": "home-mug-ceramic-92",
+    "name": "Handcrafted Matte Ceramic Coffee Mug",
+    "banglaName": "সিরামিক কফি মগ সেট",
+    "category": "home_living",
+    "categoryBangla": "হোম, কিচেন ও লিভিং",
+    "isBestSeller": false,
+    "rating": 4.8,
+    "reviewsCount": 64,
+    "discountPercent": 10,
+    "image": "https://images.unsplash.com/photo-1488381397757-59d6261610f4?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1488381397757-59d6261610f4?auto=format&fit=crop&w=800&q=80"
+    ],
+    "description": "চা ও কফি প্রেমীদের জন্য আরামদায়ক হ্যান্ডেলযুক্ত ম্যাট ফিনিশ সিরামিক মগ। অফিস ডেস্ক বা সকালের চায়ের দারুণ সঙ্গী।",
+    "benefits": [
+      "৩৫০ মিলি আদর্শ সাইজ",
+      "মাইক্রোওয়েভ সেফ ও লেড-ফ্রি",
+      "অ্যান্টি-স্লিপ ম্যাট টেক্সচার"
+    ],
+    "variants": [
+      { "size": "2-Piece Mug Set", "price": 490, "originalPrice": 550, "stock": 40 }
+    ],
+    "reviews": [
+      { "name": "আফসানা মিমি", "rating": 5, "date": "৪ দিন আগে", "comment": "মগগুলো হাতে ধরতে খুব ভালো লাগে।" }
+    ]
+  },
+  {
+    "id": "home-bottle-insulated-93",
+    "name": "Vacuum Insulated Steel Water Bottle 750ml",
+    "banglaName": "ভ্যাকুয়াম ইনসুলেটেড পানির বোতল",
+    "category": "home_living",
+    "categoryBangla": "হোম, কিচেন ও লিভিং",
+    "isBestSeller": false,
+    "rating": 4.9,
+    "reviewsCount": 132,
+    "discountPercent": 15,
+    "image": "https://images.unsplash.com/photo-1789925941122-8162d3628b47?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1789925941122-8162d3628b47?auto=format&fit=crop&w=800&q=80"
+    ],
+    "description": "ফুড-গ্রেড ৩০৪ স্টেইনলেস স্টিলের ডাবল-ওয়াল ভ্যাকুয়াম বোতল। পানি ১২ ঘণ্টা গরম এবং ২৪ ঘণ্টা ঠান্ডা রাখে।",
+    "benefits": [
+      "১৮/৮ ফুড-গ্রেড স্টেইনলেস স্টিল (BPA Free)",
+      "১০০% লিকপ্রুফ ও ঘাম-প্রতিরোধী বডি",
+      "অফিস, জিম ও স্কুলের জন্য পারফেক্ট"
+    ],
+    "variants": [
+      { "size": "750ml", "price": 750, "originalPrice": 880, "stock": 45 },
+      { "size": "1000ml (1L)", "price": 920, "originalPrice": 1080, "stock": 30 }
+    ],
+    "reviews": [
+      { "name": "মাহির ফয়সাল", "rating": 5, "date": "১ দিন আগে", "comment": "সারাদিন ঠান্ডা পানি একদম বরফ ঠান্ডা থাকে।" }
+    ]
+  },
+  {
+    "id": "home-bottle-led-flask-94",
+    "name": "Smart Temperature LED Thermos Flask",
+    "banglaName": "স্মার্ট টেম্পারেচার থার্মোস ফ্লাস্ক",
+    "category": "home_living",
+    "categoryBangla": "হোম, কিচেন ও লিভিং",
+    "isBestSeller": false,
+    "rating": 4.8,
+    "reviewsCount": 98,
+    "discountPercent": 18,
+    "image": "https://images.unsplash.com/photo-1789925941122-8162d3628b47?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1789925941122-8162d3628b47?auto=format&fit=crop&w=800&q=80"
+    ],
+    "description": "ঢাকনায় এলইডি টাচ টেম্পারেচার ডিসপ্লে যুক্ত ৫০০ মিলি স্মার্ট থার্মোস ফ্লাস্ক। ভেতরের চা বা পানির তাপমাত্রা সহজেই দেখা যায়।",
+    "benefits": [
+      "টাচ-সেন্সর ডিজিটাল টেম্পারেচার ডিসপ্লে",
+      "ভেতরে স্টেইনলেস স্টিল টি স্ট্রেইনার",
+      "১২ ঘণ্টা হট/কোল্ড ইনসুলেশন"
+    ],
+    "variants": [
+      { "size": "500ml", "price": 650, "originalPrice": 790, "stock": 50 }
+    ],
+    "reviews": [
+      { "name": "সাকিব আল হাসান", "rating": 5, "date": "৩ দিন আগে", "comment": "অফিসের ডেস্কে রাখার জন্য দারুণ ফ্লাস্ক।" }
+    ]
+  },
+  {
+    "id": "home-bottle-sports-95",
+    "name": "Leakproof Matte Sports Water Bottle 1L",
+    "banglaName": "স্পোর্টস ওয়াটার বোতল ১ লিটার",
+    "category": "home_living",
+    "categoryBangla": "হোম, কিচেন ও লিভিং",
+    "isBestSeller": false,
+    "rating": 4.8,
+    "reviewsCount": 74,
+    "discountPercent": 12,
+    "image": "https://images.unsplash.com/photo-1789925941122-8162d3628b47?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1789925941122-8162d3628b47?auto=format&fit=crop&w=800&q=80"
+    ],
+    "description": "জিম, সাইক্লিং ও হাইকিংয়ের জন্য ওয়ান-হ্যান্ড ফ্লিপ-টপ ঢাকনাসহ ১ লিটার ম্যাট ফিনিশ স্পোর্টস বোতল।",
+    "benefits": [
+      "BPA-ফ্রি ট্রাইটান ও স্টেইনলেস ম্যাটেরিয়াল",
+      "টাইম মার্কার ও ক্যারি লুপ",
+      "ফুটো বা লিক হওয়ার ভয় নেই"
+    ],
+    "variants": [
+      { "size": "1 Litre", "price": 550, "originalPrice": 625, "stock": 40 }
+    ],
+    "reviews": [
+      { "name": "ইফতেখার নাবিল", "rating": 5, "date": "৪ দিন আগে", "comment": "জিমে ব্যবহারের জন্য খুব ভালো।" }
+    ]
+  },
+  {
+    "id": "home-mug-travel-96",
+    "name": "Insulated Stainless Steel Travel Coffee Mug",
+    "banglaName": "ট্রাভেল কফি মগ",
+    "category": "home_living",
+    "categoryBangla": "হোম, কিচেন ও লিভিং",
+    "isBestSeller": false,
+    "rating": 4.8,
+    "reviewsCount": 59,
+    "discountPercent": 12,
+    "image": "https://images.unsplash.com/photo-1469570348996-2360676bf827?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1469570348996-2360676bf827?auto=format&fit=crop&w=800&q=80"
+    ],
+    "description": "গাড়ির কাপ হোল্ডার ও অফিস ব্যাগে সহজে বহনযোগ্য স্পিল-প্রুফ ইনসুলেটেড ট্রাভেল কফি মগ।",
+    "benefits": [
+      "৬-৮ ঘণ্টা কফি বা চা গরম রাখে",
+      "সিলিকন অ্যান্টি-স্লিপ গ্রিপ",
+      "সহজে খোলা ও ধোয়া যায়"
+    ],
+    "variants": [
+      { "size": "450ml", "price": 620, "originalPrice": 705, "stock": 35 }
+    ],
+    "reviews": [
+      { "name": "রাফিদ হাসান", "rating": 5, "date": "৫ দিন আগে", "comment": "যাতায়াতের পথে কফি গরম থাকে।" }
+    ]
+  },
+  {
+    "id": "home-lunchbox-steel-97",
+    "name": "3-Compartment Stainless Steel Lunch Box",
+    "banglaName": "স্টেইনলেস স্টিল লাঞ্চ বক্স",
+    "category": "home_living",
+    "categoryBangla": "হোম, কিচেন ও লিভিং",
+    "isBestSeller": false,
+    "rating": 4.9,
+    "reviewsCount": 87,
+    "discountPercent": 15,
+    "image": "https://plus.unsplash.com/premium_photo-1663100091589-3606b27215fc?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://plus.unsplash.com/premium_photo-1663100091589-3606b27215fc?auto=format&fit=crop&w=800&q=80"
+    ],
+    "description": "৩টি আলাদা অংশযুক্ত ফুড-গ্রেড ৩০৪ স্টেইনলেস স্টিলের লিকপ্রুফ লাঞ্চ বক্স। অফিস, স্কুল ও কলেজের টিফিনের জন্য আদর্শ।",
+    "benefits": [
+      "সিলিকন সিলযুক্ত ১০০% লিকপ্রুফ ঢাকনা",
+      "খাবার আলাদা ও সতেজ রাখে",
+      "চামচ ও ফর্ক ইনবিল্ট"
+    ],
+    "variants": [
+      { "size": "1200ml (3-Grid)", "price": 890, "originalPrice": 1050, "stock": 30 }
+    ],
+    "reviews": [
+      { "name": "তানজিমা আক্তার", "rating": 5, "date": "২ দিন আগে", "comment": "বাচ্চাদের স্কুলের টিফিনের জন্য দারুণ।" }
+    ]
+  },
+  {
+    "id": "home-bedsheet-cotton-98",
+    "name": "King Size 100% Cotton Bedsheet Set",
+    "banglaName": "কিং সাইজ কটন বেডশিট সেট",
+    "category": "home_living",
+    "categoryBangla": "হোম, কিচেন ও লিভিং",
+    "isBestSeller": false,
+    "rating": 4.9,
+    "reviewsCount": 105,
+    "discountPercent": 15,
+    "image": "https://images.unsplash.com/photo-1550252225-69800809ba78?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1550252225-69800809ba78?auto=format&fit=crop&w=800&q=80"
+    ],
+    "description": "৩০০ থ্রেড কাউন্টের ১০০% খাঁটি সুতি কিং সাইজ বিছানার চাদর সাথে ২টি ম্যাচিং বালিশের কভার। নরম, ঠান্ডা ও রঙ পাকা।",
+    "benefits": [
+      "১০০% খাঁটি কটন ও বাতাস চলাচলযোগ্য",
+      "৭.৫ x ৮.৫ ফুট কিং সাইজ + ২টি বালিশের কভার",
+      "ধোয়ার পর রঙ ওঠে না বা গুটি বাঁধে না"
+    ],
+    "variants": [
+      { "size": "King Size (3-Piece)", "price": 1650, "originalPrice": 1940, "stock": 28 }
+    ],
+    "reviews": [
+      { "name": "সালমা বেগম", "rating": 5, "date": "৩ দিন আগে", "comment": "চাদরের কাপড় খুব নরম এবং সাইজ একদম ঠিক আছে।" }
+    ]
+  },
+  {
+    "id": "home-pillow-memory-99",
+    "name": "Orthopedic Memory Foam Sleeping Pillow",
+    "banglaName": "মেমোরি ফোম বালিশ",
+    "category": "home_living",
+    "categoryBangla": "হোম, কিচেন ও লিভিং",
+    "isBestSeller": false,
+    "rating": 4.9,
+    "reviewsCount": 82,
+    "discountPercent": 15,
+    "image": "https://images.unsplash.com/photo-1691256676366-370303d55b61?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1691256676366-370303d55b61?auto=format&fit=crop&w=800&q=80"
+    ],
+    "description": "ঘাড় ও কাঁধের ব্যথা উপশমে সহায়ক কনট্যুরড অর্থোপেডিক মেমোরি ফোম বালিশ। প্রশান্তির ঘুমের জন্য আরামদায়ক সাপোর্ট দেয়।",
+    "benefits": [
+      "হাই-ডেনসিটি স্লো-রিবাউন্ড মেমোরি ফোম",
+      "ধোয়াযোগ্য ব্রিদেবল জিপার কভার",
+      "সার্ভাইকাল ও ঘাড়ের ব্যথা কমাতে সহায়ক"
+    ],
+    "variants": [
+      { "size": "Standard (60x40cm)", "price": 1150, "originalPrice": 1350, "stock": 25 }
+    ],
+    "reviews": [
+      { "name": "ডা. ফয়সাল আহমেদ", "rating": 5, "date": "৪ দিন আগে", "comment": "ঘাড়ের ব্যথায় অনেক আরাম পাচ্ছি।" }
+    ]
+  },
+  {
+    "id": "home-pillow-hotel-100",
+    "name": "Soft Microfiber Hotel Quality Pillow Pair",
+    "banglaName": "২টি সফট মাইক্রোফাইবার বালিশ",
+    "category": "home_living",
+    "categoryBangla": "হোম, কিচেন ও লিভিং",
+    "isBestSeller": false,
+    "rating": 4.8,
+    "reviewsCount": 66,
+    "discountPercent": 12,
+    "image": "https://images.unsplash.com/photo-1691256676366-370303d55b61?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1691256676366-370303d55b61?auto=format&fit=crop&w=800&q=80"
+    ],
+    "description": "পাঁচ তারকা হোটেল মানের ২টি সুপার-সফট মাইক্রোফাইবার বালিশের সেট। হাইপোঅ্যালার্জেনিক ও মেশিনে ধোয়াযোগ্য।",
+    "benefits": [
+      "১ প্যাকের ভেতর ২টি পূর্ণ সাইজের বালিশ",
+      "ডাস্ট-মাইট ও অ্যালার্জি প্রতিরোধী ফাইবার",
+      "ফ্লাফি ও দীর্ঘদিন শেপ ধরে রাখে"
+    ],
+    "variants": [
+      { "size": "Pair (2 Pillows)", "price": 980, "originalPrice": 1115, "stock": 30 }
+    ],
+    "reviews": [
+      { "name": "রুমানা হক", "rating": 5, "date": "৫ দিন আগে", "comment": "খুবই তুলতুলে এবং আরামদায়ক।" }
+    ]
+  },
+  {
+    "id": "home-lamp-nordic-101",
+    "name": "Nordic Wooden Warm Bedside Table Lamp",
+    "banglaName": "নর্ডিক উডেন টেবিল ল্যাম্প",
+    "category": "home_living",
+    "categoryBangla": "হোম, কিচেন ও লিভিং",
+    "isBestSeller": false,
+    "rating": 4.9,
+    "reviewsCount": 71,
+    "discountPercent": 14,
+    "image": "https://images.unsplash.com/photo-1632244189802-05ddea4709ec?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1632244189802-05ddea4709ec?auto=format&fit=crop&w=800&q=80"
+    ],
+    "description": "বেডরুম বা স্টাডি রুমের সৌন্দর্য বাড়াতে প্রাকৃতিক কাঠের বেস ও লিনেন শেডের নর্ডিক বেডসাইড টেবিল ল্যাম্প।",
+    "benefits": [
+      "চোখের আরামের জন্য ওয়ার্ম অ্যাম্বিয়েন্ট লাইট",
+      "সলিড উড বেস ও লিনেন ফেব্রিক শেড",
+      "E27 বাল্ব ও পুশ-বাটন সুইচ সহ"
+    ],
+    "variants": [
+      { "size": "Warm White", "price": 1290, "originalPrice": 1500, "stock": 20 }
+    ],
+    "reviews": [
+      { "name": "তৌসিফ মাহবুব", "rating": 5, "date": "২ দিন আগে", "comment": "রুমের লুকটাই বদলে গেছে।" }
+    ]
+  },
+  {
+    "id": "home-jainamaz-velvet-102",
+    "name": "Turkish Soft Velvet Prayer Mat",
+    "banglaName": "তুর্কি সফট ভেলভেট জায়নামাজ",
+    "category": "home_living",
+    "categoryBangla": "হোম, কিচেন ও লিভিং",
+    "isBestSeller": false,
+    "rating": 5,
+    "reviewsCount": 119,
+    "discountPercent": 15,
+    "image": "https://images.unsplash.com/photo-1768152859503-084ed0e5507d?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1768152859503-084ed0e5507d?auto=format&fit=crop&w=800&q=80"
+    ],
+    "description": "তুরস্কের মোলায়েম ও প্যাডেড ভেলভেট জায়নামাজ। হাঁটুর আরামের জন্য অতিরিক্ত কুশনযুক্ত ও অ্যান্টি-স্লিপ ব্যাকিং সমৃদ্ধ।",
+    "benefits": [
+      "সফট প্যাডেড ভেলভেট, হাঁটুতে ব্যথা হয় না",
+      "অ্যান্টি-স্লিপ বেস, মেঝেতে পিছলে যায় না",
+      "উপহারের জন্য অত্যন্ত চমৎকার"
+    ],
+    "variants": [
+      { "size": "115x70cm Standard", "price": 850, "originalPrice": 1000, "stock": 40 }
+    ],
+    "reviews": [
+      { "name": "আব্দুল্লাহ আল মামুন", "rating": 5, "date": "১ দিন আগে", "comment": "মা-বাবার জন্য নিয়েছি, নামাজ পড়ে খুব আরাম পাচ্ছেন।" }
+    ]
+  },
+  {
+    "id": "tech-earbuds-anc-103",
+    "name": "Pro ANC Wireless Bluetooth Earbuds",
+    "banglaName": "ওয়্যারলেস ব্লুটুথ ইয়ারবাডস",
+    "category": "gadgets_essentials",
+    "categoryBangla": "গ্যাজেটস ও ইলেকট্রনিক্স",
+    "isBestSeller": false,
+    "rating": 4.9,
+    "reviewsCount": 148,
+    "discountPercent": 18,
+    "image": "https://images.unsplash.com/photo-1606220588913-b3aacb4d2f46?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1606220588913-b3aacb4d2f46?auto=format&fit=crop&w=800&q=80"
+    ],
+    "description": "অ্যাক্টিভ নয়েজ ক্যান্সেলেশন (ANC) ও ব্লুটুথ ৫.৩ সমৃদ্ধ প্রো ওয়্যারলেস ইয়ারবাডস। ৩০ ঘণ্টা ব্যাটারি ব্যাকআপ ও ক্রিস্টাল ক্লিয়ার কলিং সাউন্ড।",
+    "benefits": [
+      "৩৫dB অ্যাক্টিভ নয়েজ ক্যান্সেলেশন",
+      "৩০ ঘণ্টা টোটাল প্লে-টাইম ও টাইপ-সি ফাস্ট চার্জিং",
+      "IPX5 ওয়াটার ও ঘাম প্রতিরোধী"
+    ],
+    "variants": [
+      { "size": "Matte Black / White", "price": 1650, "originalPrice": 2010, "stock": 35 }
+    ],
+    "reviews": [
+      { "name": "রাফিউল ইসলাম", "rating": 5, "date": "১ দিন আগে", "comment": "বেস ও কল কোয়ালিটি এই দামে সেরা!" }
+    ]
+  },
+  {
+    "id": "tech-earbuds-gaming-104",
+    "name": "Low-Latency Gaming TWS Earbuds",
+    "banglaName": "গেমিং টিডব্লিউএস ইয়ারবাডস",
+    "category": "gadgets_essentials",
+    "categoryBangla": "গ্যাজেটস ও ইলেকট্রনিক্স",
+    "isBestSeller": false,
+    "rating": 4.8,
+    "reviewsCount": 92,
+    "discountPercent": 15,
+    "image": "https://images.unsplash.com/photo-1606220588913-b3aacb4d2f46?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1606220588913-b3aacb4d2f46?auto=format&fit=crop&w=800&q=80"
+    ],
+    "description": "৪৫ms আল্ট্রা লো-লেটেন্সি গেমিং মোড ও ডুয়াল মাইক ENC যুক্ত টিডব্লিউএস ইয়ারবাডস। গেমিং ও মিউজিক উভয়ের জন্য অসাধারণ।",
+    "benefits": [
+      "৪৫ms গেমিং লো-লেটেন্সি মোড",
+      "টাচ কন্ট্রোল ও এলইডি ব্যাটারি ইন্ডিকেটর",
+      "২৪ ঘণ্টা প্লে-টাইম"
+    ],
+    "variants": [
+      { "size": "Black RGB", "price": 1350, "originalPrice": 1590, "stock": 30 }
+    ],
+    "reviews": [
+      { "name": "সাজ্জাদ হোসেন", "rating": 5, "date": "৩ দিন আগে", "comment": "পাবজি ও ফ্রি ফায়ারে কোনো সাউন্ড ডিলে নেই।" }
+    ]
+  },
+  {
+    "id": "tech-headphones-studio-105",
+    "name": "Over-Ear Wireless ANC Headphones",
+    "banglaName": "ওভার-ইয়ার ওয়্যারলেস হেডফোন",
+    "category": "gadgets_essentials",
+    "categoryBangla": "গ্যাজেটস ও ইলেকট্রনিক্স",
+    "isBestSeller": false,
+    "rating": 4.9,
+    "reviewsCount": 86,
+    "discountPercent": 15,
+    "image": "https://images.unsplash.com/photo-1707167144717-683f1714939b?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1707167144717-683f1714939b?auto=format&fit=crop&w=800&q=80"
+    ],
+    "description": "সফট মেমোরি ফোম ইয়ার-কাপ ও ৪০মিমি ডাইনামিক ড্রাইভার সমৃদ্ধ ওভার-ইয়ার হেডফোন। একবার চার্জে চলে ৪৫ ঘণ্টা।",
+    "benefits": [
+      "৪৫ ঘণ্টা লং-লাস্টিং ব্যাটারি",
+      "AUX ও ব্লুটুথ ডুয়াল মোড সাপোর্ট",
+      "কানের জন্য সুপার সফট কুশন"
+    ],
+    "variants": [
+      { "size": "Sage Green / Black", "price": 2850, "originalPrice": 3350, "stock": 20 }
+    ],
+    "reviews": [
+      { "name": "তানভীর হাসান", "rating": 5, "date": "৪ দিন আগে", "comment": "অনেকক্ষণ পরে থাকলেও কানে ব্যথা করে না।" }
+    ]
+  },
+  {
+    "id": "tech-speaker-bluetooth-106",
+    "name": "Waterproof Portable Bluetooth Speaker",
+    "banglaName": "পোর্টেবল ব্লুটুথ স্পিকার",
+    "category": "gadgets_essentials",
+    "categoryBangla": "গ্যাজেটস ও ইলেকট্রনিক্স",
+    "isBestSeller": false,
+    "rating": 4.9,
+    "reviewsCount": 104,
+    "discountPercent": 16,
+    "image": "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?auto=format&fit=crop&w=800&q=80"
+    ],
+    "description": "৩৬০ ডিগ্রি ডিপ বেস সাউন্ড ও IPX7 ওয়াটারপ্রুফ রেটিংযুক্ত পোর্টেবল ব্লুটুথ স্পিকার। আউটডোর পিকনিক ও রুমে ব্যবহারের জন্য সেরা।",
+    "benefits": [
+      "২০ ওয়াট ক্রিস্টাল ক্লিয়ার স্টেরিও সাউন্ড",
+      "১৬ ঘণ্টা একটানা মিউজিক প্লে-টাইম",
+      "টিডব্লিউএস ডুয়াল স্পিকার পেয়ারিং"
+    ],
+    "variants": [
+      { "size": "20W Portable", "price": 1490, "originalPrice": 1775, "stock": 28 }
+    ],
+    "reviews": [
+      { "name": "মেহেদী হাসান", "rating": 5, "date": "২ দিন আগে", "comment": "ছোট হলেও সাউন্ড অনেক লাউড ও ক্লিয়ার।" }
+    ]
+  },
+  {
+    "id": "tech-neckband-sport-107",
+    "name": "40-Hour Battery Magnetic Neckband",
+    "banglaName": "ম্যাগনেটিক ব্লুটুথ নেকব্যান্ড",
+    "category": "gadgets_essentials",
+    "categoryBangla": "গ্যাজেটস ও ইলেকট্রনিক্স",
+    "isBestSeller": false,
+    "rating": 4.8,
+    "reviewsCount": 112,
+    "discountPercent": 15,
+    "image": "https://images.unsplash.com/photo-1606220588913-b3aacb4d2f46?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1606220588913-b3aacb4d2f46?auto=format&fit=crop&w=800&q=80"
+    ],
+    "description": "১০ মিনিট চার্জে ১০ ঘণ্টা ব্যাকআপ সমৃদ্ধ ম্যাগনেটিক ব্লুটুথ নেকব্যান্ড। ডুয়াল পেয়ারিং ও পাঞ্চি বেস সাউন্ড।",
+    "benefits": [
+      "মোট ৪০ ঘণ্টা ব্যাটারি লাইফ",
+      "ম্যাগনেটিক অন/অফ স্মার্ট সেন্সর",
+      "স্পোর্টস ও বাইকারদের জন্য আদর্শ"
+    ],
+    "variants": [
+      { "size": "Black", "price": 990, "originalPrice": 1165, "stock": 40 }
+    ],
+    "reviews": [
+      { "name": "রাসেদ মিয়া", "rating": 5, "date": "৫ দিন আগে", "comment": "চার্জ অনেকদিন থাকে, কল কথা স্পষ্ট শোনা যায়।" }
+    ]
+  },
+  {
+    "id": "tech-powerbank-20k-108",
+    "name": "20000mAh 22.5W Fast Charging Power Bank",
+    "banglaName": "২০,০০০mAh ফাস্ট পাওয়ার ব্যাংক",
+    "category": "gadgets_essentials",
+    "categoryBangla": "গ্যাজেটস ও ইলেকট্রনিক্স",
+    "isBestSeller": false,
+    "rating": 4.9,
+    "reviewsCount": 138,
+    "discountPercent": 15,
+    "image": "https://images.unsplash.com/photo-1593259037198-c720f4420d7f?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1593259037198-c720f4420d7f?auto=format&fit=crop&w=800&q=80"
+    ],
+    "description": "২২.৫ ওয়াট পিডি ও কুইক চার্জ ৩.০ সাপোর্টসহ অরিজিনাল ২০,০০০mAh লিথিয়াম-পলিমার পাওয়ার ব্যাংক। এক সাথে ৩টি ডিভাইস চার্জ করা যায়।",
+    "benefits": [
+      "২০,০০০mAh রিয়েল ক্যাপাসিটি ও এলইডি ডিসপ্লে",
+      "টাইপ-সি ইনপুট/আউটপুট + ২টি ইউএসবি পোর্ট",
+      "ওভার-ভোল্টেজ ও শর্ট-সার্কিট প্রোটেকশন"
+    ],
+    "variants": [
+      { "size": "20,000mAh (22.5W)", "price": 1850, "originalPrice": 2180, "stock": 35 }
+    ],
+    "reviews": [
+      { "name": "নাঈম হাসান", "rating": 5, "date": "২ দিন আগে", "comment": "আমার ফোন ৪ বারের বেশি ফুল চার্জ হয়।" }
+    ]
+  },
+  {
+    "id": "tech-powerbank-slim-109",
+    "name": "10000mAh MagSafe Wireless Power Bank",
+    "banglaName": "১০,০০০mAh স্লিম পাওয়ার ব্যাংক",
+    "category": "gadgets_essentials",
+    "categoryBangla": "গ্যাজেটস ও ইলেকট্রনিক্স",
+    "isBestSeller": false,
+    "rating": 4.8,
+    "reviewsCount": 74,
+    "discountPercent": 14,
+    "image": "https://images.unsplash.com/photo-1593259037198-c720f4420d7f?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1593259037198-c720f4420d7f?auto=format&fit=crop&w=800&q=80"
+    ],
+    "description": "১৫ ওয়াট ম্যাগনেটিক ওয়্যারলেস ও ২০ ওয়াট কেবল ফাস্ট চার্জিং সাপোর্টেড পকেট-সাইজ স্লিম পাওয়ার ব্যাংক।",
+    "benefits": [
+      "শক্তিশালী ম্যাগসেফ ওয়্যারলেস চার্জিং",
+      "পকেটে বহনযোগ্য পাতলা ও হালকা বডি",
+      "আইফোন ও অ্যান্ড্রয়েড উভয়ের উপযোগী"
+    ],
+    "variants": [
+      { "size": "10,000mAh Slim", "price": 1450, "originalPrice": 1690, "stock": 30 }
+    ],
+    "reviews": [
+      { "name": "সাবিনা ইয়াসমিন", "rating": 5, "date": "৪ দিন আগে", "comment": "ব্যাগে ক্যারি করা খুব সহজ।" }
+    ]
+  },
+  {
+    "id": "tech-charger-gan65w-110",
+    "name": "65W GaN Dual-Port PD Fast Charger",
+    "banglaName": "৬৫ ওয়াট ফাস্ট চার্জার",
+    "category": "gadgets_essentials",
+    "categoryBangla": "গ্যাজেটস ও ইলেকট্রনিক্স",
+    "isBestSeller": false,
+    "rating": 4.9,
+    "reviewsCount": 83,
+    "discountPercent": 15,
+    "image": "https://images.unsplash.com/photo-1583863788434-e58a36330cf0?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1583863788434-e58a36330cf0?auto=format&fit=crop&w=800&q=80"
+    ],
+    "description": "লেটেস্ট GaN প্রযুক্তির ৬৫ ওয়াট ফাস্ট চার্জার। স্মার্টফোন, ট্যাবলেট ও ম্যাকবুক/ল্যাপটপ দ্রুত ও নিরাপদে চার্জ করে।",
+    "benefits": [
+      "২টি টাইপ-সি + ১টি ইউএসবি-এ পোর্ট",
+      "গরম না হয়েই ৬৫W পিডি ফাস্ট চার্জ",
+      "কমপ্যাক্ট সাইজ ও ওভার-হিট প্রোটেকশন"
+    ],
+    "variants": [
+      { "size": "65W GaN Adapter", "price": 1290, "originalPrice": 1520, "stock": 25 }
+    ],
+    "reviews": [
+      { "name": "আরাফাত রহমান", "rating": 5, "date": "৩ দিন আগে", "comment": "ল্যাপটপ ও ফোন দুটোই চার্জ করতে পারছি।" }
+    ]
+  },
+  {
+    "id": "tech-cable-3in1-111",
+    "name": "100W Braided 3-in-1 Fast Charging Cable",
+    "banglaName": "ব্রেইডেড ফাস্ট চার্জিং কেবল",
+    "category": "gadgets_essentials",
+    "categoryBangla": "গ্যাজেটস ও ইলেকট্রনিক্স",
+    "isBestSeller": false,
+    "rating": 4.8,
+    "reviewsCount": 95,
+    "discountPercent": 12,
+    "image": "https://images.unsplash.com/photo-1760348213270-7cd00b8c3405?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1760348213270-7cd00b8c3405?auto=format&fit=crop&w=800&q=80"
+    ],
+    "description": "নাইলন ব্রেইডেড ১০০ ওয়াট ৩-ইন-১ ফাস্ট চার্জিং কেবল (Type-C, Lightning, Micro USB)। সহজে ছিঁড়ে যায় না ও দ্রুত ডেটা ট্রান্সফার করে।",
+    "benefits": [
+      "এক কেবলে সব ডিভাইস চার্জ (3-in-1)",
+      "২০,০০০+ বেন্ড টেস্টেড মজবুত কেবল",
+      "১.৫ মিটার আদর্শ দৈর্ঘ্য"
+    ],
+    "variants": [
+      { "size": "1.5 Meter", "price": 390, "originalPrice": 445, "stock": 60 }
+    ],
+    "reviews": [
+      { "name": "হাসিবুল হক", "rating": 5, "date": "২ দিন আগে", "comment": "খুব শক্তপোক্ত কেবল ও ফাস্ট চার্জ হয়।" }
+    ]
+  },
+  {
+    "id": "tech-powerstrip-usb-112",
+    "name": "Multi-Port Surge Protector Power Strip",
+    "banglaName": "মাল্টি-পোর্ট পাওয়ার স্ট্রিপ",
+    "category": "gadgets_essentials",
+    "categoryBangla": "গ্যাজেটস ও ইলেকট্রনিক্স",
+    "isBestSeller": false,
+    "rating": 4.9,
+    "reviewsCount": 67,
+    "discountPercent": 15,
+    "image": "https://images.unsplash.com/photo-1581558775369-0fe7925f0035?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1581558775369-0fe7925f0035?auto=format&fit=crop&w=800&q=80"
+    ],
+    "description": "৪টি ইউনিভার্সাল এসি সকেট ও ৩টি ইউএসবি পোর্টযুক্ত ফায়ার-রিটার্ড্যান্ট সার্জ প্রোটেক্টর পাওয়ার স্ট্রিপ। কম্পিউটার, টিভি ও রাউটার সুরক্ষায় সেরা।",
+    "benefits": [
+      "৭৫০° সেলসিয়াস ফায়ার-প্রুফ পিসি বডি",
+      "ইনবিল্ট সার্জ প্রোটেকশন ও মাস্টার সুইচ",
+      "২ মিটার হেভি-ডিউটি কপার কেবল"
+    ],
+    "variants": [
+      { "size": "4 Socket + 3 USB", "price": 950, "originalPrice": 1120, "stock": 32 }
+    ],
+    "reviews": [
+      { "name": "শাকিল আহমেদ", "rating": 5, "date": "৬ দিন আগে", "comment": "পিসি সেটআপের জন্য দারুণ নিরাপদ।" }
+    ]
+  },
+  {
+    "id": "tech-smartwatch-amoled-113",
+    "name": "AMOLED Bluetooth Calling Smartwatch",
+    "banglaName": "অ্যামোলেড কলিং স্মার্টওয়াচ",
+    "category": "gadgets_essentials",
+    "categoryBangla": "গ্যাজেটস ও ইলেকট্রনিক্স",
+    "isBestSeller": false,
+    "rating": 4.9,
+    "reviewsCount": 124,
+    "discountPercent": 18,
+    "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=800&q=80"
+    ],
+    "description": "১.৪৩ ইঞ্চি সুপার অ্যামোলেড অলওয়েজ-অন ডিসপ্লে ও ব্লুটুথ কলিং সুবিধাযুক্ত প্রিমিয়াম স্মার্টওয়াচ। হার্ট রেট, SpO2 ও ১০০+ স্পোর্টস মোড।",
+    "benefits": [
+      "ক্রিস্টাল ক্লিয়ার AMOLED ডিসপ্লে ও বাংলা নোটিফিকেশন",
+      "ব্লুটুথ কলিং ও ৭ দিন ব্যাটারি ব্যাকআপ",
+      "IP68 ওয়াটারপ্রুফ রেটিং"
+    ],
+    "variants": [
+      { "size": "44mm AMOLED", "price": 2450, "originalPrice": 2990, "stock": 25 }
+    ],
+    "reviews": [
+      { "name": "তৌহিদ আহমেদ", "rating": 5, "date": "১ দিন আগে", "comment": "ডিসপ্লেটা রোদেও একদম ক্লিয়ার দেখা যায়।" }
+    ]
+  },
+  {
+    "id": "tech-smartwatch-fit-114",
+    "name": "Waterproof Fitness Tracker Smart Band",
+    "banglaName": "ওয়াটারপ্রুফ ফিটনেস স্মার্ট ব্যান্ড",
+    "category": "gadgets_essentials",
+    "categoryBangla": "গ্যাজেটস ও ইলেকট্রনিক্স",
+    "isBestSeller": false,
+    "rating": 4.8,
+    "reviewsCount": 79,
+    "discountPercent": 15,
+    "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=800&q=80"
+    ],
+    "description": "হালকা ও আরামদায়ক ফিটনেস স্মার্ট ব্যান্ড। প্রতিদিনের স্টেপ কাউন্ট, ক্যালোরি বার্ন, স্লিপ ট্র্যাকিং ও কল অ্যালার্টের জন্য চমৎকার।",
+    "benefits": [
+      "১৪ দিন দীর্ঘ ব্যাটারি ব্যাকআপ",
+      "স্লিপ ও হার্ট-রেট মনিটর",
+      "৫০ মিটার ওয়াটার রেজিস্ট্যান্ট"
+    ],
+    "variants": [
+      { "size": "Black Strap", "price": 1250, "originalPrice": 1470, "stock": 35 }
+    ],
+    "reviews": [
+      { "name": "নাজমুল হুদা", "rating": 5, "date": "৪ দিন আগে", "comment": "হাতে পরে ঘুমাইলেও টের পাওয়া যায় না, খুব হালকা।" }
+    ]
+  },
+  {
+    "id": "tech-kettle-steel-115",
+    "name": "1.8L Stainless Steel Electric Kettle",
+    "banglaName": "স্টেইনলেস স্টিল ইলেকট্রিক কেটলি",
+    "category": "gadgets_essentials",
+    "categoryBangla": "গ্যাজেটস ও ইলেকট্রনিক্স",
+    "isBestSeller": false,
+    "rating": 4.9,
+    "reviewsCount": 116,
+    "discountPercent": 15,
+    "image": "https://images.unsplash.com/photo-1603251871185-8f18ed9bc9f2?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1603251871185-8f18ed9bc9f2?auto=format&fit=crop&w=800&q=80"
+    ],
+    "description": "১৫০০ ওয়াট দ্রুত হিটিং ক্ষমতাসম্পন্ন ১.৮ লিটার ফুড-গ্রেড স্টেইনলেস স্টিল ইলেকট্রিক কেটলি। মাত্র ৩ মিনিটে পানি ফুটিয়ে অটো-শাটঅফ হয়।",
+    "benefits": [
+      "অটো শাট-অফ ও বয়েল-ড্রাই প্রোটেকশন",
+      "৩৬০° রোটেটিং কর্ডলেস বেস",
+      "চা, কফি ও বাচ্চাদের দুধ তৈরিতে নিরাপদ"
+    ],
+    "variants": [
+      { "size": "1.8 Litre (1500W)", "price": 1190, "originalPrice": 1400, "stock": 40 }
+    ],
+    "reviews": [
+      { "name": "রোকসানা আক্তার", "rating": 5, "date": "২ দিন আগে", "comment": "খুব দ্রুত পানি গরম হয়, অটো অফ ফাংশন ভালো কাজ করে।" }
+    ]
+  },
+  {
+    "id": "tech-kettle-glass-116",
+    "name": "Borosilicate Glass LED Electric Kettle",
+    "banglaName": "গ্লাস এলইডি ইলেকট্রিক কেটলি",
+    "category": "gadgets_essentials",
+    "categoryBangla": "গ্যাজেটস ও ইলেকট্রনিক্স",
+    "isBestSeller": false,
+    "rating": 4.9,
+    "reviewsCount": 68,
+    "discountPercent": 14,
+    "image": "https://images.unsplash.com/photo-1650940925927-f4a30c930a4d?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1650940925927-f4a30c930a4d?auto=format&fit=crop&w=800&q=80"
+    ],
+    "description": "ব্লু এলইডি ইলুমিনেশন ও তাপ-সহনশীল বোরোসিলিকেট গ্লাসের ১.৭ লিটার প্রিমিয়াম ইলেকট্রিক কেটলি। গ্রিন টি ও হার্বাল টি তৈরিতে অনন্য।",
+    "benefits": [
+      "হিট-রেজিস্ট্যান্ট বোরোসিলিকেট গ্লাস",
+      "আকর্ষণীয় ব্লু এলইডি লাইট রিং",
+      "১০০% BPA-ফ্রি ও সহজ ক্লিনিং"
+    ],
+    "variants": [
+      { "size": "1.7 Litre Glass", "price": 1550, "originalPrice": 1800, "stock": 22 }
+    ],
+    "reviews": [
+      { "name": "তাহমিদ চৌধুরী", "rating": 5, "date": "৫ দিন আগে", "comment": "দেখতে যেমন সুন্দর, কাজও তেমন ফাস্ট।" }
+    ]
+  },
+  {
+    "id": "tech-lamp-desk-led-117",
+    "name": "Rechargeable Eye-Care LED Study Desk Lamp",
+    "banglaName": "রিচার্জেবল এলইডি ডেস্ক ল্যাম্প",
+    "category": "gadgets_essentials",
+    "categoryBangla": "গ্যাজেটস ও ইলেকট্রনিক্স",
+    "isBestSeller": false,
+    "rating": 4.9,
+    "reviewsCount": 91,
+    "discountPercent": 15,
+    "image": "https://images.unsplash.com/photo-1517991104123-1d56a6e81ed9?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1517991104123-1d56a6e81ed9?auto=format&fit=crop&w=800&q=80"
+    ],
+    "description": "ফ্লিকার-ফ্রি আই-কেয়ার এলইডি রিচার্জেবল ডেস্ক ল্যাম্প। ৩টি কালার মোড ও টাচ ডিমিং সুবিধাসহ পড়াশোনা ও ল্যাপটপ কাজের জন্য আদর্শ।",
+    "benefits": [
+      "৩৬০০mAh রিচার্জেবল ব্যাটারি (লোডশেডিংয়ে ৮ ঘণ্টা ব্যাকআপ)",
+      "৩টি লাইট মোড (Warm, Natural, White)",
+      "ফোল্ডেবল ও পেন-হোল্ডার স্ট্যান্ড"
+    ],
+    "variants": [
+      { "size": "Rechargeable White", "price": 790, "originalPrice": 930, "stock": 35 }
+    ],
+    "reviews": [
+      { "name": "তানজিমুল হক", "rating": 5, "date": "৩ দিন আগে", "comment": "পড়াশোনার টেবিলের জন্য দারুণ, আলো চোখে লাগে না।" }
+    ]
   }
 ];
 

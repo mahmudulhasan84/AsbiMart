@@ -319,14 +319,16 @@ async function runTests() {
     console.log('  ✓ GIS Google verify-credential and Facebook verify-token endpoints operational');
 
     // ------------------------------------------------------------------------
-    console.log('\n📌 Test Suite 10: Complete Catalog Integrity & Hover Videos (All 39 Organic Products)');
+    console.log('\n📌 Test Suite 10: Complete Catalog Integrity & Hover Videos (All 117 Products)');
     // ------------------------------------------------------------------------
     const allProducts = await request('/api/products');
-    assert(allProducts.status === 200 && allProducts.data.products?.length === 39, `Full catalog loaded with exactly 39 products (actual: ${allProducts.data.products?.length})`);
+    assert(allProducts.status === 200 && allProducts.data.products?.length === 117, `Full catalog loaded with exactly 117 products (actual: ${allProducts.data.products?.length})`);
     
-    // Check that every single product has id, banglaName, category, variants, video, and videoFallback
-    const validCount = allProducts.data.products.filter(p => p.id && p.banglaName && p.category && Array.isArray(p.variants) && p.video && p.videoFallback).length;
-    assert(validCount === 39, 'Every product has valid ID, Bengali name, Category, Variants, and Hover Video paths');
+    // Check that every single product has id, banglaName, category, variants, and image, and organic products retain hover videos
+    const validCount = allProducts.data.products.filter(p => p.id && p.banglaName && p.category && Array.isArray(p.variants) && p.image).length;
+    assert(validCount === 117, `Every product has valid ID, Bengali name, Category, Variants, and Image (valid: ${validCount})`);
+    const videoCount = allProducts.data.products.filter(p => p.video && p.videoFallback).length;
+    assert(videoCount >= 39, `Organic catalog hover videos intact (count: ${videoCount})`);
 
     // ------------------------------------------------------------------------
     console.log('\n✅ ALL 10 TEST SUITES PASSED FLAWLESSLY WITH 100% SUCCESS!\n');

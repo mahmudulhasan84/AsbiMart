@@ -285,46 +285,46 @@ function scrollCategories(direction) {
 // ==========================================
 const CATEGORY_DEFINITIONS = [
   {
-    id: 'honey',
-    englishName: 'Honey & Sweets',
-    banglaName: 'খাঁটি মধু ও প্রাকৃতিক মিষ্টি',
+    id: 'organic_grocery',
+    englishName: 'Organic Foods & Grocery',
+    banglaName: 'খাঁটি অর্গানিক ফুড ও গ্রোসারি',
     icon: '🍯',
-    filter: p => p.category === 'honey'
+    filter: p => ['honey', 'ghee', 'oil', 'nuts', 'superfood', 'spices', 'organic_grocery'].includes(p.category)
   },
   {
-    id: 'oil_ghee',
-    englishName: 'Pure Oil & Ghee',
-    banglaName: 'ঘানিভাঙা তেল ও খাঁটি গাওয়া ঘি',
-    icon: '🧈',
-    filter: p => p.category === 'ghee' || p.category === 'oil'
+    id: 'fashion_dress',
+    englishName: 'Dress & Fashion',
+    banglaName: 'ড্রেস ও ফ্যাশন কালেকশন',
+    icon: '👔',
+    filter: p => p.category === 'dress' || p.category === 'fashion_dress'
   },
   {
-    id: 'nuts',
-    englishName: 'Nuts & Dry Fruits',
-    banglaName: 'প্রিমিয়াম বাদাম ও সেরা খেজুর',
-    icon: '🥜',
-    filter: p => p.category === 'nuts'
-  },
-  {
-    id: 'superfood',
-    englishName: 'Organic Superfood',
-    banglaName: 'স্বাস্থ্যকর অর্গানিক সুপারফুড',
-    icon: '🌱',
-    filter: p => p.category === 'superfood'
+    id: 'accessories',
+    englishName: 'Bags, Watches & Accessories',
+    banglaName: 'ব্যাগ, ঘড়ি ও অ্যাক্সেসরিজ',
+    icon: '⌚',
+    filter: p => p.category === 'accessories'
   },
   {
     id: 'personalcare',
-    englishName: 'Organic Personal Care',
-    banglaName: 'প্রাকৃতিক পার্সোনাল কেয়ার',
+    englishName: 'Beauty & Personal Care',
+    banglaName: 'বিউটি ও পার্সোনাল কেয়ার',
     icon: '🧴',
     filter: p => p.category === 'personalcare'
   },
   {
-    id: 'spices',
-    englishName: 'Organic Spices & Tea',
-    banglaName: 'খাঁটি মসলা ও অর্গানিক চা',
-    icon: '🍵',
-    filter: p => p.category === 'spices'
+    id: 'home_living',
+    englishName: 'Home, Kitchen & Living',
+    banglaName: 'হোম, কিচেন ও লিভিং',
+    icon: '🏠',
+    filter: p => p.category === 'home_living'
+  },
+  {
+    id: 'gadgets_essentials',
+    englishName: 'Gadgets & Electronics',
+    banglaName: 'গ্যাজেটস ও ইলেকট্রনিক্স',
+    icon: '🎧',
+    filter: p => p.category === 'gadgets_essentials'
   }
 ];
 
@@ -681,58 +681,94 @@ function toggleCategoryExpand(catId) {
 // ৩.০. ডেডিকেটেড ক্যাটাগরি পেজ (category.html) কনফিগারেশন ও লজিক
 // ==========================================
 const CATEGORY_PAGE_CONFIG = {
+  organic_grocery: {
+    title: 'Organic Foods & Grocery',
+    icon: '🍯',
+    navKey: 'organic_grocery',
+    filter: p => ['honey', 'ghee', 'oil', 'nuts', 'superfood', 'spices', 'organic_grocery'].includes(p.category)
+  },
+  fashion_dress: {
+    title: 'Dress & Fashion',
+    icon: '👔',
+    navKey: 'fashion_dress',
+    filter: p => p.category === 'dress' || p.category === 'fashion_dress'
+  },
+  dress: {
+    title: 'Dress & Fashion',
+    icon: '👔',
+    navKey: 'fashion_dress',
+    filter: p => p.category === 'dress' || p.category === 'fashion_dress'
+  },
+  accessories: {
+    title: 'Bags, Watches & Accessories',
+    icon: '⌚',
+    navKey: 'accessories',
+    filter: p => p.category === 'accessories'
+  },
+  personalcare: {
+    title: 'Beauty & Personal Care',
+    icon: '🧴',
+    navKey: 'personalcare',
+    filter: p => p.category === 'personalcare'
+  },
+  home_living: {
+    title: 'Home, Kitchen & Living',
+    icon: '🏠',
+    navKey: 'home_living',
+    filter: p => p.category === 'home_living'
+  },
+  gadgets_essentials: {
+    title: 'Gadgets & Electronics',
+    icon: '🎧',
+    navKey: 'gadgets_essentials',
+    filter: p => p.category === 'gadgets_essentials'
+  },
   honey: {
     title: 'Honey & Sweets',
     icon: '🍯',
-    navKey: 'honey',
+    navKey: 'organic_grocery',
     filter: p => p.category === 'honey'
   },
   oil_ghee: {
     title: 'Pure Oil & Ghee',
     icon: '🧈',
-    navKey: 'oil_ghee',
+    navKey: 'organic_grocery',
     filter: p => p.category === 'ghee' || p.category === 'oil'
   },
   ghee: {
     title: 'Traditional Cow Ghee',
     icon: '🧈',
-    navKey: 'oil_ghee',
+    navKey: 'organic_grocery',
     filter: p => p.category === 'ghee'
   },
   oil: {
     title: 'Pure Ghani Oils',
     icon: '🫒',
-    navKey: 'oil_ghee',
+    navKey: 'organic_grocery',
     filter: p => p.category === 'oil'
   },
   nuts: {
     title: 'Nuts & Dry Fruits',
     icon: '🥜',
-    navKey: 'nuts',
+    navKey: 'organic_grocery',
     filter: p => p.category === 'nuts'
   },
   superfood: {
     title: 'Organic Superfood',
     icon: '🌱',
-    navKey: 'superfood',
+    navKey: 'organic_grocery',
     filter: p => p.category === 'superfood'
-  },
-  personalcare: {
-    title: 'Personal Care',
-    icon: '🧴',
-    navKey: 'personalcare',
-    filter: p => p.category === 'personalcare'
   },
   spices: {
     title: 'Spices & Tea',
     icon: '🍵',
-    navKey: 'spices',
+    navKey: 'organic_grocery',
     filter: p => p.category === 'spices'
   },
   offers: {
     title: 'Special Offers',
     icon: '🔥',
-    navKey: 'offers',
+    navKey: '',
     filter: p => (p.discountPercent || 0) > 0
   },
   all: {
@@ -925,8 +961,28 @@ const SEARCH_SYNONYM_GROUPS = [
   ['salt', 'pink salt', 'himalayan', 'lobon', 'labon', 'nun', 'লবণ', 'লবন', 'সল্ট', 'পিংক সল্ট', 'হিমালয়ান', 'নুন'],
   ['combo', 'pack', 'package', 'bundle', 'family', 'royal', 'gift', 'কম্বো', 'প্যাক', 'প্যাকেজ'],
   ['superfood', 'health', 'diet', 'সুপারফুড', 'হেলথ'],
-  ['personalcare', 'personal', 'care', 'herbal', 'পার্সোনাল', 'কেয়ার', 'হার্বাল'],
-  ['organic', 'pure', 'khati', 'raw', 'kacha', 'অর্গানিক', 'খাঁটি', 'কাঁচা', 'প্রাকৃতিক']
+  ['personalcare', 'personal', 'care', 'herbal', 'পার্সোনাল', 'কেয়ার', 'হার্বাল', 'বিউটি'],
+  ['organic', 'pure', 'khati', 'raw', 'kacha', 'অর্গানিক', 'খাঁটি', 'কাঁচা', 'প্রাকৃতিক'],
+  ['panjabi', 'punjabi', 'kurta', 'পাঞ্জাবি', 'পাঞ্জাবী'],
+  ['shirt', 'shirts', 'shart', 'formal', 'casual', 'linen', 'denim', 'শার্ট', 'ড্রেস শার্ট'],
+  ['saree', 'sari', 'shari', 'jamdani', 'katan', 'শাড়ি', 'শাড়ি', 'জামদানি', 'কাতান'],
+  ['dress', 'kurti', 'salwar', 'kameez', 'abaya', 'hijab', 'fashion', 'ড্রেস', 'কুর্তি', 'সালোয়ার', 'কামিজ', 'থ্রি-পিস', 'আবায়া', 'ফ্যাশন'],
+  ['shoe', 'shoes', 'sneaker', 'sneakers', 'loafer', 'loafers', 'juta', 'জুতা', 'স্নিকার্স', 'লোফার্স'],
+  ['watch', 'watches', 'wristwatch', 'ghori', 'ghari', 'smartwatch', 'ঘড়ি', 'ঘড়ি', 'হাতঘড়ি', 'স্মার্টওয়াচ'],
+  ['bag', 'bags', 'backpack', 'handbag', 'tote', 'sling', 'ব্যাগ', 'ব্যাকপ্যাক', 'হ্যান্ডব্যাগ'],
+  ['wallet', 'manibag', 'purse', 'মানিব্যাগ', 'ওয়ালেট'],
+  ['sunglass', 'sunglasses', 'choshma', 'সানগ্লাস', 'চশমা'],
+  ['perfume', 'ator', 'attar', 'oud', 'পারফিউম', 'আতর', 'উদ'],
+  ['facewash', 'face wash', 'cleanser', 'ফেসওয়াশ', 'ফেসওয়াশ'],
+  ['shampoo', 'hair', 'hairoil', 'শ্যাম্পু', 'চুল', 'হেয়ার অয়েল'],
+  ['serum', 'sunscreen', 'সিরাম', 'সানস্ক্রিন'],
+  ['pan', 'cookware', 'frying', 'skillet', 'dinnerware', 'প্যান', 'ফ্রাইং প্যান', 'কুকওয়্যার', 'ডিনার সেট'],
+  ['bottle', 'flask', 'thermos', 'botol', 'বোতল', 'ফ্লাস্ক', 'পানির বোতল'],
+  ['mug', 'cup', 'lunchbox', 'lunch box', 'মগ', 'লাঞ্চ বক্স'],
+  ['bedsheet', 'pillow', 'lamp', 'jainamaz', 'বেডশিট', 'চাদর', 'বালিশ', 'ল্যাম্প', 'জায়নামাজ'],
+  ['earbuds', 'earbud', 'tws', 'headphone', 'headphones', 'neckband', 'speaker', 'ইয়ারবাডস', 'হেডফোন', 'নেকব্যান্ড', 'স্পিকার'],
+  ['powerbank', 'power bank', 'charger', 'cable', 'পাওয়ার ব্যাংক', 'চার্জার', 'কেবল'],
+  ['kettle', 'electric kettle', 'কেটলি', 'ইলেকট্রিক কেটলি']
 ];
 
 function normalizeSearchText(str) {
