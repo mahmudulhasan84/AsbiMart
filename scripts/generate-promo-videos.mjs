@@ -73,28 +73,48 @@ for (const product of targets) {
       fs.copyFileSync(localImg, tmpImg);
     }
 
-    // Generate 5-second 720p High-Quality 3D Studio Parallax & Floating Shadow Promo Video
-    const filterComplex = [
-      '[0:v]split=3[bg][sh][fg]',
-      "[bg]scale=2560:1440:force_original_aspect_ratio=increase,crop=2560:1440,zoompan=z='1.18-0.0012*on':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=150:s=1280x720:fps=30,gblur=sigma=28,eq=brightness=-0.20:saturation=1.25,vignette=PI/4[bg_out]",
-      "[sh]scale=900:540:force_original_aspect_ratio=increase,crop=900:540,format=rgba,colorchannelmixer=rr=0:gg=0:bb=0:aa=0.55,pad=980:620:40:40:color=0x00000000,gblur=sigma=18[sh_out]",
-      "[fg]scale=2560:1440:force_original_aspect_ratio=increase,crop=2560:1440,zoompan=z='min(zoom+0.0013,1.20)':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=150:s=900x540:fps=30,unsharp=5:5:0.8:3:3:0.3,format=rgba,rotate='0.022*sin(2*PI*t/5)':c=0x00000000:ow=980:oh=620[fg_out]",
-      "[bg_out][sh_out]overlay=x='(W-w)/2':y='(H-h)/2+16+10*sin(2*PI*t/5)'[stage]",
-      "[stage][fg_out]overlay=x='(W-w)/2':y='(H-h)/2-4+10*sin(2*PI*t/5)',fade=t=in:st=0:d=0.3,fade=t=out:st=4.7:d=0.3,format=yuv420p[out]"
-    ].join(';');
+    // Generate 5-second 720p 60fps 4K-oversampled jitter-free Motion Graphics promo video (zero text, pure product motion)
+    const presetIdx = (generated + skipped) % 3;
+    let zoomExpr, xExpr, yExpr;
+    if (presetIdx === 0) {
+      // Smooth ease-in-out dolly-in + gentle right-up sweep
+      zoomExpr = "1.02+0.15*(1-cos(PI*on/300))/2";
+      xExpr = "(iw-iw/zoom)/2+55*sin(PI*on/300)";
+      yExpr = "(ih-ih/zoom)/2-28*sin(PI*on/300)";
+    } else if (presetIdx === 1) {
+      // Smooth ease-in-out pull-back reveal + gentle left sweep
+      zoomExpr = "1.17-0.15*(1-cos(PI*on/300))/2";
+      xExpr = "(iw-iw/zoom)/2-55*sin(PI*on/300)";
+      yExpr = "(ih-ih/zoom)/2+24*sin(PI*on/300)";
+    } else {
+      // Silky center hero push-in
+      zoomExpr = "1.00+0.16*(1-cos(PI*on/300))/2";
+      xExpr = "(iw-iw/zoom)/2";
+      yExpr = "(ih-ih/zoom)/2-20*(1-cos(PI*on/300))/2";
+    }
+
+    const vf = [
+      'scale=3840:2160:force_original_aspect_ratio=increase',
+      'crop=3840:2160',
+      `zoompan=z='${zoomExpr}':x='${xExpr}':y='${yExpr}':d=300:s=1280x720:fps=60`,
+      'eq=contrast=1.06:saturation=1.18:brightness=0.02',
+      'vignette=PI/5',
+      'unsharp=5:5:0.5:3:3:0.2',
+      'fade=t=in:st=0:d=0.35',
+      'fade=t=out:st=4.65:d=0.35',
+      'format=yuv420p'
+    ].join(',');
 
     execFileSync(
       'ffmpeg',
       [
         '-y',
         '-i', tmpImg,
-        '-filter_complex', filterComplex,
-        '-map', '[out]',
+        '-vf', vf,
         '-t', '5',
-        '-r', '30',
         '-c:v', 'libx264',
         '-profile:v', 'high',
-        '-crf', '17',
+        '-crf', '18',
         '-preset', 'medium',
         '-an',
         '-movflags', '+faststart',
