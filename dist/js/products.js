@@ -56,9 +56,9 @@ var PRODUCTS_DATA = [
     "discountPercent": 15,
     "video": "../assets/videos/honey-sundarban-01.mp4",
     "videoFallback": "https://assets.mixkit.co/videos/2801/2801-720.mp4",
-    "image": "https://images.unsplash.com/photo-1558642452-9d2a7deb7f62?auto=format&fit=crop&w=800&q=80",
+    "image": "https://images.unsplash.com/photo-1558642452-9d2a7deb7f62?auto=format&fit=crop&w=1600&q=90",
     "gallery": [
-      "https://images.unsplash.com/photo-1558642452-9d2a7deb7f62?auto=format&fit=crop&w=800&q=80"
+      "https://images.unsplash.com/photo-1558642452-9d2a7deb7f62?auto=format&fit=crop&w=1600&q=90"
     ],
     "description": "সুন্দরবনের গভীর অরণ্য থেকে মৌয়ালদের মাধ্যমে সরাসরি চাক ভেঙে সংগ্রহকৃত শতভাগ প্রাকৃতিক ও খাঁটি অপরিশোধিত কাঁচা মধু। এতে কোনো প্রকার প্রসেসিং, হিটিং কিংবা কৃত্রিম সুগার মেশানো হয় না। প্রাকৃতিকভাবে এনজাইম, পোলেন ও অ্যান্টিঅক্সিডেন্টে ভরপুর এই মধু রোগ প্রতিরোধ ক্ষমতা বৃদ্ধিতে অতুলনীয়।",
     "benefits": [
@@ -196,9 +196,9 @@ var PRODUCTS_DATA = [
     "rating": 4.8,
     "reviewsCount": 54,
     "discountPercent": 10,
-    "image": "https://images.unsplash.com/photo-1471943311424-646960669fbc?auto=format&fit=crop&w=800&q=80",
+    "image": "https://images.unsplash.com/photo-1471943311424-646960669fbc?auto=format&fit=crop&w=1600&q=90",
     "gallery": [
-      "https://images.unsplash.com/photo-1471943311424-646960669fbc?auto=format&fit=crop&w=800&q=80"
+      "https://images.unsplash.com/photo-1471943311424-646960669fbc?auto=format&fit=crop&w=1600&q=90"
     ],
     "description": "শীতকালে সরিষা ক্ষেত থেকে সংগৃহীত হালকা সোনালী ক্রিমি মধু। ঠান্ডা আবহাওয়ায় এটি প্রাকৃতিকভাবে ক্রিমি জমে যায়, যা খাঁটি সরিষা মধুর প্রধান বৈশিষ্ট্য।",
     "benefits": [
@@ -288,9 +288,9 @@ var PRODUCTS_DATA = [
     "discountPercent": 12,
     "video": "../assets/videos/ghee-pabna-06.mp4",
     "videoFallback": "https://assets.mixkit.co/videos/45895/45895-720.mp4",
-    "image": "https://images.unsplash.com/photo-1589985270826-4b7bb135bc9d?auto=format&fit=crop&w=800&q=80",
+    "image": "https://images.unsplash.com/photo-1589985270826-4b7bb135bc9d?auto=format&fit=crop&w=1600&q=90",
     "gallery": [
-      "https://images.unsplash.com/photo-1589985270826-4b7bb135bc9d?auto=format&fit=crop&w=800&q=80"
+      "https://images.unsplash.com/photo-1589985270826-4b7bb135bc9d?auto=format&fit=crop&w=1600&q=90"
     ],
     "description": "পাবনা ও সিরাজগঞ্জের দেশি গরুর খাঁটি দুধের মাখন থেকে ঐতিহ্যবাহী সনাতন পদ্ধতিতে জ্বাল দেওয়া সুস্বাদু দানাদার গাওয়া ঘি। এর মোহনীয় প্রাকৃতিক সুবাস খাবারে এনে দেয় রাজকীয় তৃপ্তি।",
     "benefits": [
@@ -423,9 +423,9 @@ var PRODUCTS_DATA = [
     "discountPercent": 10,
     "video": "../assets/videos/oil-mustard-ghani-09.mp4",
     "videoFallback": "https://assets.mixkit.co/videos/21529/21529-720.mp4",
-    "image": "https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?auto=format&fit=crop&w=800&q=80",
+    "image": "https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?auto=format&fit=crop&w=1600&q=90",
     "gallery": [
-      "https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?auto=format&fit=crop&w=800&q=80"
+      "https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?auto=format&fit=crop&w=1600&q=90"
     ],
     "description": "বাছাইকৃত দেশি মাঘী সরিষা কাঠের ঘানিতে ধীরগতিতে কোল্ড-প্রেসড করে তৈরি খাঁটি সরিষার তেল। এতে সরিষার প্রাকৃতিক ঝাঁঝ, পুষ্টিগুণ এবং র ভিটামিন অক্ষুণ্ন থাকে।",
     "benefits": [
@@ -466,9 +466,9 @@ var PRODUCTS_DATA = [
     "rating": 4.9,
     "reviewsCount": 74,
     "discountPercent": 15,
-    "image": "https://images.unsplash.com/photo-1550160770-005c21924d66?auto=format&fit=crop&w=800&q=80",
+    "image": "https://images.unsplash.com/photo-1550160770-005c21924d66?auto=format&fit=crop&w=1600&q=90",
     "gallery": [
-      "https://images.unsplash.com/photo-1550160770-005c21924d66?auto=format&fit=crop&w=800&q=80"
+      "https://images.unsplash.com/photo-1550160770-005c21924d66?auto=format&fit=crop&w=1600&q=90"
     ],
     "description": "খাঁটি দেশি কালোজিরা থেকে ফার্স্ট কোল্ড-প্রেসড পদ্ধতিতে সংগৃহীত মহৌষধতুল্য কালোজিরা তেল। দেহের সার্বিক রোগ প্রতিরোধ ক্ষমতা বাড়াতে মহৌষধ হিসেবে কাজ করে।",
     "benefits": [
@@ -511,9 +511,9 @@ var PRODUCTS_DATA = [
     "rating": 4.8,
     "reviewsCount": 62,
     "discountPercent": 10,
-    "image": "https://images.unsplash.com/photo-1526947425960-945c6e72858f?auto=format&fit=crop&w=800&q=80",
+    "image": "https://images.unsplash.com/photo-1526947425960-945c6e72858f?auto=format&fit=crop&w=1600&q=90",
     "gallery": [
-      "https://images.unsplash.com/photo-1526947425960-945c6e72858f?auto=format&fit=crop&w=800&q=80"
+      "https://images.unsplash.com/photo-1526947425960-945c6e72858f?auto=format&fit=crop&w=1600&q=90"
     ],
     "description": "তাজা নারিকেলের দুধ থেকে কোল্ড-সেন্ট্রিফিউজ পদ্ধতিতে সংগৃহীত শতভাগ খাঁটি ও খাবার উপযোগী এক্সট্রা ভার্জিন কোকোনাট অয়েল। চুল, ত্বক ও কিটো ডায়েটের জন্য আদর্শ।",
     "benefits": [
@@ -556,9 +556,9 @@ var PRODUCTS_DATA = [
     "rating": 4.8,
     "reviewsCount": 45,
     "discountPercent": 12,
-    "image": "https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?auto=format&fit=crop&w=800&q=80",
+    "image": "https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?auto=format&fit=crop&w=1600&q=90",
     "gallery": [
-      "https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?auto=format&fit=crop&w=800&q=80"
+      "https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?auto=format&fit=crop&w=1600&q=90"
     ],
     "description": "কালো তিল থেকে কাঠের ঘানিতে ভাঙানো খাঁটি তিলের তেল। আয়ুর্বেদিক মালিশ, বাতের ব্যথা উপশমে এবং রান্নায় সুস্বাদু অ্যারোমা যোগ করতে চমৎকার।",
     "benefits": [
@@ -603,9 +603,9 @@ var PRODUCTS_DATA = [
     "discountPercent": 18,
     "video": "../assets/videos/nuts-dryfruits-mix-13.mp4",
     "videoFallback": "https://assets.mixkit.co/videos/43925/43925-360.mp4",
-    "image": "https://images.unsplash.com/photo-1514537193821-ed4955693802?auto=format&fit=crop&w=800&q=80",
+    "image": "https://images.unsplash.com/photo-1514537193821-ed4955693802?auto=format&fit=crop&w=1600&q=90",
     "gallery": [
-      "https://images.unsplash.com/photo-1514537193821-ed4955693802?auto=format&fit=crop&w=800&q=80"
+      "https://images.unsplash.com/photo-1514537193821-ed4955693802?auto=format&fit=crop&w=1600&q=90"
     ],
     "description": "আমেরিকার কাঠবাদাম, কাজুবাদাম, আখরোট, পেস্তা, কিসমিস, আনজির ও মিষ্টি ক্র্যানবেরির প্রিমিয়াম কম্বিনেশন। প্রতিটি বাদাম একদম ফ্রেশ, মুচমুচে ও পুষ্টিতে ভরপুর।",
     "benefits": [
@@ -646,9 +646,9 @@ var PRODUCTS_DATA = [
     "rating": 4.9,
     "reviewsCount": 108,
     "discountPercent": 10,
-    "image": "https://images.unsplash.com/photo-1508061253366-f7da158b6d46?auto=format&fit=crop&w=800&q=80",
+    "image": "https://images.unsplash.com/photo-1508061253366-f7da158b6d46?auto=format&fit=crop&w=1600&q=90",
     "gallery": [
-      "https://images.unsplash.com/photo-1508061253366-f7da158b6d46?auto=format&fit=crop&w=800&q=80"
+      "https://images.unsplash.com/photo-1508061253366-f7da158b6d46?auto=format&fit=crop&w=1600&q=90"
     ],
     "description": "যুক্তরাষ্ট্রের ক্যালিফোর্নিয়া থেকে সরাসরি আমদানিকৃত সুপ্রিম গোল্ডেন কাঠবাদাম। নিয়মিত কাঠবাদাম খেলে মস্তিষ্কের কার্যক্ষমতা বৃদ্ধি পায় এবং ত্বক উজ্জ্বল থাকে।",
     "benefits": [
@@ -871,9 +871,9 @@ var PRODUCTS_DATA = [
     "rating": 4.8,
     "reviewsCount": 72,
     "discountPercent": 10,
-    "image": "https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=800&q=80",
+    "image": "https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=1600&q=90",
     "gallery": [
-      "https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=800&q=80"
+      "https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=1600&q=90"
     ],
     "description": "খাঁটি নিমপাতা ও লবঙ্গের নির্যাস সমৃদ্ধ ১০০% ন্যাচারাল ভেষজ টুথপেস্ট। কোনো ক্ষতিকর ফ্লোরাইড বা রাসায়নিক ফেনা সৃষ্টিকারী উপাদান ছাড়াই দাঁতের মাড়ি সুরক্ষা ও ক্যাভিটি প্রতিরোধে অত্যন্ত কার্যকরী।",
     "benefits": [
@@ -916,9 +916,9 @@ var PRODUCTS_DATA = [
     "rating": 4.9,
     "reviewsCount": 65,
     "discountPercent": 15,
-    "image": "https://images.unsplash.com/photo-1607613009820-a29f7bb81c04?auto=format&fit=crop&w=800&q=80",
+    "image": "https://images.unsplash.com/photo-1607613009820-a29f7bb81c04?auto=format&fit=crop&w=1600&q=90",
     "gallery": [
-      "https://images.unsplash.com/photo-1607613009820-a29f7bb81c04?auto=format&fit=crop&w=800&q=80"
+      "https://images.unsplash.com/photo-1607613009820-a29f7bb81c04?auto=format&fit=crop&w=1600&q=90"
     ],
     "description": "১০০% পরিবেশবান্ধব বাঁশ থেকে তৈরি অর্গানিক টুথব্রাশ। এর আল্ট্রা-সফট ব্রিসল দাঁতের এনামেল বা মাড়ির কোনো ক্ষতি না করে অত্যন্ত যত্নের সাথে দাঁত পরিষ্কার করে।",
     "benefits": [
@@ -955,9 +955,9 @@ var PRODUCTS_DATA = [
     "rating": 4.9,
     "reviewsCount": 88,
     "discountPercent": 12,
-    "image": "https://images.unsplash.com/photo-1617897903246-719242758050?auto=format&fit=crop&w=800&q=80",
+    "image": "https://images.unsplash.com/photo-1617897903246-719242758050?auto=format&fit=crop&w=1600&q=90",
     "gallery": [
-      "https://images.unsplash.com/photo-1617897903246-719242758050?auto=format&fit=crop&w=800&q=80"
+      "https://images.unsplash.com/photo-1617897903246-719242758050?auto=format&fit=crop&w=1600&q=90"
     ],
     "description": "খাঁটি শিয়া বাটার, কাঠবাদামের তেল ও অ্যালোভেরা জেল দিয়ে প্রস্তুত প্রাকৃতিক ময়েশ্চারাইজিং বডি লোশন। ক্ষতিকর প্যারাবেন ও কৃত্রিম সুগন্ধিমুক্ত এই লোশন শুষ্ক ত্বককে করে কোমল ও উজ্জ্বল।",
     "benefits": [
@@ -1000,9 +1000,9 @@ var PRODUCTS_DATA = [
     "rating": 4.8,
     "reviewsCount": 59,
     "discountPercent": 10,
-    "image": "https://images.unsplash.com/photo-1600857544200-b2f666a9a2ec?auto=format&fit=crop&w=800&q=80",
+    "image": "https://images.unsplash.com/photo-1600857544200-b2f666a9a2ec?auto=format&fit=crop&w=1600&q=90",
     "gallery": [
-      "https://images.unsplash.com/photo-1600857544200-b2f666a9a2ec?auto=format&fit=crop&w=800&q=80"
+      "https://images.unsplash.com/photo-1600857544200-b2f666a9a2ec?auto=format&fit=crop&w=1600&q=90"
     ],
     "description": "খাঁটি নিম তেল, কাঁচা হলুদ ও নারকেল তেল দিয়ে কোল্ড-প্রসেস পদ্ধতিতে হাতে তৈরি ভেষজ সাবান। ব্রণ, ঘামাচি ও ত্বকের ইনফেকশন দূর করতে প্রাকৃতিক অ্যান্টিব্যাকটেরিয়াল সুরক্ষা দেয়।",
     "benefits": [
@@ -1309,9 +1309,9 @@ var PRODUCTS_DATA = [
     "rating": 4.9,
     "reviewsCount": 65,
     "discountPercent": 12,
-    "image": "https://images.unsplash.com/photo-1596040033229-a9821ebd058d?auto=format&fit=crop&w=800&q=80",
+    "image": "https://images.unsplash.com/photo-1596040033229-a9821ebd058d?auto=format&fit=crop&w=1600&q=90",
     "gallery": [
-      "https://images.unsplash.com/photo-1596040033229-a9821ebd058d?auto=format&fit=crop&w=800&q=80"
+      "https://images.unsplash.com/photo-1596040033229-a9821ebd058d?auto=format&fit=crop&w=1600&q=90"
     ],
     "description": "রং ও কেমিক্যালমুক্ত দেশি কাঁচা হলুদ ও লাল মরিচ রোদে শুকিয়ে পরিচ্ছন্নভাবে ভাঙানো খাঁটি গুঁড়া মসলা। রান্নায় আনে অসাধারণ প্রাকৃতিক রং ও ঘ্রাণ।",
     "benefits": [
@@ -1354,9 +1354,9 @@ var PRODUCTS_DATA = [
     "rating": 4.8,
     "reviewsCount": 49,
     "discountPercent": 10,
-    "image": "https://images.unsplash.com/photo-1509358271058-acd22cc93898?auto=format&fit=crop&w=800&q=80",
+    "image": "https://images.unsplash.com/photo-1509358271058-acd22cc93898?auto=format&fit=crop&w=1600&q=90",
     "gallery": [
-      "https://images.unsplash.com/photo-1509358271058-acd22cc93898?auto=format&fit=crop&w=800&q=80"
+      "https://images.unsplash.com/photo-1509358271058-acd22cc93898?auto=format&fit=crop&w=1600&q=90"
     ],
     "description": "বাছাইকৃত আস্ত জিরা ও ধনিয়া ধুয়ে রোদে শুকিয়ে হালকা ভেজে ভাঙানো সুবাসিত গুঁড়া মসলা। প্রতিটি রান্নায় আনে জিভে জল আনা দেশি তরকারির সুঘ্রাণ।",
     "benefits": [
@@ -1393,9 +1393,9 @@ var PRODUCTS_DATA = [
     "rating": 4.8,
     "reviewsCount": 52,
     "discountPercent": 10,
-    "image": "https://images.unsplash.com/photo-1576092768241-dec231879fc3?auto=format&fit=crop&w=800&q=80",
+    "image": "https://images.unsplash.com/photo-1576092768241-dec231879fc3?auto=format&fit=crop&w=1600&q=90",
     "gallery": [
-      "https://images.unsplash.com/photo-1576092768241-dec231879fc3?auto=format&fit=crop&w=800&q=80"
+      "https://images.unsplash.com/photo-1576092768241-dec231879fc3?auto=format&fit=crop&w=1600&q=90"
     ],
     "description": "শ্রীমঙ্গলের মনোরম পাহাড়ি বাগান থেকে বাছাইকৃত কচি দুটি পাতা ও একটি কুঁড়ি থেকে প্রক্রিয়াজাত প্রিমিয়াম অর্গানিক গ্রিন টি। ওজন কমানো এবং মেটাবলিজম বুস্টে অত্যন্ত কার্যকর।",
     "benefits": [
@@ -1438,9 +1438,9 @@ var PRODUCTS_DATA = [
     "rating": 4.9,
     "reviewsCount": 83,
     "discountPercent": 10,
-    "image": "https://images.unsplash.com/photo-1558160074-4d7d8bdf4256?auto=format&fit=crop&w=800&q=80",
+    "image": "https://images.unsplash.com/photo-1558160074-4d7d8bdf4256?auto=format&fit=crop&w=1600&q=90",
     "gallery": [
-      "https://images.unsplash.com/photo-1558160074-4d7d8bdf4256?auto=format&fit=crop&w=800&q=80"
+      "https://images.unsplash.com/photo-1558160074-4d7d8bdf4256?auto=format&fit=crop&w=1600&q=90"
     ],
     "description": "সিলেটের চা বাগানের সেরা দানাদার সিটিসি ব্ল্যাক টির সাথে এলাচ, দারুচিনি, লবঙ্গ ও আদার সংমিশ্রণে তৈরি রাজকীয় মসলা চা। ক্লান্তি নিমেষেই দূর করে মনে এনে দেয় ফুরফুরে চাঙ্গাভাব।",
     "benefits": [
@@ -1483,9 +1483,9 @@ var PRODUCTS_DATA = [
     "rating": 4.9,
     "reviewsCount": 57,
     "discountPercent": 12,
-    "image": "https://images.unsplash.com/photo-1582793988951-9aed5509eb97?auto=format&fit=crop&w=800&q=80",
+    "image": "https://images.unsplash.com/photo-1582793988951-9aed5509eb97?auto=format&fit=crop&w=1600&q=90",
     "gallery": [
-      "https://images.unsplash.com/photo-1582793988951-9aed5509eb97?auto=format&fit=crop&w=800&q=80"
+      "https://images.unsplash.com/photo-1582793988951-9aed5509eb97?auto=format&fit=crop&w=1600&q=90"
     ],
     "description": "কচি সজিনা পাতা পরিষ্কার করে ধুয়ে ছায়ায় শুকিয়ে তৈরি পুষ্টির মহাধন অর্গানিক মরিঙ্গা পাউডার। এতে কমলার চেয়ে ৭ গুণ বেশি ভিটামিন সি এবং দুধের চেয়ে ৪ গুণ বেশি ক্যালসিয়াম রয়েছে।",
     "benefits": [
@@ -1786,9 +1786,9 @@ var PRODUCTS_DATA = [
     "rating": 4.9,
     "reviewsCount": 64,
     "discountPercent": 10,
-    "image": "https://images.unsplash.com/photo-1589985270826-4b7bb135bc9d?auto=format&fit=crop&w=800&q=80",
+    "image": "https://images.unsplash.com/photo-1624528733107-2571fc0a8434?auto=format&fit=crop&w=1600&q=90",
     "gallery": [
-      "https://images.unsplash.com/photo-1589985270826-4b7bb135bc9d?auto=format&fit=crop&w=800&q=80"
+      "https://images.unsplash.com/photo-1589985270826-4b7bb135bc9d?auto=format&fit=crop&w=1600&q=90"
     ],
     "description": "দেশি গির গরুর খাঁটি এ২ দুধ থেকে সনাতন পদ্ধতিতে তৈরি সুগন্ধি দানাদার ঘি। শিশু, বয়স্ক ও স্বাস্থ্যসচেতন সবার জন্য অত্যন্ত উপকারী ও সহজপাচ্য।",
     "benefits": [
@@ -1814,9 +1814,9 @@ var PRODUCTS_DATA = [
     "rating": 4.9,
     "reviewsCount": 52,
     "discountPercent": 12,
-    "image": "https://images.unsplash.com/photo-1589985270826-4b7bb135bc9d?auto=format&fit=crop&w=800&q=80",
+    "image": "https://images.unsplash.com/photo-1615110250484-e8c3b151b957?auto=format&fit=crop&w=1600&q=90",
     "gallery": [
-      "https://images.unsplash.com/photo-1589985270826-4b7bb135bc9d?auto=format&fit=crop&w=800&q=80"
+      "https://images.unsplash.com/photo-1589985270826-4b7bb135bc9d?auto=format&fit=crop&w=1600&q=90"
     ],
     "description": "সিরাজগঞ্জের চরাঞ্চলের খাঁটি গরুর দুধের সর থেকে ধীর আঁচে তৈরি শাহী স্পেশাল দানাদার ঘি। বিরিয়ানি, পোলাও, পরোটা ও মিষ্টান্নে আনে অতুলনীয় স্বাদ।",
     "benefits": [
@@ -1842,9 +1842,9 @@ var PRODUCTS_DATA = [
     "rating": 4.9,
     "reviewsCount": 81,
     "discountPercent": 10,
-    "image": "https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?auto=format&fit=crop&w=800&q=80",
+    "image": "https://images.unsplash.com/photo-1599451897608-ad6eb8676edf?auto=format&fit=crop&w=1600&q=90",
     "gallery": [
-      "https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?auto=format&fit=crop&w=800&q=80"
+      "https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?auto=format&fit=crop&w=1600&q=90"
     ],
     "description": "স্পেন থেকে আমদানিকৃত কোল্ড-প্রেসড এক্সট্রা ভার্জিন অলিভ অয়েল। সালাদ ড্রেসিং, হেলদি কুকিং এবং ত্বক ও চুলের যত্নে অনন্য।",
     "benefits": [
@@ -1870,9 +1870,9 @@ var PRODUCTS_DATA = [
     "rating": 4.9,
     "reviewsCount": 112,
     "discountPercent": 15,
-    "image": "https://images.unsplash.com/photo-1777439083951-14c6ea960d1f?auto=format&fit=crop&w=800&q=80",
+    "image": "https://images.unsplash.com/photo-1777439083951-14c6ea960d1f?auto=format&fit=crop&w=1600&q=90",
     "gallery": [
-      "https://images.unsplash.com/photo-1777439083951-14c6ea960d1f?auto=format&fit=crop&w=800&q=80"
+      "https://images.unsplash.com/photo-1777439083951-14c6ea960d1f?auto=format&fit=crop&w=1600&q=90"
     ],
     "description": "শতভাগ খাঁটি ইজিপশিয়ান কটন কাপড়ে তৈরি আরামদায়ক ও অভিজাত সাদা পাঞ্জাবি। জুমা, ঈদ ও যেকোনো সামাজিক অনুষ্ঠানে পরার জন্য আদর্শ।",
     "benefits": [
@@ -1899,9 +1899,9 @@ var PRODUCTS_DATA = [
     "rating": 4.8,
     "reviewsCount": 78,
     "discountPercent": 12,
-    "image": "https://plus.unsplash.com/premium_photo-1691030255354-e272effdb0b9?auto=format&fit=crop&w=800&q=80",
+    "image": "https://plus.unsplash.com/premium_photo-1691030255354-e272effdb0b9?auto=format&fit=crop&w=1600&q=90",
     "gallery": [
-      "https://plus.unsplash.com/premium_photo-1691030255354-e272effdb0b9?auto=format&fit=crop&w=800&q=80"
+      "https://plus.unsplash.com/premium_photo-1691030255354-e272effdb0b9?auto=format&fit=crop&w=1600&q=90"
     ],
     "description": "ঈদ, বিয়ে ও উৎসবের জন্য বিশেষভাবে ডিজাইন করা মেরুন রঙের প্যাটার্নড কটন-সিল্ক পাঞ্জাবি। আকর্ষণীয় ডিজাইন ও উজ্জ্বল রঙ দীর্ঘদিন অটুট থাকে।",
     "benefits": [
@@ -1928,9 +1928,9 @@ var PRODUCTS_DATA = [
     "rating": 4.9,
     "reviewsCount": 91,
     "discountPercent": 15,
-    "image": "https://plus.unsplash.com/premium_photo-1691030256214-dc57034ec935?auto=format&fit=crop&w=800&q=80",
+    "image": "https://images.unsplash.com/photo-1770359993283-a2c2f386584e?auto=format&fit=crop&w=1600&q=90",
     "gallery": [
-      "https://plus.unsplash.com/premium_photo-1691030256214-dc57034ec935?auto=format&fit=crop&w=800&q=80"
+      "https://plus.unsplash.com/premium_photo-1691030256214-dc57034ec935?auto=format&fit=crop&w=1600&q=90"
     ],
     "description": "গভীর নেভি ব্লু রঙের ক্লাসিক স্ট্রেইট-কাট কটন পাঞ্জাবি। কলার ও প্লেটে নিখুঁত সেলাইয়ের কাজ এটিকে দিয়েছে স্মার্ট ও মার্জিত লুক।",
     "benefits": [
@@ -1957,9 +1957,9 @@ var PRODUCTS_DATA = [
     "rating": 4.8,
     "reviewsCount": 59,
     "discountPercent": 10,
-    "image": "https://images.unsplash.com/photo-1777439083951-14c6ea960d1f?auto=format&fit=crop&w=800&q=80",
+    "image": "https://images.unsplash.com/photo-1785612824566-f2bb5c338482?auto=format&fit=crop&w=1600&q=90",
     "gallery": [
-      "https://images.unsplash.com/photo-1777439083951-14c6ea960d1f?auto=format&fit=crop&w=800&q=80"
+      "https://images.unsplash.com/photo-1777439083951-14c6ea960d1f?auto=format&fit=crop&w=1600&q=90"
     ],
     "description": "প্রাকৃতিক লিনেন ও কটনের সংমিশ্রণে তৈরি আইভরি শেডের এলিগ্যান্ট পাঞ্জাবি। গরমের দিনে আরাম ও স্টাইলের সেরা সমন্বয়।",
     "benefits": [
@@ -1986,9 +1986,9 @@ var PRODUCTS_DATA = [
     "rating": 4.9,
     "reviewsCount": 84,
     "discountPercent": 14,
-    "image": "https://plus.unsplash.com/premium_photo-1691030256214-dc57034ec935?auto=format&fit=crop&w=800&q=80",
+    "image": "https://images.unsplash.com/photo-1617137968427-85924c800a22?auto=format&fit=crop&w=1600&q=90",
     "gallery": [
-      "https://plus.unsplash.com/premium_photo-1691030256214-dc57034ec935?auto=format&fit=crop&w=800&q=80"
+      "https://plus.unsplash.com/premium_photo-1691030256214-dc57034ec935?auto=format&fit=crop&w=1600&q=90"
     ],
     "description": "জেট ব্ল্যাক রঙের আধুনিক স্লিম-ফিট পাঞ্জাবি। তরুণদের পছন্দের কথা মাথায় রেখে তৈরি স্মার্ট ম্যান্ডারিন কলার ডিজাইন।",
     "benefits": [
@@ -2015,9 +2015,9 @@ var PRODUCTS_DATA = [
     "rating": 4.9,
     "reviewsCount": 95,
     "discountPercent": 15,
-    "image": "https://images.unsplash.com/photo-1619447998478-8d09f6a4948b?auto=format&fit=crop&w=800&q=80",
+    "image": "https://images.unsplash.com/photo-1619447998478-8d09f6a4948b?auto=format&fit=crop&w=1600&q=90",
     "gallery": [
-      "https://images.unsplash.com/photo-1619447998478-8d09f6a4948b?auto=format&fit=crop&w=800&q=80"
+      "https://images.unsplash.com/photo-1619447998478-8d09f6a4948b?auto=format&fit=crop&w=1600&q=90"
     ],
     "description": "অফিস, মিটিং ও ফরমাল প্রেজেন্টেশনের জন্য নিখুঁত ক্রিস্প হোয়াইট ফরমাল শার্ট। রিঙ্কেল-ফ্রি প্রিমিয়াম কটন ফেব্রিক সারাদিন সতেজ রাখে।",
     "benefits": [
@@ -2044,9 +2044,9 @@ var PRODUCTS_DATA = [
     "rating": 4.8,
     "reviewsCount": 73,
     "discountPercent": 12,
-    "image": "https://plus.unsplash.com/premium_photo-1679056835084-7f21e64a3402?auto=format&fit=crop&w=800&q=80",
+    "image": "https://plus.unsplash.com/premium_photo-1679056835084-7f21e64a3402?auto=format&fit=crop&w=1600&q=90",
     "gallery": [
-      "https://plus.unsplash.com/premium_photo-1679056835084-7f21e64a3402?auto=format&fit=crop&w=800&q=80"
+      "https://plus.unsplash.com/premium_photo-1679056835084-7f21e64a3402?auto=format&fit=crop&w=1600&q=90"
     ],
     "description": "ক্লাসিক অক্সফোর্ড উইভ কটনে তৈরি ক্যাজুয়াল ও স্মার্ট-ফরমাল শার্ট। জিন্স বা চিনো প্যান্টের সাথে দারুণ মানানসই।",
     "benefits": [
@@ -2073,9 +2073,9 @@ var PRODUCTS_DATA = [
     "rating": 4.8,
     "reviewsCount": 65,
     "discountPercent": 15,
-    "image": "https://plus.unsplash.com/premium_photo-1678218594563-9fe0d16c6838?auto=format&fit=crop&w=800&q=80",
+    "image": "https://images.unsplash.com/photo-1612081549813-bcabe75ea4a0?auto=format&fit=crop&w=1600&q=90",
     "gallery": [
-      "https://plus.unsplash.com/premium_photo-1678218594563-9fe0d16c6838?auto=format&fit=crop&w=800&q=80"
+      "https://plus.unsplash.com/premium_photo-1678218594563-9fe0d16c6838?auto=format&fit=crop&w=1600&q=90"
     ],
     "description": "প্রতিদিনের ক্যাজুয়াল ব্যবহার, ক্যাম্পাস বা আড্ডার জন্য ট্রেন্ডি চেক প্যাটার্নের সফট কটন শার্ট।",
     "benefits": [
@@ -2102,9 +2102,9 @@ var PRODUCTS_DATA = [
     "rating": 4.9,
     "reviewsCount": 54,
     "discountPercent": 10,
-    "image": "https://plus.unsplash.com/premium_photo-1679056835084-7f21e64a3402?auto=format&fit=crop&w=800&q=80",
+    "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=1600&q=90",
     "gallery": [
-      "https://plus.unsplash.com/premium_photo-1679056835084-7f21e64a3402?auto=format&fit=crop&w=800&q=80"
+      "https://plus.unsplash.com/premium_photo-1679056835084-7f21e64a3402?auto=format&fit=crop&w=1600&q=90"
     ],
     "description": "গরমের আবহাওয়ায় সর্বোচ্চ আরামের জন্য তৈরি পিওর লিনেন ক্যাজুয়াল শার্ট। হালকা ওজন ও ন্যাচারাল টেক্সচার আপনাকে দেবে রিল্যাক্সড লুক।",
     "benefits": [
@@ -2131,9 +2131,9 @@ var PRODUCTS_DATA = [
     "rating": 4.8,
     "reviewsCount": 61,
     "discountPercent": 12,
-    "image": "https://plus.unsplash.com/premium_photo-1678218594563-9fe0d16c6838?auto=format&fit=crop&w=800&q=80",
+    "image": "https://images.unsplash.com/photo-1565954786194-d22abeaac3ae?auto=format&fit=crop&w=1600&q=90",
     "gallery": [
-      "https://plus.unsplash.com/premium_photo-1678218594563-9fe0d16c6838?auto=format&fit=crop&w=800&q=80"
+      "https://plus.unsplash.com/premium_photo-1678218594563-9fe0d16c6838?auto=format&fit=crop&w=1600&q=90"
     ],
     "description": "সফট-ওয়াশড লাইটওয়েট ডেনিম কাপড়ে তৈরি স্টাইলিশ ফুল-স্লিভ শার্ট। টি-শার্টের উপর ওভারশার্ট হিসেবেও পরা যায়।",
     "benefits": [
@@ -2160,9 +2160,9 @@ var PRODUCTS_DATA = [
     "rating": 5,
     "reviewsCount": 118,
     "discountPercent": 15,
-    "image": "https://images.unsplash.com/photo-1702943547525-3bd48e89588e?auto=format&fit=crop&w=800&q=80",
+    "image": "https://images.unsplash.com/photo-1702943547525-3bd48e89588e?auto=format&fit=crop&w=1600&q=90",
     "gallery": [
-      "https://images.unsplash.com/photo-1702943547525-3bd48e89588e?auto=format&fit=crop&w=800&q=80"
+      "https://images.unsplash.com/photo-1702943547525-3bd48e89588e?auto=format&fit=crop&w=1600&q=90"
     ],
     "description": "নারায়ণগঞ্জের দক্ষ তাঁতিদের হাতে বোনা ঐতিহ্যবাহী হাফ-সিল্ক জামদানি শাড়ি। সূক্ষ্ম বুটি ও আকর্ষণীয় পাড়ের কাজ যেকোনো উৎসবে আপনাকে করবে অনন্য।",
     "benefits": [
@@ -2187,9 +2187,9 @@ var PRODUCTS_DATA = [
     "rating": 4.9,
     "reviewsCount": 86,
     "discountPercent": 14,
-    "image": "https://images.unsplash.com/photo-1793867146898-f5c8086859e9?auto=format&fit=crop&w=800&q=80",
+    "image": "https://images.unsplash.com/photo-1793867146898-f5c8086859e9?auto=format&fit=crop&w=1600&q=90",
     "gallery": [
-      "https://images.unsplash.com/photo-1793867146898-f5c8086859e9?auto=format&fit=crop&w=800&q=80"
+      "https://images.unsplash.com/photo-1793867146898-f5c8086859e9?auto=format&fit=crop&w=1600&q=90"
     ],
     "description": "বিয়ে ও পার্টিতে পরার জন্য গর্জিয়াস জরি পাড়ের কাতান সিল্ক শাড়ি। সিল্কের প্রাকৃতিক উজ্জ্বলতা ও আরামদায়ক ড্র্যাপ।",
     "benefits": [
@@ -2214,9 +2214,9 @@ var PRODUCTS_DATA = [
     "rating": 4.8,
     "reviewsCount": 74,
     "discountPercent": 12,
-    "image": "https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=800&q=80",
+    "image": "https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=1600&q=90",
     "gallery": [
-      "https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=800&q=80"
+      "https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=1600&q=90"
     ],
     "description": "প্রতিদিনের অফিস, ভার্সিটি বা ক্যাজুয়াল ব্যবহারের জন্য সফট কটন ফেব্রিকের উপর সূক্ষ্ম ফ্লোরাল এমব্রয়ডারি করা স্টাইলিশ কুর্তি।",
     "benefits": [
@@ -2243,9 +2243,9 @@ var PRODUCTS_DATA = [
     "rating": 4.9,
     "reviewsCount": 92,
     "discountPercent": 15,
-    "image": "https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=800&q=80",
+    "image": "https://images.unsplash.com/photo-1544816155-12df9643f363?auto=format&fit=crop&w=1600&q=90",
     "gallery": [
-      "https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=800&q=80"
+      "https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=1600&q=90"
     ],
     "description": "প্রিমিয়াম লন কটন কামিজ, ম্যাচিং সালোয়ার ও বড় ওড়না (দুপাট্টা) সহ সম্পূর্ণ ৩-পিস ড্রেস কালেকশন। রঙ ও ডিজাইনের ১০০% নিশ্চয়তা।",
     "benefits": [
@@ -2271,9 +2271,9 @@ var PRODUCTS_DATA = [
     "rating": 4.9,
     "reviewsCount": 104,
     "discountPercent": 14,
-    "image": "https://images.unsplash.com/photo-1772474500365-c2c520545f44?auto=format&fit=crop&w=800&q=80",
+    "image": "https://images.unsplash.com/photo-1772474500365-c2c520545f44?auto=format&fit=crop&w=1600&q=90",
     "gallery": [
-      "https://images.unsplash.com/photo-1772474500365-c2c520545f44?auto=format&fit=crop&w=800&q=80"
+      "https://images.unsplash.com/photo-1772474500365-c2c520545f44?auto=format&fit=crop&w=1600&q=90"
     ],
     "description": "দুবাই চেরি নিদা ফেব্রিকে তৈরি মার্জিত ও ঢিলেঢালা ব্ল্যাক আবায়া সাথে ম্যাচিং জর্জেট হিজাব। হালকা, বাতাস চলাচলযোগ্য এবং অত্যন্ত আরামদায়ক।",
     "benefits": [
@@ -2300,9 +2300,9 @@ var PRODUCTS_DATA = [
     "rating": 4.9,
     "reviewsCount": 127,
     "discountPercent": 18,
-    "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=800&q=80",
+    "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=1600&q=90",
     "gallery": [
-      "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=800&q=80"
+      "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=1600&q=90"
     ],
     "description": "দৌড়ানো, জিম ও প্রতিদিনের স্পোর্টি লুকের জন্য তৈরি কুশন সোলযুক্ত অ্যাথলেটিক স্নিকার্স। বাতাস চলাচলযোগ্য মেশ আপার পাকে রাখে ঘামমুক্ত।",
     "benefits": [
@@ -2330,9 +2330,9 @@ var PRODUCTS_DATA = [
     "rating": 4.9,
     "reviewsCount": 143,
     "discountPercent": 15,
-    "image": "https://images.unsplash.com/photo-1600269452121-4f2416e55c28?auto=format&fit=crop&w=800&q=80",
+    "image": "https://images.unsplash.com/photo-1600269452121-4f2416e55c28?auto=format&fit=crop&w=1600&q=90",
     "gallery": [
-      "https://images.unsplash.com/photo-1600269452121-4f2416e55c28?auto=format&fit=crop&w=800&q=80"
+      "https://images.unsplash.com/photo-1600269452121-4f2416e55c28?auto=format&fit=crop&w=1600&q=90"
     ],
     "description": "জিন্স, চিনো বা যেকোনো ক্যাজুয়াল আউটফিটের সাথে মানানসই মিনিমালিস্ট হোয়াইট স্নিকার্স। নরম ইনসোল সারাদিন হাঁটলেও পা ব্যথা হতে দেয় না।",
     "benefits": [
@@ -2360,9 +2360,9 @@ var PRODUCTS_DATA = [
     "rating": 4.8,
     "reviewsCount": 68,
     "discountPercent": 12,
-    "image": "https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?auto=format&fit=crop&w=800&q=80",
+    "image": "https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?auto=format&fit=crop&w=1600&q=90",
     "gallery": [
-      "https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?auto=format&fit=crop&w=800&q=80"
+      "https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?auto=format&fit=crop&w=1600&q=90"
     ],
     "description": "সকালের হাঁটাহাঁটি, ট্রাভেলিং ও দীর্ঘক্ষণ দাঁড়িয়ে থাকার কাজের জন্য আরামদায়ক ওয়াকিং শু।",
     "benefits": [
@@ -2389,9 +2389,9 @@ var PRODUCTS_DATA = [
     "rating": 4.9,
     "reviewsCount": 89,
     "discountPercent": 15,
-    "image": "https://images.unsplash.com/photo-1629937757554-84e1271f0507?auto=format&fit=crop&w=800&q=80",
+    "image": "https://images.unsplash.com/photo-1629937757554-84e1271f0507?auto=format&fit=crop&w=1600&q=90",
     "gallery": [
-      "https://images.unsplash.com/photo-1629937757554-84e1271f0507?auto=format&fit=crop&w=800&q=80"
+      "https://images.unsplash.com/photo-1629937757554-84e1271f0507?auto=format&fit=crop&w=1600&q=90"
     ],
     "description": "১০০% খাঁটি গরুর চামড়ায় তৈরি ক্লাসিক ব্ল্যাক ফরমাল জুতা। অফিস, কর্পোরেট মিটিং ও অনুষ্ঠানের জন্য পারফেক্ট।",
     "benefits": [
@@ -2419,9 +2419,9 @@ var PRODUCTS_DATA = [
     "rating": 4.8,
     "reviewsCount": 71,
     "discountPercent": 12,
-    "image": "https://images.unsplash.com/photo-1595388710140-e7b90300ec73?auto=format&fit=crop&w=800&q=80",
+    "image": "https://images.unsplash.com/photo-1595388710140-e7b90300ec73?auto=format&fit=crop&w=1600&q=90",
     "gallery": [
-      "https://images.unsplash.com/photo-1595388710140-e7b90300ec73?auto=format&fit=crop&w=800&q=80"
+      "https://images.unsplash.com/photo-1595388710140-e7b90300ec73?auto=format&fit=crop&w=1600&q=90"
     ],
     "description": "হাতে সেলাই করা ব্রাউন লেদার লোফার্স। পাঞ্জাবি বা চিনো প্যান্টের সাথে পরার জন্য অত্যন্ত স্টাইলিশ ও আরামদায়ক।",
     "benefits": [
@@ -2448,9 +2448,9 @@ var PRODUCTS_DATA = [
     "rating": 4.9,
     "reviewsCount": 98,
     "discountPercent": 15,
-    "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=800&q=80",
+    "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=1600&q=90",
     "gallery": [
-      "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=800&q=80"
+      "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=1600&q=90"
     ],
     "description": "স্লিম ডায়াল ও জাপানিজ কোয়ার্টজ মুভমেন্ট সমৃদ্ধ মিনিমালিস্ট রিস্টওয়াচ। ফরমাল এবং ক্যাজুয়াল উভয় পোশাকের সাথেই অসাধারণ মানায়।",
     "benefits": [
@@ -2475,9 +2475,9 @@ var PRODUCTS_DATA = [
     "rating": 4.9,
     "reviewsCount": 76,
     "discountPercent": 15,
-    "image": "https://images.unsplash.com/photo-1792552728426-01971d490df1?auto=format&fit=crop&w=800&q=80",
+    "image": "https://images.unsplash.com/photo-1792552728426-01971d490df1?auto=format&fit=crop&w=1600&q=90",
     "gallery": [
-      "https://images.unsplash.com/photo-1792552728426-01971d490df1?auto=format&fit=crop&w=800&q=80"
+      "https://images.unsplash.com/photo-1792552728426-01971d490df1?auto=format&fit=crop&w=1600&q=90"
     ],
     "description": "মাল্টি-ফাংশন ক্রোনোগ্রাফ ডায়াল ও স্টেইনলেস স্টিল চেইন সমৃদ্ধ লাক্সারি হাতঘড়ি। ব্যক্তিত্বে যোগ করে আভিজাত্যের ছোঁয়া।",
     "benefits": [
@@ -2502,9 +2502,9 @@ var PRODUCTS_DATA = [
     "rating": 4.8,
     "reviewsCount": 62,
     "discountPercent": 12,
-    "image": "https://images.unsplash.com/photo-1780337092515-2ca475d4a86a?auto=format&fit=crop&w=800&q=80",
+    "image": "https://images.unsplash.com/photo-1793274678255-cb5569427c88?auto=format&fit=crop&w=1600&q=90",
     "gallery": [
-      "https://images.unsplash.com/photo-1780337092515-2ca475d4a86a?auto=format&fit=crop&w=800&q=80"
+      "https://images.unsplash.com/photo-1780337092515-2ca475d4a86a?auto=format&fit=crop&w=1600&q=90"
     ],
     "description": "সফট জেনুইন লেদার স্ট্র্যাপ ও ভিন্টেজ রোমান ডায়ালের ক্লাসিক ঘড়ি। প্রতিদিনের অফিস ও আড্ডার জন্য চমৎকার।",
     "benefits": [
@@ -2529,9 +2529,9 @@ var PRODUCTS_DATA = [
     "rating": 4.9,
     "reviewsCount": 84,
     "discountPercent": 15,
-    "image": "https://images.unsplash.com/photo-1780337092515-2ca475d4a86a?auto=format&fit=crop&w=800&q=80",
+    "image": "https://images.unsplash.com/photo-1777457900943-7fd2f7c42529?auto=format&fit=crop&w=1600&q=90",
     "gallery": [
-      "https://images.unsplash.com/photo-1780337092515-2ca475d4a86a?auto=format&fit=crop&w=800&q=80"
+      "https://images.unsplash.com/photo-1780337092515-2ca475d4a86a?auto=format&fit=crop&w=1600&q=90"
     ],
     "description": "ম্যাট ব্ল্যাক ডায়াল ও স্লিম মেটাল বডির এক্সিকিউটিভ ঘড়ি। স্যুট বা ফরমাল শার্টের সাথে দারুণ মানায়।",
     "benefits": [
@@ -2556,9 +2556,9 @@ var PRODUCTS_DATA = [
     "rating": 4.9,
     "reviewsCount": 79,
     "discountPercent": 12,
-    "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=800&q=80",
+    "image": "https://images.unsplash.com/photo-1772949399823-dcd1678fcce7?auto=format&fit=crop&w=1600&q=90",
     "gallery": [
-      "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=800&q=80"
+      "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=1600&q=90"
     ],
     "description": "নারীদের জন্য বিশেষভাবে ডিজাইন করা রোজ গোল্ড মেশ স্ট্র্যাপের স্টাইলিশ হাতঘড়ি। শাড়ি, কুর্তি বা ওয়েস্টার্ন সব ড্রেসের সাথেই মানানসই।",
     "benefits": [
@@ -2583,9 +2583,9 @@ var PRODUCTS_DATA = [
     "rating": 4.9,
     "reviewsCount": 135,
     "discountPercent": 16,
-    "image": "https://images.unsplash.com/photo-1523469202498-5aca1ea1184b?auto=format&fit=crop&w=800&q=80",
+    "image": "https://images.unsplash.com/photo-1523469202498-5aca1ea1184b?auto=format&fit=crop&w=1600&q=90",
     "gallery": [
-      "https://images.unsplash.com/photo-1523469202498-5aca1ea1184b?auto=format&fit=crop&w=800&q=80"
+      "https://images.unsplash.com/photo-1523469202498-5aca1ea1184b?auto=format&fit=crop&w=1600&q=90"
     ],
     "description": "১৫.৬ ইঞ্চি ল্যাপটপ কম্পার্টমেন্ট, ইউএসবি চার্জিং পোর্ট এবং ওয়াটারপ্রুফ অক্সফোর্ড কাপড়ের আধুনিক ব্যাকপ্যাক। অফিস, ভার্সিটি ও ট্রাভেলের জন্য সেরা।",
     "benefits": [
@@ -2610,9 +2610,9 @@ var PRODUCTS_DATA = [
     "rating": 4.9,
     "reviewsCount": 94,
     "discountPercent": 14,
-    "image": "https://images.unsplash.com/photo-1605733513597-a8f8341084e6?auto=format&fit=crop&w=800&q=80",
+    "image": "https://images.unsplash.com/photo-1605733513597-a8f8341084e6?auto=format&fit=crop&w=1600&q=90",
     "gallery": [
-      "https://images.unsplash.com/photo-1605733513597-a8f8341084e6?auto=format&fit=crop&w=800&q=80"
+      "https://images.unsplash.com/photo-1605733513597-a8f8341084e6?auto=format&fit=crop&w=1600&q=90"
     ],
     "description": "উচ্চমানের পিইউ লেদার ও প্রশস্ত ভেতরের জায়গাসহ নারীদের এলিগ্যান্ট টোট হ্যান্ডব্যাগ। অফিস ও শপিংয়ের জন্য স্টাইলিশ সঙ্গী।",
     "benefits": [
@@ -2637,9 +2637,9 @@ var PRODUCTS_DATA = [
     "rating": 4.8,
     "reviewsCount": 67,
     "discountPercent": 15,
-    "image": "https://images.unsplash.com/photo-1523469202498-5aca1ea1184b?auto=format&fit=crop&w=800&q=80",
+    "image": "https://images.unsplash.com/photo-1622560480605-d83c853bc5c3?auto=format&fit=crop&w=1600&q=90",
     "gallery": [
-      "https://images.unsplash.com/photo-1523469202498-5aca1ea1184b?auto=format&fit=crop&w=800&q=80"
+      "https://images.unsplash.com/photo-1523469202498-5aca1ea1184b?auto=format&fit=crop&w=1600&q=90"
     ],
     "description": "৩৫ লিটার ধারণক্ষমতাসম্পন্ন মাল্টি-পকেট ট্রাভেল ব্যাকপ্যাক। ভ্রমণ ও ট্যুরের জন্য ২-৩ দিনের কাপড় ও প্রয়োজনীয় জিনিস সহজেই রাখা যায়।",
     "benefits": [
@@ -2664,9 +2664,9 @@ var PRODUCTS_DATA = [
     "rating": 4.8,
     "reviewsCount": 58,
     "discountPercent": 12,
-    "image": "https://images.unsplash.com/photo-1605733513597-a8f8341084e6?auto=format&fit=crop&w=800&q=80",
+    "image": "https://images.unsplash.com/photo-1526820463237-60878cb9b484?auto=format&fit=crop&w=1600&q=90",
     "gallery": [
-      "https://images.unsplash.com/photo-1605733513597-a8f8341084e6?auto=format&fit=crop&w=800&q=80"
+      "https://images.unsplash.com/photo-1605733513597-a8f8341084e6?auto=format&fit=crop&w=1600&q=90"
     ],
     "description": "ফোন, ওয়ালেট, চাবি ও পাওয়ার ব্যাংক বহনের জন্য কমপ্যাক্ট ও স্টাইলিশ ক্রসবডি স্লিং ব্যাগ।",
     "benefits": [
@@ -2691,9 +2691,9 @@ var PRODUCTS_DATA = [
     "rating": 4.9,
     "reviewsCount": 63,
     "discountPercent": 15,
-    "image": "https://images.unsplash.com/photo-1605733513597-a8f8341084e6?auto=format&fit=crop&w=800&q=80",
+    "image": "https://images.unsplash.com/photo-1567357244786-35edb9b5e9a9?auto=format&fit=crop&w=1600&q=90",
     "gallery": [
-      "https://images.unsplash.com/photo-1605733513597-a8f8341084e6?auto=format&fit=crop&w=800&q=80"
+      "https://images.unsplash.com/photo-1605733513597-a8f8341084e6?auto=format&fit=crop&w=1600&q=90"
     ],
     "description": "কর্পোরেট ও অফিসিয়াল কাজের জন্য ল্যাপটপ ও ডকুমেন্টস বহনের প্রিমিয়াম লেদার মেসেঞ্জার ব্যাগ।",
     "benefits": [
@@ -2718,9 +2718,9 @@ var PRODUCTS_DATA = [
     "rating": 4.9,
     "reviewsCount": 115,
     "discountPercent": 15,
-    "image": "https://images.unsplash.com/photo-1579014135336-204aa2f9a7b5?auto=format&fit=crop&w=800&q=80",
+    "image": "https://images.unsplash.com/photo-1579014135336-204aa2f9a7b5?auto=format&fit=crop&w=1600&q=90",
     "gallery": [
-      "https://images.unsplash.com/photo-1579014135336-204aa2f9a7b5?auto=format&fit=crop&w=800&q=80"
+      "https://images.unsplash.com/photo-1579014135336-204aa2f9a7b5?auto=format&fit=crop&w=1600&q=90"
     ],
     "description": "১০০% খাঁটি গরুর চামড়ায় তৈরি স্লিম বাই-ফোল্ড মানিব্যাগ। ৮টি কার্ড স্লট, ২টি নোট কম্পার্টমেন্ট ও আরএফআইডি প্রোটেকশন সমৃদ্ধ।",
     "benefits": [
@@ -2745,9 +2745,9 @@ var PRODUCTS_DATA = [
     "rating": 4.8,
     "reviewsCount": 82,
     "discountPercent": 15,
-    "image": "https://images.unsplash.com/photo-1577803645773-f96470509666?auto=format&fit=crop&w=800&q=80",
+    "image": "https://images.unsplash.com/photo-1577803645773-f96470509666?auto=format&fit=crop&w=1600&q=90",
     "gallery": [
-      "https://images.unsplash.com/photo-1577803645773-f96470509666?auto=format&fit=crop&w=800&q=80"
+      "https://images.unsplash.com/photo-1577803645773-f96470509666?auto=format&fit=crop&w=1600&q=90"
     ],
     "description": "চোখকে রোদের ক্ষতিকর UV রশ্মি থেকে সুরক্ষিত রাখতে পোলারাইজড লেন্সযুক্ত ক্লাসিক এভিয়েটর সানগ্লাস। ড্রাইভিং ও আউটডোরের জন্য সেরা।",
     "benefits": [
@@ -2772,9 +2772,9 @@ var PRODUCTS_DATA = [
     "rating": 4.8,
     "reviewsCount": 56,
     "discountPercent": 12,
-    "image": "https://images.unsplash.com/photo-1577803645773-f96470509666?auto=format&fit=crop&w=800&q=80",
+    "image": "https://images.unsplash.com/photo-1584036553516-bf83210aa16c?auto=format&fit=crop&w=1600&q=90",
     "gallery": [
-      "https://images.unsplash.com/photo-1577803645773-f96470509666?auto=format&fit=crop&w=800&q=80"
+      "https://images.unsplash.com/photo-1577803645773-f96470509666?auto=format&fit=crop&w=1600&q=90"
     ],
     "description": "আধুনিক রেট্রো স্কয়ার ফ্রেমের সানগ্লাস, যা ছেলে ও মেয়ে উভয়ের চেহারাতেই চমৎকার মানিয়ে যায়।",
     "benefits": [
@@ -2799,9 +2799,9 @@ var PRODUCTS_DATA = [
     "rating": 4.9,
     "reviewsCount": 109,
     "discountPercent": 15,
-    "image": "https://images.unsplash.com/photo-1744367848791-90dd0fcafd66?auto=format&fit=crop&w=800&q=80",
+    "image": "https://images.unsplash.com/photo-1744367848791-90dd0fcafd66?auto=format&fit=crop&w=1600&q=90",
     "gallery": [
-      "https://images.unsplash.com/photo-1744367848791-90dd0fcafd66?auto=format&fit=crop&w=800&q=80"
+      "https://images.unsplash.com/photo-1744367848791-90dd0fcafd66?auto=format&fit=crop&w=1600&q=90"
     ],
     "description": "এরাবিয়ান উদ, অ্যাম্বার ও হোয়াইট মাস্কের মিশ্রণে তৈরি দীর্ঘস্থায়ী রাজকীয় পারফিউম। একবার স্প্রে করলে ১২-১৬ ঘণ্টা ঘ্রাণ স্থায়ী থাকে।",
     "benefits": [
@@ -2827,9 +2827,9 @@ var PRODUCTS_DATA = [
     "rating": 4.8,
     "reviewsCount": 77,
     "discountPercent": 12,
-    "image": "https://images.unsplash.com/photo-1784822041170-a4268e371062?auto=format&fit=crop&w=800&q=80",
+    "image": "https://images.unsplash.com/photo-1784822041170-a4268e371062?auto=format&fit=crop&w=1600&q=90",
     "gallery": [
-      "https://images.unsplash.com/photo-1784822041170-a4268e371062?auto=format&fit=crop&w=800&q=80"
+      "https://images.unsplash.com/photo-1784822041170-a4268e371062?auto=format&fit=crop&w=1600&q=90"
     ],
     "description": "সতেজ সাইট্রাস, সি ব্রিজ ও উডি নোটের সমন্বয়ে তৈরি ফ্রেশ অ্যাকুয়া পারফিউম। প্রতিদিনের অফিস ও গরমের দিনের জন্য পারফেক্ট।",
     "benefits": [
@@ -2855,9 +2855,9 @@ var PRODUCTS_DATA = [
     "rating": 4.9,
     "reviewsCount": 92,
     "discountPercent": 15,
-    "image": "https://plus.unsplash.com/premium_photo-1679046948909-ab47e96082e7?auto=format&fit=crop&w=800&q=80",
+    "image": "https://plus.unsplash.com/premium_photo-1679046948909-ab47e96082e7?auto=format&fit=crop&w=1600&q=90",
     "gallery": [
-      "https://plus.unsplash.com/premium_photo-1679046948909-ab47e96082e7?auto=format&fit=crop&w=800&q=80"
+      "https://plus.unsplash.com/premium_photo-1679046948909-ab47e96082e7?auto=format&fit=crop&w=1600&q=90"
     ],
     "description": "অ্যাক্টিভেটেড ব্যাম্বু চারকোল ও নিম এক্সট্র্যাক্ট সমৃদ্ধ ডিপ ক্লিনজিং ফেসওয়াশ। মুখের অতিরিক্ত তেল, ধুলাবালি ও ব্ল্যাকহেডস দূর করে।",
     "benefits": [
@@ -2883,9 +2883,9 @@ var PRODUCTS_DATA = [
     "rating": 4.9,
     "reviewsCount": 84,
     "discountPercent": 12,
-    "image": "https://plus.unsplash.com/premium_photo-1674739375749-7efe56fc8bbb?auto=format&fit=crop&w=800&q=80",
+    "image": "https://plus.unsplash.com/premium_photo-1674739375749-7efe56fc8bbb?auto=format&fit=crop&w=1600&q=90",
     "gallery": [
-      "https://plus.unsplash.com/premium_photo-1674739375749-7efe56fc8bbb?auto=format&fit=crop&w=800&q=80"
+      "https://plus.unsplash.com/premium_photo-1674739375749-7efe56fc8bbb?auto=format&fit=crop&w=1600&q=90"
     ],
     "description": "প্রাকৃতিক ভিটামিন-সি ও অরেঞ্জ পিল এক্সট্র্যাক্ট সমৃদ্ধ জেল ফেসওয়াশ। ত্বকের রোদে পোড়া কালচে ভাব দূর করে প্রাকৃতিক উজ্জ্বলতা ফিরিয়ে আনে।",
     "benefits": [
@@ -2910,9 +2910,9 @@ var PRODUCTS_DATA = [
     "rating": 4.8,
     "reviewsCount": 69,
     "discountPercent": 10,
-    "image": "https://plus.unsplash.com/premium_photo-1679046948909-ab47e96082e7?auto=format&fit=crop&w=800&q=80",
+    "image": "https://images.unsplash.com/photo-1608248597279-f99d160bfcbc?auto=format&fit=crop&w=1600&q=90",
     "gallery": [
-      "https://plus.unsplash.com/premium_photo-1679046948909-ab47e96082e7?auto=format&fit=crop&w=800&q=80"
+      "https://plus.unsplash.com/premium_photo-1679046948909-ab47e96082e7?auto=format&fit=crop&w=1600&q=90"
     ],
     "description": "অস্ট্রেলিয়ান টি ট্রি অয়েল ও স্যালিসিলিক সমৃদ্ধ অ্যান্টি-অ্যাকনে ফেসওয়াশ। ব্রণ ও র‍্যাশ কমাতে দারুণ কার্যকর।",
     "benefits": [
@@ -2937,9 +2937,9 @@ var PRODUCTS_DATA = [
     "rating": 4.9,
     "reviewsCount": 57,
     "discountPercent": 12,
-    "image": "https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=800&q=80",
+    "image": "https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=1600&q=90",
     "gallery": [
-      "https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=800&q=80"
+      "https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=1600&q=90"
     ],
     "description": "খাঁটি মধু ও ওটমিলের নির্যাসে তৈরি সেন্সিটিভ ও শুষ্ক ত্বকের জন্য মোলায়েম ফেসওয়াশ।",
     "benefits": [
@@ -2964,9 +2964,9 @@ var PRODUCTS_DATA = [
     "rating": 4.9,
     "reviewsCount": 103,
     "discountPercent": 15,
-    "image": "https://plus.unsplash.com/premium_photo-1679106764781-1387196b5945?auto=format&fit=crop&w=800&q=80",
+    "image": "https://plus.unsplash.com/premium_photo-1679106764781-1387196b5945?auto=format&fit=crop&w=1600&q=90",
     "gallery": [
-      "https://plus.unsplash.com/premium_photo-1679106764781-1387196b5945?auto=format&fit=crop&w=800&q=80"
+      "https://plus.unsplash.com/premium_photo-1679106764781-1387196b5945?auto=format&fit=crop&w=1600&q=90"
     ],
     "description": "আমলকি, শিকাকাই, রিঠা ও ভৃঙ্গরাজের প্রাকৃতিক নির্যাসে তৈরি সালফেট-মুক্ত হার্বাল শ্যাম্পু। চুল পড়া রোধ করে চুলকে করে ঘন ও মজবুত।",
     "benefits": [
@@ -2992,9 +2992,9 @@ var PRODUCTS_DATA = [
     "rating": 4.8,
     "reviewsCount": 88,
     "discountPercent": 14,
-    "image": "https://plus.unsplash.com/premium_photo-1679106764781-1387196b5945?auto=format&fit=crop&w=800&q=80",
+    "image": "https://plus.unsplash.com/premium_photo-1706800175868-1ef13f9016af?auto=format&fit=crop&w=1600&q=90",
     "gallery": [
-      "https://plus.unsplash.com/premium_photo-1679106764781-1387196b5945?auto=format&fit=crop&w=800&q=80"
+      "https://plus.unsplash.com/premium_photo-1679106764781-1387196b5945?auto=format&fit=crop&w=1600&q=90"
     ],
     "description": "লাল পেঁয়াজের সালফার ও কালোজিরা তেলের পুষ্টিগুণে সমৃদ্ধ হেয়ার গ্রোথ শ্যাম্পু। নতুন চুল গজাতে ও চুলের স্বাস্থ্য ফেরাতে সহায়ক।",
     "benefits": [
@@ -3019,9 +3019,9 @@ var PRODUCTS_DATA = [
     "rating": 4.9,
     "reviewsCount": 95,
     "discountPercent": 15,
-    "image": "https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?auto=format&fit=crop&w=800&q=80",
+    "image": "https://images.unsplash.com/photo-1630077318421-5ceace7f0676?auto=format&fit=crop&w=1600&q=90",
     "gallery": [
-      "https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?auto=format&fit=crop&w=800&q=80"
+      "https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?auto=format&fit=crop&w=1600&q=90"
     ],
     "description": "কোল্ড-প্রেসড রোজমেরি এসেনশিয়াল অয়েল, সুইট আমন্ড ও নারিকেল তেলের মিশ্রণ। চুলের ফলিকল সক্রিয় করে দ্রুত চুল বড় করতে সাহায্য করে।",
     "benefits": [
@@ -3047,9 +3047,9 @@ var PRODUCTS_DATA = [
     "rating": 4.9,
     "reviewsCount": 76,
     "discountPercent": 15,
-    "image": "https://plus.unsplash.com/premium_photo-1674739375749-7efe56fc8bbb?auto=format&fit=crop&w=800&q=80",
+    "image": "https://images.unsplash.com/photo-1583931858330-2971be4211ba?auto=format&fit=crop&w=1600&q=90",
     "gallery": [
-      "https://plus.unsplash.com/premium_photo-1674739375749-7efe56fc8bbb?auto=format&fit=crop&w=800&q=80"
+      "https://plus.unsplash.com/premium_photo-1674739375749-7efe56fc8bbb?auto=format&fit=crop&w=1600&q=90"
     ],
     "description": "হায়ালুরনিক অ্যাসিড ও ২০% ভিটামিন-সি সমৃদ্ধ ফেস সিরাম। ত্বকের বলিরেখা ও কালচে দাগ দূর করে তারুণ্য ধরে রাখে।",
     "benefits": [
@@ -3074,9 +3074,9 @@ var PRODUCTS_DATA = [
     "rating": 4.8,
     "reviewsCount": 82,
     "discountPercent": 12,
-    "image": "https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=800&q=80",
+    "image": "https://images.unsplash.com/photo-1640269974484-bdde0af439ef?auto=format&fit=crop&w=1600&q=90",
     "gallery": [
-      "https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=800&q=80"
+      "https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=1600&q=90"
     ],
     "description": "কোনো হোয়াইট কাস্ট ছাড়া আল্ট্রা-লাইট ম্যাট সানস্ক্রিন। UVA ও UVB রশ্মি থেকে ত্বককে ৮ ঘণ্টা পর্যন্ত সুরক্ষা দেয়।",
     "benefits": [
@@ -3101,9 +3101,9 @@ var PRODUCTS_DATA = [
     "rating": 4.8,
     "reviewsCount": 61,
     "discountPercent": 10,
-    "image": "https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?auto=format&fit=crop&w=800&q=80",
+    "image": "https://images.unsplash.com/photo-1673350963997-fc802e774580?auto=format&fit=crop&w=1600&q=90",
     "gallery": [
-      "https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?auto=format&fit=crop&w=800&q=80"
+      "https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?auto=format&fit=crop&w=1600&q=90"
     ],
     "description": "আর্গান অয়েল, জোজোবা অয়েল ও সিডারউড নির্যাসে তৈরি প্রিমিয়াম বিয়ার্ড অয়েল। দাড়ি নরম, ঘন ও সুগন্ধিযুক্ত রাখে।",
     "benefits": [
@@ -3128,9 +3128,9 @@ var PRODUCTS_DATA = [
     "rating": 4.9,
     "reviewsCount": 114,
     "discountPercent": 15,
-    "image": "https://images.unsplash.com/photo-1592156328757-ae2941276b2c?auto=format&fit=crop&w=800&q=80",
+    "image": "https://images.unsplash.com/photo-1592156328757-ae2941276b2c?auto=format&fit=crop&w=1600&q=90",
     "gallery": [
-      "https://images.unsplash.com/photo-1592156328757-ae2941276b2c?auto=format&fit=crop&w=800&q=80"
+      "https://images.unsplash.com/photo-1592156328757-ae2941276b2c?auto=format&fit=crop&w=1600&q=90"
     ],
     "description": "PFOA-মুক্ত জার্মান গ্রানাইট কোটিংযুক্ত ২৬ সেমি নন-স্টিক ফ্রাইং প্যান। খুব কম তেলে স্বাস্থ্যকর রান্নার জন্য গ্যাস ও ইন্ডাকশন উভয় চুলায় ব্যবহারযোগ্য।",
     "benefits": [
@@ -3156,9 +3156,9 @@ var PRODUCTS_DATA = [
     "rating": 4.9,
     "reviewsCount": 68,
     "discountPercent": 16,
-    "image": "https://images.unsplash.com/photo-1705591937119-f7d178b60887?auto=format&fit=crop&w=800&q=80",
+    "image": "https://images.unsplash.com/photo-1705591937119-f7d178b60887?auto=format&fit=crop&w=1600&q=90",
     "gallery": [
-      "https://images.unsplash.com/photo-1705591937119-f7d178b60887?auto=format&fit=crop&w=800&q=80"
+      "https://images.unsplash.com/photo-1705591937119-f7d178b60887?auto=format&fit=crop&w=1600&q=90"
     ],
     "description": "নতুন সংসার বা আধুনিক রান্নাঘরের জন্য ৫-পিসের সম্পূর্ণ কপার-বেস কুকওয়্যার সেট। দ্রুত ও সমানভাবে তাপ ছড়িয়ে রান্না সহজ করে।",
     "benefits": [
@@ -3183,9 +3183,9 @@ var PRODUCTS_DATA = [
     "rating": 4.8,
     "reviewsCount": 53,
     "discountPercent": 12,
-    "image": "https://images.unsplash.com/photo-1696777540160-b0004f3d5db4?auto=format&fit=crop&w=800&q=80",
+    "image": "https://images.unsplash.com/photo-1696777540160-b0004f3d5db4?auto=format&fit=crop&w=1600&q=90",
     "gallery": [
-      "https://images.unsplash.com/photo-1696777540160-b0004f3d5db4?auto=format&fit=crop&w=800&q=80"
+      "https://images.unsplash.com/photo-1696777540160-b0004f3d5db4?auto=format&fit=crop&w=1600&q=90"
     ],
     "description": "প্রাকৃতিক প্রি-সিজনড কাস্ট আয়রন স্কিলেট প্যান। কোনো কৃত্রিম কোটিং ছাড়াই আজীবন ব্যবহারযোগ্য ও খাবারে আয়রন পুষ্টি যোগায়।",
     "benefits": [
@@ -3210,9 +3210,9 @@ var PRODUCTS_DATA = [
     "rating": 4.9,
     "reviewsCount": 79,
     "discountPercent": 15,
-    "image": "https://images.unsplash.com/photo-1760124056943-eb64936d3d2a?auto=format&fit=crop&w=800&q=80",
+    "image": "https://images.unsplash.com/photo-1760124056943-eb64936d3d2a?auto=format&fit=crop&w=1600&q=90",
     "gallery": [
-      "https://images.unsplash.com/photo-1760124056943-eb64936d3d2a?auto=format&fit=crop&w=800&q=80"
+      "https://images.unsplash.com/photo-1760124056943-eb64936d3d2a?auto=format&fit=crop&w=1600&q=90"
     ],
     "description": "অতিথি আপ্যায়ন ও ডাইনিং টেবিলের শোভা বাড়াতে ফ্লোরাল ডিজাইনের ১২-পিস হাই-গ্রেড সিরামিক প্লেট ও বাটি সেট।",
     "benefits": [
@@ -3237,9 +3237,9 @@ var PRODUCTS_DATA = [
     "rating": 4.8,
     "reviewsCount": 64,
     "discountPercent": 10,
-    "image": "https://images.unsplash.com/photo-1488381397757-59d6261610f4?auto=format&fit=crop&w=800&q=80",
+    "image": "https://images.unsplash.com/photo-1488381397757-59d6261610f4?auto=format&fit=crop&w=1600&q=90",
     "gallery": [
-      "https://images.unsplash.com/photo-1488381397757-59d6261610f4?auto=format&fit=crop&w=800&q=80"
+      "https://images.unsplash.com/photo-1488381397757-59d6261610f4?auto=format&fit=crop&w=1600&q=90"
     ],
     "description": "চা ও কফি প্রেমীদের জন্য আরামদায়ক হ্যান্ডেলযুক্ত ম্যাট ফিনিশ সিরামিক মগ। অফিস ডেস্ক বা সকালের চায়ের দারুণ সঙ্গী।",
     "benefits": [
@@ -3264,9 +3264,9 @@ var PRODUCTS_DATA = [
     "rating": 4.9,
     "reviewsCount": 132,
     "discountPercent": 15,
-    "image": "https://images.unsplash.com/photo-1789925941122-8162d3628b47?auto=format&fit=crop&w=800&q=80",
+    "image": "https://images.unsplash.com/photo-1789925941122-8162d3628b47?auto=format&fit=crop&w=1600&q=90",
     "gallery": [
-      "https://images.unsplash.com/photo-1789925941122-8162d3628b47?auto=format&fit=crop&w=800&q=80"
+      "https://images.unsplash.com/photo-1789925941122-8162d3628b47?auto=format&fit=crop&w=1600&q=90"
     ],
     "description": "ফুড-গ্রেড ৩০৪ স্টেইনলেস স্টিলের ডাবল-ওয়াল ভ্যাকুয়াম বোতল। পানি ১২ ঘণ্টা গরম এবং ২৪ ঘণ্টা ঠান্ডা রাখে।",
     "benefits": [
@@ -3292,9 +3292,9 @@ var PRODUCTS_DATA = [
     "rating": 4.8,
     "reviewsCount": 98,
     "discountPercent": 18,
-    "image": "https://images.unsplash.com/photo-1789925941122-8162d3628b47?auto=format&fit=crop&w=800&q=80",
+    "image": "https://images.unsplash.com/photo-1778854228596-13eb0ef50fc0?auto=format&fit=crop&w=1600&q=90",
     "gallery": [
-      "https://images.unsplash.com/photo-1789925941122-8162d3628b47?auto=format&fit=crop&w=800&q=80"
+      "https://images.unsplash.com/photo-1789925941122-8162d3628b47?auto=format&fit=crop&w=1600&q=90"
     ],
     "description": "ঢাকনায় এলইডি টাচ টেম্পারেচার ডিসপ্লে যুক্ত ৫০০ মিলি স্মার্ট থার্মোস ফ্লাস্ক। ভেতরের চা বা পানির তাপমাত্রা সহজেই দেখা যায়।",
     "benefits": [
@@ -3319,9 +3319,9 @@ var PRODUCTS_DATA = [
     "rating": 4.8,
     "reviewsCount": 74,
     "discountPercent": 12,
-    "image": "https://images.unsplash.com/photo-1789925941122-8162d3628b47?auto=format&fit=crop&w=800&q=80",
+    "image": "https://images.unsplash.com/photo-1669293020268-3112a1f69eec?auto=format&fit=crop&w=1600&q=90",
     "gallery": [
-      "https://images.unsplash.com/photo-1789925941122-8162d3628b47?auto=format&fit=crop&w=800&q=80"
+      "https://images.unsplash.com/photo-1789925941122-8162d3628b47?auto=format&fit=crop&w=1600&q=90"
     ],
     "description": "জিম, সাইক্লিং ও হাইকিংয়ের জন্য ওয়ান-হ্যান্ড ফ্লিপ-টপ ঢাকনাসহ ১ লিটার ম্যাট ফিনিশ স্পোর্টস বোতল।",
     "benefits": [
@@ -3346,9 +3346,9 @@ var PRODUCTS_DATA = [
     "rating": 4.8,
     "reviewsCount": 59,
     "discountPercent": 12,
-    "image": "https://images.unsplash.com/photo-1469570348996-2360676bf827?auto=format&fit=crop&w=800&q=80",
+    "image": "https://images.unsplash.com/photo-1469570348996-2360676bf827?auto=format&fit=crop&w=1600&q=90",
     "gallery": [
-      "https://images.unsplash.com/photo-1469570348996-2360676bf827?auto=format&fit=crop&w=800&q=80"
+      "https://images.unsplash.com/photo-1469570348996-2360676bf827?auto=format&fit=crop&w=1600&q=90"
     ],
     "description": "গাড়ির কাপ হোল্ডার ও অফিস ব্যাগে সহজে বহনযোগ্য স্পিল-প্রুফ ইনসুলেটেড ট্রাভেল কফি মগ।",
     "benefits": [
@@ -3373,9 +3373,9 @@ var PRODUCTS_DATA = [
     "rating": 4.9,
     "reviewsCount": 87,
     "discountPercent": 15,
-    "image": "https://plus.unsplash.com/premium_photo-1663100091589-3606b27215fc?auto=format&fit=crop&w=800&q=80",
+    "image": "https://plus.unsplash.com/premium_photo-1663100091589-3606b27215fc?auto=format&fit=crop&w=1600&q=90",
     "gallery": [
-      "https://plus.unsplash.com/premium_photo-1663100091589-3606b27215fc?auto=format&fit=crop&w=800&q=80"
+      "https://plus.unsplash.com/premium_photo-1663100091589-3606b27215fc?auto=format&fit=crop&w=1600&q=90"
     ],
     "description": "৩টি আলাদা অংশযুক্ত ফুড-গ্রেড ৩০৪ স্টেইনলেস স্টিলের লিকপ্রুফ লাঞ্চ বক্স। অফিস, স্কুল ও কলেজের টিফিনের জন্য আদর্শ।",
     "benefits": [
@@ -3400,9 +3400,9 @@ var PRODUCTS_DATA = [
     "rating": 4.9,
     "reviewsCount": 105,
     "discountPercent": 15,
-    "image": "https://images.unsplash.com/photo-1550252225-69800809ba78?auto=format&fit=crop&w=800&q=80",
+    "image": "https://images.unsplash.com/photo-1550252225-69800809ba78?auto=format&fit=crop&w=1600&q=90",
     "gallery": [
-      "https://images.unsplash.com/photo-1550252225-69800809ba78?auto=format&fit=crop&w=800&q=80"
+      "https://images.unsplash.com/photo-1550252225-69800809ba78?auto=format&fit=crop&w=1600&q=90"
     ],
     "description": "৩০০ থ্রেড কাউন্টের ১০০% খাঁটি সুতি কিং সাইজ বিছানার চাদর সাথে ২টি ম্যাচিং বালিশের কভার। নরম, ঠান্ডা ও রঙ পাকা।",
     "benefits": [
@@ -3427,9 +3427,9 @@ var PRODUCTS_DATA = [
     "rating": 4.9,
     "reviewsCount": 82,
     "discountPercent": 15,
-    "image": "https://images.unsplash.com/photo-1691256676366-370303d55b61?auto=format&fit=crop&w=800&q=80",
+    "image": "https://images.unsplash.com/photo-1691256676366-370303d55b61?auto=format&fit=crop&w=1600&q=90",
     "gallery": [
-      "https://images.unsplash.com/photo-1691256676366-370303d55b61?auto=format&fit=crop&w=800&q=80"
+      "https://images.unsplash.com/photo-1691256676366-370303d55b61?auto=format&fit=crop&w=1600&q=90"
     ],
     "description": "ঘাড় ও কাঁধের ব্যথা উপশমে সহায়ক কনট্যুরড অর্থোপেডিক মেমোরি ফোম বালিশ। প্রশান্তির ঘুমের জন্য আরামদায়ক সাপোর্ট দেয়।",
     "benefits": [
@@ -3454,9 +3454,9 @@ var PRODUCTS_DATA = [
     "rating": 4.8,
     "reviewsCount": 66,
     "discountPercent": 12,
-    "image": "https://images.unsplash.com/photo-1691256676366-370303d55b61?auto=format&fit=crop&w=800&q=80",
+    "image": "https://images.unsplash.com/photo-1630660664869-c9d3cc676880?auto=format&fit=crop&w=1600&q=90",
     "gallery": [
-      "https://images.unsplash.com/photo-1691256676366-370303d55b61?auto=format&fit=crop&w=800&q=80"
+      "https://images.unsplash.com/photo-1691256676366-370303d55b61?auto=format&fit=crop&w=1600&q=90"
     ],
     "description": "পাঁচ তারকা হোটেল মানের ২টি সুপার-সফট মাইক্রোফাইবার বালিশের সেট। হাইপোঅ্যালার্জেনিক ও মেশিনে ধোয়াযোগ্য।",
     "benefits": [
@@ -3481,9 +3481,9 @@ var PRODUCTS_DATA = [
     "rating": 4.9,
     "reviewsCount": 71,
     "discountPercent": 14,
-    "image": "https://images.unsplash.com/photo-1632244189802-05ddea4709ec?auto=format&fit=crop&w=800&q=80",
+    "image": "https://images.unsplash.com/photo-1632244189802-05ddea4709ec?auto=format&fit=crop&w=1600&q=90",
     "gallery": [
-      "https://images.unsplash.com/photo-1632244189802-05ddea4709ec?auto=format&fit=crop&w=800&q=80"
+      "https://images.unsplash.com/photo-1632244189802-05ddea4709ec?auto=format&fit=crop&w=1600&q=90"
     ],
     "description": "বেডরুম বা স্টাডি রুমের সৌন্দর্য বাড়াতে প্রাকৃতিক কাঠের বেস ও লিনেন শেডের নর্ডিক বেডসাইড টেবিল ল্যাম্প।",
     "benefits": [
@@ -3508,9 +3508,9 @@ var PRODUCTS_DATA = [
     "rating": 5,
     "reviewsCount": 119,
     "discountPercent": 15,
-    "image": "https://images.unsplash.com/photo-1768152859503-084ed0e5507d?auto=format&fit=crop&w=800&q=80",
+    "image": "https://images.unsplash.com/photo-1768152859503-084ed0e5507d?auto=format&fit=crop&w=1600&q=90",
     "gallery": [
-      "https://images.unsplash.com/photo-1768152859503-084ed0e5507d?auto=format&fit=crop&w=800&q=80"
+      "https://images.unsplash.com/photo-1768152859503-084ed0e5507d?auto=format&fit=crop&w=1600&q=90"
     ],
     "description": "তুরস্কের মোলায়েম ও প্যাডেড ভেলভেট জায়নামাজ। হাঁটুর আরামের জন্য অতিরিক্ত কুশনযুক্ত ও অ্যান্টি-স্লিপ ব্যাকিং সমৃদ্ধ।",
     "benefits": [
@@ -3535,9 +3535,9 @@ var PRODUCTS_DATA = [
     "rating": 4.9,
     "reviewsCount": 148,
     "discountPercent": 18,
-    "image": "https://images.unsplash.com/photo-1606220588913-b3aacb4d2f46?auto=format&fit=crop&w=800&q=80",
+    "image": "https://images.unsplash.com/photo-1606220588913-b3aacb4d2f46?auto=format&fit=crop&w=1600&q=90",
     "gallery": [
-      "https://images.unsplash.com/photo-1606220588913-b3aacb4d2f46?auto=format&fit=crop&w=800&q=80"
+      "https://images.unsplash.com/photo-1606220588913-b3aacb4d2f46?auto=format&fit=crop&w=1600&q=90"
     ],
     "description": "অ্যাক্টিভ নয়েজ ক্যান্সেলেশন (ANC) ও ব্লুটুথ ৫.৩ সমৃদ্ধ প্রো ওয়্যারলেস ইয়ারবাডস। ৩০ ঘণ্টা ব্যাটারি ব্যাকআপ ও ক্রিস্টাল ক্লিয়ার কলিং সাউন্ড।",
     "benefits": [
@@ -3562,9 +3562,9 @@ var PRODUCTS_DATA = [
     "rating": 4.8,
     "reviewsCount": 92,
     "discountPercent": 15,
-    "image": "https://images.unsplash.com/photo-1606220588913-b3aacb4d2f46?auto=format&fit=crop&w=800&q=80",
+    "image": "https://images.unsplash.com/photo-1590658268037-6bf12165a8df?auto=format&fit=crop&w=1600&q=90",
     "gallery": [
-      "https://images.unsplash.com/photo-1606220588913-b3aacb4d2f46?auto=format&fit=crop&w=800&q=80"
+      "https://images.unsplash.com/photo-1606220588913-b3aacb4d2f46?auto=format&fit=crop&w=1600&q=90"
     ],
     "description": "৪৫ms আল্ট্রা লো-লেটেন্সি গেমিং মোড ও ডুয়াল মাইক ENC যুক্ত টিডব্লিউএস ইয়ারবাডস। গেমিং ও মিউজিক উভয়ের জন্য অসাধারণ।",
     "benefits": [
@@ -3589,9 +3589,9 @@ var PRODUCTS_DATA = [
     "rating": 4.9,
     "reviewsCount": 86,
     "discountPercent": 15,
-    "image": "https://images.unsplash.com/photo-1707167144717-683f1714939b?auto=format&fit=crop&w=800&q=80",
+    "image": "https://images.unsplash.com/photo-1707167144717-683f1714939b?auto=format&fit=crop&w=1600&q=90",
     "gallery": [
-      "https://images.unsplash.com/photo-1707167144717-683f1714939b?auto=format&fit=crop&w=800&q=80"
+      "https://images.unsplash.com/photo-1707167144717-683f1714939b?auto=format&fit=crop&w=1600&q=90"
     ],
     "description": "সফট মেমোরি ফোম ইয়ার-কাপ ও ৪০মিমি ডাইনামিক ড্রাইভার সমৃদ্ধ ওভার-ইয়ার হেডফোন। একবার চার্জে চলে ৪৫ ঘণ্টা।",
     "benefits": [
@@ -3616,9 +3616,9 @@ var PRODUCTS_DATA = [
     "rating": 4.9,
     "reviewsCount": 104,
     "discountPercent": 16,
-    "image": "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?auto=format&fit=crop&w=800&q=80",
+    "image": "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?auto=format&fit=crop&w=1600&q=90",
     "gallery": [
-      "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?auto=format&fit=crop&w=800&q=80"
+      "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?auto=format&fit=crop&w=1600&q=90"
     ],
     "description": "৩৬০ ডিগ্রি ডিপ বেস সাউন্ড ও IPX7 ওয়াটারপ্রুফ রেটিংযুক্ত পোর্টেবল ব্লুটুথ স্পিকার। আউটডোর পিকনিক ও রুমে ব্যবহারের জন্য সেরা।",
     "benefits": [
@@ -3643,9 +3643,9 @@ var PRODUCTS_DATA = [
     "rating": 4.8,
     "reviewsCount": 112,
     "discountPercent": 15,
-    "image": "https://images.unsplash.com/photo-1606220588913-b3aacb4d2f46?auto=format&fit=crop&w=800&q=80",
+    "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=1600&q=90",
     "gallery": [
-      "https://images.unsplash.com/photo-1606220588913-b3aacb4d2f46?auto=format&fit=crop&w=800&q=80"
+      "https://images.unsplash.com/photo-1606220588913-b3aacb4d2f46?auto=format&fit=crop&w=1600&q=90"
     ],
     "description": "১০ মিনিট চার্জে ১০ ঘণ্টা ব্যাকআপ সমৃদ্ধ ম্যাগনেটিক ব্লুটুথ নেকব্যান্ড। ডুয়াল পেয়ারিং ও পাঞ্চি বেস সাউন্ড।",
     "benefits": [
@@ -3670,9 +3670,9 @@ var PRODUCTS_DATA = [
     "rating": 4.9,
     "reviewsCount": 138,
     "discountPercent": 15,
-    "image": "https://images.unsplash.com/photo-1593259037198-c720f4420d7f?auto=format&fit=crop&w=800&q=80",
+    "image": "https://images.unsplash.com/photo-1593259037198-c720f4420d7f?auto=format&fit=crop&w=1600&q=90",
     "gallery": [
-      "https://images.unsplash.com/photo-1593259037198-c720f4420d7f?auto=format&fit=crop&w=800&q=80"
+      "https://images.unsplash.com/photo-1593259037198-c720f4420d7f?auto=format&fit=crop&w=1600&q=90"
     ],
     "description": "২২.৫ ওয়াট পিডি ও কুইক চার্জ ৩.০ সাপোর্টসহ অরিজিনাল ২০,০০০mAh লিথিয়াম-পলিমার পাওয়ার ব্যাংক। এক সাথে ৩টি ডিভাইস চার্জ করা যায়।",
     "benefits": [
@@ -3697,9 +3697,9 @@ var PRODUCTS_DATA = [
     "rating": 4.8,
     "reviewsCount": 74,
     "discountPercent": 14,
-    "image": "https://images.unsplash.com/photo-1593259037198-c720f4420d7f?auto=format&fit=crop&w=800&q=80",
+    "image": "https://images.unsplash.com/photo-1585338107529-13afc5f02586?auto=format&fit=crop&w=1600&q=90",
     "gallery": [
-      "https://images.unsplash.com/photo-1593259037198-c720f4420d7f?auto=format&fit=crop&w=800&q=80"
+      "https://images.unsplash.com/photo-1593259037198-c720f4420d7f?auto=format&fit=crop&w=1600&q=90"
     ],
     "description": "১৫ ওয়াট ম্যাগনেটিক ওয়্যারলেস ও ২০ ওয়াট কেবল ফাস্ট চার্জিং সাপোর্টেড পকেট-সাইজ স্লিম পাওয়ার ব্যাংক।",
     "benefits": [
@@ -3724,9 +3724,9 @@ var PRODUCTS_DATA = [
     "rating": 4.9,
     "reviewsCount": 83,
     "discountPercent": 15,
-    "image": "https://images.unsplash.com/photo-1583863788434-e58a36330cf0?auto=format&fit=crop&w=800&q=80",
+    "image": "https://images.unsplash.com/photo-1583863788434-e58a36330cf0?auto=format&fit=crop&w=1600&q=90",
     "gallery": [
-      "https://images.unsplash.com/photo-1583863788434-e58a36330cf0?auto=format&fit=crop&w=800&q=80"
+      "https://images.unsplash.com/photo-1583863788434-e58a36330cf0?auto=format&fit=crop&w=1600&q=90"
     ],
     "description": "লেটেস্ট GaN প্রযুক্তির ৬৫ ওয়াট ফাস্ট চার্জার। স্মার্টফোন, ট্যাবলেট ও ম্যাকবুক/ল্যাপটপ দ্রুত ও নিরাপদে চার্জ করে।",
     "benefits": [
@@ -3751,9 +3751,9 @@ var PRODUCTS_DATA = [
     "rating": 4.8,
     "reviewsCount": 95,
     "discountPercent": 12,
-    "image": "https://images.unsplash.com/photo-1760348213270-7cd00b8c3405?auto=format&fit=crop&w=800&q=80",
+    "image": "https://images.unsplash.com/photo-1760348213270-7cd00b8c3405?auto=format&fit=crop&w=1600&q=90",
     "gallery": [
-      "https://images.unsplash.com/photo-1760348213270-7cd00b8c3405?auto=format&fit=crop&w=800&q=80"
+      "https://images.unsplash.com/photo-1760348213270-7cd00b8c3405?auto=format&fit=crop&w=1600&q=90"
     ],
     "description": "নাইলন ব্রেইডেড ১০০ ওয়াট ৩-ইন-১ ফাস্ট চার্জিং কেবল (Type-C, Lightning, Micro USB)। সহজে ছিঁড়ে যায় না ও দ্রুত ডেটা ট্রান্সফার করে।",
     "benefits": [
@@ -3778,9 +3778,9 @@ var PRODUCTS_DATA = [
     "rating": 4.9,
     "reviewsCount": 67,
     "discountPercent": 15,
-    "image": "https://images.unsplash.com/photo-1581558775369-0fe7925f0035?auto=format&fit=crop&w=800&q=80",
+    "image": "https://images.unsplash.com/photo-1581558775369-0fe7925f0035?auto=format&fit=crop&w=1600&q=90",
     "gallery": [
-      "https://images.unsplash.com/photo-1581558775369-0fe7925f0035?auto=format&fit=crop&w=800&q=80"
+      "https://images.unsplash.com/photo-1581558775369-0fe7925f0035?auto=format&fit=crop&w=1600&q=90"
     ],
     "description": "৪টি ইউনিভার্সাল এসি সকেট ও ৩টি ইউএসবি পোর্টযুক্ত ফায়ার-রিটার্ড্যান্ট সার্জ প্রোটেক্টর পাওয়ার স্ট্রিপ। কম্পিউটার, টিভি ও রাউটার সুরক্ষায় সেরা।",
     "benefits": [
@@ -3805,9 +3805,9 @@ var PRODUCTS_DATA = [
     "rating": 4.9,
     "reviewsCount": 124,
     "discountPercent": 18,
-    "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=800&q=80",
+    "image": "https://images.unsplash.com/photo-1733908511568-3abc819b21b5?auto=format&fit=crop&w=1600&q=90",
     "gallery": [
-      "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=800&q=80"
+      "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=1600&q=90"
     ],
     "description": "১.৪৩ ইঞ্চি সুপার অ্যামোলেড অলওয়েজ-অন ডিসপ্লে ও ব্লুটুথ কলিং সুবিধাযুক্ত প্রিমিয়াম স্মার্টওয়াচ। হার্ট রেট, SpO2 ও ১০০+ স্পোর্টস মোড।",
     "benefits": [
@@ -3832,9 +3832,9 @@ var PRODUCTS_DATA = [
     "rating": 4.8,
     "reviewsCount": 79,
     "discountPercent": 15,
-    "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=800&q=80",
+    "image": "https://images.unsplash.com/photo-1434494878577-86c23bcb06b9?auto=format&fit=crop&w=1600&q=90",
     "gallery": [
-      "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=800&q=80"
+      "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=1600&q=90"
     ],
     "description": "হালকা ও আরামদায়ক ফিটনেস স্মার্ট ব্যান্ড। প্রতিদিনের স্টেপ কাউন্ট, ক্যালোরি বার্ন, স্লিপ ট্র্যাকিং ও কল অ্যালার্টের জন্য চমৎকার।",
     "benefits": [
@@ -3859,9 +3859,9 @@ var PRODUCTS_DATA = [
     "rating": 4.9,
     "reviewsCount": 116,
     "discountPercent": 15,
-    "image": "https://images.unsplash.com/photo-1603251871185-8f18ed9bc9f2?auto=format&fit=crop&w=800&q=80",
+    "image": "https://images.unsplash.com/photo-1603251871185-8f18ed9bc9f2?auto=format&fit=crop&w=1600&q=90",
     "gallery": [
-      "https://images.unsplash.com/photo-1603251871185-8f18ed9bc9f2?auto=format&fit=crop&w=800&q=80"
+      "https://images.unsplash.com/photo-1603251871185-8f18ed9bc9f2?auto=format&fit=crop&w=1600&q=90"
     ],
     "description": "১৫০০ ওয়াট দ্রুত হিটিং ক্ষমতাসম্পন্ন ১.৮ লিটার ফুড-গ্রেড স্টেইনলেস স্টিল ইলেকট্রিক কেটলি। মাত্র ৩ মিনিটে পানি ফুটিয়ে অটো-শাটঅফ হয়।",
     "benefits": [
@@ -3886,9 +3886,9 @@ var PRODUCTS_DATA = [
     "rating": 4.9,
     "reviewsCount": 68,
     "discountPercent": 14,
-    "image": "https://images.unsplash.com/photo-1650940925927-f4a30c930a4d?auto=format&fit=crop&w=800&q=80",
+    "image": "https://images.unsplash.com/photo-1650940925927-f4a30c930a4d?auto=format&fit=crop&w=1600&q=90",
     "gallery": [
-      "https://images.unsplash.com/photo-1650940925927-f4a30c930a4d?auto=format&fit=crop&w=800&q=80"
+      "https://images.unsplash.com/photo-1650940925927-f4a30c930a4d?auto=format&fit=crop&w=1600&q=90"
     ],
     "description": "ব্লু এলইডি ইলুমিনেশন ও তাপ-সহনশীল বোরোসিলিকেট গ্লাসের ১.৭ লিটার প্রিমিয়াম ইলেকট্রিক কেটলি। গ্রিন টি ও হার্বাল টি তৈরিতে অনন্য।",
     "benefits": [
@@ -3913,9 +3913,9 @@ var PRODUCTS_DATA = [
     "rating": 4.9,
     "reviewsCount": 91,
     "discountPercent": 15,
-    "image": "https://images.unsplash.com/photo-1517991104123-1d56a6e81ed9?auto=format&fit=crop&w=800&q=80",
+    "image": "https://images.unsplash.com/photo-1517991104123-1d56a6e81ed9?auto=format&fit=crop&w=1600&q=90",
     "gallery": [
-      "https://images.unsplash.com/photo-1517991104123-1d56a6e81ed9?auto=format&fit=crop&w=800&q=80"
+      "https://images.unsplash.com/photo-1517991104123-1d56a6e81ed9?auto=format&fit=crop&w=1600&q=90"
     ],
     "description": "ফ্লিকার-ফ্রি আই-কেয়ার এলইডি রিচার্জেবল ডেস্ক ল্যাম্প। ৩টি কালার মোড ও টাচ ডিমিং সুবিধাসহ পড়াশোনা ও ল্যাপটপ কাজের জন্য আদর্শ।",
     "benefits": [
