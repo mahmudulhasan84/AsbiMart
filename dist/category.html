@@ -444,22 +444,28 @@
       </a>
     </div>
 
+    <!-- ক্যাটাগরি-ভিত্তিক প্রোমোশনাল ব্যানার (পেজের উপরের দিকে) -->
+    <div id="categoryBannerSlot" class="mb-6"></div>
+
     <!-- ক্যাটাগরি হেডার কার্ড ও সর্টিং -->
-    <div class="bg-white rounded-3xl border border-[#E5DACB] p-4 sm:p-5 shadow-sm mb-7 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+    <div class="bg-white rounded-3xl border border-[#E5DACB] p-4 sm:p-5 shadow-sm mb-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
       <div class="flex items-center gap-3.5">
         <div id="catPageIcon" class="w-11 h-11 sm:w-12 sm:h-12 rounded-2xl bg-amber-50 border border-amber-200 flex items-center justify-center text-2xl shadow-2xs flex-shrink-0">
           🌿
         </div>
-        <h1 id="catPageTitle" class="text-xl sm:text-2xl font-black text-slate-900 tracking-tight font-brand">
-          All Products
-        </h1>
+        <div>
+          <h1 id="catPageTitle" class="text-xl sm:text-2xl font-black text-slate-900 tracking-tight font-brand">
+            All Products
+          </h1>
+          <p id="catPageCountText" class="text-xs text-slate-500 font-semibold mt-0.5 font-brand"></p>
+        </div>
       </div>
 
       <!-- সর্ট ড্রপডাউন -->
       <div class="flex items-center gap-2 flex-shrink-0">
         <label for="catSortSelect" class="text-xs font-bold text-slate-600 font-brand">Sort by:</label>
         <select id="catSortSelect" onchange="handleCategorySortChange(this.value)" class="text-xs font-bold py-2 px-3.5 bg-slate-50 border border-slate-300 rounded-xl text-slate-800 focus:outline-none focus:border-[#1E3A8A] font-brand cursor-pointer">
-          <option value="featured">Featured</option>
+          <option value="featured">Featured (Promo Videos First)</option>
           <option value="price_asc">Price: Low to High</option>
           <option value="price_desc">Price: High to Low</option>
           <option value="discount">Top Discount</option>
@@ -482,9 +488,40 @@
       </button>
     </div>
 
-    <!-- মেইন পেজের হুবহু ৫-কলাম প্রোডাক্ট গ্রিড -->
-    <div id="categoryPageGrid" class="asbi-five-col-grid grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-3.5 sm:gap-4.5">
-      <!-- JS rendered using generateSingleProductCardHtml -->
+    <!-- ২-কলাম লেআউট: বাম দিকে প্রোডাক্টের ধরন ও সর্টিং সাইডবার + ডানে প্রোডাক্ট গ্রিড -->
+    <div class="flex flex-col lg:flex-row gap-6 items-start">
+      <!-- বাম সাইডবার: প্রোডাক্টের ধরন অনুযায়ী সর্টিং ও ফিল্টারিং -->
+      <aside id="categoryFilterSidebar" class="w-full lg:w-64 flex-shrink-0 bg-white rounded-3xl border border-[#E5DACB] p-4 sm:p-5 shadow-sm lg:sticky lg:top-24 space-y-5 font-brand">
+        <div>
+          <div class="flex items-center justify-between border-b border-slate-100 pb-2.5 mb-3">
+            <h2 class="text-sm font-black text-slate-900 flex items-center gap-2">
+              <span class="text-[#1E3A8A]">☰</span>
+              <span>প্রোডাক্টের ধরন</span>
+            </h2>
+            <button type="button" onclick="selectCategorySubType('all')" class="text-[11px] font-bold text-[#1E3A8A] hover:underline cursor-pointer">Reset</button>
+          </div>
+          <div id="categorySubTypesList" class="flex flex-wrap lg:flex-col gap-1.5">
+            <!-- JS rendered sub-types -->
+          </div>
+        </div>
+
+        <div class="border-t border-slate-100 pt-4">
+          <h3 class="text-xs font-black text-slate-700 uppercase tracking-wider mb-2.5">সর্টিং (Sort By)</h3>
+          <div id="categorySidebarSortList" class="flex flex-wrap lg:flex-col gap-1.5">
+            <button type="button" data-sidebar-sort="featured" onclick="handleCategorySortChange('featured')" class="w-auto lg:w-full text-left px-3 py-2 rounded-xl text-xs font-bold transition-all cursor-pointer">🎬 প্রোমো ভিডিও ও ফিচার্ড</button>
+            <button type="button" data-sidebar-sort="price_asc" onclick="handleCategorySortChange('price_asc')" class="w-auto lg:w-full text-left px-3 py-2 rounded-xl text-xs font-bold transition-all cursor-pointer">💰 কম থেকে বেশি দাম</button>
+            <button type="button" data-sidebar-sort="price_desc" onclick="handleCategorySortChange('price_desc')" class="w-auto lg:w-full text-left px-3 py-2 rounded-xl text-xs font-bold transition-all cursor-pointer">💎 বেশি থেকে কম দাম</button>
+            <button type="button" data-sidebar-sort="discount" onclick="handleCategorySortChange('discount')" class="w-auto lg:w-full text-left px-3 py-2 rounded-xl text-xs font-bold transition-all cursor-pointer">🔥 সর্বোচ্চ ডিসকাউন্ট</button>
+          </div>
+        </div>
+      </aside>
+
+      <!-- ডান দিক: প্রোডাক্ট গ্রিড (প্রোমো ভিডিওগুলো উপরে, বাকিগুলো নিচে) -->
+      <div class="flex-1 min-w-0 w-full">
+        <div id="categoryPageGrid" class="grid grid-cols-2 sm:grid-cols-2 md:grid-cols-3 xl:grid-cols-4 gap-3.5 sm:gap-4.5">
+          <!-- JS rendered using generateSingleProductCardHtml -->
+        </div>
+      </div>
     </div>
 
   </main>
