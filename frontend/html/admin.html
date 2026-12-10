@@ -288,7 +288,7 @@
           <div class="pt-3 mt-3 border-t border-blue-900/60">
             <button onclick="switchTab('settings')" id="btn-tab-settings" class="w-full flex items-center gap-3 px-4 py-3 rounded-xl text-xs sm:text-sm font-bold transition-all text-blue-200 hover:bg-white/10 hover:text-white">
               <span class="text-lg">⚙️</span>
-              <span class="font-bangla">সেটিংস (Settings)</span>
+              <span>Settings</span>
             </button>
           </div>
         </nav>
@@ -321,9 +321,9 @@
         </div>
 
         <div class="flex items-center gap-2.5 sm:gap-3">
-          <button onclick="toggleAdminTheme()" id="themeToggleBtn" class="px-3 py-1.5 bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-bold rounded-xl border border-slate-200 transition-colors flex items-center gap-1.5" title="ডার্ক / লাইট মোড পরিবর্তন করুন">
+          <button onclick="toggleAdminTheme()" id="themeToggleBtn" class="px-3 py-1.5 bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-bold rounded-xl border border-slate-200 transition-colors flex items-center gap-1.5" title="Toggle Dark / Light Mode">
             <span id="themeToggleIcon">🌙</span>
-            <span id="themeToggleText" class="hidden sm:inline font-bangla">ডার্ক মোড</span>
+            <span id="themeToggleText" class="hidden sm:inline">Dark Mode</span>
           </button>
           <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-50 text-emerald-800 text-xs font-bold border border-emerald-200">
             <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
@@ -768,16 +768,16 @@
           </div>
         </section>
 
-        <!-- Tab 9: Settings (সেটিংস ও পাসওয়ার্ড পরিবর্তন) -->
-        <section id="section-settings" class="hidden space-y-6 font-bangla">
+        <!-- Tab 9: Settings -->
+        <section id="section-settings" class="hidden space-y-6">
           <div class="bg-white p-5 rounded-2xl border border-slate-200 shadow-xs flex flex-col sm:flex-row sm:items-center justify-between gap-4">
             <div>
-              <h3 class="font-bold text-slate-900 text-base">⚙️ অ্যাডমিন প্যানেল ও স্টোর সেটিংস</h3>
-              <p class="text-xs text-slate-500 mt-0.5">পাসওয়ার্ড পরিবর্তন, স্টোর তথ্য, ডেলিভারি চার্জ ও নিরাপত্তা নিয়ন্ত্রণ</p>
+              <h3 class="font-bold text-slate-900 text-base">⚙️ Admin Panel & Store Settings</h3>
+              <p class="text-xs text-slate-500 mt-0.5">Password security, store info, delivery charges & system controls</p>
             </div>
             <div class="flex items-center gap-2">
               <button type="button" onclick="toggleAdminTheme()" class="px-3.5 py-2 bg-slate-100 hover:bg-slate-200 text-slate-800 text-xs font-bold rounded-xl border border-slate-200 transition-all">
-                🌓 থিম পরিবর্তন (Dark / Light)
+                🌓 Switch Theme (Dark / Light)
               </button>
             </div>
           </div>
@@ -788,27 +788,27 @@
               <div class="flex items-center gap-2.5 border-b border-slate-100 pb-3">
                 <span class="w-9 h-9 rounded-xl bg-rose-50 text-rose-600 flex items-center justify-center text-lg">🔐</span>
                 <div>
-                  <h4 class="font-bold text-slate-900 text-sm">অ্যাডমিন পাসওয়ার্ড পরিবর্তন</h4>
-                  <p class="text-[11px] text-slate-500">নিরাপত্তার জন্য শক্তিশালী পাসওয়ার্ড ব্যবহার করুন (কমপক্ষে ৬ অক্ষর)</p>
+                  <h4 class="font-bold text-slate-900 text-sm">Change Admin Password</h4>
+                  <p class="text-[11px] text-slate-500">Use a strong password for better security (minimum 6 characters)</p>
                 </div>
               </div>
 
               <form id="adminPasswordForm" onsubmit="handleAdminPasswordChange(event)" class="space-y-3.5">
                 <div>
-                  <label class="block text-xs font-bold text-slate-700 mb-1">বর্তমান পাসওয়ার্ড (Current Password)</label>
-                  <input type="password" id="settingCurrentPass" required placeholder="বর্তমান পাসওয়ার্ড লিখুন" class="w-full text-xs px-3.5 py-2.5 bg-slate-50 border border-slate-200 rounded-xl focus:border-blue-900 focus:outline-none"/>
+                  <label class="block text-xs font-bold text-slate-700 mb-1">Current Password</label>
+                  <input type="password" id="settingCurrentPass" required placeholder="Enter current password" class="w-full text-xs px-3.5 py-2.5 bg-slate-50 border border-slate-200 rounded-xl focus:border-blue-900 focus:outline-none"/>
                 </div>
                 <div>
-                  <label class="block text-xs font-bold text-slate-700 mb-1">নতুন পাসওয়ার্ড (New Password)</label>
-                  <input type="password" id="settingNewPass" required minlength="6" placeholder="নতুন পাসওয়ার্ড দিন (কমপক্ষে ৬ অক্ষর)" class="w-full text-xs px-3.5 py-2.5 bg-slate-50 border border-slate-200 rounded-xl focus:border-blue-900 focus:outline-none"/>
+                  <label class="block text-xs font-bold text-slate-700 mb-1">New Password</label>
+                  <input type="password" id="settingNewPass" required minlength="6" placeholder="Enter new password (min 6 chars)" class="w-full text-xs px-3.5 py-2.5 bg-slate-50 border border-slate-200 rounded-xl focus:border-blue-900 focus:outline-none"/>
                 </div>
                 <div>
-                  <label class="block text-xs font-bold text-slate-700 mb-1">নতুন পাসওয়ার্ড নিশ্চিত করুন (Confirm Password)</label>
-                  <input type="password" id="settingConfirmPass" required minlength="6" placeholder="আবার নতুন পাসওয়ার্ড দিন" class="w-full text-xs px-3.5 py-2.5 bg-slate-50 border border-slate-200 rounded-xl focus:border-blue-900 focus:outline-none"/>
+                  <label class="block text-xs font-bold text-slate-700 mb-1">Confirm New Password</label>
+                  <input type="password" id="settingConfirmPass" required minlength="6" placeholder="Re-enter new password" class="w-full text-xs px-3.5 py-2.5 bg-slate-50 border border-slate-200 rounded-xl focus:border-blue-900 focus:outline-none"/>
                 </div>
                 <div id="adminPassMessage" class="hidden text-xs font-bold px-3 py-2 rounded-xl"></div>
                 <button type="submit" id="btnSavePassword" class="w-full py-2.5 px-4 bg-blue-900 hover:bg-blue-800 text-white font-bold text-xs rounded-xl shadow-xs transition-all">
-                  🔒 পাসওয়ার্ড আপডেট করুন
+                  🔒 Update Password
                 </button>
               </form>
             </div>
@@ -818,63 +818,63 @@
               <div class="flex items-center gap-2.5 border-b border-slate-100 pb-3">
                 <span class="w-9 h-9 rounded-xl bg-emerald-50 text-emerald-600 flex items-center justify-center text-lg">🏪</span>
                 <div>
-                  <h4 class="font-bold text-slate-900 text-sm">স্টোর ও ডেলিভারি কনফিগারেশন</h4>
-                  <p class="text-[11px] text-slate-500">হটলাইন, ডেলিভারি চার্জ ও স্টোর অপারেশন সেটিংস</p>
+                  <h4 class="font-bold text-slate-900 text-sm">Store & Delivery Configuration</h4>
+                  <p class="text-[11px] text-slate-500">Hotline, delivery charges & store operations settings</p>
                 </div>
               </div>
 
               <form id="adminStoreSettingsForm" onsubmit="handleAdminSettingsSave(event)" class="space-y-3.5">
                 <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
                   <div>
-                    <label class="block text-xs font-bold text-slate-700 mb-1">স্টোরের নাম</label>
+                    <label class="block text-xs font-bold text-slate-700 mb-1">Store Name</label>
                     <input type="text" id="settingStoreName" value="AsbiMart" required class="w-full text-xs px-3.5 py-2.5 bg-slate-50 border border-slate-200 rounded-xl focus:border-blue-900 focus:outline-none"/>
                   </div>
                   <div>
-                    <label class="block text-xs font-bold text-slate-700 mb-1">সাপোর্ট ইমেইল</label>
+                    <label class="block text-xs font-bold text-slate-700 mb-1">Support Email</label>
                     <input type="email" id="settingSupportEmail" value="asby056@gmail.com" required class="w-full text-xs px-3.5 py-2.5 bg-slate-50 border border-slate-200 rounded-xl focus:border-blue-900 focus:outline-none"/>
                   </div>
                 </div>
 
                 <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
                   <div>
-                    <label class="block text-xs font-bold text-slate-700 mb-1">হটলাইন নম্বর</label>
+                    <label class="block text-xs font-bold text-slate-700 mb-1">Hotline Number</label>
                     <input type="text" id="settingHotline" value="01821-296056" required class="w-full text-xs px-3.5 py-2.5 bg-slate-50 border border-slate-200 rounded-xl focus:border-blue-900 focus:outline-none"/>
                   </div>
                   <div>
-                    <label class="block text-xs font-bold text-slate-700 mb-1">হোয়াটসঅ্যাপ নম্বর</label>
+                    <label class="block text-xs font-bold text-slate-700 mb-1">WhatsApp Number</label>
                     <input type="text" id="settingWhatsapp" value="+8801821-296056" required class="w-full text-xs px-3.5 py-2.5 bg-slate-50 border border-slate-200 rounded-xl focus:border-blue-900 focus:outline-none"/>
                   </div>
                 </div>
 
                 <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
                   <div>
-                    <label class="block text-xs font-bold text-slate-700 mb-1">ঢাকা ভেতরে চার্জ (৳)</label>
+                    <label class="block text-xs font-bold text-slate-700 mb-1">Inside Dhaka Charge (৳)</label>
                     <input type="number" id="settingDhakaCharge" value="60" min="0" required class="w-full text-xs px-3.5 py-2.5 bg-slate-50 border border-slate-200 rounded-xl focus:border-blue-900 focus:outline-none"/>
                   </div>
                   <div>
-                    <label class="block text-xs font-bold text-slate-700 mb-1">ঢাকা বাইরে চার্জ (৳)</label>
+                    <label class="block text-xs font-bold text-slate-700 mb-1">Outside Dhaka Charge (৳)</label>
                     <input type="number" id="settingOutsideCharge" value="120" min="0" required class="w-full text-xs px-3.5 py-2.5 bg-slate-50 border border-slate-200 rounded-xl focus:border-blue-900 focus:outline-none"/>
                   </div>
                   <div>
-                    <label class="block text-xs font-bold text-slate-700 mb-1">ফ্রি ডেলিভারি সীমা (৳)</label>
+                    <label class="block text-xs font-bold text-slate-700 mb-1">Free Delivery Min (৳)</label>
                     <input type="number" id="settingFreeDeliveryMin" value="2000" min="0" required class="w-full text-xs px-3.5 py-2.5 bg-slate-50 border border-slate-200 rounded-xl focus:border-blue-900 focus:outline-none"/>
                   </div>
                 </div>
 
                 <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-1">
                   <label class="flex items-center justify-between p-3 bg-slate-50 border border-slate-200 rounded-xl cursor-pointer">
-                    <span class="text-xs font-bold text-slate-700">🔔 নতুন অর্ডার সাউন্ড/অ্যালার্ট</span>
+                    <span class="text-xs font-bold text-slate-700">🔔 New Order Alerts</span>
                     <input type="checkbox" id="settingOrderAlerts" checked class="w-4 h-4 accent-emerald-600"/>
                   </label>
                   <label class="flex items-center justify-between p-3 bg-slate-50 border border-slate-200 rounded-xl cursor-pointer">
-                    <span class="text-xs font-bold text-slate-700">🛠️ মেইনটেন্যান্স মোড</span>
+                    <span class="text-xs font-bold text-slate-700">🛠️ Maintenance Mode</span>
                     <input type="checkbox" id="settingMaintenanceMode" class="w-4 h-4 accent-rose-600"/>
                   </label>
                 </div>
 
                 <div id="adminSettingsMessage" class="hidden text-xs font-bold px-3 py-2 rounded-xl"></div>
                 <button type="submit" id="btnSaveStoreSettings" class="w-full py-2.5 px-4 bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs rounded-xl shadow-xs transition-all">
-                  💾 স্টোর সেটিংস সংরক্ষণ করুন
+                  💾 Save Store Settings
                 </button>
               </form>
             </div>
@@ -883,15 +883,15 @@
           <!-- 3. Quick System & Backup Controls -->
           <div class="bg-white p-5 rounded-2xl border border-slate-200 shadow-xs flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
             <div>
-              <h4 class="font-bold text-slate-900 text-sm">🛡️ সিস্টেম ব্যাকআপ ও ক্যাশ ম্যানেজমেন্ট</h4>
-              <p class="text-xs text-slate-500 mt-0.5">প্রোডাক্ট ও অর্ডার ডেটার ব্যাকআপ ডাউনলোড করুন অথবা ব্রাউজার ক্যাশ পরিষ্কার করুন</p>
+              <h4 class="font-bold text-slate-900 text-sm">🛡️ System Backup & Cache Management</h4>
+              <p class="text-xs text-slate-500 mt-0.5">Download a JSON backup of products and orders, or clear browser cache</p>
             </div>
             <div class="flex flex-wrap items-center gap-2.5">
               <button type="button" onclick="exportAdminBackupJson()" class="px-3.5 py-2 bg-blue-50 hover:bg-blue-100 text-blue-800 border border-blue-200 text-xs font-bold rounded-xl transition-all">
-                📥 ডেটা ব্যাকআপ (JSON)
+                📥 Backup Data (JSON)
               </button>
               <button type="button" onclick="clearAdminLocalCache()" class="px-3.5 py-2 bg-amber-50 hover:bg-amber-100 text-amber-800 border border-amber-200 text-xs font-bold rounded-xl transition-all">
-                🧹 ক্যাশ রিফ্রেশ করুন
+                🧹 Refresh Cache
               </button>
             </div>
           </div>

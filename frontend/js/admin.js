@@ -602,7 +602,7 @@ function switchTab(tabId) {
     coupons: 'Coupons & Promotional Discounts',
     inventory: 'Inventory Health & Restock Alerts',
     support: 'Customer CRM & Helpdesk Tickets',
-    settings: 'অ্যাডমিন প্যানেল ও স্টোর সেটিংস'
+    settings: 'Admin Panel & Store Settings'
   };
 
   if (tabId === 'coupons') loadCouponsData();
@@ -1432,7 +1432,7 @@ function applyAdminTheme(theme) {
   const btn = document.getElementById('themeToggleBtn');
 
   if (icon) icon.textContent = isDark ? '☀️' : '🌙';
-  if (text) text.textContent = isDark ? 'লাইট মোড' : 'ডার্ক মোড';
+  if (text) text.textContent = isDark ? 'Light Mode' : 'Dark Mode';
   if (btn) {
     btn.className = isDark
       ? 'px-3 py-1.5 bg-slate-800 hover:bg-slate-700 text-amber-300 text-xs font-bold rounded-xl border border-slate-700 transition-colors flex items-center gap-1.5'
@@ -1490,7 +1490,7 @@ async function handleAdminSettingsSave(e) {
   const btn = document.getElementById('btnSaveStoreSettings');
   if (btn) {
     btn.disabled = true;
-    btn.textContent = 'সংরক্ষণ হচ্ছে...';
+    btn.textContent = 'Saving...';
   }
 
   const payload = {
@@ -1514,16 +1514,16 @@ async function handleAdminSettingsSave(e) {
     });
     const data = await res.json();
     if (res.ok && data.success) {
-      showInlineSettingsFeedback('adminSettingsMessage', data.message || 'স্টোর সেটিংস সফলভাবে সংরক্ষণ করা হয়েছে!', true);
+      showInlineSettingsFeedback('adminSettingsMessage', 'Store settings saved successfully!', true);
     } else {
-      showInlineSettingsFeedback('adminSettingsMessage', data.message || 'সেটিংস সংরক্ষণ করতে সমস্যা হয়েছে।', false);
+      showInlineSettingsFeedback('adminSettingsMessage', data.message || 'Failed to save store settings.', false);
     }
   } catch (err) {
-    showInlineSettingsFeedback('adminSettingsMessage', 'সার্ভারের সাথে সংযোগ ব্যর্থ হয়েছে।', false);
+    showInlineSettingsFeedback('adminSettingsMessage', 'Server connection failed.', false);
   } finally {
     if (btn) {
       btn.disabled = false;
-      btn.textContent = '💾 স্টোর সেটিংস সংরক্ষণ করুন';
+      btn.textContent = '💾 Save Store Settings';
     }
   }
 }
@@ -1536,17 +1536,17 @@ async function handleAdminPasswordChange(e) {
   const btn = document.getElementById('btnSavePassword');
 
   if (newPassword.length < 6) {
-    showInlineSettingsFeedback('adminPassMessage', 'নতুন পাসওয়ার্ড কমপক্ষে ৬ অক্ষরের হতে হবে।', false);
+    showInlineSettingsFeedback('adminPassMessage', 'New password must be at least 6 characters long.', false);
     return;
   }
   if (newPassword !== confirmPassword) {
-    showInlineSettingsFeedback('adminPassMessage', 'নতুন পাসওয়ার্ড এবং নিশ্চিত পাসওয়ার্ড মিলছে না।', false);
+    showInlineSettingsFeedback('adminPassMessage', 'New password and confirm password do not match.', false);
     return;
   }
 
   if (btn) {
     btn.disabled = true;
-    btn.textContent = 'আপডেট হচ্ছে...';
+    btn.textContent = 'Updating...';
   }
 
   try {
@@ -1559,17 +1559,17 @@ async function handleAdminPasswordChange(e) {
     const data = await res.json();
 
     if (res.ok && data.success) {
-      showInlineSettingsFeedback('adminPassMessage', data.message || 'অ্যাডমিন পাসওয়ার্ড সফলভাবে পরিবর্তন করা হয়েছে!', true);
+      showInlineSettingsFeedback('adminPassMessage', 'Admin password updated successfully!', true);
       document.getElementById('adminPasswordForm')?.reset();
     } else {
-      showInlineSettingsFeedback('adminPassMessage', data.message || 'পাসওয়ার্ড পরিবর্তন ব্যর্থ হয়েছে।', false);
+      showInlineSettingsFeedback('adminPassMessage', data.message || 'Failed to update password.', false);
     }
   } catch (err) {
-    showInlineSettingsFeedback('adminPassMessage', 'সার্ভারের সাথে সংযোগ ব্যর্থ হয়েছে।', false);
+    showInlineSettingsFeedback('adminPassMessage', 'Server connection failed.', false);
   } finally {
     if (btn) {
       btn.disabled = false;
-      btn.textContent = '🔒 পাসওয়ার্ড আপডেট করুন';
+      btn.textContent = '🔒 Update Password';
     }
   }
 }
@@ -1595,5 +1595,5 @@ function clearAdminLocalCache() {
   localStorage.removeItem('asbi_products');
   localStorage.removeItem('asbi_orders');
   if (typeof refreshAdminData === 'function') refreshAdminData();
-  alert('লোকাল ক্যাশ পরিষ্কার করা হয়েছে এবং নতুন ডেটা লোড করা হয়েছে!');
+  alert('Local cache cleared and fresh data reloaded!');
 }
