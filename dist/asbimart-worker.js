@@ -1744,7 +1744,7 @@ var EDGE_SEED_PRODUCTS = [
     "discountPercent": 10,
     "image": "https://images.unsplash.com/photo-1624528733107-2571fc0a8434?auto=format&fit=crop&w=1600&q=90",
     "gallery": [
-      "https://images.unsplash.com/photo-1589985270826-4b7bb135bc9d?auto=format&fit=crop&w=1600&q=90"
+      "https://images.unsplash.com/photo-1624528733107-2571fc0a8434?auto=format&fit=crop&w=1600&q=90"
     ],
     "description": "\u09A6\u09C7\u09B6\u09BF \u0997\u09BF\u09B0 \u0997\u09B0\u09C1\u09B0 \u0996\u09BE\u0981\u099F\u09BF \u098F\u09E8 \u09A6\u09C1\u09A7 \u09A5\u09C7\u0995\u09C7 \u09B8\u09A8\u09BE\u09A4\u09A8 \u09AA\u09A6\u09CD\u09A7\u09A4\u09BF\u09A4\u09C7 \u09A4\u09C8\u09B0\u09BF \u09B8\u09C1\u0997\u09A8\u09CD\u09A7\u09BF \u09A6\u09BE\u09A8\u09BE\u09A6\u09BE\u09B0 \u0998\u09BF\u0964 \u09B6\u09BF\u09B6\u09C1, \u09AC\u09DF\u09B8\u09CD\u0995 \u0993 \u09B8\u09CD\u09AC\u09BE\u09B8\u09CD\u09A5\u09CD\u09AF\u09B8\u099A\u09C7\u09A4\u09A8 \u09B8\u09AC\u09BE\u09B0 \u099C\u09A8\u09CD\u09AF \u0985\u09A4\u09CD\u09AF\u09A8\u09CD\u09A4 \u0989\u09AA\u0995\u09BE\u09B0\u09C0 \u0993 \u09B8\u09B9\u099C\u09AA\u09BE\u099A\u09CD\u09AF\u0964",
     "benefits": [
@@ -1772,7 +1772,7 @@ var EDGE_SEED_PRODUCTS = [
     "discountPercent": 12,
     "image": "https://images.unsplash.com/photo-1615110250484-e8c3b151b957?auto=format&fit=crop&w=1600&q=90",
     "gallery": [
-      "https://images.unsplash.com/photo-1589985270826-4b7bb135bc9d?auto=format&fit=crop&w=1600&q=90"
+      "https://images.unsplash.com/photo-1615110250484-e8c3b151b957?auto=format&fit=crop&w=1600&q=90"
     ],
     "description": "\u09B8\u09BF\u09B0\u09BE\u099C\u0997\u099E\u09CD\u099C\u09C7\u09B0 \u099A\u09B0\u09BE\u099E\u09CD\u099A\u09B2\u09C7\u09B0 \u0996\u09BE\u0981\u099F\u09BF \u0997\u09B0\u09C1\u09B0 \u09A6\u09C1\u09A7\u09C7\u09B0 \u09B8\u09B0 \u09A5\u09C7\u0995\u09C7 \u09A7\u09C0\u09B0 \u0986\u0981\u099A\u09C7 \u09A4\u09C8\u09B0\u09BF \u09B6\u09BE\u09B9\u09C0 \u09B8\u09CD\u09AA\u09C7\u09B6\u09BE\u09B2 \u09A6\u09BE\u09A8\u09BE\u09A6\u09BE\u09B0 \u0998\u09BF\u0964 \u09AC\u09BF\u09B0\u09BF\u09DF\u09BE\u09A8\u09BF, \u09AA\u09CB\u09B2\u09BE\u0993, \u09AA\u09B0\u09CB\u099F\u09BE \u0993 \u09AE\u09BF\u09B7\u09CD\u099F\u09BE\u09A8\u09CD\u09A8\u09C7 \u0986\u09A8\u09C7 \u0985\u09A4\u09C1\u09B2\u09A8\u09C0\u09DF \u09B8\u09CD\u09AC\u09BE\u09A6\u0964",
     "benefits": [
@@ -1800,7 +1800,7 @@ var EDGE_SEED_PRODUCTS = [
     "discountPercent": 10,
     "image": "https://images.unsplash.com/photo-1599451897608-ad6eb8676edf?auto=format&fit=crop&w=1600&q=90",
     "gallery": [
-      "https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?auto=format&fit=crop&w=1600&q=90"
+      "https://images.unsplash.com/photo-1599451897608-ad6eb8676edf?auto=format&fit=crop&w=1600&q=90"
     ],
     "description": "\u09B8\u09CD\u09AA\u09C7\u09A8 \u09A5\u09C7\u0995\u09C7 \u0986\u09AE\u09A6\u09BE\u09A8\u09BF\u0995\u09C3\u09A4 \u0995\u09CB\u09B2\u09CD\u09A1-\u09AA\u09CD\u09B0\u09C7\u09B8\u09A1 \u098F\u0995\u09CD\u09B8\u099F\u09CD\u09B0\u09BE \u09AD\u09BE\u09B0\u09CD\u099C\u09BF\u09A8 \u0985\u09B2\u09BF\u09AD \u0985\u09DF\u09C7\u09B2\u0964 \u09B8\u09BE\u09B2\u09BE\u09A6 \u09A1\u09CD\u09B0\u09C7\u09B8\u09BF\u0982, \u09B9\u09C7\u09B2\u09A6\u09BF \u0995\u09C1\u0995\u09BF\u0982 \u098F\u09AC\u0982 \u09A4\u09CD\u09AC\u0995 \u0993 \u099A\u09C1\u09B2\u09C7\u09B0 \u09AF\u09A4\u09CD\u09A8\u09C7 \u0985\u09A8\u09A8\u09CD\u09AF\u0964",
     "benefits": [
@@ -1826,9 +1826,9 @@ var EDGE_SEED_PRODUCTS = [
     "rating": 4.9,
     "reviewsCount": 112,
     "discountPercent": 15,
-    "image": "https://images.unsplash.com/photo-1777439083951-14c6ea960d1f?auto=format&fit=crop&w=1600&q=90",
+    "image": "https://images.unsplash.com/photo-1556630184-066f7ac4e15f?auto=format&fit=crop&w=1600&q=90",
     "gallery": [
-      "https://images.unsplash.com/photo-1777439083951-14c6ea960d1f?auto=format&fit=crop&w=1600&q=90"
+      "https://images.unsplash.com/photo-1556630184-066f7ac4e15f?auto=format&fit=crop&w=1600&q=90"
     ],
     "description": "\u09B6\u09A4\u09AD\u09BE\u0997 \u0996\u09BE\u0981\u099F\u09BF \u0987\u099C\u09BF\u09AA\u09B6\u09BF\u09DF\u09BE\u09A8 \u0995\u099F\u09A8 \u0995\u09BE\u09AA\u09DC\u09C7 \u09A4\u09C8\u09B0\u09BF \u0986\u09B0\u09BE\u09AE\u09A6\u09BE\u09DF\u0995 \u0993 \u0985\u09AD\u09BF\u099C\u09BE\u09A4 \u09B8\u09BE\u09A6\u09BE \u09AA\u09BE\u099E\u09CD\u099C\u09BE\u09AC\u09BF\u0964 \u099C\u09C1\u09AE\u09BE, \u0988\u09A6 \u0993 \u09AF\u09C7\u0995\u09CB\u09A8\u09CB \u09B8\u09BE\u09AE\u09BE\u099C\u09BF\u0995 \u0985\u09A8\u09C1\u09B7\u09CD\u09A0\u09BE\u09A8\u09C7 \u09AA\u09B0\u09BE\u09B0 \u099C\u09A8\u09CD\u09AF \u0986\u09A6\u09B0\u09CD\u09B6\u0964",
     "benefits": [
@@ -1855,9 +1855,9 @@ var EDGE_SEED_PRODUCTS = [
     "rating": 4.8,
     "reviewsCount": 78,
     "discountPercent": 12,
-    "image": "https://plus.unsplash.com/premium_photo-1691030255354-e272effdb0b9?auto=format&fit=crop&w=1600&q=90",
+    "image": "https://images.unsplash.com/photo-1777394615575-ec1da2f97c31?auto=format&fit=crop&w=1600&q=90",
     "gallery": [
-      "https://plus.unsplash.com/premium_photo-1691030255354-e272effdb0b9?auto=format&fit=crop&w=1600&q=90"
+      "https://images.unsplash.com/photo-1777394615575-ec1da2f97c31?auto=format&fit=crop&w=1600&q=90"
     ],
     "description": "\u0988\u09A6, \u09AC\u09BF\u09DF\u09C7 \u0993 \u0989\u09CE\u09B8\u09AC\u09C7\u09B0 \u099C\u09A8\u09CD\u09AF \u09AC\u09BF\u09B6\u09C7\u09B7\u09AD\u09BE\u09AC\u09C7 \u09A1\u09BF\u099C\u09BE\u0987\u09A8 \u0995\u09B0\u09BE \u09AE\u09C7\u09B0\u09C1\u09A8 \u09B0\u0999\u09C7\u09B0 \u09AA\u09CD\u09AF\u09BE\u099F\u09BE\u09B0\u09CD\u09A8\u09A1 \u0995\u099F\u09A8-\u09B8\u09BF\u09B2\u09CD\u0995 \u09AA\u09BE\u099E\u09CD\u099C\u09BE\u09AC\u09BF\u0964 \u0986\u0995\u09B0\u09CD\u09B7\u09A3\u09C0\u09DF \u09A1\u09BF\u099C\u09BE\u0987\u09A8 \u0993 \u0989\u099C\u09CD\u099C\u09CD\u09AC\u09B2 \u09B0\u0999 \u09A6\u09C0\u09B0\u09CD\u0998\u09A6\u09BF\u09A8 \u0985\u099F\u09C1\u099F \u09A5\u09BE\u0995\u09C7\u0964",
     "benefits": [
@@ -1884,9 +1884,9 @@ var EDGE_SEED_PRODUCTS = [
     "rating": 4.9,
     "reviewsCount": 91,
     "discountPercent": 15,
-    "image": "https://images.unsplash.com/photo-1770359993283-a2c2f386584e?auto=format&fit=crop&w=1600&q=90",
+    "image": "https://images.unsplash.com/photo-1679212622264-646085f5653f?auto=format&fit=crop&w=1600&q=90",
     "gallery": [
-      "https://plus.unsplash.com/premium_photo-1691030256214-dc57034ec935?auto=format&fit=crop&w=1600&q=90"
+      "https://images.unsplash.com/photo-1679212622264-646085f5653f?auto=format&fit=crop&w=1600&q=90"
     ],
     "description": "\u0997\u09AD\u09C0\u09B0 \u09A8\u09C7\u09AD\u09BF \u09AC\u09CD\u09B2\u09C1 \u09B0\u0999\u09C7\u09B0 \u0995\u09CD\u09B2\u09BE\u09B8\u09BF\u0995 \u09B8\u09CD\u099F\u09CD\u09B0\u09C7\u0987\u099F-\u0995\u09BE\u099F \u0995\u099F\u09A8 \u09AA\u09BE\u099E\u09CD\u099C\u09BE\u09AC\u09BF\u0964 \u0995\u09B2\u09BE\u09B0 \u0993 \u09AA\u09CD\u09B2\u09C7\u099F\u09C7 \u09A8\u09BF\u0996\u09C1\u0981\u09A4 \u09B8\u09C7\u09B2\u09BE\u0987\u09DF\u09C7\u09B0 \u0995\u09BE\u099C \u098F\u099F\u09BF\u0995\u09C7 \u09A6\u09BF\u09DF\u09C7\u099B\u09C7 \u09B8\u09CD\u09AE\u09BE\u09B0\u09CD\u099F \u0993 \u09AE\u09BE\u09B0\u09CD\u099C\u09BF\u09A4 \u09B2\u09C1\u0995\u0964",
     "benefits": [
@@ -1913,9 +1913,9 @@ var EDGE_SEED_PRODUCTS = [
     "rating": 4.8,
     "reviewsCount": 59,
     "discountPercent": 10,
-    "image": "https://images.unsplash.com/photo-1785612824566-f2bb5c338482?auto=format&fit=crop&w=1600&q=90",
+    "image": "https://images.unsplash.com/photo-1778671394516-8270eac13c42?auto=format&fit=crop&w=1600&q=90",
     "gallery": [
-      "https://images.unsplash.com/photo-1777439083951-14c6ea960d1f?auto=format&fit=crop&w=1600&q=90"
+      "https://images.unsplash.com/photo-1778671394516-8270eac13c42?auto=format&fit=crop&w=1600&q=90"
     ],
     "description": "\u09AA\u09CD\u09B0\u09BE\u0995\u09C3\u09A4\u09BF\u0995 \u09B2\u09BF\u09A8\u09C7\u09A8 \u0993 \u0995\u099F\u09A8\u09C7\u09B0 \u09B8\u0982\u09AE\u09BF\u09B6\u09CD\u09B0\u09A3\u09C7 \u09A4\u09C8\u09B0\u09BF \u0986\u0987\u09AD\u09B0\u09BF \u09B6\u09C7\u09A1\u09C7\u09B0 \u098F\u09B2\u09BF\u0997\u09CD\u09AF\u09BE\u09A8\u09CD\u099F \u09AA\u09BE\u099E\u09CD\u099C\u09BE\u09AC\u09BF\u0964 \u0997\u09B0\u09AE\u09C7\u09B0 \u09A6\u09BF\u09A8\u09C7 \u0986\u09B0\u09BE\u09AE \u0993 \u09B8\u09CD\u099F\u09BE\u0987\u09B2\u09C7\u09B0 \u09B8\u09C7\u09B0\u09BE \u09B8\u09AE\u09A8\u09CD\u09AC\u09DF\u0964",
     "benefits": [
@@ -1942,9 +1942,9 @@ var EDGE_SEED_PRODUCTS = [
     "rating": 4.9,
     "reviewsCount": 84,
     "discountPercent": 14,
-    "image": "https://images.unsplash.com/photo-1617137968427-85924c800a22?auto=format&fit=crop&w=1600&q=90",
+    "image": "https://images.unsplash.com/photo-1499971442178-8c10fdf5f6ac?auto=format&fit=crop&w=1600&q=90",
     "gallery": [
-      "https://plus.unsplash.com/premium_photo-1691030256214-dc57034ec935?auto=format&fit=crop&w=1600&q=90"
+      "https://images.unsplash.com/photo-1499971442178-8c10fdf5f6ac?auto=format&fit=crop&w=1600&q=90"
     ],
     "description": "\u099C\u09C7\u099F \u09AC\u09CD\u09B2\u09CD\u09AF\u09BE\u0995 \u09B0\u0999\u09C7\u09B0 \u0986\u09A7\u09C1\u09A8\u09BF\u0995 \u09B8\u09CD\u09B2\u09BF\u09AE-\u09AB\u09BF\u099F \u09AA\u09BE\u099E\u09CD\u099C\u09BE\u09AC\u09BF\u0964 \u09A4\u09B0\u09C1\u09A3\u09A6\u09C7\u09B0 \u09AA\u099B\u09A8\u09CD\u09A6\u09C7\u09B0 \u0995\u09A5\u09BE \u09AE\u09BE\u09A5\u09BE\u09DF \u09B0\u09C7\u0996\u09C7 \u09A4\u09C8\u09B0\u09BF \u09B8\u09CD\u09AE\u09BE\u09B0\u09CD\u099F \u09AE\u09CD\u09AF\u09BE\u09A8\u09CD\u09A1\u09BE\u09B0\u09BF\u09A8 \u0995\u09B2\u09BE\u09B0 \u09A1\u09BF\u099C\u09BE\u0987\u09A8\u0964",
     "benefits": [
@@ -1971,9 +1971,9 @@ var EDGE_SEED_PRODUCTS = [
     "rating": 4.9,
     "reviewsCount": 95,
     "discountPercent": 15,
-    "image": "https://images.unsplash.com/photo-1619447998478-8d09f6a4948b?auto=format&fit=crop&w=1600&q=90",
+    "image": "https://images.unsplash.com/photo-1580682312385-e94d8de1cf3c?auto=format&fit=crop&w=1600&q=90",
     "gallery": [
-      "https://images.unsplash.com/photo-1619447998478-8d09f6a4948b?auto=format&fit=crop&w=1600&q=90"
+      "https://images.unsplash.com/photo-1580682312385-e94d8de1cf3c?auto=format&fit=crop&w=1600&q=90"
     ],
     "description": "\u0985\u09AB\u09BF\u09B8, \u09AE\u09BF\u099F\u09BF\u0982 \u0993 \u09AB\u09B0\u09AE\u09BE\u09B2 \u09AA\u09CD\u09B0\u09C7\u099C\u09C7\u09A8\u09CD\u099F\u09C7\u09B6\u09A8\u09C7\u09B0 \u099C\u09A8\u09CD\u09AF \u09A8\u09BF\u0996\u09C1\u0981\u09A4 \u0995\u09CD\u09B0\u09BF\u09B8\u09CD\u09AA \u09B9\u09CB\u09AF\u09BC\u09BE\u0987\u099F \u09AB\u09B0\u09AE\u09BE\u09B2 \u09B6\u09BE\u09B0\u09CD\u099F\u0964 \u09B0\u09BF\u0999\u09CD\u0995\u09C7\u09B2-\u09AB\u09CD\u09B0\u09BF \u09AA\u09CD\u09B0\u09BF\u09AE\u09BF\u09DF\u09BE\u09AE \u0995\u099F\u09A8 \u09AB\u09C7\u09AC\u09CD\u09B0\u09BF\u0995 \u09B8\u09BE\u09B0\u09BE\u09A6\u09BF\u09A8 \u09B8\u09A4\u09C7\u099C \u09B0\u09BE\u0996\u09C7\u0964",
     "benefits": [
@@ -2000,9 +2000,9 @@ var EDGE_SEED_PRODUCTS = [
     "rating": 4.8,
     "reviewsCount": 73,
     "discountPercent": 12,
-    "image": "https://plus.unsplash.com/premium_photo-1679056835084-7f21e64a3402?auto=format&fit=crop&w=1600&q=90",
+    "image": "https://images.unsplash.com/photo-1782227290216-8ef26139b7fa?auto=format&fit=crop&w=1600&q=90",
     "gallery": [
-      "https://plus.unsplash.com/premium_photo-1679056835084-7f21e64a3402?auto=format&fit=crop&w=1600&q=90"
+      "https://images.unsplash.com/photo-1782227290216-8ef26139b7fa?auto=format&fit=crop&w=1600&q=90"
     ],
     "description": "\u0995\u09CD\u09B2\u09BE\u09B8\u09BF\u0995 \u0985\u0995\u09CD\u09B8\u09AB\u09CB\u09B0\u09CD\u09A1 \u0989\u0987\u09AD \u0995\u099F\u09A8\u09C7 \u09A4\u09C8\u09B0\u09BF \u0995\u09CD\u09AF\u09BE\u099C\u09C1\u09AF\u09BC\u09BE\u09B2 \u0993 \u09B8\u09CD\u09AE\u09BE\u09B0\u09CD\u099F-\u09AB\u09B0\u09AE\u09BE\u09B2 \u09B6\u09BE\u09B0\u09CD\u099F\u0964 \u099C\u09BF\u09A8\u09CD\u09B8 \u09AC\u09BE \u099A\u09BF\u09A8\u09CB \u09AA\u09CD\u09AF\u09BE\u09A8\u09CD\u099F\u09C7\u09B0 \u09B8\u09BE\u09A5\u09C7 \u09A6\u09BE\u09B0\u09C1\u09A3 \u09AE\u09BE\u09A8\u09BE\u09A8\u09B8\u0987\u0964",
     "benefits": [
@@ -2029,9 +2029,9 @@ var EDGE_SEED_PRODUCTS = [
     "rating": 4.8,
     "reviewsCount": 65,
     "discountPercent": 15,
-    "image": "https://images.unsplash.com/photo-1612081549813-bcabe75ea4a0?auto=format&fit=crop&w=1600&q=90",
+    "image": "https://images.unsplash.com/photo-1782227286076-4f5153a8cdac?auto=format&fit=crop&w=1600&q=90",
     "gallery": [
-      "https://plus.unsplash.com/premium_photo-1678218594563-9fe0d16c6838?auto=format&fit=crop&w=1600&q=90"
+      "https://images.unsplash.com/photo-1782227286076-4f5153a8cdac?auto=format&fit=crop&w=1600&q=90"
     ],
     "description": "\u09AA\u09CD\u09B0\u09A4\u09BF\u09A6\u09BF\u09A8\u09C7\u09B0 \u0995\u09CD\u09AF\u09BE\u099C\u09C1\u09AF\u09BC\u09BE\u09B2 \u09AC\u09CD\u09AF\u09AC\u09B9\u09BE\u09B0, \u0995\u09CD\u09AF\u09BE\u09AE\u09CD\u09AA\u09BE\u09B8 \u09AC\u09BE \u0986\u09A1\u09CD\u09A1\u09BE\u09B0 \u099C\u09A8\u09CD\u09AF \u099F\u09CD\u09B0\u09C7\u09A8\u09CD\u09A1\u09BF \u099A\u09C7\u0995 \u09AA\u09CD\u09AF\u09BE\u099F\u09BE\u09B0\u09CD\u09A8\u09C7\u09B0 \u09B8\u09AB\u099F \u0995\u099F\u09A8 \u09B6\u09BE\u09B0\u09CD\u099F\u0964",
     "benefits": [
@@ -2058,9 +2058,9 @@ var EDGE_SEED_PRODUCTS = [
     "rating": 4.9,
     "reviewsCount": 54,
     "discountPercent": 10,
-    "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=1600&q=90",
+    "image": "https://images.unsplash.com/photo-1753369232874-a8d2a5db658f?auto=format&fit=crop&w=1600&q=90",
     "gallery": [
-      "https://plus.unsplash.com/premium_photo-1679056835084-7f21e64a3402?auto=format&fit=crop&w=1600&q=90"
+      "https://images.unsplash.com/photo-1753369232874-a8d2a5db658f?auto=format&fit=crop&w=1600&q=90"
     ],
     "description": "\u0997\u09B0\u09AE\u09C7\u09B0 \u0986\u09AC\u09B9\u09BE\u0993\u09DF\u09BE\u09DF \u09B8\u09B0\u09CD\u09AC\u09CB\u099A\u09CD\u099A \u0986\u09B0\u09BE\u09AE\u09C7\u09B0 \u099C\u09A8\u09CD\u09AF \u09A4\u09C8\u09B0\u09BF \u09AA\u09BF\u0993\u09B0 \u09B2\u09BF\u09A8\u09C7\u09A8 \u0995\u09CD\u09AF\u09BE\u099C\u09C1\u09AF\u09BC\u09BE\u09B2 \u09B6\u09BE\u09B0\u09CD\u099F\u0964 \u09B9\u09BE\u09B2\u0995\u09BE \u0993\u099C\u09A8 \u0993 \u09A8\u09CD\u09AF\u09BE\u099A\u09BE\u09B0\u09BE\u09B2 \u099F\u09C7\u0995\u09CD\u09B8\u099A\u09BE\u09B0 \u0986\u09AA\u09A8\u09BE\u0995\u09C7 \u09A6\u09C7\u09AC\u09C7 \u09B0\u09BF\u09B2\u09CD\u09AF\u09BE\u0995\u09CD\u09B8\u09A1 \u09B2\u09C1\u0995\u0964",
     "benefits": [
@@ -2087,9 +2087,9 @@ var EDGE_SEED_PRODUCTS = [
     "rating": 4.8,
     "reviewsCount": 61,
     "discountPercent": 12,
-    "image": "https://images.unsplash.com/photo-1565954786194-d22abeaac3ae?auto=format&fit=crop&w=1600&q=90",
+    "image": "https://images.unsplash.com/photo-1786280870376-888fa1b03bba?auto=format&fit=crop&w=1600&q=90",
     "gallery": [
-      "https://plus.unsplash.com/premium_photo-1678218594563-9fe0d16c6838?auto=format&fit=crop&w=1600&q=90"
+      "https://images.unsplash.com/photo-1786280870376-888fa1b03bba?auto=format&fit=crop&w=1600&q=90"
     ],
     "description": "\u09B8\u09AB\u099F-\u0993\u09DF\u09BE\u09B6\u09A1 \u09B2\u09BE\u0987\u099F\u0993\u09DF\u09C7\u099F \u09A1\u09C7\u09A8\u09BF\u09AE \u0995\u09BE\u09AA\u09DC\u09C7 \u09A4\u09C8\u09B0\u09BF \u09B8\u09CD\u099F\u09BE\u0987\u09B2\u09BF\u09B6 \u09AB\u09C1\u09B2-\u09B8\u09CD\u09B2\u09BF\u09AD \u09B6\u09BE\u09B0\u09CD\u099F\u0964 \u099F\u09BF-\u09B6\u09BE\u09B0\u09CD\u099F\u09C7\u09B0 \u0989\u09AA\u09B0 \u0993\u09AD\u09BE\u09B0\u09B6\u09BE\u09B0\u09CD\u099F \u09B9\u09BF\u09B8\u09C7\u09AC\u09C7\u0993 \u09AA\u09B0\u09BE \u09AF\u09BE\u09DF\u0964",
     "benefits": [
@@ -2116,9 +2116,9 @@ var EDGE_SEED_PRODUCTS = [
     "rating": 5,
     "reviewsCount": 118,
     "discountPercent": 15,
-    "image": "https://images.unsplash.com/photo-1702943547525-3bd48e89588e?auto=format&fit=crop&w=1600&q=90",
+    "image": "https://images.unsplash.com/photo-1606259457951-2aad1ee3ecf2?auto=format&fit=crop&w=1600&q=90",
     "gallery": [
-      "https://images.unsplash.com/photo-1702943547525-3bd48e89588e?auto=format&fit=crop&w=1600&q=90"
+      "https://images.unsplash.com/photo-1606259457951-2aad1ee3ecf2?auto=format&fit=crop&w=1600&q=90"
     ],
     "description": "\u09A8\u09BE\u09B0\u09BE\u09DF\u09A3\u0997\u099E\u09CD\u099C\u09C7\u09B0 \u09A6\u0995\u09CD\u09B7 \u09A4\u09BE\u0981\u09A4\u09BF\u09A6\u09C7\u09B0 \u09B9\u09BE\u09A4\u09C7 \u09AC\u09CB\u09A8\u09BE \u0990\u09A4\u09BF\u09B9\u09CD\u09AF\u09AC\u09BE\u09B9\u09C0 \u09B9\u09BE\u09AB-\u09B8\u09BF\u09B2\u09CD\u0995 \u099C\u09BE\u09AE\u09A6\u09BE\u09A8\u09BF \u09B6\u09BE\u09DC\u09BF\u0964 \u09B8\u09C2\u0995\u09CD\u09B7\u09CD\u09AE \u09AC\u09C1\u099F\u09BF \u0993 \u0986\u0995\u09B0\u09CD\u09B7\u09A3\u09C0\u09DF \u09AA\u09BE\u09DC\u09C7\u09B0 \u0995\u09BE\u099C \u09AF\u09C7\u0995\u09CB\u09A8\u09CB \u0989\u09CE\u09B8\u09AC\u09C7 \u0986\u09AA\u09A8\u09BE\u0995\u09C7 \u0995\u09B0\u09AC\u09C7 \u0985\u09A8\u09A8\u09CD\u09AF\u0964",
     "benefits": [
@@ -2143,9 +2143,9 @@ var EDGE_SEED_PRODUCTS = [
     "rating": 4.9,
     "reviewsCount": 86,
     "discountPercent": 14,
-    "image": "https://images.unsplash.com/photo-1793867146898-f5c8086859e9?auto=format&fit=crop&w=1600&q=90",
+    "image": "https://images.unsplash.com/photo-1606259457945-67dc66271ee6?auto=format&fit=crop&w=1600&q=90",
     "gallery": [
-      "https://images.unsplash.com/photo-1793867146898-f5c8086859e9?auto=format&fit=crop&w=1600&q=90"
+      "https://images.unsplash.com/photo-1606259457945-67dc66271ee6?auto=format&fit=crop&w=1600&q=90"
     ],
     "description": "\u09AC\u09BF\u09DF\u09C7 \u0993 \u09AA\u09BE\u09B0\u09CD\u099F\u09BF\u09A4\u09C7 \u09AA\u09B0\u09BE\u09B0 \u099C\u09A8\u09CD\u09AF \u0997\u09B0\u09CD\u099C\u09BF\u09DF\u09BE\u09B8 \u099C\u09B0\u09BF \u09AA\u09BE\u09DC\u09C7\u09B0 \u0995\u09BE\u09A4\u09BE\u09A8 \u09B8\u09BF\u09B2\u09CD\u0995 \u09B6\u09BE\u09DC\u09BF\u0964 \u09B8\u09BF\u09B2\u09CD\u0995\u09C7\u09B0 \u09AA\u09CD\u09B0\u09BE\u0995\u09C3\u09A4\u09BF\u0995 \u0989\u099C\u09CD\u099C\u09CD\u09AC\u09B2\u09A4\u09BE \u0993 \u0986\u09B0\u09BE\u09AE\u09A6\u09BE\u09DF\u0995 \u09A1\u09CD\u09B0\u09CD\u09AF\u09BE\u09AA\u0964",
     "benefits": [
@@ -2170,9 +2170,9 @@ var EDGE_SEED_PRODUCTS = [
     "rating": 4.8,
     "reviewsCount": 74,
     "discountPercent": 12,
-    "image": "https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=1600&q=90",
+    "image": "https://images.unsplash.com/photo-1640747669771-b82a6e40f534?auto=format&fit=crop&w=1600&q=90",
     "gallery": [
-      "https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=1600&q=90"
+      "https://images.unsplash.com/photo-1640747669771-b82a6e40f534?auto=format&fit=crop&w=1600&q=90"
     ],
     "description": "\u09AA\u09CD\u09B0\u09A4\u09BF\u09A6\u09BF\u09A8\u09C7\u09B0 \u0985\u09AB\u09BF\u09B8, \u09AD\u09BE\u09B0\u09CD\u09B8\u09BF\u099F\u09BF \u09AC\u09BE \u0995\u09CD\u09AF\u09BE\u099C\u09C1\u09AF\u09BC\u09BE\u09B2 \u09AC\u09CD\u09AF\u09AC\u09B9\u09BE\u09B0\u09C7\u09B0 \u099C\u09A8\u09CD\u09AF \u09B8\u09AB\u099F \u0995\u099F\u09A8 \u09AB\u09C7\u09AC\u09CD\u09B0\u09BF\u0995\u09C7\u09B0 \u0989\u09AA\u09B0 \u09B8\u09C2\u0995\u09CD\u09B7\u09CD\u09AE \u09AB\u09CD\u09B2\u09CB\u09B0\u09BE\u09B2 \u098F\u09AE\u09AC\u09CD\u09B0\u09AF\u09BC\u09A1\u09BE\u09B0\u09BF \u0995\u09B0\u09BE \u09B8\u09CD\u099F\u09BE\u0987\u09B2\u09BF\u09B6 \u0995\u09C1\u09B0\u09CD\u09A4\u09BF\u0964",
     "benefits": [
@@ -2201,7 +2201,7 @@ var EDGE_SEED_PRODUCTS = [
     "discountPercent": 15,
     "image": "https://images.unsplash.com/photo-1544816155-12df9643f363?auto=format&fit=crop&w=1600&q=90",
     "gallery": [
-      "https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=1600&q=90"
+      "https://images.unsplash.com/photo-1544816155-12df9643f363?auto=format&fit=crop&w=1600&q=90"
     ],
     "description": "\u09AA\u09CD\u09B0\u09BF\u09AE\u09BF\u09DF\u09BE\u09AE \u09B2\u09A8 \u0995\u099F\u09A8 \u0995\u09BE\u09AE\u09BF\u099C, \u09AE\u09CD\u09AF\u09BE\u099A\u09BF\u0982 \u09B8\u09BE\u09B2\u09CB\u09AF\u09BC\u09BE\u09B0 \u0993 \u09AC\u09DC \u0993\u09DC\u09A8\u09BE (\u09A6\u09C1\u09AA\u09BE\u099F\u09CD\u099F\u09BE) \u09B8\u09B9 \u09B8\u09AE\u09CD\u09AA\u09C2\u09B0\u09CD\u09A3 \u09E9-\u09AA\u09BF\u09B8 \u09A1\u09CD\u09B0\u09C7\u09B8 \u0995\u09BE\u09B2\u09C7\u0995\u09B6\u09A8\u0964 \u09B0\u0999 \u0993 \u09A1\u09BF\u099C\u09BE\u0987\u09A8\u09C7\u09B0 \u09E7\u09E6\u09E6% \u09A8\u09BF\u09B6\u09CD\u099A\u09DF\u09A4\u09BE\u0964",
     "benefits": [
@@ -2227,9 +2227,9 @@ var EDGE_SEED_PRODUCTS = [
     "rating": 4.9,
     "reviewsCount": 104,
     "discountPercent": 14,
-    "image": "https://images.unsplash.com/photo-1772474500365-c2c520545f44?auto=format&fit=crop&w=1600&q=90",
+    "image": "https://images.unsplash.com/photo-1519554318711-aaf73ece6ff9?auto=format&fit=crop&w=1600&q=90",
     "gallery": [
-      "https://images.unsplash.com/photo-1772474500365-c2c520545f44?auto=format&fit=crop&w=1600&q=90"
+      "https://images.unsplash.com/photo-1519554318711-aaf73ece6ff9?auto=format&fit=crop&w=1600&q=90"
     ],
     "description": "\u09A6\u09C1\u09AC\u09BE\u0987 \u099A\u09C7\u09B0\u09BF \u09A8\u09BF\u09A6\u09BE \u09AB\u09C7\u09AC\u09CD\u09B0\u09BF\u0995\u09C7 \u09A4\u09C8\u09B0\u09BF \u09AE\u09BE\u09B0\u09CD\u099C\u09BF\u09A4 \u0993 \u09A2\u09BF\u09B2\u09C7\u09A2\u09BE\u09B2\u09BE \u09AC\u09CD\u09B2\u09CD\u09AF\u09BE\u0995 \u0986\u09AC\u09BE\u09AF\u09BC\u09BE \u09B8\u09BE\u09A5\u09C7 \u09AE\u09CD\u09AF\u09BE\u099A\u09BF\u0982 \u099C\u09B0\u09CD\u099C\u09C7\u099F \u09B9\u09BF\u099C\u09BE\u09AC\u0964 \u09B9\u09BE\u09B2\u0995\u09BE, \u09AC\u09BE\u09A4\u09BE\u09B8 \u099A\u09B2\u09BE\u099A\u09B2\u09AF\u09CB\u0997\u09CD\u09AF \u098F\u09AC\u0982 \u0985\u09A4\u09CD\u09AF\u09A8\u09CD\u09A4 \u0986\u09B0\u09BE\u09AE\u09A6\u09BE\u09DF\u0995\u0964",
     "benefits": [
@@ -2460,7 +2460,7 @@ var EDGE_SEED_PRODUCTS = [
     "discountPercent": 12,
     "image": "https://images.unsplash.com/photo-1793274678255-cb5569427c88?auto=format&fit=crop&w=1600&q=90",
     "gallery": [
-      "https://images.unsplash.com/photo-1780337092515-2ca475d4a86a?auto=format&fit=crop&w=1600&q=90"
+      "https://images.unsplash.com/photo-1793274678255-cb5569427c88?auto=format&fit=crop&w=1600&q=90"
     ],
     "description": "\u09B8\u09AB\u099F \u099C\u09C7\u09A8\u09C1\u0987\u09A8 \u09B2\u09C7\u09A6\u09BE\u09B0 \u09B8\u09CD\u099F\u09CD\u09B0\u09CD\u09AF\u09BE\u09AA \u0993 \u09AD\u09BF\u09A8\u09CD\u099F\u09C7\u099C \u09B0\u09CB\u09AE\u09BE\u09A8 \u09A1\u09BE\u09DF\u09BE\u09B2\u09C7\u09B0 \u0995\u09CD\u09B2\u09BE\u09B8\u09BF\u0995 \u0998\u09DC\u09BF\u0964 \u09AA\u09CD\u09B0\u09A4\u09BF\u09A6\u09BF\u09A8\u09C7\u09B0 \u0985\u09AB\u09BF\u09B8 \u0993 \u0986\u09A1\u09CD\u09A1\u09BE\u09B0 \u099C\u09A8\u09CD\u09AF \u099A\u09AE\u09CE\u0995\u09BE\u09B0\u0964",
     "benefits": [
@@ -2487,7 +2487,7 @@ var EDGE_SEED_PRODUCTS = [
     "discountPercent": 15,
     "image": "https://images.unsplash.com/photo-1777457900943-7fd2f7c42529?auto=format&fit=crop&w=1600&q=90",
     "gallery": [
-      "https://images.unsplash.com/photo-1780337092515-2ca475d4a86a?auto=format&fit=crop&w=1600&q=90"
+      "https://images.unsplash.com/photo-1777457900943-7fd2f7c42529?auto=format&fit=crop&w=1600&q=90"
     ],
     "description": "\u09AE\u09CD\u09AF\u09BE\u099F \u09AC\u09CD\u09B2\u09CD\u09AF\u09BE\u0995 \u09A1\u09BE\u09DF\u09BE\u09B2 \u0993 \u09B8\u09CD\u09B2\u09BF\u09AE \u09AE\u09C7\u099F\u09BE\u09B2 \u09AC\u09A1\u09BF\u09B0 \u098F\u0995\u09CD\u09B8\u09BF\u0995\u09BF\u0989\u099F\u09BF\u09AD \u0998\u09DC\u09BF\u0964 \u09B8\u09CD\u09AF\u09C1\u099F \u09AC\u09BE \u09AB\u09B0\u09AE\u09BE\u09B2 \u09B6\u09BE\u09B0\u09CD\u099F\u09C7\u09B0 \u09B8\u09BE\u09A5\u09C7 \u09A6\u09BE\u09B0\u09C1\u09A3 \u09AE\u09BE\u09A8\u09BE\u09DF\u0964",
     "benefits": [
@@ -2514,7 +2514,7 @@ var EDGE_SEED_PRODUCTS = [
     "discountPercent": 12,
     "image": "https://images.unsplash.com/photo-1772949399823-dcd1678fcce7?auto=format&fit=crop&w=1600&q=90",
     "gallery": [
-      "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=1600&q=90"
+      "https://images.unsplash.com/photo-1772949399823-dcd1678fcce7?auto=format&fit=crop&w=1600&q=90"
     ],
     "description": "\u09A8\u09BE\u09B0\u09C0\u09A6\u09C7\u09B0 \u099C\u09A8\u09CD\u09AF \u09AC\u09BF\u09B6\u09C7\u09B7\u09AD\u09BE\u09AC\u09C7 \u09A1\u09BF\u099C\u09BE\u0987\u09A8 \u0995\u09B0\u09BE \u09B0\u09CB\u099C \u0997\u09CB\u09B2\u09CD\u09A1 \u09AE\u09C7\u09B6 \u09B8\u09CD\u099F\u09CD\u09B0\u09CD\u09AF\u09BE\u09AA\u09C7\u09B0 \u09B8\u09CD\u099F\u09BE\u0987\u09B2\u09BF\u09B6 \u09B9\u09BE\u09A4\u0998\u09DC\u09BF\u0964 \u09B6\u09BE\u09DC\u09BF, \u0995\u09C1\u09B0\u09CD\u09A4\u09BF \u09AC\u09BE \u0993\u09DF\u09C7\u09B8\u09CD\u099F\u09BE\u09B0\u09CD\u09A8 \u09B8\u09AC \u09A1\u09CD\u09B0\u09C7\u09B8\u09C7\u09B0 \u09B8\u09BE\u09A5\u09C7\u0987 \u09AE\u09BE\u09A8\u09BE\u09A8\u09B8\u0987\u0964",
     "benefits": [
@@ -2595,7 +2595,7 @@ var EDGE_SEED_PRODUCTS = [
     "discountPercent": 15,
     "image": "https://images.unsplash.com/photo-1622560480605-d83c853bc5c3?auto=format&fit=crop&w=1600&q=90",
     "gallery": [
-      "https://images.unsplash.com/photo-1523469202498-5aca1ea1184b?auto=format&fit=crop&w=1600&q=90"
+      "https://images.unsplash.com/photo-1622560480605-d83c853bc5c3?auto=format&fit=crop&w=1600&q=90"
     ],
     "description": "\u09E9\u09EB \u09B2\u09BF\u099F\u09BE\u09B0 \u09A7\u09BE\u09B0\u09A3\u0995\u09CD\u09B7\u09AE\u09A4\u09BE\u09B8\u09AE\u09CD\u09AA\u09A8\u09CD\u09A8 \u09AE\u09BE\u09B2\u09CD\u099F\u09BF-\u09AA\u0995\u09C7\u099F \u099F\u09CD\u09B0\u09BE\u09AD\u09C7\u09B2 \u09AC\u09CD\u09AF\u09BE\u0995\u09AA\u09CD\u09AF\u09BE\u0995\u0964 \u09AD\u09CD\u09B0\u09AE\u09A3 \u0993 \u099F\u09CD\u09AF\u09C1\u09B0\u09C7\u09B0 \u099C\u09A8\u09CD\u09AF \u09E8-\u09E9 \u09A6\u09BF\u09A8\u09C7\u09B0 \u0995\u09BE\u09AA\u09DC \u0993 \u09AA\u09CD\u09B0\u09DF\u09CB\u099C\u09A8\u09C0\u09DF \u099C\u09BF\u09A8\u09BF\u09B8 \u09B8\u09B9\u099C\u09C7\u0987 \u09B0\u09BE\u0996\u09BE \u09AF\u09BE\u09DF\u0964",
     "benefits": [
@@ -2622,7 +2622,7 @@ var EDGE_SEED_PRODUCTS = [
     "discountPercent": 12,
     "image": "https://images.unsplash.com/photo-1526820463237-60878cb9b484?auto=format&fit=crop&w=1600&q=90",
     "gallery": [
-      "https://images.unsplash.com/photo-1605733513597-a8f8341084e6?auto=format&fit=crop&w=1600&q=90"
+      "https://images.unsplash.com/photo-1526820463237-60878cb9b484?auto=format&fit=crop&w=1600&q=90"
     ],
     "description": "\u09AB\u09CB\u09A8, \u0993\u09DF\u09BE\u09B2\u09C7\u099F, \u099A\u09BE\u09AC\u09BF \u0993 \u09AA\u09BE\u0993\u09DF\u09BE\u09B0 \u09AC\u09CD\u09AF\u09BE\u0982\u0995 \u09AC\u09B9\u09A8\u09C7\u09B0 \u099C\u09A8\u09CD\u09AF \u0995\u09AE\u09AA\u09CD\u09AF\u09BE\u0995\u09CD\u099F \u0993 \u09B8\u09CD\u099F\u09BE\u0987\u09B2\u09BF\u09B6 \u0995\u09CD\u09B0\u09B8\u09AC\u09A1\u09BF \u09B8\u09CD\u09B2\u09BF\u0982 \u09AC\u09CD\u09AF\u09BE\u0997\u0964",
     "benefits": [
@@ -2649,7 +2649,7 @@ var EDGE_SEED_PRODUCTS = [
     "discountPercent": 15,
     "image": "https://images.unsplash.com/photo-1567357244786-35edb9b5e9a9?auto=format&fit=crop&w=1600&q=90",
     "gallery": [
-      "https://images.unsplash.com/photo-1605733513597-a8f8341084e6?auto=format&fit=crop&w=1600&q=90"
+      "https://images.unsplash.com/photo-1567357244786-35edb9b5e9a9?auto=format&fit=crop&w=1600&q=90"
     ],
     "description": "\u0995\u09B0\u09CD\u09AA\u09CB\u09B0\u09C7\u099F \u0993 \u0985\u09AB\u09BF\u09B8\u09BF\u09DF\u09BE\u09B2 \u0995\u09BE\u099C\u09C7\u09B0 \u099C\u09A8\u09CD\u09AF \u09B2\u09CD\u09AF\u09BE\u09AA\u099F\u09AA \u0993 \u09A1\u0995\u09C1\u09AE\u09C7\u09A8\u09CD\u099F\u09B8 \u09AC\u09B9\u09A8\u09C7\u09B0 \u09AA\u09CD\u09B0\u09BF\u09AE\u09BF\u09DF\u09BE\u09AE \u09B2\u09C7\u09A6\u09BE\u09B0 \u09AE\u09C7\u09B8\u09C7\u099E\u09CD\u099C\u09BE\u09B0 \u09AC\u09CD\u09AF\u09BE\u0997\u0964",
     "benefits": [
@@ -2730,7 +2730,7 @@ var EDGE_SEED_PRODUCTS = [
     "discountPercent": 12,
     "image": "https://images.unsplash.com/photo-1584036553516-bf83210aa16c?auto=format&fit=crop&w=1600&q=90",
     "gallery": [
-      "https://images.unsplash.com/photo-1577803645773-f96470509666?auto=format&fit=crop&w=1600&q=90"
+      "https://images.unsplash.com/photo-1584036553516-bf83210aa16c?auto=format&fit=crop&w=1600&q=90"
     ],
     "description": "\u0986\u09A7\u09C1\u09A8\u09BF\u0995 \u09B0\u09C7\u099F\u09CD\u09B0\u09CB \u09B8\u09CD\u0995\u09AF\u09BC\u09BE\u09B0 \u09AB\u09CD\u09B0\u09C7\u09AE\u09C7\u09B0 \u09B8\u09BE\u09A8\u0997\u09CD\u09B2\u09BE\u09B8, \u09AF\u09BE \u099B\u09C7\u09B2\u09C7 \u0993 \u09AE\u09C7\u09DF\u09C7 \u0989\u09AD\u09DF\u09C7\u09B0 \u099A\u09C7\u09B9\u09BE\u09B0\u09BE\u09A4\u09C7\u0987 \u099A\u09AE\u09CE\u0995\u09BE\u09B0 \u09AE\u09BE\u09A8\u09BF\u09DF\u09C7 \u09AF\u09BE\u09DF\u0964",
     "benefits": [
@@ -2868,7 +2868,7 @@ var EDGE_SEED_PRODUCTS = [
     "discountPercent": 10,
     "image": "https://images.unsplash.com/photo-1608248597279-f99d160bfcbc?auto=format&fit=crop&w=1600&q=90",
     "gallery": [
-      "https://plus.unsplash.com/premium_photo-1679046948909-ab47e96082e7?auto=format&fit=crop&w=1600&q=90"
+      "https://images.unsplash.com/photo-1608248597279-f99d160bfcbc?auto=format&fit=crop&w=1600&q=90"
     ],
     "description": "\u0985\u09B8\u09CD\u099F\u09CD\u09B0\u09C7\u09B2\u09BF\u09DF\u09BE\u09A8 \u099F\u09BF \u099F\u09CD\u09B0\u09BF \u0985\u09DF\u09C7\u09B2 \u0993 \u09B8\u09CD\u09AF\u09BE\u09B2\u09BF\u09B8\u09BF\u09B2\u09BF\u0995 \u09B8\u09AE\u09C3\u09A6\u09CD\u09A7 \u0985\u09CD\u09AF\u09BE\u09A8\u09CD\u099F\u09BF-\u0985\u09CD\u09AF\u09BE\u0995\u09A8\u09C7 \u09AB\u09C7\u09B8\u0993\u09DF\u09BE\u09B6\u0964 \u09AC\u09CD\u09B0\u09A3 \u0993 \u09B0\u200D\u09CD\u09AF\u09BE\u09B6 \u0995\u09AE\u09BE\u09A4\u09C7 \u09A6\u09BE\u09B0\u09C1\u09A3 \u0995\u09BE\u09B0\u09CD\u09AF\u0995\u09B0\u0964",
     "benefits": [
@@ -2895,7 +2895,7 @@ var EDGE_SEED_PRODUCTS = [
     "discountPercent": 12,
     "image": "https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=1600&q=90",
     "gallery": [
-      "https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=1600&q=90"
+      "https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=1600&q=90"
     ],
     "description": "\u0996\u09BE\u0981\u099F\u09BF \u09AE\u09A7\u09C1 \u0993 \u0993\u099F\u09AE\u09BF\u09B2\u09C7\u09B0 \u09A8\u09BF\u09B0\u09CD\u09AF\u09BE\u09B8\u09C7 \u09A4\u09C8\u09B0\u09BF \u09B8\u09C7\u09A8\u09CD\u09B8\u09BF\u099F\u09BF\u09AD \u0993 \u09B6\u09C1\u09B7\u09CD\u0995 \u09A4\u09CD\u09AC\u0995\u09C7\u09B0 \u099C\u09A8\u09CD\u09AF \u09AE\u09CB\u09B2\u09BE\u09DF\u09C7\u09AE \u09AB\u09C7\u09B8\u0993\u09DF\u09BE\u09B6\u0964",
     "benefits": [
@@ -2950,7 +2950,7 @@ var EDGE_SEED_PRODUCTS = [
     "discountPercent": 14,
     "image": "https://plus.unsplash.com/premium_photo-1706800175868-1ef13f9016af?auto=format&fit=crop&w=1600&q=90",
     "gallery": [
-      "https://plus.unsplash.com/premium_photo-1679106764781-1387196b5945?auto=format&fit=crop&w=1600&q=90"
+      "https://plus.unsplash.com/premium_photo-1706800175868-1ef13f9016af?auto=format&fit=crop&w=1600&q=90"
     ],
     "description": "\u09B2\u09BE\u09B2 \u09AA\u09C7\u0981\u09DF\u09BE\u099C\u09C7\u09B0 \u09B8\u09BE\u09B2\u09AB\u09BE\u09B0 \u0993 \u0995\u09BE\u09B2\u09CB\u099C\u09BF\u09B0\u09BE \u09A4\u09C7\u09B2\u09C7\u09B0 \u09AA\u09C1\u09B7\u09CD\u099F\u09BF\u0997\u09C1\u09A3\u09C7 \u09B8\u09AE\u09C3\u09A6\u09CD\u09A7 \u09B9\u09C7\u09DF\u09BE\u09B0 \u0997\u09CD\u09B0\u09CB\u09A5 \u09B6\u09CD\u09AF\u09BE\u09AE\u09CD\u09AA\u09C1\u0964 \u09A8\u09A4\u09C1\u09A8 \u099A\u09C1\u09B2 \u0997\u099C\u09BE\u09A4\u09C7 \u0993 \u099A\u09C1\u09B2\u09C7\u09B0 \u09B8\u09CD\u09AC\u09BE\u09B8\u09CD\u09A5\u09CD\u09AF \u09AB\u09C7\u09B0\u09BE\u09A4\u09C7 \u09B8\u09B9\u09BE\u09DF\u0995\u0964",
     "benefits": [
@@ -2977,7 +2977,7 @@ var EDGE_SEED_PRODUCTS = [
     "discountPercent": 15,
     "image": "https://images.unsplash.com/photo-1630077318421-5ceace7f0676?auto=format&fit=crop&w=1600&q=90",
     "gallery": [
-      "https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?auto=format&fit=crop&w=1600&q=90"
+      "https://images.unsplash.com/photo-1630077318421-5ceace7f0676?auto=format&fit=crop&w=1600&q=90"
     ],
     "description": "\u0995\u09CB\u09B2\u09CD\u09A1-\u09AA\u09CD\u09B0\u09C7\u09B8\u09A1 \u09B0\u09CB\u099C\u09AE\u09C7\u09B0\u09BF \u098F\u09B8\u09C7\u09A8\u09B6\u09BF\u09DF\u09BE\u09B2 \u0985\u09DF\u09C7\u09B2, \u09B8\u09C1\u0987\u099F \u0986\u09AE\u09A8\u09CD\u09A1 \u0993 \u09A8\u09BE\u09B0\u09BF\u0995\u09C7\u09B2 \u09A4\u09C7\u09B2\u09C7\u09B0 \u09AE\u09BF\u09B6\u09CD\u09B0\u09A3\u0964 \u099A\u09C1\u09B2\u09C7\u09B0 \u09AB\u09B2\u09BF\u0995\u09B2 \u09B8\u0995\u09CD\u09B0\u09BF\u09DF \u0995\u09B0\u09C7 \u09A6\u09CD\u09B0\u09C1\u09A4 \u099A\u09C1\u09B2 \u09AC\u09DC \u0995\u09B0\u09A4\u09C7 \u09B8\u09BE\u09B9\u09BE\u09AF\u09CD\u09AF \u0995\u09B0\u09C7\u0964",
     "benefits": [
@@ -3005,7 +3005,7 @@ var EDGE_SEED_PRODUCTS = [
     "discountPercent": 15,
     "image": "https://images.unsplash.com/photo-1583931858330-2971be4211ba?auto=format&fit=crop&w=1600&q=90",
     "gallery": [
-      "https://plus.unsplash.com/premium_photo-1674739375749-7efe56fc8bbb?auto=format&fit=crop&w=1600&q=90"
+      "https://images.unsplash.com/photo-1583931858330-2971be4211ba?auto=format&fit=crop&w=1600&q=90"
     ],
     "description": "\u09B9\u09BE\u09DF\u09BE\u09B2\u09C1\u09B0\u09A8\u09BF\u0995 \u0985\u09CD\u09AF\u09BE\u09B8\u09BF\u09A1 \u0993 \u09E8\u09E6% \u09AD\u09BF\u099F\u09BE\u09AE\u09BF\u09A8-\u09B8\u09BF \u09B8\u09AE\u09C3\u09A6\u09CD\u09A7 \u09AB\u09C7\u09B8 \u09B8\u09BF\u09B0\u09BE\u09AE\u0964 \u09A4\u09CD\u09AC\u0995\u09C7\u09B0 \u09AC\u09B2\u09BF\u09B0\u09C7\u0996\u09BE \u0993 \u0995\u09BE\u09B2\u099A\u09C7 \u09A6\u09BE\u0997 \u09A6\u09C2\u09B0 \u0995\u09B0\u09C7 \u09A4\u09BE\u09B0\u09C1\u09A3\u09CD\u09AF \u09A7\u09B0\u09C7 \u09B0\u09BE\u0996\u09C7\u0964",
     "benefits": [
@@ -3032,7 +3032,7 @@ var EDGE_SEED_PRODUCTS = [
     "discountPercent": 12,
     "image": "https://images.unsplash.com/photo-1640269974484-bdde0af439ef?auto=format&fit=crop&w=1600&q=90",
     "gallery": [
-      "https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=1600&q=90"
+      "https://images.unsplash.com/photo-1640269974484-bdde0af439ef?auto=format&fit=crop&w=1600&q=90"
     ],
     "description": "\u0995\u09CB\u09A8\u09CB \u09B9\u09CB\u09DF\u09BE\u0987\u099F \u0995\u09BE\u09B8\u09CD\u099F \u099B\u09BE\u09DC\u09BE \u0986\u09B2\u09CD\u099F\u09CD\u09B0\u09BE-\u09B2\u09BE\u0987\u099F \u09AE\u09CD\u09AF\u09BE\u099F \u09B8\u09BE\u09A8\u09B8\u09CD\u0995\u09CD\u09B0\u09BF\u09A8\u0964 UVA \u0993 UVB \u09B0\u09B6\u09CD\u09AE\u09BF \u09A5\u09C7\u0995\u09C7 \u09A4\u09CD\u09AC\u0995\u0995\u09C7 \u09EE \u0998\u09A3\u09CD\u099F\u09BE \u09AA\u09B0\u09CD\u09AF\u09A8\u09CD\u09A4 \u09B8\u09C1\u09B0\u0995\u09CD\u09B7\u09BE \u09A6\u09C7\u09DF\u0964",
     "benefits": [
@@ -3059,7 +3059,7 @@ var EDGE_SEED_PRODUCTS = [
     "discountPercent": 10,
     "image": "https://images.unsplash.com/photo-1673350963997-fc802e774580?auto=format&fit=crop&w=1600&q=90",
     "gallery": [
-      "https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?auto=format&fit=crop&w=1600&q=90"
+      "https://images.unsplash.com/photo-1673350963997-fc802e774580?auto=format&fit=crop&w=1600&q=90"
     ],
     "description": "\u0986\u09B0\u09CD\u0997\u09BE\u09A8 \u0985\u09DF\u09C7\u09B2, \u099C\u09CB\u099C\u09CB\u09AC\u09BE \u0985\u09DF\u09C7\u09B2 \u0993 \u09B8\u09BF\u09A1\u09BE\u09B0\u0989\u09A1 \u09A8\u09BF\u09B0\u09CD\u09AF\u09BE\u09B8\u09C7 \u09A4\u09C8\u09B0\u09BF \u09AA\u09CD\u09B0\u09BF\u09AE\u09BF\u09DF\u09BE\u09AE \u09AC\u09BF\u09DF\u09BE\u09B0\u09CD\u09A1 \u0985\u09DF\u09C7\u09B2\u0964 \u09A6\u09BE\u09DC\u09BF \u09A8\u09B0\u09AE, \u0998\u09A8 \u0993 \u09B8\u09C1\u0997\u09A8\u09CD\u09A7\u09BF\u09AF\u09C1\u0995\u09CD\u09A4 \u09B0\u09BE\u0996\u09C7\u0964",
     "benefits": [
@@ -3250,7 +3250,7 @@ var EDGE_SEED_PRODUCTS = [
     "discountPercent": 18,
     "image": "https://images.unsplash.com/photo-1778854228596-13eb0ef50fc0?auto=format&fit=crop&w=1600&q=90",
     "gallery": [
-      "https://images.unsplash.com/photo-1789925941122-8162d3628b47?auto=format&fit=crop&w=1600&q=90"
+      "https://images.unsplash.com/photo-1778854228596-13eb0ef50fc0?auto=format&fit=crop&w=1600&q=90"
     ],
     "description": "\u09A2\u09BE\u0995\u09A8\u09BE\u09DF \u098F\u09B2\u0987\u09A1\u09BF \u099F\u09BE\u099A \u099F\u09C7\u09AE\u09CD\u09AA\u09BE\u09B0\u09C7\u099A\u09BE\u09B0 \u09A1\u09BF\u09B8\u09AA\u09CD\u09B2\u09C7 \u09AF\u09C1\u0995\u09CD\u09A4 \u09EB\u09E6\u09E6 \u09AE\u09BF\u09B2\u09BF \u09B8\u09CD\u09AE\u09BE\u09B0\u09CD\u099F \u09A5\u09BE\u09B0\u09CD\u09AE\u09CB\u09B8 \u09AB\u09CD\u09B2\u09BE\u09B8\u09CD\u0995\u0964 \u09AD\u09C7\u09A4\u09B0\u09C7\u09B0 \u099A\u09BE \u09AC\u09BE \u09AA\u09BE\u09A8\u09BF\u09B0 \u09A4\u09BE\u09AA\u09AE\u09BE\u09A4\u09CD\u09B0\u09BE \u09B8\u09B9\u099C\u09C7\u0987 \u09A6\u09C7\u0996\u09BE \u09AF\u09BE\u09DF\u0964",
     "benefits": [
@@ -3277,7 +3277,7 @@ var EDGE_SEED_PRODUCTS = [
     "discountPercent": 12,
     "image": "https://images.unsplash.com/photo-1669293020268-3112a1f69eec?auto=format&fit=crop&w=1600&q=90",
     "gallery": [
-      "https://images.unsplash.com/photo-1789925941122-8162d3628b47?auto=format&fit=crop&w=1600&q=90"
+      "https://images.unsplash.com/photo-1669293020268-3112a1f69eec?auto=format&fit=crop&w=1600&q=90"
     ],
     "description": "\u099C\u09BF\u09AE, \u09B8\u09BE\u0987\u0995\u09CD\u09B2\u09BF\u0982 \u0993 \u09B9\u09BE\u0987\u0995\u09BF\u0982\u09DF\u09C7\u09B0 \u099C\u09A8\u09CD\u09AF \u0993\u09DF\u09BE\u09A8-\u09B9\u09CD\u09AF\u09BE\u09A8\u09CD\u09A1 \u09AB\u09CD\u09B2\u09BF\u09AA-\u099F\u09AA \u09A2\u09BE\u0995\u09A8\u09BE\u09B8\u09B9 \u09E7 \u09B2\u09BF\u099F\u09BE\u09B0 \u09AE\u09CD\u09AF\u09BE\u099F \u09AB\u09BF\u09A8\u09BF\u09B6 \u09B8\u09CD\u09AA\u09CB\u09B0\u09CD\u099F\u09B8 \u09AC\u09CB\u09A4\u09B2\u0964",
     "benefits": [
@@ -3412,7 +3412,7 @@ var EDGE_SEED_PRODUCTS = [
     "discountPercent": 12,
     "image": "https://images.unsplash.com/photo-1630660664869-c9d3cc676880?auto=format&fit=crop&w=1600&q=90",
     "gallery": [
-      "https://images.unsplash.com/photo-1691256676366-370303d55b61?auto=format&fit=crop&w=1600&q=90"
+      "https://images.unsplash.com/photo-1630660664869-c9d3cc676880?auto=format&fit=crop&w=1600&q=90"
     ],
     "description": "\u09AA\u09BE\u0981\u099A \u09A4\u09BE\u09B0\u0995\u09BE \u09B9\u09CB\u099F\u09C7\u09B2 \u09AE\u09BE\u09A8\u09C7\u09B0 \u09E8\u099F\u09BF \u09B8\u09C1\u09AA\u09BE\u09B0-\u09B8\u09AB\u099F \u09AE\u09BE\u0987\u0995\u09CD\u09B0\u09CB\u09AB\u09BE\u0987\u09AC\u09BE\u09B0 \u09AC\u09BE\u09B2\u09BF\u09B6\u09C7\u09B0 \u09B8\u09C7\u099F\u0964 \u09B9\u09BE\u0987\u09AA\u09CB\u0985\u09CD\u09AF\u09BE\u09B2\u09BE\u09B0\u09CD\u099C\u09C7\u09A8\u09BF\u0995 \u0993 \u09AE\u09C7\u09B6\u09BF\u09A8\u09C7 \u09A7\u09CB\u09DF\u09BE\u09AF\u09CB\u0997\u09CD\u09AF\u0964",
     "benefits": [
@@ -3520,7 +3520,7 @@ var EDGE_SEED_PRODUCTS = [
     "discountPercent": 15,
     "image": "https://images.unsplash.com/photo-1590658268037-6bf12165a8df?auto=format&fit=crop&w=1600&q=90",
     "gallery": [
-      "https://images.unsplash.com/photo-1606220588913-b3aacb4d2f46?auto=format&fit=crop&w=1600&q=90"
+      "https://images.unsplash.com/photo-1590658268037-6bf12165a8df?auto=format&fit=crop&w=1600&q=90"
     ],
     "description": "\u09EA\u09EBms \u0986\u09B2\u09CD\u099F\u09CD\u09B0\u09BE \u09B2\u09CB-\u09B2\u09C7\u099F\u09C7\u09A8\u09CD\u09B8\u09BF \u0997\u09C7\u09AE\u09BF\u0982 \u09AE\u09CB\u09A1 \u0993 \u09A1\u09C1\u09DF\u09BE\u09B2 \u09AE\u09BE\u0987\u0995 ENC \u09AF\u09C1\u0995\u09CD\u09A4 \u099F\u09BF\u09A1\u09AC\u09CD\u09B2\u09BF\u0989\u098F\u09B8 \u0987\u09DF\u09BE\u09B0\u09AC\u09BE\u09A1\u09B8\u0964 \u0997\u09C7\u09AE\u09BF\u0982 \u0993 \u09AE\u09BF\u0989\u099C\u09BF\u0995 \u0989\u09AD\u09DF\u09C7\u09B0 \u099C\u09A8\u09CD\u09AF \u0985\u09B8\u09BE\u09A7\u09BE\u09B0\u09A3\u0964",
     "benefits": [
@@ -3601,7 +3601,7 @@ var EDGE_SEED_PRODUCTS = [
     "discountPercent": 15,
     "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=1600&q=90",
     "gallery": [
-      "https://images.unsplash.com/photo-1606220588913-b3aacb4d2f46?auto=format&fit=crop&w=1600&q=90"
+      "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=1600&q=90"
     ],
     "description": "\u09E7\u09E6 \u09AE\u09BF\u09A8\u09BF\u099F \u099A\u09BE\u09B0\u09CD\u099C\u09C7 \u09E7\u09E6 \u0998\u09A3\u09CD\u099F\u09BE \u09AC\u09CD\u09AF\u09BE\u0995\u0986\u09AA \u09B8\u09AE\u09C3\u09A6\u09CD\u09A7 \u09AE\u09CD\u09AF\u09BE\u0997\u09A8\u09C7\u099F\u09BF\u0995 \u09AC\u09CD\u09B2\u09C1\u099F\u09C1\u09A5 \u09A8\u09C7\u0995\u09AC\u09CD\u09AF\u09BE\u09A8\u09CD\u09A1\u0964 \u09A1\u09C1\u09DF\u09BE\u09B2 \u09AA\u09C7\u09DF\u09BE\u09B0\u09BF\u0982 \u0993 \u09AA\u09BE\u099E\u09CD\u099A\u09BF \u09AC\u09C7\u09B8 \u09B8\u09BE\u0989\u09A8\u09CD\u09A1\u0964",
     "benefits": [
@@ -3655,7 +3655,7 @@ var EDGE_SEED_PRODUCTS = [
     "discountPercent": 14,
     "image": "https://images.unsplash.com/photo-1585338107529-13afc5f02586?auto=format&fit=crop&w=1600&q=90",
     "gallery": [
-      "https://images.unsplash.com/photo-1593259037198-c720f4420d7f?auto=format&fit=crop&w=1600&q=90"
+      "https://images.unsplash.com/photo-1585338107529-13afc5f02586?auto=format&fit=crop&w=1600&q=90"
     ],
     "description": "\u09E7\u09EB \u0993\u09DF\u09BE\u099F \u09AE\u09CD\u09AF\u09BE\u0997\u09A8\u09C7\u099F\u09BF\u0995 \u0993\u09DF\u09CD\u09AF\u09BE\u09B0\u09B2\u09C7\u09B8 \u0993 \u09E8\u09E6 \u0993\u09DF\u09BE\u099F \u0995\u09C7\u09AC\u09B2 \u09AB\u09BE\u09B8\u09CD\u099F \u099A\u09BE\u09B0\u09CD\u099C\u09BF\u0982 \u09B8\u09BE\u09AA\u09CB\u09B0\u09CD\u099F\u09C7\u09A1 \u09AA\u0995\u09C7\u099F-\u09B8\u09BE\u0987\u099C \u09B8\u09CD\u09B2\u09BF\u09AE \u09AA\u09BE\u0993\u09DF\u09BE\u09B0 \u09AC\u09CD\u09AF\u09BE\u0982\u0995\u0964",
     "benefits": [
@@ -3752,57 +3752,57 @@ var EDGE_SEED_PRODUCTS = [
     ]
   },
   {
-    "id": "tech-smartwatch-amoled-113",
-    "name": "AMOLED Bluetooth Calling Smartwatch",
-    "banglaName": "\u0985\u09CD\u09AF\u09BE\u09AE\u09CB\u09B2\u09C7\u09A1 \u0995\u09B2\u09BF\u0982 \u09B8\u09CD\u09AE\u09BE\u09B0\u09CD\u099F\u0993\u09DF\u09BE\u099A",
+    "id": "tech-hub-usbc-113",
+    "name": "7-in-1 USB-C Multiport Hub Adapter",
+    "banglaName": "\u09ED-\u0987\u09A8-\u09E7 \u0987\u0989\u098F\u09B8\u09AC\u09BF-\u09B8\u09BF \u09AE\u09BE\u09B2\u09CD\u099F\u09BF\u09AA\u09CB\u09B0\u09CD\u099F \u09B9\u09BE\u09AC",
     "category": "gadgets_essentials",
     "categoryBangla": "\u0997\u09CD\u09AF\u09BE\u099C\u09C7\u099F\u09B8 \u0993 \u0987\u09B2\u09C7\u0995\u099F\u09CD\u09B0\u09A8\u09BF\u0995\u09CD\u09B8",
     "isBestSeller": false,
     "rating": 4.9,
     "reviewsCount": 124,
     "discountPercent": 18,
-    "image": "https://images.unsplash.com/photo-1733908511568-3abc819b21b5?auto=format&fit=crop&w=1600&q=90",
+    "image": "https://images.unsplash.com/photo-1760376789478-c1023d2dc007?auto=format&fit=crop&w=1600&q=90",
     "gallery": [
-      "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=1600&q=90"
+      "https://images.unsplash.com/photo-1760376789478-c1023d2dc007?auto=format&fit=crop&w=1600&q=90"
     ],
-    "description": "\u09E7.\u09EA\u09E9 \u0987\u099E\u09CD\u099A\u09BF \u09B8\u09C1\u09AA\u09BE\u09B0 \u0985\u09CD\u09AF\u09BE\u09AE\u09CB\u09B2\u09C7\u09A1 \u0985\u09B2\u0993\u09DF\u09C7\u099C-\u0985\u09A8 \u09A1\u09BF\u09B8\u09AA\u09CD\u09B2\u09C7 \u0993 \u09AC\u09CD\u09B2\u09C1\u099F\u09C1\u09A5 \u0995\u09B2\u09BF\u0982 \u09B8\u09C1\u09AC\u09BF\u09A7\u09BE\u09AF\u09C1\u0995\u09CD\u09A4 \u09AA\u09CD\u09B0\u09BF\u09AE\u09BF\u09DF\u09BE\u09AE \u09B8\u09CD\u09AE\u09BE\u09B0\u09CD\u099F\u0993\u09DF\u09BE\u099A\u0964 \u09B9\u09BE\u09B0\u09CD\u099F \u09B0\u09C7\u099F, SpO2 \u0993 \u09E7\u09E6\u09E6+ \u09B8\u09CD\u09AA\u09CB\u09B0\u09CD\u099F\u09B8 \u09AE\u09CB\u09A1\u0964",
+    "description": "\u09B2\u09CD\u09AF\u09BE\u09AA\u099F\u09AA, \u09AE\u09CD\u09AF\u09BE\u0995\u09AC\u09C1\u0995 \u0993 \u099F\u09BE\u0987\u09AA-\u09B8\u09BF \u09AB\u09CB\u09A8\u09C7\u09B0 \u099C\u09A8\u09CD\u09AF \u09EA\u0995\u09C7 \u098F\u0987\u099A\u09A1\u09BF\u098F\u09AE\u0986\u0987, \u09E9\u099F\u09BF \u0987\u0989\u098F\u09B8\u09AC\u09BF \u09E9.\u09E6 \u09AA\u09CB\u09B0\u09CD\u099F, \u09E7\u09E6\u09E6 \u0993\u09DF\u09BE\u099F \u09AA\u09BF\u09A1\u09BF \u099A\u09BE\u09B0\u09CD\u099C\u09BF\u0982 \u098F\u09AC\u0982 \u098F\u09B8\u09A1\u09BF \u0995\u09BE\u09B0\u09CD\u09A1 \u09B0\u09BF\u09A1\u09BE\u09B0\u09B8\u09B9 \u09ED-\u0987\u09A8-\u09E7 \u0985\u09CD\u09AF\u09BE\u09B2\u09C1\u09AE\u09BF\u09A8\u09BF\u09AF\u09BC\u09BE\u09AE \u09AE\u09BE\u09B2\u09CD\u099F\u09BF\u09AA\u09CB\u09B0\u09CD\u099F \u09B9\u09BE\u09AC\u0964",
     "benefits": [
-      "\u0995\u09CD\u09B0\u09BF\u09B8\u09CD\u099F\u09BE\u09B2 \u0995\u09CD\u09B2\u09BF\u09DF\u09BE\u09B0 AMOLED \u09A1\u09BF\u09B8\u09AA\u09CD\u09B2\u09C7 \u0993 \u09AC\u09BE\u0982\u09B2\u09BE \u09A8\u09CB\u099F\u09BF\u09AB\u09BF\u0995\u09C7\u09B6\u09A8",
-      "\u09AC\u09CD\u09B2\u09C1\u099F\u09C1\u09A5 \u0995\u09B2\u09BF\u0982 \u0993 \u09ED \u09A6\u09BF\u09A8 \u09AC\u09CD\u09AF\u09BE\u099F\u09BE\u09B0\u09BF \u09AC\u09CD\u09AF\u09BE\u0995\u0986\u09AA",
-      "IP68 \u0993\u09DF\u09BE\u099F\u09BE\u09B0\u09AA\u09CD\u09B0\u09C1\u09AB \u09B0\u09C7\u099F\u09BF\u0982"
+      "4K HDMI \u0986\u0989\u099F\u09AA\u09C1\u099F \u0993 \u09EBGbps \u09A6\u09CD\u09B0\u09C1\u09A4 \u09A1\u09C7\u099F\u09BE \u099F\u09CD\u09B0\u09BE\u09A8\u09CD\u09B8\u09AB\u09BE\u09B0",
+      "\u09E7\u09E6\u09E6 \u0993\u09DF\u09BE\u099F \u09AB\u09BE\u09B8\u09CD\u099F \u09AA\u09BF\u09A1\u09BF \u09AA\u09BE\u09B8-\u09A5\u09CD\u09B0\u09C1 \u099A\u09BE\u09B0\u09CD\u099C\u09BF\u0982",
+      "\u099F\u09C7\u0995\u09B8\u0987 \u0985\u09CD\u09AF\u09BE\u09B2\u09C1\u09AE\u09BF\u09A8\u09BF\u09AF\u09BC\u09BE\u09AE \u0985\u09CD\u09AF\u09BE\u09B2\u09DF \u09AC\u09A1\u09BF"
     ],
     "variants": [
-      { "size": "44mm AMOLED", "price": 2450, "originalPrice": 2990, "stock": 25 }
+      { "size": "7-in-1 Space Grey", "price": 1450, "originalPrice": 1770, "stock": 25 }
     ],
     "reviews": [
-      { "name": "\u09A4\u09CC\u09B9\u09BF\u09A6 \u0986\u09B9\u09AE\u09C7\u09A6", "rating": 5, "date": "\u09E7 \u09A6\u09BF\u09A8 \u0986\u0997\u09C7", "comment": "\u09A1\u09BF\u09B8\u09AA\u09CD\u09B2\u09C7\u099F\u09BE \u09B0\u09CB\u09A6\u09C7\u0993 \u098F\u0995\u09A6\u09AE \u0995\u09CD\u09B2\u09BF\u09DF\u09BE\u09B0 \u09A6\u09C7\u0996\u09BE \u09AF\u09BE\u09DF\u0964" }
+      { "name": "\u09A4\u09CC\u09B9\u09BF\u09A6 \u0986\u09B9\u09AE\u09C7\u09A6", "rating": 5, "date": "\u09E7 \u09A6\u09BF\u09A8 \u0986\u0997\u09C7", "comment": "\u09AE\u09CD\u09AF\u09BE\u0995\u09AC\u09C1\u0995\u09C7\u09B0 \u09B8\u09BE\u09A5\u09C7 \u09A6\u09BE\u09B0\u09C1\u09A3 \u0995\u09BE\u099C \u0995\u09B0\u09C7, \u09AC\u09BF\u09B2\u09CD\u09A1 \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF \u099A\u09AE\u09CE\u0995\u09BE\u09B0\u0964" }
     ]
   },
   {
-    "id": "tech-smartwatch-fit-114",
-    "name": "Waterproof Fitness Tracker Smart Band",
-    "banglaName": "\u0993\u09DF\u09BE\u099F\u09BE\u09B0\u09AA\u09CD\u09B0\u09C1\u09AB \u09AB\u09BF\u099F\u09A8\u09C7\u09B8 \u09B8\u09CD\u09AE\u09BE\u09B0\u09CD\u099F \u09AC\u09CD\u09AF\u09BE\u09A8\u09CD\u09A1",
+    "id": "tech-mouse-wireless-114",
+    "name": "Ergonomic Silent Wireless Mouse",
+    "banglaName": "\u09B8\u09BE\u0987\u09B2\u09C7\u09A8\u09CD\u099F \u0993\u09DF\u09CD\u09AF\u09BE\u09B0\u09B2\u09C7\u09B8 \u09AE\u09BE\u0989\u09B8",
     "category": "gadgets_essentials",
     "categoryBangla": "\u0997\u09CD\u09AF\u09BE\u099C\u09C7\u099F\u09B8 \u0993 \u0987\u09B2\u09C7\u0995\u099F\u09CD\u09B0\u09A8\u09BF\u0995\u09CD\u09B8",
     "isBestSeller": false,
     "rating": 4.8,
     "reviewsCount": 79,
     "discountPercent": 15,
-    "image": "https://images.unsplash.com/photo-1434494878577-86c23bcb06b9?auto=format&fit=crop&w=1600&q=90",
+    "image": "https://images.unsplash.com/photo-1527864550417-7fd91fc51a46?auto=format&fit=crop&w=1600&q=90",
     "gallery": [
-      "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=1600&q=90"
+      "https://images.unsplash.com/photo-1527864550417-7fd91fc51a46?auto=format&fit=crop&w=1600&q=90"
     ],
-    "description": "\u09B9\u09BE\u09B2\u0995\u09BE \u0993 \u0986\u09B0\u09BE\u09AE\u09A6\u09BE\u09DF\u0995 \u09AB\u09BF\u099F\u09A8\u09C7\u09B8 \u09B8\u09CD\u09AE\u09BE\u09B0\u09CD\u099F \u09AC\u09CD\u09AF\u09BE\u09A8\u09CD\u09A1\u0964 \u09AA\u09CD\u09B0\u09A4\u09BF\u09A6\u09BF\u09A8\u09C7\u09B0 \u09B8\u09CD\u099F\u09C7\u09AA \u0995\u09BE\u0989\u09A8\u09CD\u099F, \u0995\u09CD\u09AF\u09BE\u09B2\u09CB\u09B0\u09BF \u09AC\u09BE\u09B0\u09CD\u09A8, \u09B8\u09CD\u09B2\u09BF\u09AA \u099F\u09CD\u09B0\u09CD\u09AF\u09BE\u0995\u09BF\u0982 \u0993 \u0995\u09B2 \u0985\u09CD\u09AF\u09BE\u09B2\u09BE\u09B0\u09CD\u099F\u09C7\u09B0 \u099C\u09A8\u09CD\u09AF \u099A\u09AE\u09CE\u0995\u09BE\u09B0\u0964",
+    "description": "\u0985\u09AB\u09BF\u09B8 \u0993 \u09B9\u09CB\u09AE \u0995\u09BE\u099C\u09C7\u09B0 \u099C\u09A8\u09CD\u09AF \u09A8\u09BF\u0983\u09B6\u09AC\u09CD\u09A6 \u0995\u09CD\u09B2\u09BF\u0995 (Silent Click) \u098F\u09AC\u0982 \u09A1\u09C1\u09AF\u09BC\u09BE\u09B2 \u09AE\u09CB\u09A1 (Bluetooth + 2.4GHz USB) \u09B8\u09BE\u09AA\u09CB\u09B0\u09CD\u099F\u09AF\u09C1\u0995\u09CD\u09A4 \u0986\u09B0\u09BE\u09AE\u09A6\u09BE\u09AF\u09BC\u0995 \u09B0\u09BF\u099A\u09BE\u09B0\u09CD\u099C\u09C7\u09AC\u09B2 \u0993\u09DF\u09CD\u09AF\u09BE\u09B0\u09B2\u09C7\u09B8 \u09AE\u09BE\u0989\u09B8\u0964",
     "benefits": [
-      "\u09E7\u09EA \u09A6\u09BF\u09A8 \u09A6\u09C0\u09B0\u09CD\u0998 \u09AC\u09CD\u09AF\u09BE\u099F\u09BE\u09B0\u09BF \u09AC\u09CD\u09AF\u09BE\u0995\u0986\u09AA",
-      "\u09B8\u09CD\u09B2\u09BF\u09AA \u0993 \u09B9\u09BE\u09B0\u09CD\u099F-\u09B0\u09C7\u099F \u09AE\u09A8\u09BF\u099F\u09B0",
-      "\u09EB\u09E6 \u09AE\u09BF\u099F\u09BE\u09B0 \u0993\u09DF\u09BE\u099F\u09BE\u09B0 \u09B0\u09C7\u099C\u09BF\u09B8\u09CD\u099F\u09CD\u09AF\u09BE\u09A8\u09CD\u099F"
+      "\u09B8\u09AE\u09CD\u09AA\u09C2\u09B0\u09CD\u09A3 \u09A8\u09BF\u0983\u09B6\u09AC\u09CD\u09A6 \u0995\u09CD\u09B2\u09BF\u0995 \u0993 \u09E7\u09EC\u09E6\u09E6/\u09E8\u09EA\u09E6\u09E6 DPI \u0985\u09CD\u09AF\u09BE\u09A1\u099C\u09BE\u09B8\u09CD\u099F\u09AE\u09C7\u09A8\u09CD\u099F",
+      "\u099F\u09BE\u0987\u09AA-\u09B8\u09BF \u09B0\u09BF\u099A\u09BE\u09B0\u09CD\u099C\u09C7\u09AC\u09B2 \u09A6\u09C0\u09B0\u09CD\u0998\u09B8\u09CD\u09A5\u09BE\u09AF\u09BC\u09C0 \u09AC\u09CD\u09AF\u09BE\u099F\u09BE\u09B0\u09BF",
+      "\u09B9\u09BE\u09A4\u09C7\u09B0 \u0986\u09B0\u09BE\u09AE\u09A6\u09BE\u09AF\u09BC\u0995 \u098F\u09B0\u0997\u09CB\u09A8\u09AE\u09BF\u0995 \u09A1\u09BF\u099C\u09BE\u0987\u09A8"
     ],
     "variants": [
-      { "size": "Black Strap", "price": 1250, "originalPrice": 1470, "stock": 35 }
+      { "size": "Matte Black", "price": 850, "originalPrice": 1e3, "stock": 35 }
     ],
     "reviews": [
-      { "name": "\u09A8\u09BE\u099C\u09AE\u09C1\u09B2 \u09B9\u09C1\u09A6\u09BE", "rating": 5, "date": "\u09EA \u09A6\u09BF\u09A8 \u0986\u0997\u09C7", "comment": "\u09B9\u09BE\u09A4\u09C7 \u09AA\u09B0\u09C7 \u0998\u09C1\u09AE\u09BE\u0987\u09B2\u09C7\u0993 \u099F\u09C7\u09B0 \u09AA\u09BE\u0993\u09DF\u09BE \u09AF\u09BE\u09DF \u09A8\u09BE, \u0996\u09C1\u09AC \u09B9\u09BE\u09B2\u0995\u09BE\u0964" }
+      { "name": "\u09A8\u09BE\u099C\u09AE\u09C1\u09B2 \u09B9\u09C1\u09A6\u09BE", "rating": 5, "date": "\u09EA \u09A6\u09BF\u09A8 \u0986\u0997\u09C7", "comment": "\u0995\u09CD\u09B2\u09BF\u0995 \u098F\u0995\u09A6\u09AE \u09B8\u09BE\u0989\u09A8\u09CD\u09A1\u09B2\u09C7\u09B8 \u0993 \u09B9\u09BE\u09A4\u09C7 \u09A7\u09B0\u09A4\u09C7 \u0996\u09C1\u09AC \u0986\u09B0\u09BE\u09AE\u0964" }
     ]
   },
   {
@@ -3896,7 +3896,7 @@ var SEED_USERS = [
     email: "asbi@asbimart.com",
     passwordHash: "dac753ad5cc0b4ffa20a7de96f42e7372c53af09c125a38af704d1d27f766747",
     // asbi123
-    avatar: "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?auto=format&fit=crop&w=200&q=80",
+    avatar: "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23E2E8F0'/%3E%3Ccircle cx='50' cy='38' r='18' fill='%2364748B'/%3E%3Cpath d='M20 88c0-18 13-28 30-28s30 10 30 28' fill='%2364748B'/%3E%3C/svg%3E",
     city: "Dhaka",
     division: "Dhaka",
     district: "Dhaka",
@@ -4694,7 +4694,7 @@ async function onRequest(context) {
       phone: cleanPhone,
       email: cleanEmail,
       passwordHash: await hashPassword(password, secret),
-      avatar: "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?auto=format&fit=crop&w=200&q=80",
+      avatar: "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23E2E8F0'/%3E%3Ccircle cx='50' cy='38' r='18' fill='%2364748B'/%3E%3Cpath d='M20 88c0-18 13-28 30-28s30 10 30 28' fill='%2364748B'/%3E%3C/svg%3E",
       city: "Dhaka",
       division: "Dhaka",
       district: "Dhaka",

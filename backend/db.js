@@ -273,7 +273,7 @@ const db = {
       email: userData.email || '',
       passwordHash: userData.password ? hashPassword(userData.password) : (userData.passwordHash || null),
       hasLocalPassword: !!userData.password,
-      avatar: userData.avatar || 'https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?auto=format&fit=crop&w=200&q=80',
+      avatar: userData.avatar || "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23E2E8F0'/%3E%3Ccircle cx='50' cy='38' r='18' fill='%2364748B'/%3E%3Cpath d='M20 88c0-18 13-28 30-28s30 10 30 28' fill='%2364748B'/%3E%3C/svg%3E",
       city: userData.city || 'Dhaka',
       division: userData.division || '',
       district: userData.district || '',

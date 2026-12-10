@@ -594,7 +594,7 @@ app.post('/api/auth/otp/send', rateLimiter(10, 15 * 60 * 1000), async (req, res)
       division: sanitizeText(division || ''),
       district: sanitizeText(district || ''),
       upazila: sanitizeText(upazila || ''),
-      avatar: avatar || 'https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?auto=format&fit=crop&w=200&q=80'
+      avatar: avatar || "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23E2E8F0'/%3E%3Ccircle cx='50' cy='38' r='18' fill='%2364748B'/%3E%3Cpath d='M20 88c0-18 13-28 30-28s30 10 30 28' fill='%2364748B'/%3E%3C/svg%3E"
     };
 
     const result = await authServices.createAndSendOtpSession({ channel, payload });
@@ -750,7 +750,7 @@ app.post('/api/auth/register', rateLimiter(10, 10 * 60 * 1000), (req, res) => {
       division: sanitizeText(division || ''),
       district: sanitizeText(district || ''),
       upazila: sanitizeText(upazila || ''),
-      avatar: avatar || 'https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?auto=format&fit=crop&w=200&q=80'
+      avatar: avatar || "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23E2E8F0'/%3E%3Ccircle cx='50' cy='38' r='18' fill='%2364748B'/%3E%3Cpath d='M20 88c0-18 13-28 30-28s30 10 30 28' fill='%2364748B'/%3E%3C/svg%3E"
     });
 
     const token = db.generateToken({

@@ -3194,7 +3194,7 @@ function handleUserLogin(e) {
     email: identifier.includes('@') ? identifier : 'asbi@asbimart.com',
     location: savedUser && savedUser.location ? savedUser.location : 'ঢাকা (Dhaka)',
     address: savedUser && savedUser.address ? savedUser.address : 'বাড়ি ১২, রোড ৪, ধানমন্ডি, ঢাকা',
-    avatar: savedUser && savedUser.avatar ? savedUser.avatar : 'https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?auto=format&fit=crop&w=150&q=80',
+    avatar: savedUser && savedUser.avatar ? savedUser.avatar : "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23E2E8F0'/%3E%3Ccircle cx='50' cy='38' r='18' fill='%2364748B'/%3E%3Cpath d='M20 88c0-18 13-28 30-28s30 10 30 28' fill='%2364748B'/%3E%3C/svg%3E",
     loggedIn: true,
     loginTime: new Date().toISOString()
   };
@@ -3217,7 +3217,7 @@ function handleUserRegister(e) {
     email: email,
     location: 'ঢাকা (Dhaka)',
     address: 'বাড়ি ১২, রোড ৪, ধানমন্ডি, ঢাকা',
-    avatar: 'https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?auto=format&fit=crop&w=150&q=80',
+    avatar: "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23E2E8F0'/%3E%3Ccircle cx='50' cy='38' r='18' fill='%2364748B'/%3E%3Cpath d='M20 88c0-18 13-28 30-28s30 10 30 28' fill='%2364748B'/%3E%3C/svg%3E",
     loggedIn: true,
     loginTime: new Date().toISOString()
   };
