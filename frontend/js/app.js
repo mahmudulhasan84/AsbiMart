@@ -1938,15 +1938,14 @@ function renderProductDetailView() {
             class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
           />
           ${p.video ? `
-            <video 
+              <video 
               id="detailMainPreviewVideo" 
               class="hidden w-full h-full object-cover rounded-2xl sm:rounded-3xl" 
               controls 
               playsinline 
               loop
             >
-              <source src="${p.video}" type="video/mp4">
-              ${p.videoFallback ? `<source src="${p.videoFallback}" type="video/mp4">` : ''}
+              ${getMediaFallbackSources(p.video, p.videoFallback)}
             </video>
           ` : ''}
           

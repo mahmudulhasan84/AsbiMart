@@ -1950,6 +1950,8 @@ var PRODUCTS_DATA = [
   {
     "id": "dress-panjabi-ivory-46",
     "name": "Classic Ivory Linen Panjabi",
+    "video": "../assets/videos/dress-panjabi-ivory-46.mp4",
+    "videoFallback": "",
     "banglaName": "ক্লাসিক আইভরি লিনেন পাঞ্জাবি",
     "category": "dress",
     "categoryBangla": "ড্রেস ও ফ্যাশন কালেকশন",
@@ -1979,6 +1981,8 @@ var PRODUCTS_DATA = [
   {
     "id": "dress-panjabi-black-47",
     "name": "Slim-Fit Black Cotton Panjabi",
+    "video": "../assets/videos/dress-panjabi-black-47.mp4",
+    "videoFallback": "",
     "banglaName": "স্লিম-ফিট ব্ল্যাক কটন পাঞ্জাবি",
     "category": "dress",
     "categoryBangla": "ড্রেস ও ফ্যাশন কালেকশন",
@@ -2008,6 +2012,8 @@ var PRODUCTS_DATA = [
   {
     "id": "dress-shirt-white-formal-48",
     "name": "Crisp White Formal Dress Shirt",
+    "video": "../assets/videos/dress-shirt-white-formal-48.mp4",
+    "videoFallback": "",
     "banglaName": "হোয়াইট ফরমাল ড্রেস শার্ট",
     "category": "dress",
     "categoryBangla": "ড্রেস ও ফ্যাশন কালেকশন",
@@ -2293,6 +2299,8 @@ var PRODUCTS_DATA = [
   {
     "id": "dress-shoes-red-sneaker-58",
     "name": "Pro Sport Athletic Running Sneakers",
+    "video": "../assets/videos/dress-shoes-red-sneaker-58.mp4",
+    "videoFallback": "",
     "banglaName": "স্পোর্টস রানিং স্নিকার্স জুতা",
     "category": "dress",
     "categoryBangla": "ড্রেস ও ফ্যাশন কালেকশন",
@@ -2412,6 +2420,8 @@ var PRODUCTS_DATA = [
   {
     "id": "dress-shoes-brown-leather-62",
     "name": "Handcrafted Brown Leather Loafers",
+    "video": "../assets/videos/dress-shoes-brown-leather-62.mp4",
+    "videoFallback": "",
     "banglaName": "ব্রাউন লেদার লোফার্স জুতা",
     "category": "dress",
     "categoryBangla": "ড্রেস ও ফ্যাশন কালেকশন",
@@ -2441,6 +2451,8 @@ var PRODUCTS_DATA = [
   {
     "id": "acc-watch-minimalist-63",
     "name": "Minimalist Classic Analog Wristwatch",
+    "video": "../assets/videos/acc-watch-minimalist-63.mp4",
+    "videoFallback": "",
     "banglaName": "মিনিমালিস্ট ক্লাসিক এনালগ ঘড়ি",
     "category": "accessories",
     "categoryBangla": "ব্যাগ, ঘড়ি ও অ্যাক্সেসরিজ",
@@ -2468,6 +2480,8 @@ var PRODUCTS_DATA = [
   {
     "id": "acc-watch-chronograph-64",
     "name": "Luxury Stainless Steel Chronograph Watch",
+    "video": "../assets/videos/acc-watch-chronograph-64.mp4",
+    "videoFallback": "",
     "banglaName": "লাক্সারি ক্রোনোগ্রাফ হাতঘড়ি",
     "category": "accessories",
     "categoryBangla": "ব্যাগ, ঘড়ি ও অ্যাক্সেসরিজ",
@@ -2576,6 +2590,8 @@ var PRODUCTS_DATA = [
   {
     "id": "acc-bag-laptop-backpack-68",
     "name": "Waterproof Anti-Theft Laptop Backpack",
+    "video": "../assets/videos/acc-bag-laptop-backpack-68.mp4",
+    "videoFallback": "",
     "banglaName": "ওয়াটারপ্রুফ ল্যাপটপ ব্যাকপ্যাক",
     "category": "accessories",
     "categoryBangla": "ব্যাগ, ঘড়ি ও অ্যাক্সেসরিজ",
@@ -2711,6 +2727,8 @@ var PRODUCTS_DATA = [
   {
     "id": "acc-wallet-leather-73",
     "name": "Genuine Full-Grain Leather Men's Wallet",
+    "video": "../assets/videos/acc-wallet-leather-73.mp4",
+    "videoFallback": "",
     "banglaName": "খাঁটি চামড়ার পুরুষদের মানিব্যাগ",
     "category": "accessories",
     "categoryBangla": "ব্যাগ, ঘড়ি ও অ্যাক্সেসরিজ",
@@ -2792,6 +2810,8 @@ var PRODUCTS_DATA = [
   {
     "id": "acc-perfume-oud-76",
     "name": "Royal Oud & Musk Long-Lasting Perfume",
+    "video": "../assets/videos/acc-perfume-oud-76.mp4",
+    "videoFallback": "",
     "banglaName": "রয়্যাল উদ ও মাস্ক পারফিউম",
     "category": "accessories",
     "categoryBangla": "ব্যাগ, ঘড়ি ও অ্যাক্সেসরিজ",
@@ -2848,6 +2868,8 @@ var PRODUCTS_DATA = [
   {
     "id": "care-facewash-charcoal-78",
     "name": "Activated Charcoal Deep Clean Face Wash",
+    "video": "../assets/videos/care-facewash-charcoal-78.mp4",
+    "videoFallback": "",
     "banglaName": "চারকোল ডিপ ক্লিন ফেসওয়াশ",
     "category": "personalcare",
     "categoryBangla": "বিউটি ও পার্সোনাল কেয়ার",
@@ -2876,6 +2898,8 @@ var PRODUCTS_DATA = [
   {
     "id": "care-facewash-vitaminc-79",
     "name": "Vitamin C Brightening Gel Face Wash",
+    "video": "../assets/videos/care-facewash-vitaminc-79.mp4",
+    "videoFallback": "",
     "banglaName": "ভিটামিন সি ব্রাইটেনিং ফেসওয়াশ",
     "category": "personalcare",
     "categoryBangla": "বিউটি ও পার্সোনাল কেয়ার",
@@ -3012,6 +3036,8 @@ var PRODUCTS_DATA = [
   {
     "id": "care-hairoil-rosemary-84",
     "name": "Pure Rosemary & Almond Hair Oil",
+    "video": "../assets/videos/care-hairoil-rosemary-84.mp4",
+    "videoFallback": "",
     "banglaName": "রোজমেরি ও আমন্ড হেয়ার অয়েল",
     "category": "personalcare",
     "categoryBangla": "বিউটি ও পার্সোনাল কেয়ার",
@@ -3040,6 +3066,8 @@ var PRODUCTS_DATA = [
   {
     "id": "care-serum-vitaminc-85",
     "name": "20% Vitamin C & Hyaluronic Glow Serum",
+    "video": "../assets/videos/care-serum-vitaminc-85.mp4",
+    "videoFallback": "",
     "banglaName": "ভিটামিন সি গ্লো সিরাম",
     "category": "personalcare",
     "categoryBangla": "বিউটি ও পার্সোনাল কেয়ার",
@@ -3094,6 +3122,8 @@ var PRODUCTS_DATA = [
   {
     "id": "care-beard-oil-87",
     "name": "Organic Cedarwood & Argan Beard Oil",
+    "video": "../assets/videos/care-beard-oil-87.mp4",
+    "videoFallback": "",
     "banglaName": "অর্গানিক বিয়ার্ড গ্রোথ অয়েল",
     "category": "personalcare",
     "categoryBangla": "বিউটি ও পার্সোনাল কেয়ার",
@@ -3121,6 +3151,8 @@ var PRODUCTS_DATA = [
   {
     "id": "home-pan-granite-88",
     "name": "Non-Stick Granite Frying Pan 26cm",
+    "video": "../assets/videos/home-pan-granite-88.mp4",
+    "videoFallback": "",
     "banglaName": "নন-স্টিক গ্রানাইট ফ্রাইং প্যান",
     "category": "home_living",
     "categoryBangla": "হোম, কিচেন ও লিভিং",
@@ -3203,6 +3235,8 @@ var PRODUCTS_DATA = [
   {
     "id": "home-dinnerware-ceramic-91",
     "name": "12-Piece Floral Ceramic Dinnerware Set",
+    "video": "../assets/videos/home-dinnerware-ceramic-91.mp4",
+    "videoFallback": "",
     "banglaName": "১২-পিস সিরামিক ডিনার সেট",
     "category": "home_living",
     "categoryBangla": "হোম, কিচেন ও লিভিং",
@@ -3257,6 +3291,8 @@ var PRODUCTS_DATA = [
   {
     "id": "home-bottle-insulated-93",
     "name": "Vacuum Insulated Steel Water Bottle 750ml",
+    "video": "../assets/videos/home-bottle-insulated-93.mp4",
+    "videoFallback": "",
     "banglaName": "ভ্যাকুয়াম ইনসুলেটেড পানির বোতল",
     "category": "home_living",
     "categoryBangla": "হোম, কিচেন ও লিভিং",
@@ -3474,6 +3510,8 @@ var PRODUCTS_DATA = [
   {
     "id": "home-lamp-nordic-101",
     "name": "Nordic Wooden Warm Bedside Table Lamp",
+    "video": "../assets/videos/home-lamp-nordic-101.mp4",
+    "videoFallback": "",
     "banglaName": "নর্ডিক উডেন টেবিল ল্যাম্প",
     "category": "home_living",
     "categoryBangla": "হোম, কিচেন ও লিভিং",
@@ -3501,6 +3539,8 @@ var PRODUCTS_DATA = [
   {
     "id": "home-jainamaz-velvet-102",
     "name": "Turkish Soft Velvet Prayer Mat",
+    "video": "../assets/videos/home-jainamaz-velvet-102.mp4",
+    "videoFallback": "",
     "banglaName": "তুর্কি সফট ভেলভেট জায়নামাজ",
     "category": "home_living",
     "categoryBangla": "হোম, কিচেন ও লিভিং",
@@ -3528,6 +3568,8 @@ var PRODUCTS_DATA = [
   {
     "id": "tech-earbuds-anc-103",
     "name": "Pro ANC Wireless Bluetooth Earbuds",
+    "video": "../assets/videos/tech-earbuds-anc-103.mp4",
+    "videoFallback": "",
     "banglaName": "ওয়্যারলেস ব্লুটুথ ইয়ারবাডস",
     "category": "gadgets_essentials",
     "categoryBangla": "গ্যাজেটস ও ইলেকট্রনিক্স",
@@ -3582,6 +3624,8 @@ var PRODUCTS_DATA = [
   {
     "id": "tech-headphones-studio-105",
     "name": "Over-Ear Wireless ANC Headphones",
+    "video": "../assets/videos/tech-headphones-studio-105.mp4",
+    "videoFallback": "",
     "banglaName": "ওভার-ইয়ার ওয়্যারলেস হেডফোন",
     "category": "gadgets_essentials",
     "categoryBangla": "গ্যাজেটস ও ইলেকট্রনিক্স",
@@ -3609,6 +3653,8 @@ var PRODUCTS_DATA = [
   {
     "id": "tech-speaker-bluetooth-106",
     "name": "Waterproof Portable Bluetooth Speaker",
+    "video": "../assets/videos/tech-speaker-bluetooth-106.mp4",
+    "videoFallback": "",
     "banglaName": "পোর্টেবল ব্লুটুথ স্পিকার",
     "category": "gadgets_essentials",
     "categoryBangla": "গ্যাজেটস ও ইলেকট্রনিক্স",
@@ -3663,6 +3709,8 @@ var PRODUCTS_DATA = [
   {
     "id": "tech-powerbank-20k-108",
     "name": "20000mAh 22.5W Fast Charging Power Bank",
+    "video": "../assets/videos/tech-powerbank-20k-108.mp4",
+    "videoFallback": "",
     "banglaName": "২০,০০০mAh ফাস্ট পাওয়ার ব্যাংক",
     "category": "gadgets_essentials",
     "categoryBangla": "গ্যাজেটস ও ইলেকট্রনিক্স",
@@ -3879,6 +3927,8 @@ var PRODUCTS_DATA = [
   {
     "id": "tech-kettle-glass-116",
     "name": "Borosilicate Glass LED Electric Kettle",
+    "video": "../assets/videos/tech-kettle-glass-116.mp4",
+    "videoFallback": "",
     "banglaName": "গ্লাস এলইডি ইলেকট্রিক কেটলি",
     "category": "gadgets_essentials",
     "categoryBangla": "গ্যাজেটস ও ইলেকট্রনিক্স",

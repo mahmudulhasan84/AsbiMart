@@ -1906,6 +1906,8 @@ var EDGE_SEED_PRODUCTS = [
   {
     "id": "dress-panjabi-ivory-46",
     "name": "Classic Ivory Linen Panjabi",
+    "video": "../assets/videos/dress-panjabi-ivory-46.mp4",
+    "videoFallback": "",
     "banglaName": "\u0995\u09CD\u09B2\u09BE\u09B8\u09BF\u0995 \u0986\u0987\u09AD\u09B0\u09BF \u09B2\u09BF\u09A8\u09C7\u09A8 \u09AA\u09BE\u099E\u09CD\u099C\u09BE\u09AC\u09BF",
     "category": "dress",
     "categoryBangla": "\u09A1\u09CD\u09B0\u09C7\u09B8 \u0993 \u09AB\u09CD\u09AF\u09BE\u09B6\u09A8 \u0995\u09BE\u09B2\u09C7\u0995\u09B6\u09A8",
@@ -1935,6 +1937,8 @@ var EDGE_SEED_PRODUCTS = [
   {
     "id": "dress-panjabi-black-47",
     "name": "Slim-Fit Black Cotton Panjabi",
+    "video": "../assets/videos/dress-panjabi-black-47.mp4",
+    "videoFallback": "",
     "banglaName": "\u09B8\u09CD\u09B2\u09BF\u09AE-\u09AB\u09BF\u099F \u09AC\u09CD\u09B2\u09CD\u09AF\u09BE\u0995 \u0995\u099F\u09A8 \u09AA\u09BE\u099E\u09CD\u099C\u09BE\u09AC\u09BF",
     "category": "dress",
     "categoryBangla": "\u09A1\u09CD\u09B0\u09C7\u09B8 \u0993 \u09AB\u09CD\u09AF\u09BE\u09B6\u09A8 \u0995\u09BE\u09B2\u09C7\u0995\u09B6\u09A8",
@@ -1964,6 +1968,8 @@ var EDGE_SEED_PRODUCTS = [
   {
     "id": "dress-shirt-white-formal-48",
     "name": "Crisp White Formal Dress Shirt",
+    "video": "../assets/videos/dress-shirt-white-formal-48.mp4",
+    "videoFallback": "",
     "banglaName": "\u09B9\u09CB\u09AF\u09BC\u09BE\u0987\u099F \u09AB\u09B0\u09AE\u09BE\u09B2 \u09A1\u09CD\u09B0\u09C7\u09B8 \u09B6\u09BE\u09B0\u09CD\u099F",
     "category": "dress",
     "categoryBangla": "\u09A1\u09CD\u09B0\u09C7\u09B8 \u0993 \u09AB\u09CD\u09AF\u09BE\u09B6\u09A8 \u0995\u09BE\u09B2\u09C7\u0995\u09B6\u09A8",
@@ -2249,6 +2255,8 @@ var EDGE_SEED_PRODUCTS = [
   {
     "id": "dress-shoes-red-sneaker-58",
     "name": "Pro Sport Athletic Running Sneakers",
+    "video": "../assets/videos/dress-shoes-red-sneaker-58.mp4",
+    "videoFallback": "",
     "banglaName": "\u09B8\u09CD\u09AA\u09CB\u09B0\u09CD\u099F\u09B8 \u09B0\u09BE\u09A8\u09BF\u0982 \u09B8\u09CD\u09A8\u09BF\u0995\u09BE\u09B0\u09CD\u09B8 \u099C\u09C1\u09A4\u09BE",
     "category": "dress",
     "categoryBangla": "\u09A1\u09CD\u09B0\u09C7\u09B8 \u0993 \u09AB\u09CD\u09AF\u09BE\u09B6\u09A8 \u0995\u09BE\u09B2\u09C7\u0995\u09B6\u09A8",
@@ -2368,6 +2376,8 @@ var EDGE_SEED_PRODUCTS = [
   {
     "id": "dress-shoes-brown-leather-62",
     "name": "Handcrafted Brown Leather Loafers",
+    "video": "../assets/videos/dress-shoes-brown-leather-62.mp4",
+    "videoFallback": "",
     "banglaName": "\u09AC\u09CD\u09B0\u09BE\u0989\u09A8 \u09B2\u09C7\u09A6\u09BE\u09B0 \u09B2\u09CB\u09AB\u09BE\u09B0\u09CD\u09B8 \u099C\u09C1\u09A4\u09BE",
     "category": "dress",
     "categoryBangla": "\u09A1\u09CD\u09B0\u09C7\u09B8 \u0993 \u09AB\u09CD\u09AF\u09BE\u09B6\u09A8 \u0995\u09BE\u09B2\u09C7\u0995\u09B6\u09A8",
@@ -2397,6 +2407,8 @@ var EDGE_SEED_PRODUCTS = [
   {
     "id": "acc-watch-minimalist-63",
     "name": "Minimalist Classic Analog Wristwatch",
+    "video": "../assets/videos/acc-watch-minimalist-63.mp4",
+    "videoFallback": "",
     "banglaName": "\u09AE\u09BF\u09A8\u09BF\u09AE\u09BE\u09B2\u09BF\u09B8\u09CD\u099F \u0995\u09CD\u09B2\u09BE\u09B8\u09BF\u0995 \u098F\u09A8\u09BE\u09B2\u0997 \u0998\u09DC\u09BF",
     "category": "accessories",
     "categoryBangla": "\u09AC\u09CD\u09AF\u09BE\u0997, \u0998\u09DC\u09BF \u0993 \u0985\u09CD\u09AF\u09BE\u0995\u09CD\u09B8\u09C7\u09B8\u09B0\u09BF\u099C",
@@ -2424,6 +2436,8 @@ var EDGE_SEED_PRODUCTS = [
   {
     "id": "acc-watch-chronograph-64",
     "name": "Luxury Stainless Steel Chronograph Watch",
+    "video": "../assets/videos/acc-watch-chronograph-64.mp4",
+    "videoFallback": "",
     "banglaName": "\u09B2\u09BE\u0995\u09CD\u09B8\u09BE\u09B0\u09BF \u0995\u09CD\u09B0\u09CB\u09A8\u09CB\u0997\u09CD\u09B0\u09BE\u09AB \u09B9\u09BE\u09A4\u0998\u09DC\u09BF",
     "category": "accessories",
     "categoryBangla": "\u09AC\u09CD\u09AF\u09BE\u0997, \u0998\u09DC\u09BF \u0993 \u0985\u09CD\u09AF\u09BE\u0995\u09CD\u09B8\u09C7\u09B8\u09B0\u09BF\u099C",
@@ -2532,6 +2546,8 @@ var EDGE_SEED_PRODUCTS = [
   {
     "id": "acc-bag-laptop-backpack-68",
     "name": "Waterproof Anti-Theft Laptop Backpack",
+    "video": "../assets/videos/acc-bag-laptop-backpack-68.mp4",
+    "videoFallback": "",
     "banglaName": "\u0993\u09DF\u09BE\u099F\u09BE\u09B0\u09AA\u09CD\u09B0\u09C1\u09AB \u09B2\u09CD\u09AF\u09BE\u09AA\u099F\u09AA \u09AC\u09CD\u09AF\u09BE\u0995\u09AA\u09CD\u09AF\u09BE\u0995",
     "category": "accessories",
     "categoryBangla": "\u09AC\u09CD\u09AF\u09BE\u0997, \u0998\u09DC\u09BF \u0993 \u0985\u09CD\u09AF\u09BE\u0995\u09CD\u09B8\u09C7\u09B8\u09B0\u09BF\u099C",
@@ -2667,6 +2683,8 @@ var EDGE_SEED_PRODUCTS = [
   {
     "id": "acc-wallet-leather-73",
     "name": "Genuine Full-Grain Leather Men's Wallet",
+    "video": "../assets/videos/acc-wallet-leather-73.mp4",
+    "videoFallback": "",
     "banglaName": "\u0996\u09BE\u0981\u099F\u09BF \u099A\u09BE\u09AE\u09DC\u09BE\u09B0 \u09AA\u09C1\u09B0\u09C1\u09B7\u09A6\u09C7\u09B0 \u09AE\u09BE\u09A8\u09BF\u09AC\u09CD\u09AF\u09BE\u0997",
     "category": "accessories",
     "categoryBangla": "\u09AC\u09CD\u09AF\u09BE\u0997, \u0998\u09DC\u09BF \u0993 \u0985\u09CD\u09AF\u09BE\u0995\u09CD\u09B8\u09C7\u09B8\u09B0\u09BF\u099C",
@@ -2748,6 +2766,8 @@ var EDGE_SEED_PRODUCTS = [
   {
     "id": "acc-perfume-oud-76",
     "name": "Royal Oud & Musk Long-Lasting Perfume",
+    "video": "../assets/videos/acc-perfume-oud-76.mp4",
+    "videoFallback": "",
     "banglaName": "\u09B0\u09AF\u09BC\u09CD\u09AF\u09BE\u09B2 \u0989\u09A6 \u0993 \u09AE\u09BE\u09B8\u09CD\u0995 \u09AA\u09BE\u09B0\u09AB\u09BF\u0989\u09AE",
     "category": "accessories",
     "categoryBangla": "\u09AC\u09CD\u09AF\u09BE\u0997, \u0998\u09DC\u09BF \u0993 \u0985\u09CD\u09AF\u09BE\u0995\u09CD\u09B8\u09C7\u09B8\u09B0\u09BF\u099C",
@@ -2804,6 +2824,8 @@ var EDGE_SEED_PRODUCTS = [
   {
     "id": "care-facewash-charcoal-78",
     "name": "Activated Charcoal Deep Clean Face Wash",
+    "video": "../assets/videos/care-facewash-charcoal-78.mp4",
+    "videoFallback": "",
     "banglaName": "\u099A\u09BE\u09B0\u0995\u09CB\u09B2 \u09A1\u09BF\u09AA \u0995\u09CD\u09B2\u09BF\u09A8 \u09AB\u09C7\u09B8\u0993\u09DF\u09BE\u09B6",
     "category": "personalcare",
     "categoryBangla": "\u09AC\u09BF\u0989\u099F\u09BF \u0993 \u09AA\u09BE\u09B0\u09CD\u09B8\u09CB\u09A8\u09BE\u09B2 \u0995\u09C7\u09DF\u09BE\u09B0",
@@ -2832,6 +2854,8 @@ var EDGE_SEED_PRODUCTS = [
   {
     "id": "care-facewash-vitaminc-79",
     "name": "Vitamin C Brightening Gel Face Wash",
+    "video": "../assets/videos/care-facewash-vitaminc-79.mp4",
+    "videoFallback": "",
     "banglaName": "\u09AD\u09BF\u099F\u09BE\u09AE\u09BF\u09A8 \u09B8\u09BF \u09AC\u09CD\u09B0\u09BE\u0987\u099F\u09C7\u09A8\u09BF\u0982 \u09AB\u09C7\u09B8\u0993\u09DF\u09BE\u09B6",
     "category": "personalcare",
     "categoryBangla": "\u09AC\u09BF\u0989\u099F\u09BF \u0993 \u09AA\u09BE\u09B0\u09CD\u09B8\u09CB\u09A8\u09BE\u09B2 \u0995\u09C7\u09DF\u09BE\u09B0",
@@ -2968,6 +2992,8 @@ var EDGE_SEED_PRODUCTS = [
   {
     "id": "care-hairoil-rosemary-84",
     "name": "Pure Rosemary & Almond Hair Oil",
+    "video": "../assets/videos/care-hairoil-rosemary-84.mp4",
+    "videoFallback": "",
     "banglaName": "\u09B0\u09CB\u099C\u09AE\u09C7\u09B0\u09BF \u0993 \u0986\u09AE\u09A8\u09CD\u09A1 \u09B9\u09C7\u09DF\u09BE\u09B0 \u0985\u09DF\u09C7\u09B2",
     "category": "personalcare",
     "categoryBangla": "\u09AC\u09BF\u0989\u099F\u09BF \u0993 \u09AA\u09BE\u09B0\u09CD\u09B8\u09CB\u09A8\u09BE\u09B2 \u0995\u09C7\u09DF\u09BE\u09B0",
@@ -2996,6 +3022,8 @@ var EDGE_SEED_PRODUCTS = [
   {
     "id": "care-serum-vitaminc-85",
     "name": "20% Vitamin C & Hyaluronic Glow Serum",
+    "video": "../assets/videos/care-serum-vitaminc-85.mp4",
+    "videoFallback": "",
     "banglaName": "\u09AD\u09BF\u099F\u09BE\u09AE\u09BF\u09A8 \u09B8\u09BF \u0997\u09CD\u09B2\u09CB \u09B8\u09BF\u09B0\u09BE\u09AE",
     "category": "personalcare",
     "categoryBangla": "\u09AC\u09BF\u0989\u099F\u09BF \u0993 \u09AA\u09BE\u09B0\u09CD\u09B8\u09CB\u09A8\u09BE\u09B2 \u0995\u09C7\u09DF\u09BE\u09B0",
@@ -3050,6 +3078,8 @@ var EDGE_SEED_PRODUCTS = [
   {
     "id": "care-beard-oil-87",
     "name": "Organic Cedarwood & Argan Beard Oil",
+    "video": "../assets/videos/care-beard-oil-87.mp4",
+    "videoFallback": "",
     "banglaName": "\u0985\u09B0\u09CD\u0997\u09BE\u09A8\u09BF\u0995 \u09AC\u09BF\u09DF\u09BE\u09B0\u09CD\u09A1 \u0997\u09CD\u09B0\u09CB\u09A5 \u0985\u09DF\u09C7\u09B2",
     "category": "personalcare",
     "categoryBangla": "\u09AC\u09BF\u0989\u099F\u09BF \u0993 \u09AA\u09BE\u09B0\u09CD\u09B8\u09CB\u09A8\u09BE\u09B2 \u0995\u09C7\u09DF\u09BE\u09B0",
@@ -3077,6 +3107,8 @@ var EDGE_SEED_PRODUCTS = [
   {
     "id": "home-pan-granite-88",
     "name": "Non-Stick Granite Frying Pan 26cm",
+    "video": "../assets/videos/home-pan-granite-88.mp4",
+    "videoFallback": "",
     "banglaName": "\u09A8\u09A8-\u09B8\u09CD\u099F\u09BF\u0995 \u0997\u09CD\u09B0\u09BE\u09A8\u09BE\u0987\u099F \u09AB\u09CD\u09B0\u09BE\u0987\u0982 \u09AA\u09CD\u09AF\u09BE\u09A8",
     "category": "home_living",
     "categoryBangla": "\u09B9\u09CB\u09AE, \u0995\u09BF\u099A\u09C7\u09A8 \u0993 \u09B2\u09BF\u09AD\u09BF\u0982",
@@ -3159,6 +3191,8 @@ var EDGE_SEED_PRODUCTS = [
   {
     "id": "home-dinnerware-ceramic-91",
     "name": "12-Piece Floral Ceramic Dinnerware Set",
+    "video": "../assets/videos/home-dinnerware-ceramic-91.mp4",
+    "videoFallback": "",
     "banglaName": "\u09E7\u09E8-\u09AA\u09BF\u09B8 \u09B8\u09BF\u09B0\u09BE\u09AE\u09BF\u0995 \u09A1\u09BF\u09A8\u09BE\u09B0 \u09B8\u09C7\u099F",
     "category": "home_living",
     "categoryBangla": "\u09B9\u09CB\u09AE, \u0995\u09BF\u099A\u09C7\u09A8 \u0993 \u09B2\u09BF\u09AD\u09BF\u0982",
@@ -3213,6 +3247,8 @@ var EDGE_SEED_PRODUCTS = [
   {
     "id": "home-bottle-insulated-93",
     "name": "Vacuum Insulated Steel Water Bottle 750ml",
+    "video": "../assets/videos/home-bottle-insulated-93.mp4",
+    "videoFallback": "",
     "banglaName": "\u09AD\u09CD\u09AF\u09BE\u0995\u09C1\u09AF\u09BC\u09BE\u09AE \u0987\u09A8\u09B8\u09C1\u09B2\u09C7\u099F\u09C7\u09A1 \u09AA\u09BE\u09A8\u09BF\u09B0 \u09AC\u09CB\u09A4\u09B2",
     "category": "home_living",
     "categoryBangla": "\u09B9\u09CB\u09AE, \u0995\u09BF\u099A\u09C7\u09A8 \u0993 \u09B2\u09BF\u09AD\u09BF\u0982",
@@ -3430,6 +3466,8 @@ var EDGE_SEED_PRODUCTS = [
   {
     "id": "home-lamp-nordic-101",
     "name": "Nordic Wooden Warm Bedside Table Lamp",
+    "video": "../assets/videos/home-lamp-nordic-101.mp4",
+    "videoFallback": "",
     "banglaName": "\u09A8\u09B0\u09CD\u09A1\u09BF\u0995 \u0989\u09A1\u09C7\u09A8 \u099F\u09C7\u09AC\u09BF\u09B2 \u09B2\u09CD\u09AF\u09BE\u09AE\u09CD\u09AA",
     "category": "home_living",
     "categoryBangla": "\u09B9\u09CB\u09AE, \u0995\u09BF\u099A\u09C7\u09A8 \u0993 \u09B2\u09BF\u09AD\u09BF\u0982",
@@ -3457,6 +3495,8 @@ var EDGE_SEED_PRODUCTS = [
   {
     "id": "home-jainamaz-velvet-102",
     "name": "Turkish Soft Velvet Prayer Mat",
+    "video": "../assets/videos/home-jainamaz-velvet-102.mp4",
+    "videoFallback": "",
     "banglaName": "\u09A4\u09C1\u09B0\u09CD\u0995\u09BF \u09B8\u09AB\u099F \u09AD\u09C7\u09B2\u09AD\u09C7\u099F \u099C\u09BE\u09DF\u09A8\u09BE\u09AE\u09BE\u099C",
     "category": "home_living",
     "categoryBangla": "\u09B9\u09CB\u09AE, \u0995\u09BF\u099A\u09C7\u09A8 \u0993 \u09B2\u09BF\u09AD\u09BF\u0982",
@@ -3484,6 +3524,8 @@ var EDGE_SEED_PRODUCTS = [
   {
     "id": "tech-earbuds-anc-103",
     "name": "Pro ANC Wireless Bluetooth Earbuds",
+    "video": "../assets/videos/tech-earbuds-anc-103.mp4",
+    "videoFallback": "",
     "banglaName": "\u0993\u09AF\u09BC\u09CD\u09AF\u09BE\u09B0\u09B2\u09C7\u09B8 \u09AC\u09CD\u09B2\u09C1\u099F\u09C1\u09A5 \u0987\u09DF\u09BE\u09B0\u09AC\u09BE\u09A1\u09B8",
     "category": "gadgets_essentials",
     "categoryBangla": "\u0997\u09CD\u09AF\u09BE\u099C\u09C7\u099F\u09B8 \u0993 \u0987\u09B2\u09C7\u0995\u099F\u09CD\u09B0\u09A8\u09BF\u0995\u09CD\u09B8",
@@ -3538,6 +3580,8 @@ var EDGE_SEED_PRODUCTS = [
   {
     "id": "tech-headphones-studio-105",
     "name": "Over-Ear Wireless ANC Headphones",
+    "video": "../assets/videos/tech-headphones-studio-105.mp4",
+    "videoFallback": "",
     "banglaName": "\u0993\u09AD\u09BE\u09B0-\u0987\u09AF\u09BC\u09BE\u09B0 \u0993\u09AF\u09BC\u09CD\u09AF\u09BE\u09B0\u09B2\u09C7\u09B8 \u09B9\u09C7\u09A1\u09AB\u09CB\u09A8",
     "category": "gadgets_essentials",
     "categoryBangla": "\u0997\u09CD\u09AF\u09BE\u099C\u09C7\u099F\u09B8 \u0993 \u0987\u09B2\u09C7\u0995\u099F\u09CD\u09B0\u09A8\u09BF\u0995\u09CD\u09B8",
@@ -3565,6 +3609,8 @@ var EDGE_SEED_PRODUCTS = [
   {
     "id": "tech-speaker-bluetooth-106",
     "name": "Waterproof Portable Bluetooth Speaker",
+    "video": "../assets/videos/tech-speaker-bluetooth-106.mp4",
+    "videoFallback": "",
     "banglaName": "\u09AA\u09CB\u09B0\u09CD\u099F\u09C7\u09AC\u09B2 \u09AC\u09CD\u09B2\u09C1\u099F\u09C1\u09A5 \u09B8\u09CD\u09AA\u09BF\u0995\u09BE\u09B0",
     "category": "gadgets_essentials",
     "categoryBangla": "\u0997\u09CD\u09AF\u09BE\u099C\u09C7\u099F\u09B8 \u0993 \u0987\u09B2\u09C7\u0995\u099F\u09CD\u09B0\u09A8\u09BF\u0995\u09CD\u09B8",
@@ -3619,6 +3665,8 @@ var EDGE_SEED_PRODUCTS = [
   {
     "id": "tech-powerbank-20k-108",
     "name": "20000mAh 22.5W Fast Charging Power Bank",
+    "video": "../assets/videos/tech-powerbank-20k-108.mp4",
+    "videoFallback": "",
     "banglaName": "\u09E8\u09E6,\u09E6\u09E6\u09E6mAh \u09AB\u09BE\u09B8\u09CD\u099F \u09AA\u09BE\u0993\u09DF\u09BE\u09B0 \u09AC\u09CD\u09AF\u09BE\u0982\u0995",
     "category": "gadgets_essentials",
     "categoryBangla": "\u0997\u09CD\u09AF\u09BE\u099C\u09C7\u099F\u09B8 \u0993 \u0987\u09B2\u09C7\u0995\u099F\u09CD\u09B0\u09A8\u09BF\u0995\u09CD\u09B8",
@@ -3835,6 +3883,8 @@ var EDGE_SEED_PRODUCTS = [
   {
     "id": "tech-kettle-glass-116",
     "name": "Borosilicate Glass LED Electric Kettle",
+    "video": "../assets/videos/tech-kettle-glass-116.mp4",
+    "videoFallback": "",
     "banglaName": "\u0997\u09CD\u09B2\u09BE\u09B8 \u098F\u09B2\u0987\u09A1\u09BF \u0987\u09B2\u09C7\u0995\u099F\u09CD\u09B0\u09BF\u0995 \u0995\u09C7\u099F\u09B2\u09BF",
     "category": "gadgets_essentials",
     "categoryBangla": "\u0997\u09CD\u09AF\u09BE\u099C\u09C7\u099F\u09B8 \u0993 \u0987\u09B2\u09C7\u0995\u099F\u09CD\u09B0\u09A8\u09BF\u0995\u09CD\u09B8",

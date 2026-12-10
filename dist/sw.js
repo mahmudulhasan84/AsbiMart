@@ -1,5 +1,5 @@
 // AsbiMart Pro - Enterprise Service Worker (Offline Capability & Asset Caching)
-const CACHE_NAME = 'asbimart-pro-cache-v2';
+const CACHE_NAME = 'asbimart-pro-cache-v1';
 const STATIC_ASSETS = [
   '/',
   '/index.html',
