@@ -2027,7 +2027,7 @@ function renderProductDetailView() {
                   onclick="selectDetailVariant(${i})"
                   class="detail-var-btn px-3.5 py-1.5 rounded-xl text-xs font-bold transition-all ${i === currentDetailVariantIndex ? 'border-2 border-emerald-600 bg-emerald-50 text-emerald-900 ring-2 ring-emerald-200 shadow-xs' : 'border border-slate-200 bg-slate-50 hover:bg-slate-100 text-slate-700'}"
                 >
-                  ${v.size} - ৳${toBanglaNum(v.price)}
+                  ${v.size}
                 </button>
               `).join('')}
             </div>
