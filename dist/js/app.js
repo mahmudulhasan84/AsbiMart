@@ -3664,9 +3664,13 @@ function socialLogin(provider) {
   }
 
   if (key === 'facebook') {
-    // Facebook SDK Popup
+    // Facebook SDK Popup (আগে FB.init নিশ্চিত করা)
     if (window.FB && typeof window.FB.login === 'function') {
       try {
+        if (!window.__asbiFbInited) {
+          window.FB.init({ appId: FB_APP_ID, cookie: true, xfbml: true, version: 'v19.0' });
+          window.__asbiFbInited = true;
+        }
         showToast('ফেসবুক একাউন্ট উইন্ডো খোলা হচ্ছে...');
         window.FB.login(async function(response) {
           if (response.authResponse && response.authResponse.accessToken) {

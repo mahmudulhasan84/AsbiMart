@@ -501,15 +501,21 @@
     }
 
     // Facebook JS SDK ইনিশিয়ালাইজেশন
-    window.fbAsyncInit = function() {
-      if (window.FB) {
+    function ensureFbSdkInitialized() {
+      if (window.FB && !window.__asbiFbInited) {
         window.FB.init({
           appId: '1814698216118210',
           cookie: true,
           xfbml: true,
           version: 'v19.0'
         });
+        window.__asbiFbInited = true;
       }
+      return !!window.FB;
+    }
+
+    window.fbAsyncInit = function() {
+      ensureFbSdkInitialized();
     };
 
     window.addEventListener('load', () => {
@@ -600,7 +606,7 @@
       }
 
       if (provider === 'facebook') {
-        if (window.FB && typeof window.FB.login === 'function') {
+        if (ensureFbSdkInitialized() && typeof window.FB.login === 'function') {
           try {
             showFeedback('ফেসবুক একাউন্ট উইন্ডো খোলা হচ্ছে...', 'info');
             window.FB.login(async function(response) {
