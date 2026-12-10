@@ -2664,7 +2664,7 @@ var PRODUCTS_DATA = [
     "rating": 4.8,
     "reviewsCount": 58,
     "discountPercent": 12,
-    "image": "https://images.unsplash.com/photo-1526820463237-60878cb9b484?auto=format&fit=crop&w=1600&q=90",
+    "image": "https://images.unsplash.com/photo-1495091932580-1e3d65691a5d?auto=format&fit=crop&w=1600&q=90",
     "gallery": [
       "https://images.unsplash.com/photo-1526820463237-60878cb9b484?auto=format&fit=crop&w=1600&q=90"
     ],
@@ -2964,7 +2964,7 @@ var PRODUCTS_DATA = [
     "rating": 4.9,
     "reviewsCount": 103,
     "discountPercent": 15,
-    "image": "https://plus.unsplash.com/premium_photo-1679106764781-1387196b5945?auto=format&fit=crop&w=1600&q=90",
+    "image": "https://images.unsplash.com/photo-1713434638446-13b4a15b728e?auto=format&fit=crop&w=1600&q=90",
     "gallery": [
       "https://plus.unsplash.com/premium_photo-1679106764781-1387196b5945?auto=format&fit=crop&w=1600&q=90"
     ],
@@ -2992,7 +2992,7 @@ var PRODUCTS_DATA = [
     "rating": 4.8,
     "reviewsCount": 88,
     "discountPercent": 14,
-    "image": "https://plus.unsplash.com/premium_photo-1706800175868-1ef13f9016af?auto=format&fit=crop&w=1600&q=90",
+    "image": "https://plus.unsplash.com/premium_photo-1670537994863-5ad53a3214e0?auto=format&fit=crop&w=1600&q=90",
     "gallery": [
       "https://plus.unsplash.com/premium_photo-1706800175868-1ef13f9016af?auto=format&fit=crop&w=1600&q=90"
     ],
