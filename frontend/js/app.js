@@ -3664,39 +3664,7 @@ function socialLogin(provider) {
   }
 
   if (key === 'facebook') {
-    // Facebook SDK Popup (আগে FB.init নিশ্চিত করা)
-    if (window.FB && typeof window.FB.login === 'function') {
-      try {
-        if (!window.__asbiFbInited) {
-          window.FB.init({ appId: FB_APP_ID, cookie: true, xfbml: true, version: 'v19.0' });
-          window.__asbiFbInited = true;
-        }
-        showToast('ফেসবুক একাউন্ট উইন্ডো খোলা হচ্ছে...');
-        window.FB.login(async function(response) {
-          if (response.authResponse && response.authResponse.accessToken) {
-            showToast('ফেসবুক ক্রেডেনশিয়াল ভেরিফাই করা হচ্ছে...');
-            try {
-              const res = await fetch('/api/auth/facebook/verify-token', {
-                method: 'POST',
-                headers: { 'Content-Type': 'application/json' },
-                body: JSON.stringify({ accessToken: response.authResponse.accessToken })
-              });
-              const data = await res.json();
-              if (data.success) {
-                await handleSocialLoginSuccess(data, 'ফেসবুক');
-              } else {
-                showToast(data.message || 'ফেসবুক সাইন-ইন সম্পন্ন করা যায়নি।', 'error');
-              }
-            } catch (err) {
-              showToast('সার্ভারের সাথে যোগাযোগ ব্যর্থ হয়েছে। আবার চেষ্টা করুন।', 'error');
-            }
-          } else {
-            showToast('ফেসবুক সাইন-ইন বাতিল করা হয়েছে।');
-          }
-        }, { scope: 'public_profile,email' });
-        return;
-      } catch (e) {}
-    }
+    showToast('ফেসবুক লগইন পেজে নেওয়া হচ্ছে...');
     window.location.href = `/api/auth/facebook?returnTo=${returnTo}`;
     return;
   }
