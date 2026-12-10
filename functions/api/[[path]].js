@@ -5035,12 +5035,12 @@ export async function onRequest(context) {
       phone: cleanPhone,
       email: cleanEmail,
       passwordHash: await hashPassword(password, secret),
-      avatar: "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23E2E8F0'/%3E%3Ccircle cx='50' cy='38' r='18' fill='%2364748B'/%3E%3Cpath d='M20 88c0-18 13-28 30-28s30 10 30 28' fill='%2364748B'/%3E%3C/svg%3E",
-      city: 'Dhaka',
-      division: 'Dhaka',
-      district: 'Dhaka',
-      upazila: 'Uttara',
-      address: '',
+      avatar: body.avatar || "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23E2E8F0'/%3E%3Ccircle cx='50' cy='38' r='18' fill='%2364748B'/%3E%3Cpath d='M20 88c0-18 13-28 30-28s30 10 30 28' fill='%2364748B'/%3E%3C/svg%3E",
+      city: sanitizeText(body.city || body.division || 'Dhaka'),
+      division: sanitizeText(body.division || 'Dhaka'),
+      district: sanitizeText(body.district || 'Dhaka'),
+      upazila: sanitizeText(body.upazila || 'Uttara'),
+      address: body.address ? sanitizeText(body.address) : '',
       role: 'customer',
       createdAt: new Date().toISOString()
     };
