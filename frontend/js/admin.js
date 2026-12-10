@@ -37,11 +37,13 @@ function checkAdminAuth() {
   if (isAuth) {
     if (gate) gate.classList.add('hidden');
     if (mainApp) mainApp.classList.remove('hidden');
+    initAdminTheme();
     initAdminData();
     initRealtimeAdminSync();
   } else {
     if (gate) gate.classList.remove('hidden');
     if (mainApp) mainApp.classList.add('hidden');
+    initAdminTheme();
     closeSSEStream();
   }
 }
@@ -590,7 +592,7 @@ function saveAdminOrders() {
 // 2. Tab Navigation
 // ==========================================
 function switchTab(tabId) {
-  const tabs = ['dashboard', 'products', 'addproduct', 'orders', 'reviews', 'coupons', 'inventory', 'support'];
+  const tabs = ['dashboard', 'products', 'addproduct', 'orders', 'reviews', 'coupons', 'inventory', 'support', 'settings'];
   const titles = {
     dashboard: 'Dashboard Overview',
     products: 'Product Inventory & Catalog',
@@ -599,12 +601,14 @@ function switchTab(tabId) {
     reviews: 'Customer Reviews & Feedback',
     coupons: 'Coupons & Promotional Discounts',
     inventory: 'Inventory Health & Restock Alerts',
-    support: 'Customer CRM & Helpdesk Tickets'
+    support: 'Customer CRM & Helpdesk Tickets',
+    settings: 'অ্যাডমিন প্যানেল ও স্টোর সেটিংস'
   };
 
   if (tabId === 'coupons') loadCouponsData();
   if (tabId === 'inventory') loadInventoryData();
   if (tabId === 'support') loadSupportTickets();
+  if (tabId === 'settings') loadAdminSettings();
 
   tabs.forEach(t => {
     const sec = document.getElementById(`section-${t}`);
@@ -1415,4 +1419,181 @@ async function handleReplySupportTicket(ticketId) {
       alert(data.message || 'উত্তর পাঠাতে ব্যর্থ হয়েছে।');
     }
   } catch (e) {}
+}
+
+// ==========================================
+// 11. Dark/Light Theme & Admin Settings
+// ==========================================
+function applyAdminTheme(theme) {
+  const isDark = theme === 'dark';
+  document.body.classList.toggle('admin-dark', isDark);
+  const icon = document.getElementById('themeToggleIcon');
+  const text = document.getElementById('themeToggleText');
+  const btn = document.getElementById('themeToggleBtn');
+
+  if (icon) icon.textContent = isDark ? '☀️' : '🌙';
+  if (text) text.textContent = isDark ? 'লাইট মোড' : 'ডার্ক মোড';
+  if (btn) {
+    btn.className = isDark
+      ? 'px-3 py-1.5 bg-slate-800 hover:bg-slate-700 text-amber-300 text-xs font-bold rounded-xl border border-slate-700 transition-colors flex items-center gap-1.5'
+      : 'px-3 py-1.5 bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-bold rounded-xl border border-slate-200 transition-colors flex items-center gap-1.5';
+  }
+}
+
+function initAdminTheme() {
+  const savedTheme = localStorage.getItem('asbi_admin_theme') || 'light';
+  applyAdminTheme(savedTheme);
+}
+
+function toggleAdminTheme() {
+  const isCurrentlyDark = document.body.classList.contains('admin-dark');
+  const nextTheme = isCurrentlyDark ? 'light' : 'dark';
+  localStorage.setItem('asbi_admin_theme', nextTheme);
+  applyAdminTheme(nextTheme);
+}
+
+function showInlineSettingsFeedback(elemId, message, isSuccess) {
+  const el = document.getElementById(elemId);
+  if (!el) return;
+  el.textContent = message;
+  el.className = isSuccess
+    ? 'text-xs font-bold px-3 py-2 rounded-xl bg-emerald-50 text-emerald-800 border border-emerald-200'
+    : 'text-xs font-bold px-3 py-2 rounded-xl bg-rose-50 text-rose-800 border border-rose-200';
+  el.classList.remove('hidden');
+}
+
+async function loadAdminSettings() {
+  try {
+    const baseUrl = getAdminApiBaseUrl();
+    const res = await fetch(`${baseUrl}/api/admin/settings`, {
+      headers: getAdminAuthHeaders()
+    });
+    if (!res.ok) return;
+    const data = await res.json();
+    if (data.success && data.settings) {
+      const s = data.settings;
+      if (document.getElementById('settingStoreName')) document.getElementById('settingStoreName').value = s.storeName || 'AsbiMart';
+      if (document.getElementById('settingSupportEmail')) document.getElementById('settingSupportEmail').value = s.supportEmail || 'asby056@gmail.com';
+      if (document.getElementById('settingHotline')) document.getElementById('settingHotline').value = s.hotline || '01821-296056';
+      if (document.getElementById('settingWhatsapp')) document.getElementById('settingWhatsapp').value = s.whatsapp || '+8801821-296056';
+      if (document.getElementById('settingDhakaCharge')) document.getElementById('settingDhakaCharge').value = s.dhakaDeliveryCharge ?? 60;
+      if (document.getElementById('settingOutsideCharge')) document.getElementById('settingOutsideCharge').value = s.outsideDeliveryCharge ?? 120;
+      if (document.getElementById('settingFreeDeliveryMin')) document.getElementById('settingFreeDeliveryMin').value = s.freeDeliveryMin ?? 2000;
+      if (document.getElementById('settingOrderAlerts')) document.getElementById('settingOrderAlerts').checked = s.orderAlerts !== false;
+      if (document.getElementById('settingMaintenanceMode')) document.getElementById('settingMaintenanceMode').checked = Boolean(s.maintenanceMode);
+    }
+  } catch (e) {}
+}
+
+async function handleAdminSettingsSave(e) {
+  e.preventDefault();
+  const btn = document.getElementById('btnSaveStoreSettings');
+  if (btn) {
+    btn.disabled = true;
+    btn.textContent = 'সংরক্ষণ হচ্ছে...';
+  }
+
+  const payload = {
+    storeName: document.getElementById('settingStoreName')?.value.trim() || 'AsbiMart',
+    supportEmail: document.getElementById('settingSupportEmail')?.value.trim() || 'asby056@gmail.com',
+    hotline: document.getElementById('settingHotline')?.value.trim() || '01821-296056',
+    whatsapp: document.getElementById('settingWhatsapp')?.value.trim() || '+8801821-296056',
+    dhakaDeliveryCharge: Number(document.getElementById('settingDhakaCharge')?.value || 60),
+    outsideDeliveryCharge: Number(document.getElementById('settingOutsideCharge')?.value || 120),
+    freeDeliveryMin: Number(document.getElementById('settingFreeDeliveryMin')?.value || 2000),
+    orderAlerts: Boolean(document.getElementById('settingOrderAlerts')?.checked),
+    maintenanceMode: Boolean(document.getElementById('settingMaintenanceMode')?.checked)
+  };
+
+  try {
+    const baseUrl = getAdminApiBaseUrl();
+    const res = await fetch(`${baseUrl}/api/admin/settings`, {
+      method: 'PUT',
+      headers: getAdminAuthHeaders(),
+      body: JSON.stringify(payload)
+    });
+    const data = await res.json();
+    if (res.ok && data.success) {
+      showInlineSettingsFeedback('adminSettingsMessage', data.message || 'স্টোর সেটিংস সফলভাবে সংরক্ষণ করা হয়েছে!', true);
+    } else {
+      showInlineSettingsFeedback('adminSettingsMessage', data.message || 'সেটিংস সংরক্ষণ করতে সমস্যা হয়েছে।', false);
+    }
+  } catch (err) {
+    showInlineSettingsFeedback('adminSettingsMessage', 'সার্ভারের সাথে সংযোগ ব্যর্থ হয়েছে।', false);
+  } finally {
+    if (btn) {
+      btn.disabled = false;
+      btn.textContent = '💾 স্টোর সেটিংস সংরক্ষণ করুন';
+    }
+  }
+}
+
+async function handleAdminPasswordChange(e) {
+  e.preventDefault();
+  const currentPassword = document.getElementById('settingCurrentPass')?.value || '';
+  const newPassword = document.getElementById('settingNewPass')?.value || '';
+  const confirmPassword = document.getElementById('settingConfirmPass')?.value || '';
+  const btn = document.getElementById('btnSavePassword');
+
+  if (newPassword.length < 6) {
+    showInlineSettingsFeedback('adminPassMessage', 'নতুন পাসওয়ার্ড কমপক্ষে ৬ অক্ষরের হতে হবে।', false);
+    return;
+  }
+  if (newPassword !== confirmPassword) {
+    showInlineSettingsFeedback('adminPassMessage', 'নতুন পাসওয়ার্ড এবং নিশ্চিত পাসওয়ার্ড মিলছে না।', false);
+    return;
+  }
+
+  if (btn) {
+    btn.disabled = true;
+    btn.textContent = 'আপডেট হচ্ছে...';
+  }
+
+  try {
+    const baseUrl = getAdminApiBaseUrl();
+    const res = await fetch(`${baseUrl}/api/admin/change-password`, {
+      method: 'POST',
+      headers: getAdminAuthHeaders(),
+      body: JSON.stringify({ currentPassword, newPassword })
+    });
+    const data = await res.json();
+
+    if (res.ok && data.success) {
+      showInlineSettingsFeedback('adminPassMessage', data.message || 'অ্যাডমিন পাসওয়ার্ড সফলভাবে পরিবর্তন করা হয়েছে!', true);
+      document.getElementById('adminPasswordForm')?.reset();
+    } else {
+      showInlineSettingsFeedback('adminPassMessage', data.message || 'পাসওয়ার্ড পরিবর্তন ব্যর্থ হয়েছে।', false);
+    }
+  } catch (err) {
+    showInlineSettingsFeedback('adminPassMessage', 'সার্ভারের সাথে সংযোগ ব্যর্থ হয়েছে।', false);
+  } finally {
+    if (btn) {
+      btn.disabled = false;
+      btn.textContent = '🔒 পাসওয়ার্ড আপডেট করুন';
+    }
+  }
+}
+
+function exportAdminBackupJson() {
+  const backup = {
+    exportedAt: new Date().toISOString(),
+    productsCount: adminProducts.length,
+    ordersCount: adminOrders.length,
+    products: adminProducts,
+    orders: adminOrders
+  };
+  const blob = new Blob([JSON.stringify(backup, null, 2)], { type: 'application/json' });
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  a.href = url;
+  a.download = `asbimart-backup-${new Date().toISOString().slice(0, 10)}.json`;
+  a.click();
+  URL.revokeObjectURL(url);
+}
+
+function clearAdminLocalCache() {
+  localStorage.removeItem('asbi_products');
+  localStorage.removeItem('asbi_orders');
+  if (typeof refreshAdminData === 'function') refreshAdminData();
+  alert('লোকাল ক্যাশ পরিষ্কার করা হয়েছে এবং নতুন ডেটা লোড করা হয়েছে!');
 }

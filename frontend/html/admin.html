@@ -67,6 +67,72 @@
     ::-webkit-scrollbar-thumb:hover {
       background: #94A3B8;
     }
+
+    /* Dark Mode Theme Overrides */
+    body.admin-dark {
+      background-color: #0b1120 !important;
+      color: #e2e8f0 !important;
+    }
+    body.admin-dark #adminMainApp header {
+      background-color: #0f172a !important;
+      border-color: #1e293b !important;
+    }
+    body.admin-dark #adminMainApp header h2 {
+      color: #f8fafc !important;
+    }
+    body.admin-dark #adminMainApp header p {
+      color: #94a3b8 !important;
+    }
+    body.admin-dark aside {
+      background-color: #090e1a !important;
+      border-right: 1px solid #1e293b;
+    }
+    body.admin-dark .admin-card,
+    body.admin-dark main .bg-white,
+    body.admin-dark #editProductModal > div {
+      background-color: #111827 !important;
+      border-color: #1f2937 !important;
+      color: #e2e8f0 !important;
+    }
+    body.admin-dark main .bg-slate-50,
+    body.admin-dark main thead.bg-slate-50,
+    body.admin-dark #editProductModal .bg-slate-50 {
+      background-color: #1e293b !important;
+      border-color: #334155 !important;
+      color: #cbd5e1 !important;
+    }
+    body.admin-dark main .text-slate-900,
+    body.admin-dark main .text-slate-800,
+    body.admin-dark main .text-slate-700,
+    body.admin-dark #editProductModal .text-slate-900,
+    body.admin-dark #editProductModal .text-slate-700 {
+      color: #f1f5f9 !important;
+    }
+    body.admin-dark main .text-slate-600,
+    body.admin-dark main .text-slate-500 {
+      color: #94a3b8 !important;
+    }
+    body.admin-dark main .border-slate-200,
+    body.admin-dark main .border-slate-100,
+    body.admin-dark main .divide-slate-100 > :not([hidden]) ~ :not([hidden]) {
+      border-color: #1f2937 !important;
+    }
+    body.admin-dark main input:not([type="checkbox"]):not([type="radio"]),
+    body.admin-dark main select,
+    body.admin-dark main textarea,
+    body.admin-dark #editProductModal input,
+    body.admin-dark #editProductModal select,
+    body.admin-dark #editProductModal textarea {
+      background-color: #0f172a !important;
+      border-color: #334155 !important;
+      color: #f8fafc !important;
+    }
+    body.admin-dark ::-webkit-scrollbar-track {
+      background: #0f172a;
+    }
+    body.admin-dark ::-webkit-scrollbar-thumb {
+      background: #334155;
+    }
   </style>
 </head>
 <body class="text-slate-800 antialiased min-h-screen">
@@ -218,6 +284,13 @@
             <span class="text-lg">💬</span>
             <span>Support CRM</span>
           </button>
+
+          <div class="pt-3 mt-3 border-t border-blue-900/60">
+            <button onclick="switchTab('settings')" id="btn-tab-settings" class="w-full flex items-center gap-3 px-4 py-3 rounded-xl text-xs sm:text-sm font-bold transition-all text-blue-200 hover:bg-white/10 hover:text-white">
+              <span class="text-lg">⚙️</span>
+              <span class="font-bangla">সেটিংস (Settings)</span>
+            </button>
+          </div>
         </nav>
       </div>
 
@@ -247,7 +320,11 @@
           <p class="text-xs text-slate-500">Central management dashboard for AsbiMart Organic Store</p>
         </div>
 
-        <div class="flex items-center gap-3">
+        <div class="flex items-center gap-2.5 sm:gap-3">
+          <button onclick="toggleAdminTheme()" id="themeToggleBtn" class="px-3 py-1.5 bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-bold rounded-xl border border-slate-200 transition-colors flex items-center gap-1.5" title="ডার্ক / লাইট মোড পরিবর্তন করুন">
+            <span id="themeToggleIcon">🌙</span>
+            <span id="themeToggleText" class="hidden sm:inline font-bangla">ডার্ক মোড</span>
+          </button>
           <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-50 text-emerald-800 text-xs font-bold border border-emerald-200">
             <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
             <span>System Online</span>
@@ -688,6 +765,135 @@
           </div>
           <div class="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-xs p-4 sm:p-5">
             <div id="adminSupportList" class="space-y-3"></div>
+          </div>
+        </section>
+
+        <!-- Tab 9: Settings (সেটিংস ও পাসওয়ার্ড পরিবর্তন) -->
+        <section id="section-settings" class="hidden space-y-6 font-bangla">
+          <div class="bg-white p-5 rounded-2xl border border-slate-200 shadow-xs flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <div>
+              <h3 class="font-bold text-slate-900 text-base">⚙️ অ্যাডমিন প্যানেল ও স্টোর সেটিংস</h3>
+              <p class="text-xs text-slate-500 mt-0.5">পাসওয়ার্ড পরিবর্তন, স্টোর তথ্য, ডেলিভারি চার্জ ও নিরাপত্তা নিয়ন্ত্রণ</p>
+            </div>
+            <div class="flex items-center gap-2">
+              <button type="button" onclick="toggleAdminTheme()" class="px-3.5 py-2 bg-slate-100 hover:bg-slate-200 text-slate-800 text-xs font-bold rounded-xl border border-slate-200 transition-all">
+                🌓 থিম পরিবর্তন (Dark / Light)
+              </button>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+            <!-- 1. Admin Password Change Card -->
+            <div class="bg-white p-5 sm:p-6 rounded-2xl border border-slate-200 shadow-xs space-y-4">
+              <div class="flex items-center gap-2.5 border-b border-slate-100 pb-3">
+                <span class="w-9 h-9 rounded-xl bg-rose-50 text-rose-600 flex items-center justify-center text-lg">🔐</span>
+                <div>
+                  <h4 class="font-bold text-slate-900 text-sm">অ্যাডমিন পাসওয়ার্ড পরিবর্তন</h4>
+                  <p class="text-[11px] text-slate-500">নিরাপত্তার জন্য শক্তিশালী পাসওয়ার্ড ব্যবহার করুন (কমপক্ষে ৬ অক্ষর)</p>
+                </div>
+              </div>
+
+              <form id="adminPasswordForm" onsubmit="handleAdminPasswordChange(event)" class="space-y-3.5">
+                <div>
+                  <label class="block text-xs font-bold text-slate-700 mb-1">বর্তমান পাসওয়ার্ড (Current Password)</label>
+                  <input type="password" id="settingCurrentPass" required placeholder="বর্তমান পাসওয়ার্ড লিখুন" class="w-full text-xs px-3.5 py-2.5 bg-slate-50 border border-slate-200 rounded-xl focus:border-blue-900 focus:outline-none"/>
+                </div>
+                <div>
+                  <label class="block text-xs font-bold text-slate-700 mb-1">নতুন পাসওয়ার্ড (New Password)</label>
+                  <input type="password" id="settingNewPass" required minlength="6" placeholder="নতুন পাসওয়ার্ড দিন (কমপক্ষে ৬ অক্ষর)" class="w-full text-xs px-3.5 py-2.5 bg-slate-50 border border-slate-200 rounded-xl focus:border-blue-900 focus:outline-none"/>
+                </div>
+                <div>
+                  <label class="block text-xs font-bold text-slate-700 mb-1">নতুন পাসওয়ার্ড নিশ্চিত করুন (Confirm Password)</label>
+                  <input type="password" id="settingConfirmPass" required minlength="6" placeholder="আবার নতুন পাসওয়ার্ড দিন" class="w-full text-xs px-3.5 py-2.5 bg-slate-50 border border-slate-200 rounded-xl focus:border-blue-900 focus:outline-none"/>
+                </div>
+                <div id="adminPassMessage" class="hidden text-xs font-bold px-3 py-2 rounded-xl"></div>
+                <button type="submit" id="btnSavePassword" class="w-full py-2.5 px-4 bg-blue-900 hover:bg-blue-800 text-white font-bold text-xs rounded-xl shadow-xs transition-all">
+                  🔒 পাসওয়ার্ড আপডেট করুন
+                </button>
+              </form>
+            </div>
+
+            <!-- 2. Store & Delivery Settings Card -->
+            <div class="bg-white p-5 sm:p-6 rounded-2xl border border-slate-200 shadow-xs space-y-4">
+              <div class="flex items-center gap-2.5 border-b border-slate-100 pb-3">
+                <span class="w-9 h-9 rounded-xl bg-emerald-50 text-emerald-600 flex items-center justify-center text-lg">🏪</span>
+                <div>
+                  <h4 class="font-bold text-slate-900 text-sm">স্টোর ও ডেলিভারি কনফিগারেশন</h4>
+                  <p class="text-[11px] text-slate-500">হটলাইন, ডেলিভারি চার্জ ও স্টোর অপারেশন সেটিংস</p>
+                </div>
+              </div>
+
+              <form id="adminStoreSettingsForm" onsubmit="handleAdminSettingsSave(event)" class="space-y-3.5">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                  <div>
+                    <label class="block text-xs font-bold text-slate-700 mb-1">স্টোরের নাম</label>
+                    <input type="text" id="settingStoreName" value="AsbiMart" required class="w-full text-xs px-3.5 py-2.5 bg-slate-50 border border-slate-200 rounded-xl focus:border-blue-900 focus:outline-none"/>
+                  </div>
+                  <div>
+                    <label class="block text-xs font-bold text-slate-700 mb-1">সাপোর্ট ইমেইল</label>
+                    <input type="email" id="settingSupportEmail" value="asby056@gmail.com" required class="w-full text-xs px-3.5 py-2.5 bg-slate-50 border border-slate-200 rounded-xl focus:border-blue-900 focus:outline-none"/>
+                  </div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                  <div>
+                    <label class="block text-xs font-bold text-slate-700 mb-1">হটলাইন নম্বর</label>
+                    <input type="text" id="settingHotline" value="01821-296056" required class="w-full text-xs px-3.5 py-2.5 bg-slate-50 border border-slate-200 rounded-xl focus:border-blue-900 focus:outline-none"/>
+                  </div>
+                  <div>
+                    <label class="block text-xs font-bold text-slate-700 mb-1">হোয়াটসঅ্যাপ নম্বর</label>
+                    <input type="text" id="settingWhatsapp" value="+8801821-296056" required class="w-full text-xs px-3.5 py-2.5 bg-slate-50 border border-slate-200 rounded-xl focus:border-blue-900 focus:outline-none"/>
+                  </div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                  <div>
+                    <label class="block text-xs font-bold text-slate-700 mb-1">ঢাকা ভেতরে চার্জ (৳)</label>
+                    <input type="number" id="settingDhakaCharge" value="60" min="0" required class="w-full text-xs px-3.5 py-2.5 bg-slate-50 border border-slate-200 rounded-xl focus:border-blue-900 focus:outline-none"/>
+                  </div>
+                  <div>
+                    <label class="block text-xs font-bold text-slate-700 mb-1">ঢাকা বাইরে চার্জ (৳)</label>
+                    <input type="number" id="settingOutsideCharge" value="120" min="0" required class="w-full text-xs px-3.5 py-2.5 bg-slate-50 border border-slate-200 rounded-xl focus:border-blue-900 focus:outline-none"/>
+                  </div>
+                  <div>
+                    <label class="block text-xs font-bold text-slate-700 mb-1">ফ্রি ডেলিভারি সীমা (৳)</label>
+                    <input type="number" id="settingFreeDeliveryMin" value="2000" min="0" required class="w-full text-xs px-3.5 py-2.5 bg-slate-50 border border-slate-200 rounded-xl focus:border-blue-900 focus:outline-none"/>
+                  </div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-1">
+                  <label class="flex items-center justify-between p-3 bg-slate-50 border border-slate-200 rounded-xl cursor-pointer">
+                    <span class="text-xs font-bold text-slate-700">🔔 নতুন অর্ডার সাউন্ড/অ্যালার্ট</span>
+                    <input type="checkbox" id="settingOrderAlerts" checked class="w-4 h-4 accent-emerald-600"/>
+                  </label>
+                  <label class="flex items-center justify-between p-3 bg-slate-50 border border-slate-200 rounded-xl cursor-pointer">
+                    <span class="text-xs font-bold text-slate-700">🛠️ মেইনটেন্যান্স মোড</span>
+                    <input type="checkbox" id="settingMaintenanceMode" class="w-4 h-4 accent-rose-600"/>
+                  </label>
+                </div>
+
+                <div id="adminSettingsMessage" class="hidden text-xs font-bold px-3 py-2 rounded-xl"></div>
+                <button type="submit" id="btnSaveStoreSettings" class="w-full py-2.5 px-4 bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs rounded-xl shadow-xs transition-all">
+                  💾 স্টোর সেটিংস সংরক্ষণ করুন
+                </button>
+              </form>
+            </div>
+          </div>
+
+          <!-- 3. Quick System & Backup Controls -->
+          <div class="bg-white p-5 rounded-2xl border border-slate-200 shadow-xs flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+            <div>
+              <h4 class="font-bold text-slate-900 text-sm">🛡️ সিস্টেম ব্যাকআপ ও ক্যাশ ম্যানেজমেন্ট</h4>
+              <p class="text-xs text-slate-500 mt-0.5">প্রোডাক্ট ও অর্ডার ডেটার ব্যাকআপ ডাউনলোড করুন অথবা ব্রাউজার ক্যাশ পরিষ্কার করুন</p>
+            </div>
+            <div class="flex flex-wrap items-center gap-2.5">
+              <button type="button" onclick="exportAdminBackupJson()" class="px-3.5 py-2 bg-blue-50 hover:bg-blue-100 text-blue-800 border border-blue-200 text-xs font-bold rounded-xl transition-all">
+                📥 ডেটা ব্যাকআপ (JSON)
+              </button>
+              <button type="button" onclick="clearAdminLocalCache()" class="px-3.5 py-2 bg-amber-50 hover:bg-amber-100 text-amber-800 border border-amber-200 text-xs font-bold rounded-xl transition-all">
+                🧹 ক্যাশ রিফ্রেশ করুন
+              </button>
+            </div>
           </div>
         </section>
 

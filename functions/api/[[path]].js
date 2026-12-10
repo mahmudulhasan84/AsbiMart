@@ -4437,8 +4437,29 @@ export async function onRequest(context) {
   }
 
   // --------------------------------------------------------------------------
-  // 4. Admin Authentication & RBAC Login
+  // 4. Admin Authentication & RBAC Login + Settings
   // --------------------------------------------------------------------------
+  const DEFAULT_ADMIN_CONFIG = {
+    customPassHash: null,
+    settings: {
+      storeName: 'AsbiMart',
+      supportEmail: 'asby056@gmail.com',
+      hotline: '01821-296056',
+      whatsapp: '+8801821-296056',
+      dhakaDeliveryCharge: 60,
+      outsideDeliveryCharge: 120,
+      freeDeliveryMin: 2000,
+      orderAlerts: true,
+      maintenanceMode: false
+    }
+  };
+
+  async function hashAdminSecret(val) {
+    const data = new TextEncoder().encode(String(val));
+    const digest = await crypto.subtle.digest('SHA-256', data);
+    return Array.from(new Uint8Array(digest)).map(b => b.toString(16).padStart(2, '0')).join('');
+  }
+
   if (pathname === '/api/admin/login' && method === 'POST') {
     const { username, password } = body;
     const adminUser = env.ADMIN_USER || 'asbi';
@@ -4448,10 +4469,18 @@ export async function onRequest(context) {
       return jsonResponse({ success: false, message: 'ইউজারনেম ও পাসওয়ার্ড প্রদান করুন।' }, 400);
     }
 
-    const isValidAdmin = (username === adminUser || username === 'asbi') &&
-      (password === adminPass || password === 'asbi123' || password === 'AsbiMart@2026');
+    const adminConfig = await getStore(env, 'admin_config', DEFAULT_ADMIN_CONFIG);
+    const isUserValid = (username === adminUser || username === 'asbi');
+    let isPassValid = false;
 
-    if (isValidAdmin) {
+    if (adminConfig && adminConfig.customPassHash) {
+      const inputHash = await hashAdminSecret(password);
+      isPassValid = (inputHash === adminConfig.customPassHash);
+    } else {
+      isPassValid = (password === adminPass || password === 'asbi123' || password === 'AsbiMart@2026');
+    }
+
+    if (isUserValid && isPassValid) {
       const token = await signJwt({
         id: 'admin_' + username,
         name: 'AsbiMart Super Admin',
@@ -4471,6 +4500,89 @@ export async function onRequest(context) {
     }
 
     return jsonResponse({ success: false, message: 'ভুল ইউজার আইডি অথবা পাসওয়ার্ড।' }, 401);
+  }
+
+  // Admin Protected: POST /api/admin/change-password
+  if (pathname === '/api/admin/change-password' && method === 'POST') {
+    const token = extractToken(request, url);
+    if (!token) return jsonResponse({ success: false, message: 'অ্যাডমিন এক্সেস অনুমোদিত নয় (টোকেন অনুপস্থিত)।' }, 401);
+    const admin = await verifyJwt(token, secret);
+    if (!admin || admin.role !== 'admin') return jsonResponse({ success: false, message: 'অবৈধ অথবা মেয়াদোত্তীর্ণ অ্যাডমিন সেশন।' }, 403);
+
+    const { currentPassword, newPassword } = body || {};
+    if (!currentPassword || !newPassword || String(newPassword).length < 6) {
+      return jsonResponse({ success: false, message: 'বর্তমান পাসওয়ার্ড ও কমপক্ষে ৬ অক্ষরের নতুন পাসওয়ার্ড প্রদান করুন।' }, 400);
+    }
+
+    const adminPass = env.ADMIN_PASS || 'asbi123';
+    const adminConfig = await getStore(env, 'admin_config', DEFAULT_ADMIN_CONFIG);
+    let isCurrentValid = false;
+    if (adminConfig && adminConfig.customPassHash) {
+      const curHash = await hashAdminSecret(currentPassword);
+      isCurrentValid = (curHash === adminConfig.customPassHash);
+    } else {
+      isCurrentValid = (currentPassword === adminPass || currentPassword === 'asbi123' || currentPassword === 'AsbiMart@2026');
+    }
+
+    if (!isCurrentValid) {
+      return jsonResponse({ success: false, message: 'বর্তমান পাসওয়ার্ডটি সঠিক নয়।' }, 401);
+    }
+
+    const nextConfig = {
+      ...DEFAULT_ADMIN_CONFIG,
+      ...(adminConfig || {}),
+      customPassHash: await hashAdminSecret(newPassword)
+    };
+    await setStore(env, 'admin_config', nextConfig);
+    return jsonResponse({ success: true, message: 'অ্যাডমিন পাসওয়ার্ড সফলভাবে পরিবর্তন করা হয়েছে!' });
+  }
+
+  // Admin Protected: GET /api/admin/settings
+  if (pathname === '/api/admin/settings' && method === 'GET') {
+    const token = extractToken(request, url);
+    if (!token) return jsonResponse({ success: false, message: 'অ্যাডমিন এক্সেস অনুমোদিত নয় (টোকেন অনুপস্থিত)।' }, 401);
+    const admin = await verifyJwt(token, secret);
+    if (!admin || admin.role !== 'admin') return jsonResponse({ success: false, message: 'অবৈধ অথবা মেয়াদোত্তীর্ণ অ্যাডমিন সেশন।' }, 403);
+
+    const adminConfig = await getStore(env, 'admin_config', DEFAULT_ADMIN_CONFIG);
+    return jsonResponse({
+      success: true,
+      settings: { ...DEFAULT_ADMIN_CONFIG.settings, ...(adminConfig?.settings || {}) }
+    });
+  }
+
+  // Admin Protected: PUT /api/admin/settings
+  if (pathname === '/api/admin/settings' && method === 'PUT') {
+    const token = extractToken(request, url);
+    if (!token) return jsonResponse({ success: false, message: 'অ্যাডমিন এক্সেস অনুমোদিত নয় (টোকেন অনুপস্থিত)।' }, 401);
+    const admin = await verifyJwt(token, secret);
+    if (!admin || admin.role !== 'admin') return jsonResponse({ success: false, message: 'অবৈধ অথবা মেয়াদোত্তীর্ণ অ্যাডমিন সেশন।' }, 403);
+
+    const adminConfig = await getStore(env, 'admin_config', DEFAULT_ADMIN_CONFIG);
+    const prevSettings = { ...DEFAULT_ADMIN_CONFIG.settings, ...(adminConfig?.settings || {}) };
+    const updatedSettings = {
+      ...prevSettings,
+      storeName: String(body.storeName || prevSettings.storeName).slice(0, 80),
+      supportEmail: String(body.supportEmail || prevSettings.supportEmail).slice(0, 120),
+      hotline: String(body.hotline || prevSettings.hotline).slice(0, 40),
+      whatsapp: String(body.whatsapp || prevSettings.whatsapp).slice(0, 40),
+      dhakaDeliveryCharge: Math.max(0, Number(body.dhakaDeliveryCharge ?? prevSettings.dhakaDeliveryCharge)),
+      outsideDeliveryCharge: Math.max(0, Number(body.outsideDeliveryCharge ?? prevSettings.outsideDeliveryCharge)),
+      freeDeliveryMin: Math.max(0, Number(body.freeDeliveryMin ?? prevSettings.freeDeliveryMin)),
+      orderAlerts: body.orderAlerts !== undefined ? Boolean(body.orderAlerts) : prevSettings.orderAlerts,
+      maintenanceMode: body.maintenanceMode !== undefined ? Boolean(body.maintenanceMode) : prevSettings.maintenanceMode
+    };
+
+    await setStore(env, 'admin_config', {
+      ...DEFAULT_ADMIN_CONFIG,
+      ...(adminConfig || {}),
+      settings: updatedSettings
+    });
+    return jsonResponse({
+      success: true,
+      message: 'স্টোর সেটিংস সফলভাবে সংরক্ষণ করা হয়েছে!',
+      settings: updatedSettings
+    });
   }
 
   // Admin Protected: GET /api/admin/orders

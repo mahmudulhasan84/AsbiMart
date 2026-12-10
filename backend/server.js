@@ -23,6 +23,7 @@
  * ============================================================================
  */
 
+const fs = require('fs');
 const path = require('path');
 const crypto = require('crypto');
 require('dotenv').config({ path: path.join(__dirname, '.env') });
@@ -1617,6 +1618,39 @@ app.post('/api/payments/sslcommerz/ipn', async (req, res) => {
 // ==========================================
 // ১৩. অ্যাডমিন প্যানেল এপিআই (Enterprise RBAC Admin Operations)
 // ==========================================
+// অ্যাডমিন সেটিংস ও পাসওয়ার্ড স্টোর হেল্পার
+const ADMIN_SETTINGS_FILE = path.join(__dirname, 'data', 'admin-settings.json');
+const DEFAULT_ADMIN_SETTINGS = {
+  storeName: 'AsbiMart',
+  supportEmail: 'asby056@gmail.com',
+  hotline: '01821-296056',
+  whatsapp: '+8801821-296056',
+  dhakaDeliveryCharge: 60,
+  outsideDeliveryCharge: 120,
+  freeDeliveryMin: 2000,
+  orderAlerts: true,
+  maintenanceMode: false
+};
+
+function readAdminConfig() {
+  try {
+    if (fs.existsSync(ADMIN_SETTINGS_FILE)) {
+      const parsed = JSON.parse(fs.readFileSync(ADMIN_SETTINGS_FILE, 'utf8'));
+      return {
+        customPassHash: parsed.customPassHash || null,
+        settings: { ...DEFAULT_ADMIN_SETTINGS, ...(parsed.settings || {}) }
+      };
+    }
+  } catch (e) {}
+  return { customPassHash: null, settings: { ...DEFAULT_ADMIN_SETTINGS } };
+}
+
+function writeAdminConfig(config) {
+  const dir = path.dirname(ADMIN_SETTINGS_FILE);
+  if (!fs.existsSync(dir)) fs.mkdirSync(dir, { recursive: true });
+  fs.writeFileSync(ADMIN_SETTINGS_FILE, JSON.stringify(config, null, 2), 'utf8');
+}
+
 // অ্যাডমিন লগইন
 app.post('/api/admin/login', rateLimiter(15, 10 * 60 * 1000), (req, res) => {
   const { username, password } = req.body;
@@ -1627,14 +1661,17 @@ app.post('/api/admin/login', rateLimiter(15, 10 * 60 * 1000), (req, res) => {
     return res.status(400).json({ success: false, message: 'ইউজারনেম ও পাসওয়ার্ড প্রদান করুন।' });
   }
 
+  const config = readAdminConfig();
+  const inputPassHash = crypto.createHash('sha256').update(String(password)).digest();
+  const targetPassHash = config.customPassHash
+    ? Buffer.from(config.customPassHash, 'hex')
+    : crypto.createHash('sha256').update(String(adminPass)).digest();
+
   const userMatch = crypto.timingSafeEqual(
     crypto.createHash('sha256').update(String(username)).digest(),
     crypto.createHash('sha256').update(String(adminUser)).digest()
   );
-  const passMatch = crypto.timingSafeEqual(
-    crypto.createHash('sha256').update(String(password)).digest(),
-    crypto.createHash('sha256').update(String(adminPass)).digest()
-  );
+  const passMatch = inputPassHash.length === targetPassHash.length && crypto.timingSafeEqual(inputPassHash, targetPassHash);
 
   if (userMatch && passMatch) {
     const token = db.generateToken({
@@ -1660,6 +1697,69 @@ app.post('/api/admin/login', rateLimiter(15, 10 * 60 * 1000), (req, res) => {
   return res.status(401).json({
     success: false,
     message: 'ভুল ইউজার আইডি অথবা পাসওয়ার্ড।'
+  });
+});
+
+// অ্যাডমিন পাসওয়ার্ড পরিবর্তন
+app.post('/api/admin/change-password', authenticateAdmin, (req, res) => {
+  const { currentPassword, newPassword } = req.body || {};
+  if (!currentPassword || !newPassword || String(newPassword).length < 6) {
+    return res.status(400).json({
+      success: false,
+      message: 'বর্তমান পাসওয়ার্ড ও কমপক্ষে ৬ অক্ষরের নতুন পাসওয়ার্ড প্রদান করুন।'
+    });
+  }
+
+  const config = readAdminConfig();
+  const adminPass = process.env.ADMIN_PASS || 'asbi123';
+  const currentHash = crypto.createHash('sha256').update(String(currentPassword)).digest();
+  const targetHash = config.customPassHash
+    ? Buffer.from(config.customPassHash, 'hex')
+    : crypto.createHash('sha256').update(String(adminPass)).digest();
+
+  const isCurrentValid = currentHash.length === targetHash.length && crypto.timingSafeEqual(currentHash, targetHash);
+  if (!isCurrentValid) {
+    return res.status(401).json({
+      success: false,
+      message: 'বর্তমান পাসওয়ার্ডটি সঠিক নয়।'
+    });
+  }
+
+  config.customPassHash = crypto.createHash('sha256').update(String(newPassword)).digest('hex');
+  writeAdminConfig(config);
+  console.log('[Admin Security]: Admin password updated successfully.');
+  return res.json({
+    success: true,
+    message: 'অ্যাডমিন পাসওয়ার্ড সফলভাবে পরিবর্তন করা হয়েছে!'
+  });
+});
+
+// অ্যাডমিন স্টোর সেটিংস পড়া ও আপডেট
+app.get('/api/admin/settings', authenticateAdmin, (req, res) => {
+  const config = readAdminConfig();
+  return res.json({ success: true, settings: config.settings });
+});
+
+app.put('/api/admin/settings', authenticateAdmin, (req, res) => {
+  const body = req.body || {};
+  const config = readAdminConfig();
+  config.settings = {
+    ...config.settings,
+    storeName: String(body.storeName || config.settings.storeName).slice(0, 80),
+    supportEmail: String(body.supportEmail || config.settings.supportEmail).slice(0, 120),
+    hotline: String(body.hotline || config.settings.hotline).slice(0, 40),
+    whatsapp: String(body.whatsapp || config.settings.whatsapp).slice(0, 40),
+    dhakaDeliveryCharge: Math.max(0, Number(body.dhakaDeliveryCharge ?? config.settings.dhakaDeliveryCharge)),
+    outsideDeliveryCharge: Math.max(0, Number(body.outsideDeliveryCharge ?? config.settings.outsideDeliveryCharge)),
+    freeDeliveryMin: Math.max(0, Number(body.freeDeliveryMin ?? config.settings.freeDeliveryMin)),
+    orderAlerts: body.orderAlerts !== undefined ? Boolean(body.orderAlerts) : config.settings.orderAlerts,
+    maintenanceMode: body.maintenanceMode !== undefined ? Boolean(body.maintenanceMode) : config.settings.maintenanceMode
+  };
+  writeAdminConfig(config);
+  return res.json({
+    success: true,
+    message: 'স্টোর সেটিংস সফলভাবে সংরক্ষণ করা হয়েছে!',
+    settings: config.settings
   });
 });
 
