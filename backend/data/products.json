@@ -48,7 +48,7 @@
         "comment": "প্যাকেজিং খুবই চমৎকার ছিল। সম্পূর্ণ অক্ষত পেয়েছি।"
       }
     ],
-    "stock": 18,
+    "stock": 16,
     "sku": "ASBI-HONEY-SUND",
     "barcode": "880153399007",
     "video": "../assets/videos/honey-sundarban-01.mp4",
@@ -319,7 +319,7 @@
         "size": "৫০০ গ্রাম",
         "price": 880,
         "originalPrice": 980,
-        "stock": 19
+        "stock": 18
       },
       {
         "size": "১ কেজি",
@@ -336,7 +336,7 @@
         "comment": "মহিষের খাঁটি ঘি পাওয়া খুব কঠিন ছিল। অসাধারণ কোয়ালিটি।"
       }
     ],
-    "stock": 34,
+    "stock": 33,
     "sku": "ASBI-GHEE-BUFFA",
     "barcode": "880126868488",
     "video": "../assets/videos/ghee-buffalo-07.mp4",
