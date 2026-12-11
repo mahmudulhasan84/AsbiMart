@@ -470,8 +470,8 @@ function getSiteLang() {
 function syncSiteLangUi() {
   const lang = getSiteLang();
   const isBn = lang === 'bn';
-  const codeEl = document.getElementById('headerLangCode');
-  if (codeEl) codeEl.textContent = isBn ? 'BN' : 'EN';
+  const labelEl = document.getElementById('headerLangLabel');
+  if (labelEl) labelEl.textContent = isBn ? 'Bangla' : 'English';
 
   const optEn = document.getElementById('langOptEn');
   const optBn = document.getElementById('langOptBn');
@@ -530,8 +530,10 @@ function applySiteTheme(theme) {
   document.body.classList.toggle('asbi-dark', isDark);
   const icon = document.getElementById('siteThemeIcon');
   const label = document.getElementById('siteThemeLabel');
+  const subLabel = document.getElementById('siteThemeSubLabel');
   if (icon) icon.textContent = isDark ? '☀️' : '🌙';
-  if (label) label.textContent = isDark ? 'Light' : 'Night';
+  if (label) label.textContent = isDark ? 'Light Mode' : 'Night Mode';
+  if (subLabel) subLabel.textContent = isDark ? 'Switch to light theme' : 'Switch to dark theme';
 }
 
 function initSiteTheme() {

@@ -121,18 +121,17 @@
           <div id="mainSearchSuggestions" class="hidden absolute top-full left-0 right-0 mt-2 bg-white rounded-2xl shadow-2xl border border-slate-200 overflow-hidden z-[70] max-h-96 overflow-y-auto divide-y divide-slate-100"></div>
         </div>
 
-        <!-- ডানে অ্যাকশন বাটনসমূহ (Language, Night/Light Mode, Cart, More মেনু ও Sign In / Profile) -->
-        <div class="flex items-center gap-3.5 sm:gap-6 text-slate-900 font-brand">
+        <!-- ডানে অ্যাকশন বাটনসমূহ (Language, Cart, More মেনু ও Sign In / Profile) -->
+        <div class="flex items-center gap-4 sm:gap-6 text-slate-900 font-brand">
 
-          <!-- ০.১. Language Dropdown (English / বাংলা) -->
+          <!-- ০. Language Dropdown (English / Bangla) -->
           <div class="relative" id="langDropdownContainer">
-            <button type="button" id="langMenuBtn" onclick="toggleLangMenu(event)" class="flex flex-col items-center justify-center hover:text-[#1E3A8A] transition-all focus:outline-none p-1 rounded-xl hover:bg-slate-100 cursor-pointer" title="Select Language">
-              <div class="flex items-center gap-1 text-slate-800 hover:text-[#1E3A8A] transition-colors">
-                <span class="text-base leading-none">🌐</span>
-                <span id="headerLangCode" class="text-[11px] font-black tracking-tight">EN</span>
+            <button type="button" id="langMenuBtn" onclick="toggleLangMenu(event)" class="flex flex-col items-center justify-center hover:text-[#1E3A8A] transition-all focus:outline-none p-1 rounded-xl hover:bg-slate-100 cursor-pointer" title="Switch Language">
+              <div class="flex items-center gap-0.5 text-slate-800 hover:text-[#1E3A8A] transition-colors">
+                <span class="text-lg leading-none">🌐</span>
                 <svg class="w-3 h-3 stroke-current" fill="none" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M19 9l-7 7-7-7"/></svg>
               </div>
-              <span class="text-[11px] sm:text-xs font-semibold text-slate-800 mt-0.5 tracking-normal">Language</span>
+              <span id="headerLangLabel" class="text-xs sm:text-sm font-semibold text-slate-800 mt-0.5 tracking-normal">English</span>
             </button>
             <div id="langDropdownMenu" class="hidden absolute right-0 top-full mt-2 w-40 bg-white rounded-2xl shadow-2xl border border-slate-200 py-1.5 z-[75] divide-y divide-slate-100">
               <button type="button" onclick="setSiteLanguage('en')" id="langOptEn" class="w-full flex items-center justify-between px-3.5 py-2 text-xs font-bold text-[#1E3A8A] bg-blue-50/70 hover:bg-blue-50 transition-colors cursor-pointer">
@@ -140,17 +139,11 @@
                 <span class="lang-check-en text-emerald-600 font-black">✓</span>
               </button>
               <button type="button" onclick="setSiteLanguage('bn')" id="langOptBn" class="w-full flex items-center justify-between px-3.5 py-2 text-xs font-bold text-slate-700 hover:bg-blue-50 transition-colors cursor-pointer">
-                <span>🇧🇩 বাংলা</span>
+                <span>🇧🇩 Bangla</span>
                 <span class="lang-check-bn hidden text-emerald-600 font-black">✓</span>
               </button>
             </div>
           </div>
-
-          <!-- ০.২. Night / Light Mode Toggle -->
-          <button type="button" id="siteThemeToggleBtn" onclick="toggleSiteTheme()" class="flex flex-col items-center justify-center hover:text-[#1E3A8A] transition-all focus:outline-none p-1 rounded-xl hover:bg-slate-100 cursor-pointer" title="Toggle Night / Light Mode">
-            <span id="siteThemeIcon" class="text-lg leading-none">🌙</span>
-            <span id="siteThemeLabel" class="text-[11px] sm:text-xs font-semibold text-slate-800 mt-0.5 tracking-normal">Night</span>
-          </button>
 
           <!-- ১. Cart -->
           <button onclick="openCartDrawer()" class="flex flex-col items-center justify-center hover:text-emerald-700 transition-all group cursor-pointer">
@@ -240,6 +233,17 @@
                     <span class="block text-[11px] text-slate-400 font-normal">Frequently asked questions</span>
                   </div>
                 </a>
+              </div>
+
+              <!-- ৪. Night / Light Mode Toggle -->
+              <div class="p-1">
+                <button type="button" id="siteThemeToggleBtn" onclick="toggleSiteTheme()" class="w-full flex items-center gap-3 px-3 py-2.5 text-xs font-bold text-slate-700 hover:bg-slate-100 hover:text-blue-900 rounded-xl transition-colors text-left cursor-pointer">
+                  <span id="siteThemeIcon" class="w-8 h-8 rounded-lg bg-slate-100 text-slate-700 flex items-center justify-center flex-shrink-0 text-base">🌙</span>
+                  <div>
+                    <span id="siteThemeLabel" class="block text-slate-900 font-bold">Night Mode</span>
+                    <span id="siteThemeSubLabel" class="block text-[11px] text-slate-400 font-normal">Switch to dark theme</span>
+                  </div>
+                </button>
               </div>
             </div>
           </div>
