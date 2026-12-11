@@ -413,8 +413,8 @@ function generateSingleProductCardHtml(product) {
       <!-- নিচের অংশ: পণ্যের নাম, ছোট করে মূল্য এবং শুধুই অ্যাড টু কার্ট বোতাম -->
       <div class="asbi-card-body p-3.5 text-center flex flex-col justify-between flex-grow bg-white">
         <div onclick="openProductDetailPage('${product.id}')" class="cursor-pointer">
-          <h3 class="font-black text-slate-900 text-xs sm:text-sm leading-snug line-clamp-1 group-hover:text-[#1E3A8A] transition-colors font-bangla-title" title="${product.banglaName}">
-            ${product.banglaName}
+          <h3 class="font-black text-slate-900 text-xs sm:text-sm leading-snug line-clamp-1 group-hover:text-[#1E3A8A] transition-colors ${getSiteLang() === 'bn' ? 'font-bangla-title' : 'font-brand'}" title="${getSiteLang() === 'bn' ? product.banglaName : (product.name || product.banglaName)}">
+            ${getSiteLang() === 'bn' ? product.banglaName : (product.name || product.banglaName)}
           </h3>
           
           <!-- ছোট করে মূল্য (ইংরেজি সংখ্যায়) -->
@@ -436,10 +436,10 @@ function generateSingleProductCardHtml(product) {
           <button 
             onclick="addCardProductToCart('${product.id}'); event.stopPropagation();"
             class="w-full py-2 px-2 bg-emerald-50 hover:bg-emerald-600 text-emerald-800 hover:text-white font-bold text-xs rounded-xl border border-emerald-300 hover:border-emerald-600 transition-all flex items-center justify-center gap-1.5 font-brand shadow-2xs active:scale-95 group/btn"
-            title="কার্টে যোগ করুন"
+            title="${getSiteLang() === 'bn' ? 'কার্টে যোগ করুন' : 'Add to Cart'}"
           >
             <svg class="w-3.5 h-3.5 stroke-current transition-transform group-hover/btn:scale-110" fill="none" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"/></svg>
-            <span>Add to Cart</span>
+            <span>${getSiteLang() === 'bn' ? 'কার্টে যোগ করুন' : 'Add to Cart'}</span>
           </button>
         </div>
       </div>
@@ -484,7 +484,7 @@ function syncSiteLangUi() {
   if (checkEn) checkEn.classList.toggle('hidden', isBn);
   if (checkBn) checkBn.classList.toggle('hidden', !isBn);
 
-  // Sync Category Page Sidebar Static Labels
+  // Sync Category Page Sidebar Static Labels & Sort Dropdown
   const subHeading = document.getElementById('sidebarSubTypeHeading');
   const sortHeading = document.getElementById('sidebarSortHeading');
   if (subHeading) subHeading.textContent = isBn ? 'প্রোডাক্টের ধরন' : 'Product Types';
@@ -500,6 +500,54 @@ function syncSiteLangUi() {
     const key = btn.getAttribute('data-sidebar-sort');
     if (sortLabels[key]) btn.textContent = sortLabels[key];
   });
+
+  // Sync Header Search, Cart, More, Sign In, Nav Categories & Main Section Headings
+  const searchInp = document.getElementById('mainSearchInput');
+  if (searchInp) searchInp.placeholder = isBn ? 'পণ্য খুঁজুন (মধু, ঘি, পাঞ্জাবি, ঘড়ি...)' : 'Search in...';
+
+  const cartBtn = document.querySelector('button[onclick="openCartDrawer()"] > span:last-child');
+  if (cartBtn) cartBtn.textContent = isBn ? 'কার্ট' : 'Cart';
+
+  const moreBtn = document.querySelector('#moreMenuBtn > span:last-child');
+  if (moreBtn) moreBtn.textContent = isBn ? 'আরও' : 'More';
+
+  const signInLabel = document.getElementById('headerAuthLabel');
+  if (signInLabel && !localStorage.getItem('asbi_auth_token')) {
+    signInLabel.textContent = isBn ? 'সাইন ইন' : 'Sign In';
+  }
+
+  // Nav Bar Categories
+  const navMap = {
+    organic_grocery: isBn ? 'অর্গানিক ও গ্রোসারি' : 'Organic & Grocery',
+    fashion_dress: isBn ? 'ড্রেস ও ফ্যাশন' : 'Dress & Fashion',
+    accessories: isBn ? 'ঘড়ি ও ব্যাগ' : 'Watches & Bags',
+    personalcare: isBn ? 'পার্সোনাল কেয়ার' : 'Personal Care',
+    home_living: isBn ? 'হোম ও কিচেন' : 'Home & Kitchen',
+    gadgets_essentials: isBn ? 'গ্যাজেটস ও টেক' : 'Gadgets & Tech'
+  };
+  document.querySelectorAll('[data-nav-cat]').forEach(btn => {
+    const key = btn.getAttribute('data-nav-cat');
+    const span = btn.querySelector('span:first-child');
+    if (span && navMap[key]) span.textContent = navMap[key];
+  });
+
+  // Home Page Main Section Headings
+  const featHeading = document.querySelector('#featuredCategoriesList')?.closest('section')?.querySelector('h2');
+  if (featHeading) featHeading.textContent = isBn ? 'জনপ্রিয় ক্যাটাগরি' : 'Featured Categories';
+
+  const bestHeading = document.querySelector('#topProductsSection h2');
+  if (bestHeading) bestHeading.textContent = isBn ? 'সেরা বিক্রিত পণ্য' : 'Best Selling Products';
+
+  const ourHeading = document.querySelector('#ourProductsSection h2');
+  if (ourHeading) ourHeading.textContent = isBn ? 'আমাদের সকল পণ্য' : 'Our Products';
+
+  const catSortSelect = document.getElementById('catSortSelect');
+  if (catSortSelect && catSortSelect.options.length >= 4) {
+    catSortSelect.options[0].text = isBn ? 'ফিচার্ড (প্রোমো ভিডিও আগে)' : 'Featured (Promo Videos First)';
+    catSortSelect.options[1].text = isBn ? 'দাম: কম থেকে বেশি' : 'Price: Low to High';
+    catSortSelect.options[2].text = isBn ? 'দাম: বেশি থেকে কম' : 'Price: High to Low';
+    catSortSelect.options[3].text = isBn ? 'সর্বোচ্চ ডিসকাউন্ট' : 'Top Discount';
+  }
 }
 
 function toggleLangMenu(e) {
@@ -518,6 +566,8 @@ function setSiteLanguage(lang) {
   try { localStorage.setItem('asbi_site_lang', safeLang); } catch (e) {}
   closeLangMenu();
   syncSiteLangUi();
+  if (typeof renderFeaturedCategories === 'function') renderFeaturedCategories();
+  if (typeof renderTopProducts === 'function') renderTopProducts();
   if (typeof isOnCategoryPage === 'function' && isOnCategoryPage()) {
     renderCategoryPage(currentCategoryPageId, currentCategorySort);
   } else if (typeof renderProductGrid === 'function') {
@@ -548,17 +598,17 @@ function toggleSiteTheme() {
   applySiteTheme(next);
 }
 
-// ব্যানার ১: Organic Foods & Grocery (Clean: No top badge, no small subtext, Default English)
+// ব্যানার ১: Organic Foods & Grocery (Banner title always Bangla; CTA button switches EN/BN)
 function getAsbiMartBanner1Html() {
   const isBn = getSiteLang() === 'bn';
   return `
     <div id="asbimart-banner-1" class="relative w-full rounded-2xl sm:rounded-3xl overflow-hidden shadow-lg border border-amber-900/15 bg-gradient-to-r from-[#FFF8EC] via-[#FBF3E4] to-[#F3E5CE]">
       <div class="grid grid-cols-1 sm:grid-cols-12 items-center min-h-[240px] sm:min-h-[290px] md:min-h-[320px]">
         <div class="sm:col-span-6 p-5 sm:p-8 md:p-10 flex flex-col items-start justify-center z-10">
-          <h2 class="${isBn ? 'font-bangla-title' : 'font-brand'} text-2xl sm:text-3xl md:text-[38px] font-black leading-[1.2] tracking-tight text-slate-900">
-            ${isBn ? 'প্রকৃতির সেরা উপহার,' : 'Pure Gift of Nature,'}<br>
+          <h2 class="font-bangla-title text-2xl sm:text-3xl md:text-[38px] font-black leading-[1.2] tracking-tight text-slate-900">
+            প্রকৃতির সেরা উপহার,<br>
             <span class="inline-block mt-1.5 px-2.5 py-0.5 rounded-lg bg-amber-200/75 text-[#7A3E0A]">
-              ${isBn ? 'শতভাগ খাঁটি অর্গানিক!' : '100% Pure Organic!'}
+              শতভাগ খাঁটি অর্গানিক!
             </span>
           </h2>
           <div class="mt-5 sm:mt-6">
@@ -591,7 +641,7 @@ function getAsbiMartBanner1Html() {
   `;
 }
 
-// ব্যানার ২: Dress & Fashion (Clean: No top badge, no small subtext, Default English)
+// ব্যানার ২: Dress & Fashion (Banner title always Bangla; CTA button switches EN/BN)
 function getAsbiMartBanner2Html() {
   const isBn = getSiteLang() === 'bn';
   return `
@@ -615,10 +665,10 @@ function getAsbiMartBanner2Html() {
         </div>
 
         <div class="sm:col-span-6 p-5 sm:p-8 md:p-10 flex flex-col items-start sm:items-end text-left sm:text-right justify-center z-10 order-1 sm:order-2">
-          <h2 class="${isBn ? 'font-bangla-title' : 'font-brand'} text-2xl sm:text-3xl md:text-[38px] font-black leading-[1.2] tracking-tight text-slate-900">
-            ${isBn ? 'আভিজাত্য ও স্টাইলে' : 'Elegance & Style,'}<br>
+          <h2 class="font-bangla-title text-2xl sm:text-3xl md:text-[38px] font-black leading-[1.2] tracking-tight text-slate-900">
+            আভিজাত্য ও স্টাইলে<br>
             <span class="inline-block mt-1.5 px-2.5 py-0.5 rounded-lg bg-indigo-200/75 text-[#1E3A8A]">
-              ${isBn ? 'অনন্য ফ্যাশন কালেকশন!' : 'Unique Fashion Collection!'}
+              অনন্য ফ্যাশন কালেকশন!
             </span>
           </h2>
 
@@ -634,17 +684,17 @@ function getAsbiMartBanner2Html() {
   `;
 }
 
-// ব্যানার ৩: Bags, Watches & Accessories (Clean: No top badge, no small subtext, Default English)
+// ব্যানার ৩: Bags, Watches & Accessories (Banner title always Bangla; CTA button switches EN/BN)
 function getAsbiMartBanner3Html() {
   const isBn = getSiteLang() === 'bn';
   return `
     <div id="asbimart-banner-3" class="relative w-full rounded-2xl sm:rounded-3xl overflow-hidden shadow-lg border border-stone-800/15 bg-gradient-to-r from-[#F5EFE6] via-[#FAF7F2] to-[#E7E5E4]">
       <div class="grid grid-cols-1 sm:grid-cols-12 items-center min-h-[240px] sm:min-h-[290px] md:min-h-[320px]">
         <div class="sm:col-span-6 p-5 sm:p-8 md:p-10 flex flex-col items-start justify-center z-10">
-          <h2 class="${isBn ? 'font-bangla-title' : 'font-brand'} text-2xl sm:text-3xl md:text-[38px] font-black leading-[1.2] tracking-tight text-slate-900">
-            ${isBn ? 'ব্যক্তিত্বে আভিজাত্যের ছোঁয়া,' : 'Touch of Luxury,'}<br>
+          <h2 class="font-bangla-title text-2xl sm:text-3xl md:text-[38px] font-black leading-[1.2] tracking-tight text-slate-900">
+            ব্যক্তিত্বে আভিজাত্যের ছোঁয়া,<br>
             <span class="inline-block mt-1.5 px-2.5 py-0.5 rounded-lg bg-amber-200/75 text-[#78350F]">
-              ${isBn ? 'ঘড়ি, ব্যাগ ও অ্যাক্সেসরিজ!' : 'Watches, Bags & Accessories!'}
+              ঘড়ি, ব্যাগ ও অ্যাক্সেসরিজ!
             </span>
           </h2>
 
@@ -674,7 +724,7 @@ function getAsbiMartBanner3Html() {
   `;
 }
 
-// ব্যানার ৪: Beauty & Personal Care (Clean: No top badge, no small subtext, Default English)
+// ব্যানার ৪: Beauty & Personal Care (Banner title always Bangla; CTA button switches EN/BN)
 function getAsbiMartBanner4Html() {
   const isBn = getSiteLang() === 'bn';
   return `
@@ -695,10 +745,10 @@ function getAsbiMartBanner4Html() {
         </div>
 
         <div class="sm:col-span-6 p-5 sm:p-8 md:p-10 flex flex-col items-start sm:items-end text-left sm:text-right justify-center z-10 order-1 sm:order-2">
-          <h2 class="${isBn ? 'font-bangla-title' : 'font-brand'} text-2xl sm:text-3xl md:text-[38px] font-black leading-[1.2] tracking-tight text-slate-900">
-            ${isBn ? 'প্রাকৃতিক যত্নে সতেজ ও উজ্জ্বল,' : 'Fresh & Radiant Naturally,'}<br>
+          <h2 class="font-bangla-title text-2xl sm:text-3xl md:text-[38px] font-black leading-[1.2] tracking-tight text-slate-900">
+            প্রাকৃতিক যত্নে সতেজ ও উজ্জ্বল,<br>
             <span class="inline-block mt-1.5 px-2.5 py-0.5 rounded-lg bg-emerald-200/80 text-[#065F46]">
-              ${isBn ? 'হার্বাল বিউটি ও স্কিন কেয়ার!' : 'Herbal Beauty & Skincare!'}
+              হার্বাল বিউটি ও স্কিন কেয়ার!
             </span>
           </h2>
 
@@ -714,17 +764,17 @@ function getAsbiMartBanner4Html() {
   `;
 }
 
-// ব্যানার ৫: Home, Kitchen & Living (Clean: No top badge, no small subtext, Default English)
+// ব্যানার ৫: Home, Kitchen & Living (Banner title always Bangla; CTA button switches EN/BN)
 function getAsbiMartBanner5Html() {
   const isBn = getSiteLang() === 'bn';
   return `
     <div id="asbimart-banner-5" class="relative w-full rounded-2xl sm:rounded-3xl overflow-hidden shadow-lg border border-emerald-900/15 bg-gradient-to-r from-[#ECFDF5] via-[#FAF7F0] to-[#FEF3C7]">
       <div class="grid grid-cols-1 sm:grid-cols-12 items-center min-h-[240px] sm:min-h-[290px] md:min-h-[320px]">
         <div class="sm:col-span-6 p-5 sm:p-8 md:p-10 flex flex-col items-start justify-center z-10">
-          <h2 class="${isBn ? 'font-bangla-title' : 'font-brand'} text-2xl sm:text-3xl md:text-[38px] font-black leading-[1.2] tracking-tight text-slate-900">
-            ${isBn ? 'ঘর ও রান্নাঘর সাজান আধুনিকতায়,' : 'Modernize Your Home,'}<br>
+          <h2 class="font-bangla-title text-2xl sm:text-3xl md:text-[38px] font-black leading-[1.2] tracking-tight text-slate-900">
+            ঘর ও রান্নাঘর সাজান আধুনিকতায়,<br>
             <span class="inline-block mt-1.5 px-2.5 py-0.5 rounded-lg bg-emerald-200/75 text-[#065F46]">
-              ${isBn ? 'হোম ও কিচেন কালেকশন!' : 'Home & Kitchen Collection!'}
+              হোম ও কিচেন কালেকশন!
             </span>
           </h2>
 
@@ -757,7 +807,7 @@ function getAsbiMartBanner5Html() {
   `;
 }
 
-// ব্যানার ৬: Gadgets & Electronics (Clean: No top badge, no small subtext, Default English)
+// ব্যানার ৬: Gadgets & Electronics (Banner title always Bangla; CTA button switches EN/BN)
 function getAsbiMartBanner6Html() {
   const isBn = getSiteLang() === 'bn';
   return `
@@ -778,10 +828,10 @@ function getAsbiMartBanner6Html() {
         </div>
 
         <div class="sm:col-span-6 p-5 sm:p-8 md:p-10 flex flex-col items-start sm:items-end text-left sm:text-right justify-center z-10 order-1 sm:order-2">
-          <h2 class="${isBn ? 'font-bangla-title' : 'font-brand'} text-2xl sm:text-3xl md:text-[38px] font-black leading-[1.2] tracking-tight text-slate-900">
-            ${isBn ? 'স্মার্ট লাইফস্টাইলের সেরা সঙ্গী,' : 'Smart Lifestyle Companion,'}<br>
+          <h2 class="font-bangla-title text-2xl sm:text-3xl md:text-[38px] font-black leading-[1.2] tracking-tight text-slate-900">
+            স্মার্ট লাইফস্টাইলের সেরা সঙ্গী,<br>
             <span class="inline-block mt-1.5 px-2.5 py-0.5 rounded-lg bg-blue-200/75 text-[#1E3A8A]">
-              ${isBn ? 'প্রিমিয়াম গ্যাজেটস ও টেক!' : 'Premium Gadgets & Tech!'}
+              প্রিমিয়াম গ্যাজেটস ও টেক!
             </span>
           </h2>
 
@@ -875,24 +925,22 @@ function renderProductGrid(customProducts = null, bannerText = null) {
               ${cat.icon}
             </div>
             <div>
-              <h3 class="text-lg sm:text-xl font-black text-slate-900 tracking-tight font-brand">
-                ${cat.englishName}
+              <h3 class="text-lg sm:text-xl font-black text-slate-900 tracking-tight ${getSiteLang() === 'bn' ? 'font-bangla' : 'font-brand'}">
+                ${getSiteLang() === 'bn' ? (cat.banglaName || cat.englishName) : cat.englishName}
               </h3>
             </div>
           </div>
           
-          <!-- ৫টির বেশি পণ্য থাকলে View All বোতাম -->
+          <!-- ৫টির বেশি পণ্য থাকলে View All বোতাম (সংখ্যা ছাড়া) -->
           ${catProducts.length > 5 ? `
             <button 
               onclick="toggleCategoryExpand('${cat.id}')" 
               class="text-xs sm:text-sm font-bold text-[#1E3A8A] hover:text-blue-900 bg-blue-50/80 hover:bg-blue-100 px-3 sm:px-4 py-1.5 rounded-full border border-blue-200 transition-all flex items-center gap-1.5 shadow-2xs"
             >
-              <span>${isExpanded ? 'Show Less' : `View All (${toBanglaNum(catProducts.length)})`}</span>
+              <span>${isExpanded ? (getSiteLang() === 'bn' ? 'সংক্ষিপ্ত করুন' : 'Show Less') : (getSiteLang() === 'bn' ? 'সব দেখুন' : 'View All')}</span>
               <svg class="w-3.5 h-3.5 transition-transform ${isExpanded ? 'rotate-180' : ''}" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M19 9l-7 7-7-7"/></svg>
             </button>
-          ` : `
-            <span class="text-xs font-semibold text-slate-400 font-brand">${toBanglaNum(catProducts.length)} Products</span>
-          `}
+          ` : ''}
         </div>
 
         <!-- পণ্যের গ্রিড (এক সারিতে ৫টি পণ্য) -->
