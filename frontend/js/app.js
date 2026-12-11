@@ -456,26 +456,112 @@ function handleOrderClick(event) {
   }
 }
 
-// ব্যানার ১: Organic Foods & Grocery
+// ============================================================================
+// Site Language (Default: English 'en', Optional: Bangla 'bn') & Night/Light Theme
+// ============================================================================
+function getSiteLang() {
+  try {
+    return localStorage.getItem('asbi_site_lang') === 'bn' ? 'bn' : 'en';
+  } catch (e) {
+    return 'en';
+  }
+}
+
+function syncSiteLangUi() {
+  const lang = getSiteLang();
+  const isBn = lang === 'bn';
+  const codeEl = document.getElementById('headerLangCode');
+  if (codeEl) codeEl.textContent = isBn ? 'BN' : 'EN';
+
+  const optEn = document.getElementById('langOptEn');
+  const optBn = document.getElementById('langOptBn');
+  const checkEn = document.querySelector('.lang-check-en');
+  const checkBn = document.querySelector('.lang-check-bn');
+  if (optEn) optEn.classList.toggle('bg-blue-50/70', !isBn);
+  if (optEn) optEn.classList.toggle('text-[#1E3A8A]', !isBn);
+  if (optBn) optBn.classList.toggle('bg-blue-50/70', isBn);
+  if (optBn) optBn.classList.toggle('text-[#1E3A8A]', isBn);
+  if (checkEn) checkEn.classList.toggle('hidden', isBn);
+  if (checkBn) checkBn.classList.toggle('hidden', !isBn);
+
+  // Sync Category Page Sidebar Static Labels
+  const subHeading = document.getElementById('sidebarSubTypeHeading');
+  const sortHeading = document.getElementById('sidebarSortHeading');
+  if (subHeading) subHeading.textContent = isBn ? 'প্রোডাক্টের ধরন' : 'Product Types';
+  if (sortHeading) sortHeading.textContent = isBn ? 'সর্টিং' : 'Sort By';
+
+  const sortLabels = {
+    featured: isBn ? '🎬 প্রোমো ভিডিও ও ফিচার্ড' : '🎬 Featured (Videos First)',
+    price_asc: isBn ? '💰 কম থেকে বেশি দাম' : '💰 Price: Low to High',
+    price_desc: isBn ? '💎 বেশি থেকে কম দাম' : '💎 Price: High to Low',
+    discount: isBn ? '🔥 সর্বোচ্চ ডিসকাউন্ট' : '🔥 Top Discount'
+  };
+  document.querySelectorAll('[data-sidebar-sort]').forEach(btn => {
+    const key = btn.getAttribute('data-sidebar-sort');
+    if (sortLabels[key]) btn.textContent = sortLabels[key];
+  });
+}
+
+function toggleLangMenu(e) {
+  if (e) e.stopPropagation();
+  const menu = document.getElementById('langDropdownMenu');
+  if (menu) menu.classList.toggle('hidden');
+}
+
+function closeLangMenu() {
+  const menu = document.getElementById('langDropdownMenu');
+  if (menu) menu.classList.add('hidden');
+}
+
+function setSiteLanguage(lang) {
+  const safeLang = lang === 'bn' ? 'bn' : 'en';
+  try { localStorage.setItem('asbi_site_lang', safeLang); } catch (e) {}
+  closeLangMenu();
+  syncSiteLangUi();
+  if (typeof isOnCategoryPage === 'function' && isOnCategoryPage()) {
+    renderCategoryPage(currentCategoryPageId, currentCategorySort);
+  } else if (typeof renderProductGrid === 'function') {
+    renderProductGrid();
+  }
+}
+
+function applySiteTheme(theme) {
+  const isDark = theme === 'dark';
+  document.body.classList.toggle('asbi-dark', isDark);
+  const icon = document.getElementById('siteThemeIcon');
+  const label = document.getElementById('siteThemeLabel');
+  if (icon) icon.textContent = isDark ? '☀️' : '🌙';
+  if (label) label.textContent = isDark ? 'Light' : 'Night';
+}
+
+function initSiteTheme() {
+  let saved = 'light';
+  try { saved = localStorage.getItem('asbi_site_theme') || 'light'; } catch (e) {}
+  applySiteTheme(saved);
+}
+
+function toggleSiteTheme() {
+  const next = document.body.classList.contains('asbi-dark') ? 'light' : 'dark';
+  try { localStorage.setItem('asbi_site_theme', next); } catch (e) {}
+  applySiteTheme(next);
+}
+
+// ব্যানার ১: Organic Foods & Grocery (Clean: No top badge, no small subtext, Default English)
 function getAsbiMartBanner1Html() {
+  const isBn = getSiteLang() === 'bn';
   return `
     <div id="asbimart-banner-1" class="relative w-full rounded-2xl sm:rounded-3xl overflow-hidden shadow-lg border border-amber-900/15 bg-gradient-to-r from-[#FFF8EC] via-[#FBF3E4] to-[#F3E5CE]">
-      <div class="grid grid-cols-1 sm:grid-cols-12 items-center min-h-[250px] sm:min-h-[310px] md:min-h-[340px]">
+      <div class="grid grid-cols-1 sm:grid-cols-12 items-center min-h-[240px] sm:min-h-[290px] md:min-h-[320px]">
         <div class="sm:col-span-6 p-5 sm:p-8 md:p-10 flex flex-col items-start justify-center z-10">
-          <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-amber-100 border border-amber-300/80 text-amber-900 text-[11px] sm:text-xs font-extrabold tracking-wide mb-2.5 shadow-sm font-brand">
-            <span>🍯</span>
-            <span>Organic Foods &amp; Grocery</span>
-          </div>
-          <h2 class="font-bangla-title text-2xl sm:text-3xl md:text-[38px] font-black leading-[1.22] tracking-tight text-slate-900">
-            প্রকৃতির সেরা উপহার,<br>
-            <span class="inline-block mt-1 px-2.5 py-0.5 rounded-lg bg-amber-200/75 text-[#7A3E0A]">শতভাগ খাঁটি অর্গানিক!</span>
+          <h2 class="${isBn ? 'font-bangla-title' : 'font-brand'} text-2xl sm:text-3xl md:text-[38px] font-black leading-[1.2] tracking-tight text-slate-900">
+            ${isBn ? 'প্রকৃতির সেরা উপহার,' : 'Pure Gift of Nature,'}<br>
+            <span class="inline-block mt-1.5 px-2.5 py-0.5 rounded-lg bg-amber-200/75 text-[#7A3E0A]">
+              ${isBn ? 'শতভাগ খাঁটি অর্গানিক!' : '100% Pure Organic!'}
+            </span>
           </h2>
-          <p class="mt-2.5 text-xs sm:text-sm text-slate-700 font-medium leading-relaxed max-w-md">
-            সুন্দরবনের কাঁচা মধু, পাবনার দানাদার গাওয়া ঘি, ঘানিভাঙা সরিষার তেল ও প্রিমিয়াম ড্রাই ফ্রুটস।
-          </p>
-          <div class="mt-4 sm:mt-6">
+          <div class="mt-5 sm:mt-6">
             <a href="category.html?cat=organic_grocery" onclick="filterAndScrollToCategory('organic_grocery'); return false;" class="order-btn-warm order-btn-sheen inline-flex items-center gap-2 px-5 sm:px-7 py-2.5 sm:py-3 rounded-full text-xs sm:text-sm md:text-base font-bold tracking-wide transition">
-              <span>অর্গানিক পণ্য দেখুন</span>
+              <span>${isBn ? 'অর্গানিক পণ্য দেখুন' : 'Shop Organic Foods'}</span>
               <span>→</span>
             </a>
           </div>
@@ -483,17 +569,17 @@ function getAsbiMartBanner1Html() {
         <div class="sm:col-span-6 h-full p-3 sm:p-4 md:p-5 flex items-center justify-center">
           <div class="grid grid-cols-12 grid-rows-2 gap-2 sm:gap-3 w-full h-[210px] sm:h-[275px] md:h-[300px]">
             <div class="col-span-7 row-span-2 rounded-xl overflow-hidden shadow-md ring-2 ring-white/90">
-              <img src="https://images.unsplash.com/photo-1558642452-9d2a7deb7f62?auto=format&amp;fit=crop&amp;w=700&amp;q=85" onerror="this.src='https://placehold.co/600x600/F3DFC1/5A3512?text=Pure+Honey'" alt="সুন্দরবনের কাঁচা মধু" class="w-full h-full object-cover hover:scale-105 transition duration-500">
+              <img src="https://images.unsplash.com/photo-1558642452-9d2a7deb7f62?auto=format&amp;fit=crop&amp;w=700&amp;q=85" onerror="this.src='https://placehold.co/600x600/F3DFC1/5A3512?text=Pure+Honey'" alt="Pure Raw Honey" class="w-full h-full object-cover hover:scale-105 transition duration-500">
             </div>
             <div class="col-span-5 row-span-1 rounded-xl overflow-hidden shadow-md ring-2 ring-white/90">
-              <img src="https://images.unsplash.com/photo-1514537193821-ed4955693802?auto=format&amp;fit=crop&amp;w=500&amp;q=85" onerror="this.src='https://placehold.co/400x300/EFE4D2/5A3512?text=Mixed+Nuts'" alt="প্রিমিয়াম ড্রাই ফ্রুটস ও বাদাম" class="w-full h-full object-cover hover:scale-105 transition duration-500">
+              <img src="https://images.unsplash.com/photo-1514537193821-ed4955693802?auto=format&amp;fit=crop&amp;w=500&amp;q=85" onerror="this.src='https://placehold.co/400x300/EFE4D2/5A3512?text=Mixed+Nuts'" alt="Premium Dry Fruits & Nuts" class="w-full h-full object-cover hover:scale-105 transition duration-500">
             </div>
             <div class="col-span-5 row-span-1 grid grid-cols-2 gap-2 sm:gap-3">
               <div class="rounded-xl overflow-hidden shadow-md ring-2 ring-white/90">
-                <img src="https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?auto=format&amp;fit=crop&amp;w=400&amp;q=85" onerror="this.src='https://placehold.co/300x300/F7E6A3/6B4F00?text=Pure+Oil'" alt="ঘানিভাঙা সরিষার তেল" class="w-full h-full object-cover hover:scale-105 transition duration-500">
+                <img src="https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?auto=format&amp;fit=crop&amp;w=400&amp;q=85" onerror="this.src='https://placehold.co/300x300/F7E6A3/6B4F00?text=Pure+Oil'" alt="Cold Pressed Mustard Oil" class="w-full h-full object-cover hover:scale-105 transition duration-500">
               </div>
               <div class="rounded-xl overflow-hidden shadow-md ring-2 ring-white/90">
-                <img src="https://images.unsplash.com/photo-1589985270826-4b7bb135bc9d?auto=format&amp;fit=crop&amp;w=400&amp;q=85" onerror="this.src='https://placehold.co/300x300/FEF3C7/78350F?text=Pure+Ghee'" alt="পাবনার দানাদার গাওয়া ঘি" class="w-full h-full object-cover hover:scale-105 transition duration-500">
+                <img src="https://images.unsplash.com/photo-1589985270826-4b7bb135bc9d?auto=format&amp;fit=crop&amp;w=400&amp;q=85" onerror="this.src='https://placehold.co/300x300/FEF3C7/78350F?text=Pure+Ghee'" alt="Pure Organic Ghee" class="w-full h-full object-cover hover:scale-105 transition duration-500">
               </div>
             </div>
           </div>
@@ -503,48 +589,40 @@ function getAsbiMartBanner1Html() {
   `;
 }
 
-// ক্যাটাগরি-ভিত্তিক প্রমোশনাল ব্যানার ২ থেকে ৬ (প্রতিটি ক্যাটাগরির নিজস্ব পণ্য ও ডিজাইনসহ)
+// ব্যানার ২: Dress & Fashion (Clean: No top badge, no small subtext, Default English)
 function getAsbiMartBanner2Html() {
+  const isBn = getSiteLang() === 'bn';
   return `
     <div id="asbimart-banner-2" class="relative w-full rounded-2xl sm:rounded-3xl overflow-hidden shadow-lg border border-indigo-900/15 bg-gradient-to-l from-[#EEF2FF] via-[#F8F7F4] to-[#E0E7FF]">
-      <div class="grid grid-cols-1 sm:grid-cols-12 items-center min-h-[250px] sm:min-h-[310px] md:min-h-[340px]">
-        <!-- Left: 2x2 Dress & Fashion Product Grid (No Human Faces) -->
+      <div class="grid grid-cols-1 sm:grid-cols-12 items-center min-h-[240px] sm:min-h-[290px] md:min-h-[320px]">
         <div class="sm:col-span-6 h-full p-3 sm:p-4 md:p-5 flex items-center justify-center order-2 sm:order-1">
           <div class="grid grid-cols-2 grid-rows-2 gap-2 sm:gap-3 w-full h-[210px] sm:h-[275px] md:h-[300px]">
             <div class="rounded-xl overflow-hidden shadow-md ring-2 ring-white/90">
-              <img src="https://images.unsplash.com/photo-1603400521630-9f2de124b33b?auto=format&amp;fit=crop&amp;w=600&amp;q=85" onerror="this.src='https://placehold.co/400x300/E0E7FF/1E3A8A?text=Fashion+Apparel'" alt="প্রিমিয়াম ফ্যাশন কালেকশন" class="w-full h-full object-cover hover:scale-105 transition duration-500">
+              <img src="https://images.unsplash.com/photo-1603400521630-9f2de124b33b?auto=format&amp;fit=crop&amp;w=600&amp;q=85" onerror="this.src='https://placehold.co/400x300/E0E7FF/1E3A8A?text=Fashion+Apparel'" alt="Fashion Apparel" class="w-full h-full object-cover hover:scale-105 transition duration-500">
             </div>
             <div class="rounded-xl overflow-hidden shadow-md ring-2 ring-white/90">
-              <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&amp;fit=crop&amp;w=500&amp;q=85" onerror="this.src='https://placehold.co/400x300/FEE2E2/991B1B?text=Sport+Sneakers'" alt="স্পোর্টস রানিং স্নিকার্স" class="w-full h-full object-cover hover:scale-105 transition duration-500">
+              <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&amp;fit=crop&amp;w=500&amp;q=85" onerror="this.src='https://placehold.co/400x300/FEE2E2/991B1B?text=Sport+Sneakers'" alt="Running Sneakers" class="w-full h-full object-cover hover:scale-105 transition duration-500">
             </div>
             <div class="rounded-xl overflow-hidden shadow-md ring-2 ring-white/90">
-              <img src="https://images.unsplash.com/photo-1600269452121-4f2416e55c28?auto=format&amp;fit=crop&amp;w=500&amp;q=85" onerror="this.src='https://placehold.co/400x300/F1F5F9/1E293B?text=White+Sneakers'" alt="হোয়াইট ক্যাজুয়াল স্নিকার্স" class="w-full h-full object-cover hover:scale-105 transition duration-500">
+              <img src="https://images.unsplash.com/photo-1600269452121-4f2416e55c28?auto=format&amp;fit=crop&amp;w=500&amp;q=85" onerror="this.src='https://placehold.co/400x300/F1F5F9/1E293B?text=White+Sneakers'" alt="Casual Sneakers" class="w-full h-full object-cover hover:scale-105 transition duration-500">
             </div>
             <div class="rounded-xl overflow-hidden shadow-md ring-2 ring-white/90">
-              <img src="https://images.unsplash.com/photo-1629937757554-84e1271f0507?auto=format&amp;fit=crop&amp;w=500&amp;q=85" onerror="this.src='https://placehold.co/400x300/E2E8F0/0F172A?text=Leather+Shoes'" alt="ক্লাসিক ব্ল্যাক লেদার জুতা" class="w-full h-full object-cover hover:scale-105 transition duration-500">
+              <img src="https://images.unsplash.com/photo-1629937757554-84e1271f0507?auto=format&amp;fit=crop&amp;w=500&amp;q=85" onerror="this.src='https://placehold.co/400x300/E2E8F0/0F172A?text=Leather+Shoes'" alt="Leather Shoes" class="w-full h-full object-cover hover:scale-105 transition duration-500">
             </div>
           </div>
         </div>
 
-        <!-- Right: Category Badge + Highlighted Headline + Subtext + CTA -->
         <div class="sm:col-span-6 p-5 sm:p-8 md:p-10 flex flex-col items-start sm:items-end text-left sm:text-right justify-center z-10 order-1 sm:order-2">
-          <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-indigo-100 border border-indigo-300/80 text-[#1E3A8A] text-[11px] sm:text-xs font-extrabold tracking-wide mb-2.5 shadow-sm font-brand">
-            <span>👔</span>
-            <span>Dress &amp; Fashion</span>
-          </div>
-
-          <h2 class="font-bangla-title text-2xl sm:text-3xl md:text-[38px] font-black leading-[1.22] tracking-tight text-slate-900">
-            আভিজাত্য ও স্টাইলে<br>
-            <span class="inline-block mt-1 px-2.5 py-0.5 rounded-lg bg-indigo-200/75 text-[#1E3A8A]">অনন্য ফ্যাশন কালেকশন!</span>
+          <h2 class="${isBn ? 'font-bangla-title' : 'font-brand'} text-2xl sm:text-3xl md:text-[38px] font-black leading-[1.2] tracking-tight text-slate-900">
+            ${isBn ? 'আভিজাত্য ও স্টাইলে' : 'Elegance & Style,'}<br>
+            <span class="inline-block mt-1.5 px-2.5 py-0.5 rounded-lg bg-indigo-200/75 text-[#1E3A8A]">
+              ${isBn ? 'অনন্য ফ্যাশন কালেকশন!' : 'Unique Fashion Collection!'}
+            </span>
           </h2>
 
-          <p class="mt-2.5 text-xs sm:text-sm text-slate-700 font-medium leading-relaxed max-w-md">
-            প্রিমিয়াম কটন পাঞ্জাবি, ফরমাল ও ক্যাজুয়াল শার্ট এবং ট্রেন্ডি স্নিকার্স ও লেদার শু।
-          </p>
-
-          <div class="mt-4 sm:mt-6">
+          <div class="mt-5 sm:mt-6">
             <a href="category.html?cat=fashion_dress" onclick="filterAndScrollToCategory('fashion_dress'); return false;" class="order-btn-navy order-btn-sheen inline-flex items-center gap-2 px-5 sm:px-7 py-2.5 sm:py-3 rounded-full text-xs sm:text-sm md:text-base font-bold tracking-wide transition">
-              <span>ফ্যাশন কালেকশন দেখুন</span>
+              <span>${isBn ? 'ফ্যাশন কালেকশন দেখুন' : 'Shop Dress & Fashion'}</span>
               <span>→</span>
             </a>
           </div>
@@ -554,45 +632,38 @@ function getAsbiMartBanner2Html() {
   `;
 }
 
+// ব্যানার ৩: Bags, Watches & Accessories (Clean: No top badge, no small subtext, Default English)
 function getAsbiMartBanner3Html() {
+  const isBn = getSiteLang() === 'bn';
   return `
     <div id="asbimart-banner-3" class="relative w-full rounded-2xl sm:rounded-3xl overflow-hidden shadow-lg border border-stone-800/15 bg-gradient-to-r from-[#F5EFE6] via-[#FAF7F2] to-[#E7E5E4]">
-      <div class="grid grid-cols-1 sm:grid-cols-12 items-center min-h-[250px] sm:min-h-[310px] md:min-h-[340px]">
-        <!-- Left: Category Badge + Highlighted Headline + Subtext + CTA -->
+      <div class="grid grid-cols-1 sm:grid-cols-12 items-center min-h-[240px] sm:min-h-[290px] md:min-h-[320px]">
         <div class="sm:col-span-6 p-5 sm:p-8 md:p-10 flex flex-col items-start justify-center z-10">
-          <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-stone-200/80 border border-stone-400/50 text-stone-900 text-[11px] sm:text-xs font-extrabold tracking-wide mb-2.5 shadow-sm font-brand">
-            <span>⌚</span>
-            <span>Bags, Watches &amp; Accessories</span>
-          </div>
-
-          <h2 class="font-bangla-title text-2xl sm:text-3xl md:text-[38px] font-black leading-[1.22] tracking-tight text-slate-900">
-            ব্যক্তিত্বে আভিজাত্যের ছোঁয়া,<br>
-            <span class="inline-block mt-1 px-2.5 py-0.5 rounded-lg bg-amber-200/75 text-[#78350F]">ঘড়ি, ব্যাগ ও অ্যাক্সেসরিজ!</span>
+          <h2 class="${isBn ? 'font-bangla-title' : 'font-brand'} text-2xl sm:text-3xl md:text-[38px] font-black leading-[1.2] tracking-tight text-slate-900">
+            ${isBn ? 'ব্যক্তিত্বে আভিজাত্যের ছোঁয়া,' : 'Touch of Luxury,'}<br>
+            <span class="inline-block mt-1.5 px-2.5 py-0.5 rounded-lg bg-amber-200/75 text-[#78350F]">
+              ${isBn ? 'ঘড়ি, ব্যাগ ও অ্যাক্সেসরিজ!' : 'Watches, Bags & Accessories!'}
+            </span>
           </h2>
 
-          <p class="mt-2.5 text-xs sm:text-sm text-slate-700 font-medium leading-relaxed max-w-md">
-            লাক্সারি এনালগ ও ক্রোনোগ্রাফ ঘড়ি, খাঁটি চামড়ার ব্যাগ, সানগ্লাস ও রয়্যাল পারফিউম।
-          </p>
-
-          <div class="mt-4 sm:mt-6">
+          <div class="mt-5 sm:mt-6">
             <a href="category.html?cat=accessories" onclick="filterAndScrollToCategory('accessories'); return false;" class="order-btn-warm order-btn-sheen inline-flex items-center gap-2 px-5 sm:px-7 py-2.5 sm:py-3 rounded-full text-xs sm:text-sm md:text-base font-bold tracking-wide transition">
-              <span>অ্যাক্সেসরিজ দেখুন</span>
+              <span>${isBn ? 'অ্যাক্সেসরিজ দেখুন' : 'Shop Accessories'}</span>
               <span>→</span>
             </a>
           </div>
         </div>
 
-        <!-- Right: 3-Column Staggered Vertical Strip (Watch + Leather Bag + Sunglasses) -->
         <div class="sm:col-span-6 h-full p-3 sm:p-4 md:p-5 flex items-center justify-center">
           <div class="grid grid-cols-3 gap-2 sm:gap-3 w-full h-[210px] sm:h-[275px] md:h-[300px]">
             <div class="rounded-xl overflow-hidden shadow-md ring-2 ring-white/90 translate-y-2">
-              <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&amp;fit=crop&amp;w=500&amp;q=85" onerror="this.src='https://placehold.co/300x500/F5F5F4/1C1917?text=Watch'" alt="মিনিমালিস্ট ক্লাসিক এনালগ ঘড়ি" class="w-full h-full object-cover hover:scale-105 transition duration-500">
+              <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&amp;fit=crop&amp;w=500&amp;q=85" onerror="this.src='https://placehold.co/300x500/F5F5F4/1C1917?text=Watch'" alt="Classic Watch" class="w-full h-full object-cover hover:scale-105 transition duration-500">
             </div>
             <div class="rounded-xl overflow-hidden shadow-lg ring-2 ring-amber-300/90 -translate-y-1">
-              <img src="https://images.unsplash.com/photo-1605733513597-a8f8341084e6?auto=format&amp;fit=crop&amp;w=500&amp;q=85" onerror="this.src='https://placehold.co/300x500/FEF3C7/78350F?text=Leather+Bag'" alt="প্রিমিয়াম লেদার হ্যান্ডব্যাগ" class="w-full h-full object-cover hover:scale-105 transition duration-500">
+              <img src="https://images.unsplash.com/photo-1605733513597-a8f8341084e6?auto=format&amp;fit=crop&amp;w=500&amp;q=85" onerror="this.src='https://placehold.co/300x500/FEF3C7/78350F?text=Leather+Bag'" alt="Leather Bag" class="w-full h-full object-cover hover:scale-105 transition duration-500">
             </div>
             <div class="rounded-xl overflow-hidden shadow-md ring-2 ring-white/90 translate-y-2">
-              <img src="https://images.unsplash.com/photo-1577803645773-f96470509666?auto=format&amp;fit=crop&amp;w=500&amp;q=85" onerror="this.src='https://placehold.co/300x500/E7E5E4/1C1917?text=Sunglasses'" alt="পোলারাইজড এভিয়েটর সানগ্লাস" class="w-full h-full object-cover hover:scale-105 transition duration-500">
+              <img src="https://images.unsplash.com/photo-1577803645773-f96470509666?auto=format&amp;fit=crop&amp;w=500&amp;q=85" onerror="this.src='https://placehold.co/300x500/E7E5E4/1C1917?text=Sunglasses'" alt="Aviator Sunglasses" class="w-full h-full object-cover hover:scale-105 transition duration-500">
             </div>
           </div>
         </div>
@@ -601,44 +672,37 @@ function getAsbiMartBanner3Html() {
   `;
 }
 
+// ব্যানার ৪: Beauty & Personal Care (Clean: No top badge, no small subtext, Default English)
 function getAsbiMartBanner4Html() {
+  const isBn = getSiteLang() === 'bn';
   return `
     <div id="asbimart-banner-4" class="relative w-full rounded-2xl sm:rounded-3xl overflow-hidden shadow-lg border border-emerald-900/15 bg-gradient-to-l from-[#ECFEFF] via-[#F4FBF9] to-[#D1FAE5]">
-      <div class="grid grid-cols-1 sm:grid-cols-12 items-center min-h-[250px] sm:min-h-[310px] md:min-h-[340px]">
-        <!-- Left: 1+2 Botanical Skincare Bottle Collage (Product-Only, No Faces) -->
+      <div class="grid grid-cols-1 sm:grid-cols-12 items-center min-h-[240px] sm:min-h-[290px] md:min-h-[320px]">
         <div class="sm:col-span-6 h-full p-3 sm:p-4 md:p-5 flex items-center justify-center order-2 sm:order-1">
           <div class="grid grid-cols-12 grid-rows-2 gap-2 sm:gap-3 w-full h-[210px] sm:h-[275px] md:h-[300px]">
             <div class="col-span-7 row-span-2 rounded-xl overflow-hidden shadow-md ring-2 ring-white/90">
-              <img src="https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&amp;fit=crop&amp;w=700&amp;q=85" onerror="this.src='https://placehold.co/600x600/D1FAE5/065F46?text=Personal+Care'" alt="অর্গানিক স্কিন কেয়ার কালেকশন" class="w-full h-full object-cover hover:scale-105 transition duration-500">
+              <img src="https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&amp;fit=crop&amp;w=700&amp;q=85" onerror="this.src='https://placehold.co/600x600/D1FAE5/065F46?text=Personal+Care'" alt="Organic Skincare Collection" class="w-full h-full object-cover hover:scale-105 transition duration-500">
             </div>
             <div class="col-span-5 row-span-1 rounded-xl overflow-hidden shadow-md ring-2 ring-white/90">
-              <img src="https://images.unsplash.com/photo-1608248597279-f99d160bfcbc?auto=format&amp;fit=crop&amp;w=500&amp;q=85" onerror="this.src='https://placehold.co/400x300/CCFBF1/0F766E?text=Tea+Tree+Care'" alt="টি ট্রি ফেসওয়াশ ও সিরাম" class="w-full h-full object-cover hover:scale-105 transition duration-500">
+              <img src="https://images.unsplash.com/photo-1608248597279-f99d160bfcbc?auto=format&amp;fit=crop&amp;w=500&amp;q=85" onerror="this.src='https://placehold.co/400x300/CCFBF1/0F766E?text=Tea+Tree+Care'" alt="Face Wash & Serum" class="w-full h-full object-cover hover:scale-105 transition duration-500">
             </div>
             <div class="col-span-5 row-span-1 rounded-xl overflow-hidden shadow-md ring-2 ring-white/90">
-              <img src="https://images.unsplash.com/photo-1630077318421-5ceace7f0676?auto=format&amp;fit=crop&amp;w=500&amp;q=85" onerror="this.src='https://placehold.co/400x300/ECFDF5/065F46?text=Hair+Oil'" alt="রোজমেরি ও আমন্ড হেয়ার অয়েল" class="w-full h-full object-cover hover:scale-105 transition duration-500">
+              <img src="https://images.unsplash.com/photo-1630077318421-5ceace7f0676?auto=format&amp;fit=crop&amp;w=500&amp;q=85" onerror="this.src='https://placehold.co/400x300/ECFDF5/065F46?text=Hair+Oil'" alt="Herbal Hair Oil" class="w-full h-full object-cover hover:scale-105 transition duration-500">
             </div>
           </div>
         </div>
 
-        <!-- Right: Category Badge + Highlighted Headline + Subtext + CTA -->
         <div class="sm:col-span-6 p-5 sm:p-8 md:p-10 flex flex-col items-start sm:items-end text-left sm:text-right justify-center z-10 order-1 sm:order-2">
-          <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-100 border border-emerald-300/80 text-emerald-900 text-[11px] sm:text-xs font-extrabold tracking-wide mb-2.5 shadow-sm font-brand">
-            <span>🧴</span>
-            <span>Beauty &amp; Personal Care</span>
-          </div>
-
-          <h2 class="font-bangla-title text-2xl sm:text-3xl md:text-[38px] font-black leading-[1.22] tracking-tight text-slate-900">
-            প্রাকৃতিক যত্নে সতেজ ও উজ্জ্বল,<br>
-            <span class="inline-block mt-1 px-2.5 py-0.5 rounded-lg bg-emerald-200/80 text-[#065F46]">হার্বাল বিউটি ও স্কিন কেয়ার!</span>
+          <h2 class="${isBn ? 'font-bangla-title' : 'font-brand'} text-2xl sm:text-3xl md:text-[38px] font-black leading-[1.2] tracking-tight text-slate-900">
+            ${isBn ? 'প্রাকৃতিক যত্নে সতেজ ও উজ্জ্বল,' : 'Fresh & Radiant Naturally,'}<br>
+            <span class="inline-block mt-1.5 px-2.5 py-0.5 rounded-lg bg-emerald-200/80 text-[#065F46]">
+              ${isBn ? 'হার্বাল বিউটি ও স্কিন কেয়ার!' : 'Herbal Beauty & Skincare!'}
+            </span>
           </h2>
 
-          <p class="mt-2.5 text-xs sm:text-sm text-slate-700 font-medium leading-relaxed max-w-md">
-            ভিটামিন সি গ্লো সিরাম, রোজমেরি হেয়ার অয়েল, চারকোল ফেসওয়াশ ও হার্বাল শ্যাম্পু।
-          </p>
-
-          <div class="mt-4 sm:mt-6">
+          <div class="mt-5 sm:mt-6">
             <a href="category.html?cat=personalcare" onclick="filterAndScrollToCategory('personalcare'); return false;" class="order-btn-green order-btn-sheen inline-flex items-center gap-2 px-5 sm:px-7 py-2.5 sm:py-3 rounded-full text-xs sm:text-sm md:text-base font-bold tracking-wide transition">
-              <span>পার্সোনাল কেয়ার দেখুন</span>
+              <span>${isBn ? 'পার্সোনাল কেয়ার দেখুন' : 'Shop Personal Care'}</span>
               <span>→</span>
             </a>
           </div>
@@ -648,48 +712,41 @@ function getAsbiMartBanner4Html() {
   `;
 }
 
+// ব্যানার ৫: Home, Kitchen & Living (Clean: No top badge, no small subtext, Default English)
 function getAsbiMartBanner5Html() {
+  const isBn = getSiteLang() === 'bn';
   return `
     <div id="asbimart-banner-5" class="relative w-full rounded-2xl sm:rounded-3xl overflow-hidden shadow-lg border border-emerald-900/15 bg-gradient-to-r from-[#ECFDF5] via-[#FAF7F0] to-[#FEF3C7]">
-      <div class="grid grid-cols-1 sm:grid-cols-12 items-center min-h-[250px] sm:min-h-[310px] md:min-h-[340px]">
-        <!-- Left: Category Badge + Highlighted Headline + Subtext + CTA -->
+      <div class="grid grid-cols-1 sm:grid-cols-12 items-center min-h-[240px] sm:min-h-[290px] md:min-h-[320px]">
         <div class="sm:col-span-6 p-5 sm:p-8 md:p-10 flex flex-col items-start justify-center z-10">
-          <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-teal-100 border border-teal-300/80 text-teal-900 text-[11px] sm:text-xs font-extrabold tracking-wide mb-2.5 shadow-sm font-brand">
-            <span>🏠</span>
-            <span>Home, Kitchen &amp; Living</span>
-          </div>
-
-          <h2 class="font-bangla-title text-2xl sm:text-3xl md:text-[38px] font-black leading-[1.22] tracking-tight text-slate-900">
-            ঘর ও রান্নাঘর সাজান আধুনিকতায়,<br>
-            <span class="inline-block mt-1 px-2.5 py-0.5 rounded-lg bg-emerald-200/75 text-[#065F46]">হোম ও কিচেন কালেকশন!</span>
+          <h2 class="${isBn ? 'font-bangla-title' : 'font-brand'} text-2xl sm:text-3xl md:text-[38px] font-black leading-[1.2] tracking-tight text-slate-900">
+            ${isBn ? 'ঘর ও রান্নাঘর সাজান আধুনিকতায়,' : 'Modernize Your Home,'}<br>
+            <span class="inline-block mt-1.5 px-2.5 py-0.5 rounded-lg bg-emerald-200/75 text-[#065F46]">
+              ${isBn ? 'হোম ও কিচেন কালেকশন!' : 'Home & Kitchen Collection!'}
+            </span>
           </h2>
 
-          <p class="mt-2.5 text-xs sm:text-sm text-slate-700 font-medium leading-relaxed max-w-md">
-            নন-স্টিক গ্রানাইট কুকওয়্যার, সিরামিক ডিনার সেট, কটন বেডশিট ও নর্ডিক টেবিল ল্যাম্প।
-          </p>
-
-          <div class="mt-4 sm:mt-6">
+          <div class="mt-5 sm:mt-6">
             <a href="category.html?cat=home_living" onclick="filterAndScrollToCategory('home_living'); return false;" class="order-btn-green order-btn-sheen inline-flex items-center gap-2 px-5 sm:px-7 py-2.5 sm:py-3 rounded-full text-xs sm:text-sm md:text-base font-bold tracking-wide transition">
-              <span>হোম ও কিচেন দেখুন</span>
+              <span>${isBn ? 'হোম ও কিচেন দেখুন' : 'Shop Home & Kitchen'}</span>
               <span>→</span>
             </a>
           </div>
         </div>
 
-        <!-- Right: 2x2 Home & Kitchen Product Grid -->
         <div class="sm:col-span-6 h-full p-3 sm:p-4 md:p-5 flex items-center justify-center">
           <div class="grid grid-cols-2 grid-rows-2 gap-2 sm:gap-3 w-full h-[210px] sm:h-[275px] md:h-[300px]">
             <div class="rounded-xl overflow-hidden shadow-md ring-2 ring-white/90">
-              <img src="https://images.unsplash.com/photo-1592156328757-ae2941276b2c?auto=format&amp;fit=crop&amp;w=500&amp;q=85" onerror="this.src='https://placehold.co/400x300/D1FAE5/065F46?text=Granite+Pan'" alt="নন-স্টিক গ্রানাইট ফ্রাইং প্যান" class="w-full h-full object-cover hover:scale-105 transition duration-500">
+              <img src="https://images.unsplash.com/photo-1592156328757-ae2941276b2c?auto=format&amp;fit=crop&amp;w=500&amp;q=85" onerror="this.src='https://placehold.co/400x300/D1FAE5/065F46?text=Granite+Pan'" alt="Granite Cookware" class="w-full h-full object-cover hover:scale-105 transition duration-500">
             </div>
             <div class="rounded-xl overflow-hidden shadow-md ring-2 ring-white/90">
-              <img src="https://images.unsplash.com/photo-1550252225-69800809ba78?auto=format&amp;fit=crop&amp;w=500&amp;q=85" onerror="this.src='https://placehold.co/400x300/FEF3C7/92400E?text=Cotton+Bedsheet'" alt="কিং সাইজ কটন বেডশিট সেট" class="w-full h-full object-cover hover:scale-105 transition duration-500">
+              <img src="https://images.unsplash.com/photo-1550252225-69800809ba78?auto=format&amp;fit=crop&amp;w=500&amp;q=85" onerror="this.src='https://placehold.co/400x300/FEF3C7/92400E?text=Cotton+Bedsheet'" alt="Cotton Bedsheet" class="w-full h-full object-cover hover:scale-105 transition duration-500">
             </div>
             <div class="rounded-xl overflow-hidden shadow-md ring-2 ring-white/90">
-              <img src="https://images.unsplash.com/photo-1488381397757-59d6261610f4?auto=format&amp;fit=crop&amp;w=500&amp;q=85" onerror="this.src='https://placehold.co/400x300/F1F5F9/1E293B?text=Ceramic+Mug'" alt="সিরামিক কফি মগ সেট" class="w-full h-full object-cover hover:scale-105 transition duration-500">
+              <img src="https://images.unsplash.com/photo-1488381397757-59d6261610f4?auto=format&amp;fit=crop&amp;w=500&amp;q=85" onerror="this.src='https://placehold.co/400x300/F1F5F9/1E293B?text=Ceramic+Mug'" alt="Ceramic Mug Set" class="w-full h-full object-cover hover:scale-105 transition duration-500">
             </div>
             <div class="rounded-xl overflow-hidden shadow-md ring-2 ring-white/90">
-              <img src="https://images.unsplash.com/photo-1632244189802-05ddea4709ec?auto=format&amp;fit=crop&amp;w=500&amp;q=85" onerror="this.src='https://placehold.co/400x300/ECFDF5/065F46?text=Table+Lamp'" alt="নর্ডিক উডেন টেবিল ল্যাম্প" class="w-full h-full object-cover hover:scale-105 transition duration-500">
+              <img src="https://images.unsplash.com/photo-1632244189802-05ddea4709ec?auto=format&amp;fit=crop&amp;w=500&amp;q=85" onerror="this.src='https://placehold.co/400x300/ECFDF5/065F46?text=Table+Lamp'" alt="Nordic Table Lamp" class="w-full h-full object-cover hover:scale-105 transition duration-500">
             </div>
           </div>
         </div>
@@ -698,44 +755,37 @@ function getAsbiMartBanner5Html() {
   `;
 }
 
+// ব্যানার ৬: Gadgets & Electronics (Clean: No top badge, no small subtext, Default English)
 function getAsbiMartBanner6Html() {
+  const isBn = getSiteLang() === 'bn';
   return `
     <div id="asbimart-banner-6" class="relative w-full rounded-2xl sm:rounded-3xl overflow-hidden shadow-lg border border-blue-900/15 bg-gradient-to-l from-[#EFF6FF] via-[#F8FAFC] to-[#DBEAFE]">
-      <div class="grid grid-cols-1 sm:grid-cols-12 items-center min-h-[250px] sm:min-h-[310px] md:min-h-[340px]">
-        <!-- Left: 3-Column Staggered Vertical Tech Strip (Earbuds + Speaker + Power Bank) -->
+      <div class="grid grid-cols-1 sm:grid-cols-12 items-center min-h-[240px] sm:min-h-[290px] md:min-h-[320px]">
         <div class="sm:col-span-6 h-full p-3 sm:p-4 md:p-5 flex items-center justify-center order-2 sm:order-1">
           <div class="grid grid-cols-3 gap-2 sm:gap-3 w-full h-[210px] sm:h-[275px] md:h-[300px]">
             <div class="rounded-xl overflow-hidden shadow-md ring-2 ring-white/90 translate-y-2">
-              <img src="https://images.unsplash.com/photo-1606220588913-b3aacb4d2f46?auto=format&amp;fit=crop&amp;w=500&amp;q=85" onerror="this.src='https://placehold.co/300x500/DBEAFE/1E3A8A?text=Earbuds'" alt="ওয়্যারলেস ব্লুটুথ ইয়ারবাডস" class="w-full h-full object-cover hover:scale-105 transition duration-500">
+              <img src="https://images.unsplash.com/photo-1606220588913-b3aacb4d2f46?auto=format&amp;fit=crop&amp;w=500&amp;q=85" onerror="this.src='https://placehold.co/300x500/DBEAFE/1E3A8A?text=Earbuds'" alt="Wireless Earbuds" class="w-full h-full object-cover hover:scale-105 transition duration-500">
             </div>
             <div class="rounded-xl overflow-hidden shadow-lg ring-2 ring-blue-300/90 -translate-y-1">
-              <img src="https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?auto=format&amp;fit=crop&amp;w=500&amp;q=85" onerror="this.src='https://placehold.co/300x500/E0E7FF/1E3A8A?text=Bluetooth+Speaker'" alt="পোর্টেবল ব্লুটুথ স্পিকার" class="w-full h-full object-cover hover:scale-105 transition duration-500">
+              <img src="https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?auto=format&amp;fit=crop&amp;w=500&amp;q=85" onerror="this.src='https://placehold.co/300x500/E0E7FF/1E3A8A?text=Bluetooth+Speaker'" alt="Bluetooth Speaker" class="w-full h-full object-cover hover:scale-105 transition duration-500">
             </div>
             <div class="rounded-xl overflow-hidden shadow-md ring-2 ring-white/90 translate-y-2">
-              <img src="https://images.unsplash.com/photo-1593259037198-c720f4420d7f?auto=format&amp;fit=crop&amp;w=500&amp;q=85" onerror="this.src='https://placehold.co/300x500/EFF6FF/1E3A8A?text=Power+Bank'" alt="২০,০০০mAh ফাস্ট পাওয়ার ব্যাংক" class="w-full h-full object-cover hover:scale-105 transition duration-500">
+              <img src="https://images.unsplash.com/photo-1593259037198-c720f4420d7f?auto=format&amp;fit=crop&amp;w=500&amp;q=85" onerror="this.src='https://placehold.co/300x500/EFF6FF/1E3A8A?text=Power+Bank'" alt="Fast Power Bank" class="w-full h-full object-cover hover:scale-105 transition duration-500">
             </div>
           </div>
         </div>
 
-        <!-- Right: Category Badge + Highlighted Headline + Subtext + CTA -->
         <div class="sm:col-span-6 p-5 sm:p-8 md:p-10 flex flex-col items-start sm:items-end text-left sm:text-right justify-center z-10 order-1 sm:order-2">
-          <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-blue-100 border border-blue-300/80 text-[#1E3A8A] text-[11px] sm:text-xs font-extrabold tracking-wide mb-2.5 shadow-sm font-brand">
-            <span>🎧</span>
-            <span>Gadgets &amp; Electronics</span>
-          </div>
-
-          <h2 class="font-bangla-title text-2xl sm:text-3xl md:text-[38px] font-black leading-[1.22] tracking-tight text-slate-900">
-            স্মার্ট লাইফস্টাইলের সেরা সঙ্গী,<br>
-            <span class="inline-block mt-1 px-2.5 py-0.5 rounded-lg bg-blue-200/75 text-[#1E3A8A]">প্রিমিয়াম গ্যাজেটস ও টেক!</span>
+          <h2 class="${isBn ? 'font-bangla-title' : 'font-brand'} text-2xl sm:text-3xl md:text-[38px] font-black leading-[1.2] tracking-tight text-slate-900">
+            ${isBn ? 'স্মার্ট লাইফস্টাইলের সেরা সঙ্গী,' : 'Smart Lifestyle Companion,'}<br>
+            <span class="inline-block mt-1.5 px-2.5 py-0.5 rounded-lg bg-blue-200/75 text-[#1E3A8A]">
+              ${isBn ? 'প্রিমিয়াম গ্যাজেটস ও টেক!' : 'Premium Gadgets & Tech!'}
+            </span>
           </h2>
 
-          <p class="mt-2.5 text-xs sm:text-sm text-slate-700 font-medium leading-relaxed max-w-md">
-            ANC ওয়্যারলেস ইয়ারবাডস, ২০,০০০mAh ফাস্ট পাওয়ার ব্যাংক, ব্লুটুথ স্পিকার ও স্মার্ট গ্যাজেট।
-          </p>
-
-          <div class="mt-4 sm:mt-6">
+          <div class="mt-5 sm:mt-6">
             <a href="category.html?cat=gadgets_essentials" onclick="filterAndScrollToCategory('gadgets_essentials'); return false;" class="order-btn-navy order-btn-sheen inline-flex items-center gap-2 px-5 sm:px-7 py-2.5 sm:py-3 rounded-full text-xs sm:text-sm md:text-base font-bold tracking-wide transition">
-              <span>গ্যাজেটস ও টেক দেখুন</span>
+              <span>${isBn ? 'গ্যাজেটস ও টেক দেখুন' : 'Shop Gadgets & Tech'}</span>
               <span>→</span>
             </a>
           </div>
@@ -968,50 +1018,50 @@ let currentCategorySubType = 'all';
 
 const CATEGORY_SUBTYPES = {
   organic_grocery: [
-    { id: 'all', label: 'সব অর্গানিক পণ্য', match: () => true },
-    { id: 'honey', label: '🍯 খাঁটি মধু', match: p => p.category === 'honey' },
-    { id: 'oil_ghee', label: '🧈 ঘি ও ঘানিভাঙা তেল', match: p => p.category === 'ghee' || p.category === 'oil' },
-    { id: 'nuts', label: '🥜 বাদাম ও খেজুর', match: p => p.category === 'nuts' },
-    { id: 'superfood', label: '🌱 সুপারফুড ও বীজ', match: p => p.category === 'superfood' },
-    { id: 'spices', label: '🍵 মসলা ও অর্গানিক চা', match: p => p.category === 'spices' }
+    { id: 'all', label: 'All Organic Products', labelBn: 'সব অর্গানিক পণ্য', match: () => true },
+    { id: 'honey', label: '🍯 Pure Honey', labelBn: '🍯 খাঁটি মধু', match: p => p.category === 'honey' },
+    { id: 'oil_ghee', label: '🧈 Ghee & Mustard Oil', labelBn: '🧈 ঘি ও ঘানিভাঙা তেল', match: p => p.category === 'ghee' || p.category === 'oil' },
+    { id: 'nuts', label: '🥜 Nuts & Dates', labelBn: '🥜 বাদাম ও খেজুর', match: p => p.category === 'nuts' },
+    { id: 'superfood', label: '🌱 Superfoods & Seeds', labelBn: '🌱 সুপারফুড ও বীজ', match: p => p.category === 'superfood' },
+    { id: 'spices', label: '🍵 Spices & Organic Tea', labelBn: '🍵 মসলা ও অর্গানিক চা', match: p => p.category === 'spices' }
   ],
   fashion_dress: [
-    { id: 'all', label: 'সব ড্রেস ও ফ্যাশন', match: () => true },
-    { id: 'panjabi', label: '👔 পাঞ্জাবি কালেকশন', match: p => p.id.includes('panjabi') },
-    { id: 'shirt', label: '👕 ফরমাল ও ক্যাজুয়াল শার্ট', match: p => p.id.includes('shirt') },
-    { id: 'women_ethnic', label: '👗 শাড়ি, কুর্তি ও থ্রি-পিস', match: p => /saree|kurti|salwar|abaya/.test(p.id) },
-    { id: 'shoes', label: '👟 জুতা ও স্নিকার্স', match: p => p.id.includes('shoes') }
+    { id: 'all', label: 'All Dress & Fashion', labelBn: 'সব ড্রেস ও ফ্যাশন', match: () => true },
+    { id: 'panjabi', label: '👔 Panjabi Collection', labelBn: '👔 পাঞ্জাবি কালেকশন', match: p => p.id.includes('panjabi') },
+    { id: 'shirt', label: '👕 Formal & Casual Shirts', labelBn: '👕 ফরমাল ও ক্যাজুয়াল শার্ট', match: p => p.id.includes('shirt') },
+    { id: 'women_ethnic', label: '👗 Saree, Kurti & 3-Piece', labelBn: '👗 শাড়ি, কুর্তি ও থ্রি-পিস', match: p => /saree|kurti|salwar|abaya/.test(p.id) },
+    { id: 'shoes', label: '👟 Shoes & Sneakers', labelBn: '👟 জুতা ও স্নিকার্স', match: p => p.id.includes('shoes') }
   ],
   accessories: [
-    { id: 'all', label: 'সব ঘড়ি ও এক্সেসরিজ', match: () => true },
-    { id: 'watch', label: '⌚ হাতঘড়ি কালেকশন', match: p => p.id.includes('watch') },
-    { id: 'bag', label: '🎒 ব্যাকপ্যাক ও হ্যান্ডব্যাগ', match: p => p.id.includes('bag') },
-    { id: 'wallet', label: '👛 লেদার মানিব্যাগ', match: p => p.id.includes('wallet') },
-    { id: 'sunglasses', label: '🕶️ সানগ্লাস', match: p => p.id.includes('sunglasses') },
-    { id: 'perfume', label: '✨ পারফিউম ও আতর', match: p => p.id.includes('perfume') }
+    { id: 'all', label: 'All Watches & Bags', labelBn: 'সব ঘড়ি ও এক্সেসরিজ', match: () => true },
+    { id: 'watch', label: '⌚ Wrist Watches', labelBn: '⌚ হাতঘড়ি কালেকশন', match: p => p.id.includes('watch') },
+    { id: 'bag', label: '🎒 Backpacks & Handbags', labelBn: '🎒 ব্যাকপ্যাক ও হ্যান্ডব্যাগ', match: p => p.id.includes('bag') },
+    { id: 'wallet', label: '👛 Leather Wallets', labelBn: '👛 লেদার মানিব্যাগ', match: p => p.id.includes('wallet') },
+    { id: 'sunglasses', label: '🕶️ Sunglasses', labelBn: '🕶️ সানগ্লাস', match: p => p.id.includes('sunglasses') },
+    { id: 'perfume', label: '✨ Perfumes & Attar', labelBn: '✨ পারফিউম ও আতর', match: p => p.id.includes('perfume') }
   ],
   personalcare: [
-    { id: 'all', label: 'সব পার্সোনাল কেয়ার', match: () => true },
-    { id: 'facewash', label: '🧼 ফেসওয়াশ ও ক্লিনজার', match: p => p.id.includes('facewash') },
-    { id: 'shampoo', label: '🧴 হার্বাল শ্যাম্পু', match: p => p.id.includes('shampoo') },
-    { id: 'hair_beard_oil', label: '💧 হেয়ার ও বিয়ার্ড অয়েল', match: p => /hairoil|beard-oil|neem-oil/.test(p.id) },
-    { id: 'serum_sunscreen', label: '✨ সিরাম, জেল ও সানস্ক্রিন', match: p => /serum|sunscreen|aloe|ubtan|lotion|rosewater/.test(p.id) },
-    { id: 'soap_oral', label: '🌿 অর্গানিক সাবান ও টুথপেস্ট', match: p => /soap|toothpaste|lipbalm|tea-tree/.test(p.id) }
+    { id: 'all', label: 'All Personal Care', labelBn: 'সব পার্সোনাল কেয়ার', match: () => true },
+    { id: 'facewash', label: '🧼 Face Wash & Cleanser', labelBn: '🧼 ফেসওয়াশ ও ক্লিনজার', match: p => p.id.includes('facewash') },
+    { id: 'shampoo', label: '🧴 Herbal Shampoo', labelBn: '🧴 হার্বাল শ্যাম্পু', match: p => p.id.includes('shampoo') },
+    { id: 'hair_beard_oil', label: '💧 Hair & Beard Oil', labelBn: '💧 হেয়ার ও বিয়ার্ড অয়েল', match: p => /hairoil|beard-oil|neem-oil/.test(p.id) },
+    { id: 'serum_sunscreen', label: '✨ Serums, Gels & Sunscreen', labelBn: '✨ সিরাম, জেল ও সানস্ক্রিন', match: p => /serum|sunscreen|aloe|ubtan|lotion|rosewater/.test(p.id) },
+    { id: 'soap_oral', label: '🌿 Organic Soap & Toothpaste', labelBn: '🌿 অর্গানিক সাবান ও টুথপেস্ট', match: p => /soap|toothpaste|lipbalm|tea-tree/.test(p.id) }
   ],
   home_living: [
-    { id: 'all', label: 'সব হোম ও কিচেন', match: () => true },
-    { id: 'cookware', label: '🍳 ফ্রাইং প্যান ও কুকওয়্যার', match: p => /pan|cookware/.test(p.id) },
-    { id: 'bottles', label: '🥤 পানির বোতল ও ফ্লাস্ক', match: p => /bottle|mug|lunchbox/.test(p.id) },
-    { id: 'dinnerware', label: '🍽️ সিরামিক ডিনার সেট', match: p => p.id.includes('dinnerware') },
-    { id: 'bedding', label: '🛏️ বেডশিট ও বালিশ', match: p => /bedsheet|pillow/.test(p.id) },
-    { id: 'decor_prayer', label: '🕌 ল্যাম্প ও জায়নামাজ', match: p => /lamp|jainamaz/.test(p.id) }
+    { id: 'all', label: 'All Home & Kitchen', labelBn: 'সব হোম ও কিচেন', match: () => true },
+    { id: 'cookware', label: '🍳 Cookware & Pans', labelBn: '🍳 ফ্রাইং প্যান ও কুকওয়্যার', match: p => /pan|cookware/.test(p.id) },
+    { id: 'bottles', label: '🥤 Bottles & Flasks', labelBn: '🥤 পানির বোতল ও ফ্লাস্ক', match: p => /bottle|mug|lunchbox/.test(p.id) },
+    { id: 'dinnerware', label: '🍽️ Ceramic Dinnerware', labelBn: '🍽️ সিরামিক ডিনার সেট', match: p => p.id.includes('dinnerware') },
+    { id: 'bedding', label: '🛏️ Bedsheets & Pillows', labelBn: '🛏️ বেডশিট ও বালিশ', match: p => /bedsheet|pillow/.test(p.id) },
+    { id: 'decor_prayer', label: '🕌 Lamps & Prayer Mats', labelBn: '🕌 ল্যাম্প ও জায়নামাজ', match: p => /lamp|jainamaz/.test(p.id) }
   ],
   gadgets_essentials: [
-    { id: 'all', label: 'সব গ্যাজেট ও টেক', match: () => true },
-    { id: 'audio', label: '🎧 ইয়ারবাডস, হেডফোন ও স্পিকার', match: p => /earbuds|headphones|speaker|neckband/.test(p.id) },
-    { id: 'power', label: '🔋 পাওয়ার ব্যাংক ও চার্জার', match: p => /powerbank|charger/.test(p.id) },
-    { id: 'computer', label: '💻 ইউএসবি হাব, কেবল ও মাউস', match: p => /cable|powerstrip|hub|mouse/.test(p.id) },
-    { id: 'appliances', label: '⚡ ইলেকট্রিক কেটলি ও ডেস্ক ল্যাম্প', match: p => /kettle|lamp/.test(p.id) }
+    { id: 'all', label: 'All Gadgets & Tech', labelBn: 'সব গ্যাজেট ও টেক', match: () => true },
+    { id: 'audio', label: '🎧 Earbuds & Speakers', labelBn: '🎧 ইয়ারবাডস, হেডফোন ও স্পিকার', match: p => /earbuds|headphones|speaker|neckband/.test(p.id) },
+    { id: 'power', label: '🔋 Power Banks & Chargers', labelBn: '🔋 পাওয়ার ব্যাংক ও চার্জার', match: p => /powerbank|charger/.test(p.id) },
+    { id: 'computer', label: '💻 USB Hubs, Cables & Mouse', labelBn: '💻 ইউএসবি হাব, কেবল ও মাউস', match: p => /cable|powerstrip|hub|mouse/.test(p.id) },
+    { id: 'appliances', label: '⚡ Kettles & Desk Lamps', labelBn: '⚡ ইলেকট্রিক কেটলি ও ডেস্ক ল্যাম্প', match: p => /kettle|lamp/.test(p.id) }
   ]
 };
 
@@ -1020,13 +1070,13 @@ function getSubTypesForCategory(catId) {
   if (CATEGORY_SUBTYPES[catId]) return CATEGORY_SUBTYPES[catId];
   if (cfg.navKey && CATEGORY_SUBTYPES[cfg.navKey]) return CATEGORY_SUBTYPES[cfg.navKey];
   return [
-    { id: 'all', label: 'সব ক্যাটাগরি', match: () => true },
-    { id: 'organic', label: '🍯 Organic & Grocery', match: p => ['honey', 'ghee', 'oil', 'nuts', 'superfood', 'spices'].includes(p.category) },
-    { id: 'dress', label: '👔 Dress & Fashion', match: p => p.category === 'dress' },
-    { id: 'accessories', label: '⌚ Watches & Bags', match: p => p.category === 'accessories' },
-    { id: 'personalcare', label: '🌿 Personal Care', match: p => p.category === 'personalcare' },
-    { id: 'home_living', label: '🏠 Home & Kitchen', match: p => p.category === 'home_living' },
-    { id: 'gadgets_essentials', label: '🎧 Gadgets & Tech', match: p => p.category === 'gadgets_essentials' }
+    { id: 'all', label: 'All Categories', labelBn: 'সব ক্যাটাগরি', match: () => true },
+    { id: 'organic', label: '🍯 Organic & Grocery', labelBn: '🍯 অর্গানিক ও গ্রোসারি', match: p => ['honey', 'ghee', 'oil', 'nuts', 'superfood', 'spices'].includes(p.category) },
+    { id: 'dress', label: '👔 Dress & Fashion', labelBn: '👔 ড্রেস ও ফ্যাশন', match: p => p.category === 'dress' },
+    { id: 'accessories', label: '⌚ Watches & Bags', labelBn: '⌚ ঘড়ি ও ব্যাগ', match: p => p.category === 'accessories' },
+    { id: 'personalcare', label: '🌿 Personal Care', labelBn: '🌿 পার্সোনাল কেয়ার', match: p => p.category === 'personalcare' },
+    { id: 'home_living', label: '🏠 Home & Kitchen', labelBn: '🏠 হোম ও কিচেন', match: p => p.category === 'home_living' },
+    { id: 'gadgets_essentials', label: '🎧 Gadgets & Tech', labelBn: '🎧 গ্যাজেটস ও টেক', match: p => p.category === 'gadgets_essentials' }
   ];
 }
 
@@ -1059,21 +1109,21 @@ function renderCategorySidebar(catId) {
   const subTypes = getSubTypesForCategory(catId);
 
   if (subListEl) {
+    const isBn = getSiteLang() === 'bn';
     subListEl.innerHTML = subTypes.map(sub => {
-      const count = baseProducts.filter(sub.match).length;
       const isActive = currentCategorySubType === sub.id;
+      const text = isBn && sub.labelBn ? sub.labelBn : sub.label;
       return `
         <button
           type="button"
           onclick="selectCategorySubType('${sub.id}')"
-          class="w-auto lg:w-full flex items-center justify-between gap-2 px-3 py-2 rounded-xl text-xs font-bold transition-all cursor-pointer ${
+          class="w-auto lg:w-full flex items-center justify-start gap-2 px-3 py-2 rounded-xl text-xs font-bold transition-all cursor-pointer ${
             isActive
               ? 'bg-[#1E3A8A] text-white shadow-sm'
               : 'bg-slate-50 hover:bg-blue-50 text-slate-700 hover:text-[#1E3A8A] border border-slate-200/70'
           }"
         >
-          <span class="truncate">${sub.label}</span>
-          <span class="px-1.5 py-0.5 rounded-full text-[10px] font-black ${isActive ? 'bg-white/20 text-white' : 'bg-white text-slate-500 border border-slate-200'}">${toBanglaNum(count)}</span>
+          <span class="truncate">${text}</span>
         </button>
       `;
     }).join('');
@@ -1179,7 +1229,7 @@ function renderCategoryPage(catId, sortBy = 'featured', customProducts = null, s
   if (breadcrumbEl) breadcrumbEl.textContent = config.title;
   if (iconEl) iconEl.textContent = config.icon;
   if (titleEl) titleEl.textContent = config.title;
-  if (countEl) countEl.textContent = `মোট ${toBanglaNum(productsToShow.length)}টি পণ্য (প্রোমো ভিডিওগুলো উপরে)`;
+  if (countEl) countEl.textContent = '';
 
   // নেভিগেশন বারে অ্যাক্টিভ ক্যাটাগরি হাইলাইট
   document.querySelectorAll('[data-nav-cat]').forEach(btn => {
@@ -4284,8 +4334,16 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
+  document.addEventListener('click', (e) => {
+    const langCont = document.getElementById('langDropdownContainer');
+    if (langCont && !langCont.contains(e.target)) closeLangMenu();
+  });
+  initSiteTheme();
+  syncSiteLangUi();
+
   document.addEventListener('keydown', (e) => {
     if (e.key === 'Escape') {
+      closeLangMenu();
       closeMoreMenu();
       closeSearchSuggestions();
       closeProductDetailPage();

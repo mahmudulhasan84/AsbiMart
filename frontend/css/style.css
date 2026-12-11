@@ -374,4 +374,69 @@ body {
 .text-asbi-green { color: #00A86B !important; }
 .text-asbi-amber { color: #F29C11 !important; }
 
+/* ==============================================================
+   Storefront Night / Dark Mode Theme Overrides (body.asbi-dark)
+   ============================================================== */
+body.asbi-dark {
+  background-color: #0b1120 !important;
+  color: #e2e8f0 !important;
+}
+body.asbi-dark header {
+  background-color: #0f172a !important;
+  border-color: #1e293b !important;
+}
+body.asbi-dark header .text-slate-800,
+body.asbi-dark header .text-slate-900 {
+  color: #f1f5f9 !important;
+}
+body.asbi-dark .bg-white,
+body.asbi-dark #categoryFilterSidebar,
+body.asbi-dark #moreDropdownMenu,
+body.asbi-dark #langDropdownMenu,
+body.asbi-dark #mainSearchSuggestions {
+  background-color: #111827 !important;
+  border-color: #1f2937 !important;
+  color: #e2e8f0 !important;
+}
+body.asbi-dark .bg-slate-50,
+body.asbi-dark .bg-\[\#FAF7F2\],
+body.asbi-dark .bg-\[\#F8F9FA\] {
+  background-color: #1e293b !important;
+  border-color: #334155 !important;
+}
+body.asbi-dark .text-slate-900,
+body.asbi-dark .text-slate-800,
+body.asbi-dark .text-slate-700 {
+  color: #f1f5f9 !important;
+}
+body.asbi-dark .text-slate-600,
+body.asbi-dark .text-slate-500 {
+  color: #94a3b8 !important;
+}
+body.asbi-dark .border-slate-200,
+body.asbi-dark .border-slate-100,
+body.asbi-dark .border-\[\#E5DACB\],
+body.asbi-dark .border-\[\#DECDB9\] {
+  border-color: #1f2937 !important;
+}
+body.asbi-dark input:not([type="checkbox"]):not([type="radio"]),
+body.asbi-dark select,
+body.asbi-dark textarea {
+  background-color: #0f172a !important;
+  border-color: #334155 !important;
+  color: #f8fafc !important;
+}
+body.asbi-dark footer {
+  background-color: #090e1a !important;
+  border-color: #1e293b !important;
+}
+body.asbi-dark [id^="asbimart-banner-"] {
+  background: linear-gradient(135deg, #111827 0%, #1e293b 100%) !important;
+  border-color: #334155 !important;
+}
+body.asbi-dark [id^="asbimart-banner-"] h2 {
+  color: #f8fafc !important;
+}
+
+
 
