@@ -158,7 +158,6 @@ body {
 }
 
 .nav-item-dropdown:hover .dropdown-menu,
-.nav-item-dropdown:focus-within .dropdown-menu,
 .nav-item-dropdown.active .dropdown-menu {
   opacity: 1;
   visibility: visible;

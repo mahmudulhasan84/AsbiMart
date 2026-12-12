@@ -1233,7 +1233,15 @@ function isOnCategoryPage() {
 }
 
 // নেভিগেশন মেনু বা ক্যাটাগরি কার্ডে ক্লিক করলে আলাদা ক্যাটাগরি পেজ ওপেন হবে
+function closeAllNavDropdowns() {
+  document.querySelectorAll('.nav-item-dropdown.active').forEach(el => el.classList.remove('active'));
+  if (document.activeElement && document.activeElement.closest && document.activeElement.closest('.nav-item-dropdown')) {
+    document.activeElement.blur();
+  }
+}
+
 function filterAndScrollToCategory(catId) {
+  closeAllNavDropdowns();
   const safeCat = (catId && CATEGORY_PAGE_CONFIG[catId]) ? catId : 'all';
 
   if (isOnCategoryPage()) {
@@ -4426,6 +4434,19 @@ document.addEventListener('DOMContentLoaded', () => {
   document.addEventListener('click', (e) => {
     const langCont = document.getElementById('langDropdownContainer');
     if (langCont && !langCont.contains(e.target)) closeLangMenu();
+    if (!e.target.closest || !e.target.closest('.nav-item-dropdown')) {
+      closeAllNavDropdowns();
+    }
+  });
+  document.querySelectorAll('.nav-item-dropdown').forEach(dd => {
+    dd.addEventListener('mouseenter', () => {
+      document.querySelectorAll('.nav-item-dropdown.active').forEach(other => {
+        if (other !== dd) other.classList.remove('active');
+      });
+      if (document.activeElement && document.activeElement.closest && document.activeElement.closest('.nav-item-dropdown') !== dd) {
+        if (document.activeElement.closest('.nav-item-dropdown')) document.activeElement.blur();
+      }
+    });
   });
   initSiteTheme();
   syncSiteLangUi();
