@@ -1921,9 +1921,7 @@ function renderLiveSearchSuggestionsImmediate(query, targetId) {
     ${catHtml}
     <div class="divide-y divide-slate-100">
       ${matches.map((p, idx) => {
-        const v = (p.variants && p.variants[0]) ? p.variants[0] : { price: 0 };
         const primaryTitle = isBn ? (p.banglaName || p.name) : (p.name || p.banglaName);
-        const secondaryTitle = isBn ? (p.name || '') : (p.banglaName || '');
         return `
           <div 
             data-sug-index="${idx}"
@@ -1932,17 +1930,9 @@ function renderLiveSearchSuggestionsImmediate(query, targetId) {
             onclick="selectSearchProduct(this.dataset.productId, this.dataset.query)" 
             class="search-suggestion-item p-2.5 hover:bg-blue-50/70 cursor-pointer flex items-center gap-3 transition-colors group"
           >
-            <img src="${p.image}" alt="${escapeHtml(primaryTitle)}" class="w-11 h-11 rounded-xl object-cover border border-slate-200 flex-shrink-0 bg-slate-50" />
+            <img src="${p.image}" alt="${escapeHtml(primaryTitle)}" class="w-10 h-10 rounded-xl object-cover border border-slate-200 flex-shrink-0 bg-slate-50" />
             <div class="flex-grow min-w-0">
-              <p class="text-xs font-bold text-slate-800 group-hover:text-[#1E3A8A] truncate ${isBn ? 'font-bangla-title' : 'font-brand'}">${highlightSearchMatch(primaryTitle, q)}</p>
-              <div class="flex items-center gap-1.5 mt-0.5">
-                <span class="text-[10px] text-slate-400 truncate max-w-[140px]">${highlightSearchMatch(secondaryTitle, q)}</span>
-                ${p.discountPercent ? `<span class="text-[9px] font-black bg-rose-100 text-rose-700 px-1.5 py-0.2 rounded">-${p.discountPercent}%</span>` : ''}
-              </div>
-            </div>
-            <div class="text-right flex-shrink-0">
-              <span class="block text-xs font-black text-[#1E3A8A] font-brand">৳${toBanglaNum(v.price)}</span>
-              ${v.size ? `<span class="block text-[9px] text-slate-400">${escapeHtml(v.size)}</span>` : ''}
+              <p class="text-xs sm:text-sm font-bold text-slate-800 group-hover:text-[#1E3A8A] truncate ${isBn ? 'font-bangla-title' : 'font-brand'}">${highlightSearchMatch(primaryTitle, q)}</p>
             </div>
           </div>
         `;
