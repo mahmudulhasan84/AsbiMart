@@ -656,25 +656,28 @@ function toggleSiteTheme() {
   applySiteTheme(next);
 }
 
-// ব্যানার ১: Organic Foods & Grocery (Banner title always Bangla, larger & colorful; CTA button switches EN/BN)
-function getAsbiMartBanner1Html() {
+// ব্যানার ১: Organic Foods & Grocery (Banner title always Bangla, stylish font & colorful; CTA shown only on Home)
+function getAsbiMartBanner1Html(options = {}) {
   const isBn = getSiteLang() === 'bn';
+  const hideCta = !!options.hideCta;
   return `
     <div id="asbimart-banner-1" class="relative w-full rounded-2xl sm:rounded-3xl overflow-hidden shadow-lg border border-amber-900/15 bg-gradient-to-r from-[#FFF8EC] via-[#FBF3E4] to-[#F3E5CE]">
-      <div class="grid grid-cols-1 sm:grid-cols-12 items-center min-h-[240px] sm:min-h-[290px] md:min-h-[320px]">
+      <div class="grid grid-cols-1 sm:grid-cols-12 items-center min-h-[220px] sm:min-h-[280px] md:min-h-[310px]">
         <div class="sm:col-span-6 p-5 sm:p-8 md:p-10 flex flex-col items-start justify-center z-10">
-          <h2 class="font-bangla-title text-3xl sm:text-4xl md:text-[42px] font-black leading-[1.2] tracking-tight text-[#065F46]">
-            প্রকৃতির সেরা উপহার,<br>
-            <span class="inline-block mt-2 px-3.5 py-1 rounded-xl bg-gradient-to-r from-amber-500 to-orange-500 text-white shadow-md">
+          <h2 style="font-family: 'Noto Serif Bengali', 'Hind Siliguri', serif;" class="${hideCta ? 'text-3xl sm:text-4xl md:text-[46px]' : 'text-3xl sm:text-4xl md:text-[42px]'} font-black leading-[1.22] tracking-tight">
+            <span class="text-[#065F46]">প্রকৃতির</span> <span class="text-[#B45309]">সেরা উপহার,</span><br>
+            <span class="inline-block mt-2.5 px-4 py-1 rounded-xl bg-gradient-to-r from-amber-500 via-orange-500 to-amber-600 text-white shadow-md">
               শতভাগ খাঁটি অর্গানিক!
             </span>
           </h2>
-          <div class="mt-5 sm:mt-7">
-            <a href="category.html?cat=organic_grocery" onclick="filterAndScrollToCategory('organic_grocery'); return false;" class="order-btn-warm order-btn-sheen inline-flex items-center gap-2 px-6 sm:px-8 py-3 rounded-full text-xs sm:text-sm md:text-base font-bold tracking-wide transition">
-              <span>${isBn ? 'অর্গানিক পণ্য দেখুন' : 'Shop Organic Foods'}</span>
-              <span>→</span>
-            </a>
-          </div>
+          ${hideCta ? '' : `
+            <div class="mt-5 sm:mt-7">
+              <a href="category.html?cat=organic_grocery" onclick="filterAndScrollToCategory('organic_grocery'); return false;" class="order-btn-warm order-btn-sheen inline-flex items-center gap-2 px-6 sm:px-8 py-3 rounded-full text-xs sm:text-sm md:text-base font-bold tracking-wide transition">
+                <span>${isBn ? 'অর্গানিক পণ্য দেখুন' : 'Shop Organic Foods'}</span>
+                <span>→</span>
+              </a>
+            </div>
+          `}
         </div>
         <div class="sm:col-span-6 h-full p-3 sm:p-4 md:p-5 flex items-center justify-center">
           <div class="grid grid-cols-12 grid-rows-2 gap-2 sm:gap-3 w-full h-[210px] sm:h-[275px] md:h-[300px]">
@@ -699,12 +702,13 @@ function getAsbiMartBanner1Html() {
   `;
 }
 
-// ব্যানার ২: Dress & Fashion (Banner title always Bangla; CTA button switches EN/BN)
-function getAsbiMartBanner2Html() {
+// ব্যানার ২: Dress & Fashion (Banner title always Bangla, stylish font & colorful; CTA shown only on Home)
+function getAsbiMartBanner2Html(options = {}) {
   const isBn = getSiteLang() === 'bn';
+  const hideCta = !!options.hideCta;
   return `
     <div id="asbimart-banner-2" class="relative w-full rounded-2xl sm:rounded-3xl overflow-hidden shadow-lg border border-indigo-900/15 bg-gradient-to-l from-[#EEF2FF] via-[#F8F7F4] to-[#E0E7FF]">
-      <div class="grid grid-cols-1 sm:grid-cols-12 items-center min-h-[240px] sm:min-h-[290px] md:min-h-[320px]">
+      <div class="grid grid-cols-1 sm:grid-cols-12 items-center min-h-[220px] sm:min-h-[280px] md:min-h-[310px]">
         <div class="sm:col-span-6 h-full p-3 sm:p-4 md:p-5 flex items-center justify-center order-2 sm:order-1">
           <div class="grid grid-cols-2 grid-rows-2 gap-2 sm:gap-3 w-full h-[210px] sm:h-[275px] md:h-[300px]">
             <div class="rounded-xl overflow-hidden shadow-md ring-2 ring-white/90">
@@ -723,45 +727,50 @@ function getAsbiMartBanner2Html() {
         </div>
 
         <div class="sm:col-span-6 p-5 sm:p-8 md:p-10 flex flex-col items-start sm:items-end text-left sm:text-right justify-center z-10 order-1 sm:order-2">
-          <h2 class="font-bangla-title text-3xl sm:text-4xl md:text-[42px] font-black leading-[1.2] tracking-tight text-[#1E3A8A]">
-            আভিজাত্য ও স্টাইলে<br>
-            <span class="inline-block mt-2 px-3.5 py-1 rounded-xl bg-gradient-to-r from-indigo-600 to-blue-700 text-white shadow-md">
+          <h2 style="font-family: 'Noto Serif Bengali', 'Hind Siliguri', serif;" class="${hideCta ? 'text-3xl sm:text-4xl md:text-[46px]' : 'text-3xl sm:text-4xl md:text-[42px]'} font-black leading-[1.22] tracking-tight">
+            <span class="text-[#1E3A8A]">আভিজাত্য</span> <span class="text-[#6D28D9]">ও স্টাইলে</span><br>
+            <span class="inline-block mt-2.5 px-4 py-1 rounded-xl bg-gradient-to-r from-indigo-600 via-blue-700 to-violet-700 text-white shadow-md">
               অনন্য ফ্যাশন কালেকশন!
             </span>
           </h2>
 
-          <div class="mt-5 sm:mt-7">
-            <a href="category.html?cat=fashion_dress" onclick="filterAndScrollToCategory('fashion_dress'); return false;" class="order-btn-navy order-btn-sheen inline-flex items-center gap-2 px-6 sm:px-8 py-3 rounded-full text-xs sm:text-sm md:text-base font-bold tracking-wide transition">
-              <span>${isBn ? 'ফ্যাশন কালেকশন দেখুন' : 'Shop Dress & Fashion'}</span>
-              <span>→</span>
-            </a>
-          </div>
+          ${hideCta ? '' : `
+            <div class="mt-5 sm:mt-7">
+              <a href="category.html?cat=fashion_dress" onclick="filterAndScrollToCategory('fashion_dress'); return false;" class="order-btn-navy order-btn-sheen inline-flex items-center gap-2 px-6 sm:px-8 py-3 rounded-full text-xs sm:text-sm md:text-base font-bold tracking-wide transition">
+                <span>${isBn ? 'ফ্যাশন কালেকশন দেখুন' : 'Shop Dress & Fashion'}</span>
+                <span>→</span>
+              </a>
+            </div>
+          `}
         </div>
       </div>
     </div>
   `;
 }
 
-// ব্যানার ৩: Bags, Watches & Accessories (Banner title always Bangla; CTA button switches EN/BN)
-function getAsbiMartBanner3Html() {
+// ব্যানার ৩: Bags, Watches & Accessories (Banner title always Bangla, stylish font & colorful; CTA shown only on Home)
+function getAsbiMartBanner3Html(options = {}) {
   const isBn = getSiteLang() === 'bn';
+  const hideCta = !!options.hideCta;
   return `
     <div id="asbimart-banner-3" class="relative w-full rounded-2xl sm:rounded-3xl overflow-hidden shadow-lg border border-stone-800/15 bg-gradient-to-r from-[#F5EFE6] via-[#FAF7F2] to-[#E7E5E4]">
-      <div class="grid grid-cols-1 sm:grid-cols-12 items-center min-h-[240px] sm:min-h-[290px] md:min-h-[320px]">
+      <div class="grid grid-cols-1 sm:grid-cols-12 items-center min-h-[220px] sm:min-h-[280px] md:min-h-[310px]">
         <div class="sm:col-span-6 p-5 sm:p-8 md:p-10 flex flex-col items-start justify-center z-10">
-          <h2 class="font-bangla-title text-3xl sm:text-4xl md:text-[42px] font-black leading-[1.2] tracking-tight text-[#78350F]">
-            ব্যক্তিত্বে আভিজাত্যের ছোঁয়া,<br>
-            <span class="inline-block mt-2 px-3.5 py-1 rounded-xl bg-gradient-to-r from-amber-600 to-yellow-600 text-white shadow-md">
+          <h2 style="font-family: 'Noto Serif Bengali', 'Hind Siliguri', serif;" class="${hideCta ? 'text-3xl sm:text-4xl md:text-[46px]' : 'text-3xl sm:text-4xl md:text-[42px]'} font-black leading-[1.22] tracking-tight">
+            <span class="text-[#78350F]">ব্যক্তিত্বে</span> <span class="text-[#1E3A8A]">আভিজাত্যের ছোঁয়া,</span><br>
+            <span class="inline-block mt-2.5 px-4 py-1 rounded-xl bg-gradient-to-r from-amber-600 via-orange-600 to-yellow-600 text-white shadow-md">
               ঘড়ি, ব্যাগ ও অ্যাক্সেসরিজ!
             </span>
           </h2>
 
-          <div class="mt-5 sm:mt-7">
-            <a href="category.html?cat=accessories" onclick="filterAndScrollToCategory('accessories'); return false;" class="order-btn-warm order-btn-sheen inline-flex items-center gap-2 px-6 sm:px-8 py-3 rounded-full text-xs sm:text-sm md:text-base font-bold tracking-wide transition">
-              <span>${isBn ? 'অ্যাক্সেসরিজ দেখুন' : 'Shop Accessories'}</span>
-              <span>→</span>
-            </a>
-          </div>
+          ${hideCta ? '' : `
+            <div class="mt-5 sm:mt-7">
+              <a href="category.html?cat=accessories" onclick="filterAndScrollToCategory('accessories'); return false;" class="order-btn-warm order-btn-sheen inline-flex items-center gap-2 px-6 sm:px-8 py-3 rounded-full text-xs sm:text-sm md:text-base font-bold tracking-wide transition">
+                <span>${isBn ? 'অ্যাক্সেসরিজ দেখুন' : 'Shop Accessories'}</span>
+                <span>→</span>
+              </a>
+            </div>
+          `}
         </div>
 
         <div class="sm:col-span-6 h-full p-3 sm:p-4 md:p-5 flex items-center justify-center">
@@ -782,12 +791,13 @@ function getAsbiMartBanner3Html() {
   `;
 }
 
-// ব্যানার ৪: Beauty & Personal Care (Banner title always Bangla; CTA button switches EN/BN)
-function getAsbiMartBanner4Html() {
+// ব্যানার ৪: Beauty & Personal Care (Banner title always Bangla, stylish font & colorful; CTA shown only on Home)
+function getAsbiMartBanner4Html(options = {}) {
   const isBn = getSiteLang() === 'bn';
+  const hideCta = !!options.hideCta;
   return `
     <div id="asbimart-banner-4" class="relative w-full rounded-2xl sm:rounded-3xl overflow-hidden shadow-lg border border-emerald-900/15 bg-gradient-to-l from-[#ECFEFF] via-[#F4FBF9] to-[#D1FAE5]">
-      <div class="grid grid-cols-1 sm:grid-cols-12 items-center min-h-[240px] sm:min-h-[290px] md:min-h-[320px]">
+      <div class="grid grid-cols-1 sm:grid-cols-12 items-center min-h-[220px] sm:min-h-[280px] md:min-h-[310px]">
         <div class="sm:col-span-6 h-full p-3 sm:p-4 md:p-5 flex items-center justify-center order-2 sm:order-1">
           <div class="grid grid-cols-12 grid-rows-2 gap-2 sm:gap-3 w-full h-[210px] sm:h-[275px] md:h-[300px]">
             <div class="col-span-7 row-span-2 rounded-xl overflow-hidden shadow-md ring-2 ring-white/90">
@@ -803,45 +813,50 @@ function getAsbiMartBanner4Html() {
         </div>
 
         <div class="sm:col-span-6 p-5 sm:p-8 md:p-10 flex flex-col items-start sm:items-end text-left sm:text-right justify-center z-10 order-1 sm:order-2">
-          <h2 class="font-bangla-title text-3xl sm:text-4xl md:text-[42px] font-black leading-[1.2] tracking-tight text-[#065F46]">
-            প্রাকৃতিক যত্নে সতেজ ও উজ্জ্বল,<br>
-            <span class="inline-block mt-2 px-3.5 py-1 rounded-xl bg-gradient-to-r from-emerald-600 to-teal-500 text-white shadow-md">
+          <h2 style="font-family: 'Noto Serif Bengali', 'Hind Siliguri', serif;" class="${hideCta ? 'text-3xl sm:text-4xl md:text-[46px]' : 'text-3xl sm:text-4xl md:text-[42px]'} font-black leading-[1.22] tracking-tight">
+            <span class="text-[#065F46]">প্রাকৃতিক যত্নে</span> <span class="text-[#0F766E]">সতেজ ও উজ্জ্বল,</span><br>
+            <span class="inline-block mt-2.5 px-4 py-1 rounded-xl bg-gradient-to-r from-emerald-600 via-teal-500 to-cyan-600 text-white shadow-md">
               হার্বাল বিউটি ও স্কিন কেয়ার!
             </span>
           </h2>
 
-          <div class="mt-5 sm:mt-7">
-            <a href="category.html?cat=personalcare" onclick="filterAndScrollToCategory('personalcare'); return false;" class="order-btn-green order-btn-sheen inline-flex items-center gap-2 px-6 sm:px-8 py-3 rounded-full text-xs sm:text-sm md:text-base font-bold tracking-wide transition">
-              <span>${isBn ? 'পার্সোনাল কেয়ার দেখুন' : 'Shop Personal Care'}</span>
-              <span>→</span>
-            </a>
-          </div>
+          ${hideCta ? '' : `
+            <div class="mt-5 sm:mt-7">
+              <a href="category.html?cat=personalcare" onclick="filterAndScrollToCategory('personalcare'); return false;" class="order-btn-green order-btn-sheen inline-flex items-center gap-2 px-6 sm:px-8 py-3 rounded-full text-xs sm:text-sm md:text-base font-bold tracking-wide transition">
+                <span>${isBn ? 'পার্সোনাল কেয়ার দেখুন' : 'Shop Personal Care'}</span>
+                <span>→</span>
+              </a>
+            </div>
+          `}
         </div>
       </div>
     </div>
   `;
 }
 
-// ব্যানার ৫: Home, Kitchen & Living (Banner title always Bangla; CTA button switches EN/BN)
-function getAsbiMartBanner5Html() {
+// ব্যানার ৫: Home, Kitchen & Living (Banner title always Bangla, stylish font & colorful; CTA shown only on Home)
+function getAsbiMartBanner5Html(options = {}) {
   const isBn = getSiteLang() === 'bn';
+  const hideCta = !!options.hideCta;
   return `
     <div id="asbimart-banner-5" class="relative w-full rounded-2xl sm:rounded-3xl overflow-hidden shadow-lg border border-emerald-900/15 bg-gradient-to-r from-[#ECFDF5] via-[#FAF7F0] to-[#FEF3C7]">
-      <div class="grid grid-cols-1 sm:grid-cols-12 items-center min-h-[240px] sm:min-h-[290px] md:min-h-[320px]">
+      <div class="grid grid-cols-1 sm:grid-cols-12 items-center min-h-[220px] sm:min-h-[280px] md:min-h-[310px]">
         <div class="sm:col-span-6 p-5 sm:p-8 md:p-10 flex flex-col items-start justify-center z-10">
-          <h2 class="font-bangla-title text-3xl sm:text-4xl md:text-[42px] font-black leading-[1.2] tracking-tight text-[#0F766E]">
-            ঘর ও রান্নাঘর সাজান আধুনিকতায়,<br>
-            <span class="inline-block mt-2 px-3.5 py-1 rounded-xl bg-gradient-to-r from-emerald-600 to-green-600 text-white shadow-md">
+          <h2 style="font-family: 'Noto Serif Bengali', 'Hind Siliguri', serif;" class="${hideCta ? 'text-3xl sm:text-4xl md:text-[46px]' : 'text-3xl sm:text-4xl md:text-[42px]'} font-black leading-[1.22] tracking-tight">
+            <span class="text-[#0F766E]">ঘর ও রান্নাঘর</span> <span class="text-[#B45309]">সাজান আধুনিকতায়,</span><br>
+            <span class="inline-block mt-2.5 px-4 py-1 rounded-xl bg-gradient-to-r from-emerald-600 via-teal-600 to-green-600 text-white shadow-md">
               হোম ও কিচেন কালেকশন!
             </span>
           </h2>
 
-          <div class="mt-5 sm:mt-7">
-            <a href="category.html?cat=home_living" onclick="filterAndScrollToCategory('home_living'); return false;" class="order-btn-green order-btn-sheen inline-flex items-center gap-2 px-6 sm:px-8 py-3 rounded-full text-xs sm:text-sm md:text-base font-bold tracking-wide transition">
-              <span>${isBn ? 'হোম ও কিচেন দেখুন' : 'Shop Home & Kitchen'}</span>
-              <span>→</span>
-            </a>
-          </div>
+          ${hideCta ? '' : `
+            <div class="mt-5 sm:mt-7">
+              <a href="category.html?cat=home_living" onclick="filterAndScrollToCategory('home_living'); return false;" class="order-btn-green order-btn-sheen inline-flex items-center gap-2 px-6 sm:px-8 py-3 rounded-full text-xs sm:text-sm md:text-base font-bold tracking-wide transition">
+                <span>${isBn ? 'হোম ও কিচেন দেখুন' : 'Shop Home & Kitchen'}</span>
+                <span>→</span>
+              </a>
+            </div>
+          `}
         </div>
 
         <div class="sm:col-span-6 h-full p-3 sm:p-4 md:p-5 flex items-center justify-center">
@@ -865,12 +880,13 @@ function getAsbiMartBanner5Html() {
   `;
 }
 
-// ব্যানার ৬: Gadgets & Electronics (Banner title always Bangla; CTA button switches EN/BN)
-function getAsbiMartBanner6Html() {
+// ব্যানার ৬: Gadgets & Electronics (Banner title always Bangla, stylish font & colorful; CTA shown only on Home)
+function getAsbiMartBanner6Html(options = {}) {
   const isBn = getSiteLang() === 'bn';
+  const hideCta = !!options.hideCta;
   return `
     <div id="asbimart-banner-6" class="relative w-full rounded-2xl sm:rounded-3xl overflow-hidden shadow-lg border border-blue-900/15 bg-gradient-to-l from-[#EFF6FF] via-[#F8FAFC] to-[#DBEAFE]">
-      <div class="grid grid-cols-1 sm:grid-cols-12 items-center min-h-[240px] sm:min-h-[290px] md:min-h-[320px]">
+      <div class="grid grid-cols-1 sm:grid-cols-12 items-center min-h-[220px] sm:min-h-[280px] md:min-h-[310px]">
         <div class="sm:col-span-6 h-full p-3 sm:p-4 md:p-5 flex items-center justify-center order-2 sm:order-1">
           <div class="grid grid-cols-3 gap-2 sm:gap-3 w-full h-[210px] sm:h-[275px] md:h-[300px]">
             <div class="rounded-xl overflow-hidden shadow-md ring-2 ring-white/90 translate-y-2">
@@ -886,19 +902,21 @@ function getAsbiMartBanner6Html() {
         </div>
 
         <div class="sm:col-span-6 p-5 sm:p-8 md:p-10 flex flex-col items-start sm:items-end text-left sm:text-right justify-center z-10 order-1 sm:order-2">
-          <h2 class="font-bangla-title text-3xl sm:text-4xl md:text-[42px] font-black leading-[1.2] tracking-tight text-[#1E3A8A]">
-            স্মার্ট লাইফস্টাইলের সেরা সঙ্গী,<br>
-            <span class="inline-block mt-2 px-3.5 py-1 rounded-xl bg-gradient-to-r from-blue-600 to-indigo-700 text-white shadow-md">
+          <h2 style="font-family: 'Noto Serif Bengali', 'Hind Siliguri', serif;" class="${hideCta ? 'text-3xl sm:text-4xl md:text-[46px]' : 'text-3xl sm:text-4xl md:text-[42px]'} font-black leading-[1.22] tracking-tight">
+            <span class="text-[#1E3A8A]">স্মার্ট লাইফস্টাইলের</span> <span class="text-[#0284C7]">সেরা সঙ্গী,</span><br>
+            <span class="inline-block mt-2.5 px-4 py-1 rounded-xl bg-gradient-to-r from-blue-600 via-indigo-600 to-cyan-600 text-white shadow-md">
               প্রিমিয়াম গ্যাজেটস ও টেক!
             </span>
           </h2>
 
-          <div class="mt-5 sm:mt-7">
-            <a href="category.html?cat=gadgets_essentials" onclick="filterAndScrollToCategory('gadgets_essentials'); return false;" class="order-btn-navy order-btn-sheen inline-flex items-center gap-2 px-6 sm:px-8 py-3 rounded-full text-xs sm:text-sm md:text-base font-bold tracking-wide transition">
-              <span>${isBn ? 'গ্যাজেটস ও টেক দেখুন' : 'Shop Gadgets & Tech'}</span>
-              <span>→</span>
-            </a>
-          </div>
+          ${hideCta ? '' : `
+            <div class="mt-5 sm:mt-7">
+              <a href="category.html?cat=gadgets_essentials" onclick="filterAndScrollToCategory('gadgets_essentials'); return false;" class="order-btn-navy order-btn-sheen inline-flex items-center gap-2 px-6 sm:px-8 py-3 rounded-full text-xs sm:text-sm md:text-base font-bold tracking-wide transition">
+                <span>${isBn ? 'গ্যাজেটস ও টেক দেখুন' : 'Shop Gadgets & Tech'}</span>
+                <span>→</span>
+              </a>
+            </div>
+          `}
         </div>
       </div>
     </div>
@@ -1199,7 +1217,7 @@ function renderCategoryBanner(catId) {
     gadgets_essentials: getAsbiMartBanner6Html
   };
   const renderer = bannerMap[key] || getAsbiMartBanner1Html;
-  slot.innerHTML = renderer();
+  slot.innerHTML = renderer({ hideCta: true });
 }
 
 function selectCategorySubType(subId) {
