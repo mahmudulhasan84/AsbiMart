@@ -38,10 +38,11 @@
 <body class="bg-[#F4ECE1] text-slate-800 antialiased">
 
   <!-- ==========================================================================
-       ১. উষ্ণ বাদামী অফ-হোয়াইট হেডার / টপ বার (নিচে স্ক্রল করলে উপরে স্লাইড হয়ে মিলিয়ে যাবে)
+       ১ ও ২. স্টিকি টপ হেডার ও নেভিগেশন বার (স্ক্রল করলেও সবসময় উপরে স্থির থাকবে)
        ========================================================================== -->
-  <header id="mainHeader" class="bg-[#F4ECE1] border-b border-[#E5DACB] relative z-50 shadow-sm transition-all duration-300">
-    <div class="asbi-container py-4 md:py-5">
+  <div id="stickyTopHeaderWrapper" class="sticky top-0 z-50 w-full shadow-sm">
+  <header id="mainHeader" class="bg-[#F4ECE1] border-b border-[#E5DACB] relative z-50 transition-all duration-300">
+    <div class="asbi-container py-2.5 sm:py-4">
       <div class="flex items-center justify-between gap-2 sm:gap-6">
         
         <!-- বামে লোগো ও নাম (শার্প, ক্রিস্টাল ক্লিয়ার, মোবাইলে কমপ্যাক্ট ও ডেস্কটপে বড়) -->
@@ -276,7 +277,7 @@
   <!-- ==========================================================================
        ২. নেভিগেশন বার (আসবি লোগোর নেভি ব্লু ব্যাকগ্রাউন্ডে চিকন ও এক লাইনে সব ক্যাটাগরি মেনু)
        ========================================================================== -->
-  <nav class="bg-[#1E3A8A] text-white shadow-lg sticky top-0 z-40 py-2 sm:py-2.5 transition-all">
+  <nav class="bg-[#1E3A8A] text-white shadow-lg relative z-40 py-2 sm:py-2.5 transition-all">
     <div class="asbi-container relative flex items-center gap-1.5">
       <!-- মোবাইল ভিউ: বাম দিকে প্রিভিয়াস অ্যারো বাটন (❮) -->
       <button
@@ -457,6 +458,7 @@
       </button>
     </div>
   </nav>
+  </div>
 
   <!-- ==========================================================================
        ৩. ডেডিকেটেড ক্যাটাগরি পেজ মেইন সেকশন (মেইন পেজের একই ৫-কলাম কার্ড স্টাইলে)
@@ -1851,18 +1853,26 @@
   <div id="asbiToast" class="fixed bottom-20 md:bottom-8 left-1/2 transform -translate-x-1/2 z-50 bg-slate-900 text-white text-xs font-semibold px-5 py-3 rounded-2xl shadow-2xl border border-slate-700 pointer-events-none transition-all duration-300 translate-y-20 opacity-0 flex items-center gap-2"></div>
 
   <!-- ==========================================================================
-       মোবাইল বটম নেভিগেশন বার (স্ক্রল করলে নিচে ভেসে উঠবে: Home | Profile | Search)
+       মোবাইল বটম নেভিগেশন বার (Home | Categories | Profile | Search)
        ========================================================================== -->
   <nav id="mobileBottomNav" class="mobile-bottom-nav font-brand" aria-label="Mobile Navigation">
-    <!-- বামে: Home -->
+    <!-- ১. Home -->
     <button type="button" onclick="scrollToHomeTop()" class="mobile-bottom-nav-item active" title="Home">
       <svg class="stroke-current" fill="none" viewBox="0 0 24 24">
         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"/>
       </svg>
-      <span>Home</span>
+      <span id="mobileNavHomeLabel">Home</span>
     </button>
 
-    <!-- মাঝখানে: Profile -->
+    <!-- ২. Categories -->
+    <button type="button" onclick="openMobileCategoriesSheet()" class="mobile-bottom-nav-item" title="Categories">
+      <svg class="stroke-current" fill="none" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2V6zM14 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2V6zM4 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2v-2zM14 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2v-2z"/>
+      </svg>
+      <span id="mobileNavCatsLabel">Categories</span>
+    </button>
+
+    <!-- ৩. Profile -->
     <a id="mobileNavProfileLink" href="login.html" class="mobile-bottom-nav-item" title="Profile">
       <div id="mobileNavProfileIcon">
         <svg class="stroke-current" fill="none" viewBox="0 0 24 24">
@@ -1872,14 +1882,25 @@
       <span id="mobileNavProfileLabel">Profile</span>
     </a>
 
-    <!-- ডানে: Search -->
+    <!-- ৪. Search -->
     <button type="button" onclick="openMobileSearchFromBar()" class="mobile-bottom-nav-item" title="Search">
       <svg class="stroke-current" fill="none" viewBox="0 0 24 24">
         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/>
       </svg>
-      <span>Search</span>
+      <span id="mobileNavSearchLabel">Search</span>
     </button>
   </nav>
+
+  <!-- মোবাইল ক্যাটাগরি কুইক শিট -->
+  <div id="mobileCategoriesSheet" onclick="if(event.target===this) closeMobileCategoriesSheet()" class="hidden fixed inset-0 z-[80] modal-backdrop flex items-end justify-center font-brand">
+    <div class="bg-white w-full max-w-lg rounded-t-3xl shadow-2xl border-t border-slate-200 p-5 pb-8 space-y-4">
+      <div class="flex items-center justify-between border-b border-slate-100 pb-3">
+        <h3 id="mobileCatsSheetTitle" class="font-black text-slate-900 text-base">All Categories</h3>
+        <button type="button" onclick="closeMobileCategoriesSheet()" class="w-8 h-8 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-600 flex items-center justify-center font-bold">✕</button>
+      </div>
+      <div id="mobileCatsSheetList" class="grid grid-cols-2 gap-2.5"></div>
+    </div>
+  </div>
 
   <!-- স্ক্রিপ্টস -->
   <script src="../js/products.js?v=2.5"></script>

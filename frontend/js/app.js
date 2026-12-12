@@ -515,6 +515,15 @@ function syncSiteLangUi() {
     signInLabel.textContent = isBn ? 'সাইন ইন' : 'Sign In';
   }
 
+  const mHome = document.getElementById('mobileNavHomeLabel');
+  const mCats = document.getElementById('mobileNavCatsLabel');
+  const mProf = document.getElementById('mobileNavProfileLabel');
+  const mSearch = document.getElementById('mobileNavSearchLabel');
+  if (mHome) mHome.textContent = isBn ? 'হোম' : 'Home';
+  if (mCats) mCats.textContent = isBn ? 'ক্যাটাগরি' : 'Categories';
+  if (mProf && !localStorage.getItem('asbi_auth_token')) mProf.textContent = isBn ? 'প্রোফাইল' : 'Profile';
+  if (mSearch) mSearch.textContent = isBn ? 'সার্চ' : 'Search';
+
   // Nav Bar Categories
   const navMap = {
     organic_grocery: isBn ? 'অর্গানিক ও গ্রোসারি' : 'Organic & Grocery',
@@ -4457,6 +4466,7 @@ document.addEventListener('DOMContentLoaded', () => {
   document.addEventListener('keydown', (e) => {
     if (e.key === 'Escape') {
       closeLangMenu();
+      if (typeof closeMobileCategoriesSheet === 'function') closeMobileCategoriesSheet();
       closeMoreMenu();
       closeSearchSuggestions();
       closeProductDetailPage();
@@ -4473,3 +4483,40 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   });
 });
+
+function openMobileCategoriesSheet() {
+  const sheet = document.getElementById('mobileCategoriesSheet');
+  const list = document.getElementById('mobileCatsSheetList');
+  const titleEl = document.getElementById('mobileCatsSheetTitle');
+  if (!sheet || !list) return;
+
+  const isBn = getSiteLang() === 'bn';
+  if (titleEl) titleEl.textContent = isBn ? 'সকল ক্যাটাগরি' : 'All Categories';
+
+  const items = [
+    { id: 'organic_grocery', name: isBn ? 'অর্গানিক ও গ্রোসারি' : 'Organic & Grocery' },
+    { id: 'fashion_dress', name: isBn ? 'ড্রেস ও ফ্যাশন' : 'Dress & Fashion' },
+    { id: 'accessories', name: isBn ? 'ঘড়ি ও ব্যাগ' : 'Watches & Bags' },
+    { id: 'personalcare', name: isBn ? 'পার্সোনাল কেয়ার' : 'Personal Care' },
+    { id: 'home_living', name: isBn ? 'হোম ও কিচেন' : 'Home & Kitchen' },
+    { id: 'gadgets_essentials', name: isBn ? 'গ্যাজেটস ও টেক' : 'Gadgets & Tech' },
+    { id: 'all', name: isBn ? 'সব পণ্য দেখুন' : 'All Products' }
+  ];
+
+  list.innerHTML = items.map(item => `
+    <button
+      type="button"
+      onclick="closeMobileCategoriesSheet(); filterAndScrollToCategory('${item.id}');"
+      class="w-full text-left px-3.5 py-3 rounded-2xl bg-slate-50 hover:bg-blue-50 text-slate-800 hover:text-[#1E3A8A] border border-slate-200 font-bold text-xs transition-all active:scale-95 cursor-pointer"
+    >
+      ${item.name}
+    </button>
+  `).join('');
+
+  sheet.classList.remove('hidden');
+}
+
+function closeMobileCategoriesSheet() {
+  const sheet = document.getElementById('mobileCategoriesSheet');
+  if (sheet) sheet.classList.add('hidden');
+}
