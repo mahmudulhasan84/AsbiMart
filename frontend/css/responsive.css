@@ -32,6 +32,12 @@
    মোবাইল ডিভাইস লেআউট (max-width: 768px)
    ========================================================================== */
 @media (max-width: 768px) {
+  html,
+  body {
+    overflow-x: hidden !important;
+    max-width: 100vw !important;
+  }
+
   body {
     padding-bottom: 74px; /* বটম নেভিগেশন বারের জন্য নিরাপদ জায়গা */
   }
@@ -39,16 +45,36 @@
   .asbi-container {
     padding-left: 0.65rem !important;
     padding-right: 0.65rem !important;
+    max-width: 100vw !important;
   }
 
-  /* ১. কমপ্যাক্ট হেডার ও লোগো */
+  /* ১. কমপ্যাক্ট হেডার ও লোগো (৩৬০px+ মোবাইলে কোনো আইকন কাটবে না) */
   #mainHeader .asbi-container {
-    padding-top: 0.6rem !important;
-    padding-bottom: 0.6rem !important;
+    padding-top: 0.55rem !important;
+    padding-bottom: 0.55rem !important;
   }
 
   #mainHeader svg {
     max-width: 100%;
+  }
+
+  /* ১.১ ব্যানার মোবাইলে কমপ্যাক্ট ও পরিমিত উচ্চতা */
+  [id^="asbimart-banner-"] > div {
+    min-height: auto !important;
+  }
+  [id^="asbimart-banner-"] .p-5 {
+    padding: 1.1rem !important;
+  }
+  [id^="asbimart-banner-"] h2 {
+    font-size: 1.35rem !important;
+    line-height: 1.25 !important;
+  }
+  [id^="asbimart-banner-"] a[class*="order-btn"] {
+    padding: 0.55rem 1.15rem !important;
+    font-size: 0.78rem !important;
+  }
+  [id^="asbimart-banner-"] .h-\[210px\] {
+    height: 165px !important;
   }
 
   /* ২. হিরো ক্যারোজেল স্লাইডার (শুধু ১ নম্বর মূল স্লাইডার, মোবাইলে পরিমিত উচ্চতা) */
@@ -142,77 +168,67 @@
     height: 10px !important;
   }
 
-  /* ৫. Our Products (ক্যাটাগরি সারি) — মোবাইলেও এক সারিতে ৫টি পণ্য (নিখুঁত ছোট কার্ড) */
+  /* ৫. Our Products (ক্যাটাগরি সারি) — মোবাইলে এক সারিতে ২টি বড় ও স্পষ্ট পণ্য কার্ড */
   .asbi-five-col-grid {
     display: grid !important;
-    grid-template-columns: repeat(5, minmax(0, 1fr)) !important;
-    gap: 0.3rem !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 0.6rem !important;
   }
 
   .asbi-five-col-grid > div {
-    border-radius: 0.65rem !important;
+    border-radius: 0.9rem !important;
   }
 
-  /* ৫-কলাম কার্ডের ছবি মোবাইলে কমপ্যাক্ট উচ্চতা */
+  /* ২-কলাম কার্ডের ছবি মোবাইলে পরিষ্কার ও আকর্ষণীয় উচ্চতা */
   .asbi-five-col-grid .asbi-card-img-wrap {
-    height: 68px !important;
+    height: 145px !important;
   }
 
   .asbi-five-col-grid .asbi-card-img-wrap > div:first-of-type {
-    font-size: 7.5px !important;
-    padding: 1px 4px !important;
-    top: 3px !important;
-    left: 3px !important;
+    font-size: 9px !important;
+    padding: 2px 6px !important;
+    top: 6px !important;
+    left: 6px !important;
   }
 
-  /* ৫-কলাম কার্ডের বডি ও টেক্সট */
+  /* ২-কলাম কার্ডের বডি ও টেক্সট */
   .asbi-five-col-grid .asbi-card-body {
-    padding: 0.3rem 0.22rem !important;
+    padding: 0.6rem 0.5rem !important;
   }
 
   .asbi-five-col-grid .asbi-card-body h3 {
-    font-size: 9px !important;
-    line-height: 1.15 !important;
+    font-size: 12px !important;
+    line-height: 1.25 !important;
     -webkit-line-clamp: 1;
   }
 
   .asbi-five-col-grid .asbi-card-body .asbi-card-price {
-    font-size: 9.5px !important;
-    margin-top: 0.15rem !important;
-    gap: 2px !important;
-  }
-
-  .asbi-five-col-grid .asbi-card-body .asbi-card-price .line-through {
-    display: none !important; /* মোবাইলে ৫-কলামে পরিচ্ছন্নতার জন্য কাটা দাম লুকানো */
+    font-size: 13px !important;
+    margin-top: 0.3rem !important;
+    gap: 4px !important;
   }
 
   .asbi-five-col-grid .asbi-card-btn-wrap {
-    margin-top: 0.25rem !important;
-    padding-top: 0.25rem !important;
+    margin-top: 0.45rem !important;
+    padding-top: 0.45rem !important;
   }
 
   .asbi-five-col-grid .asbi-card-btn-wrap button {
-    font-size: 8px !important;
-    padding: 0.25rem 0.15rem !important;
-    border-radius: 0.4rem !important;
-    gap: 2px !important;
+    font-size: 11px !important;
+    padding: 0.45rem 0.4rem !important;
+    border-radius: 0.65rem !important;
+    gap: 4px !important;
   }
 
   .asbi-five-col-grid .asbi-card-btn-wrap button svg {
-    width: 10px !important;
-    height: 10px !important;
+    width: 13px !important;
+    height: 13px !important;
     flex-shrink: 0;
-  }
-
-  .asbi-five-col-grid .asbi-card-btn-wrap button span {
-    overflow: hidden;
-    text-overflow: ellipsis;
-    white-space: nowrap;
   }
 
   /* ক্যাটাগরি হেডার মোবাইলে কমপ্যাক্ট */
   .cat-row-block {
-    gap: 0.5rem !important;
+    gap: 0.65rem !important;
   }
 
   #categoryRowsContainer {
@@ -221,12 +237,13 @@
 
   /* ৬. ফ্লোটিং চ্যাট বাটন বটম বারের ওপরে নিরাপদ দূরত্বে থাকবে */
   .asbi-floating-chat-wrap {
-    bottom: 78px !important;
+    bottom: 74px !important;
     right: 12px !important;
+    max-width: calc(100vw - 24px) !important;
   }
 
   .asbi-floating-chat-wrap .floating-chat-btn {
-    padding: 0.55rem 0.85rem !important;
+    padding: 0.5rem 0.85rem !important;
     font-size: 11px !important;
   }
 
@@ -294,25 +311,21 @@
   }
 }
 
-/* অতিরিক্ত ছোট স্ক্রিন (৩৮০px বা তার নিচে) — ৫-কলাম আরও নিখুঁত ফিট */
+/* অতিরিক্ত ছোট স্ক্রিন (৪২০px বা তার নিচে) — ২-কলাম আরও নিখুঁত ফিট */
 @media (max-width: 420px) {
   .asbi-five-col-grid {
-    gap: 0.2rem !important;
+    gap: 0.45rem !important;
   }
 
   .asbi-five-col-grid .asbi-card-img-wrap {
-    height: 58px !important;
+    height: 125px !important;
   }
 
   .asbi-five-col-grid .asbi-card-body h3 {
-    font-size: 8px !important;
+    font-size: 11px !important;
   }
 
   .asbi-five-col-grid .asbi-card-body .asbi-card-price {
-    font-size: 8.5px !important;
-  }
-
-  .asbi-five-col-grid .asbi-card-btn-wrap button span {
-    display: none !important; /* অতি ছোট স্ক্রিনে ৫-কলামের বাটনে পরিষ্কার কার্ট আইকন থাকবে */
+    font-size: 12px !important;
   }
 }
