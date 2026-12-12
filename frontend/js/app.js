@@ -491,10 +491,9 @@ function syncSiteLangUi() {
   if (sortHeading) sortHeading.textContent = isBn ? 'সর্টিং' : 'Sort By';
 
   const sortLabels = {
-    featured: isBn ? '🎬 প্রোমো ভিডিও ও ফিচার্ড' : '🎬 Featured (Videos First)',
-    price_asc: isBn ? '💰 কম থেকে বেশি দাম' : '💰 Price: Low to High',
-    price_desc: isBn ? '💎 বেশি থেকে কম দাম' : '💎 Price: High to Low',
-    discount: isBn ? '🔥 সর্বোচ্চ ডিসকাউন্ট' : '🔥 Top Discount'
+    price_asc: isBn ? 'কম থেকে বেশি দাম' : 'Price: Low to High',
+    price_desc: isBn ? 'বেশি থেকে কম দাম' : 'Price: High to Low',
+    discount: isBn ? 'সর্বোচ্চ ডিসকাউন্ট' : 'Top Discount'
   };
   document.querySelectorAll('[data-sidebar-sort]').forEach(btn => {
     const key = btn.getAttribute('data-sidebar-sort');
@@ -543,7 +542,7 @@ function syncSiteLangUi() {
 
   const catSortSelect = document.getElementById('catSortSelect');
   if (catSortSelect && catSortSelect.options.length >= 4) {
-    catSortSelect.options[0].text = isBn ? 'ফিচার্ড (প্রোমো ভিডিও আগে)' : 'Featured (Promo Videos First)';
+    catSortSelect.options[0].text = isBn ? 'ডিফল্ট' : 'Default';
     catSortSelect.options[1].text = isBn ? 'দাম: কম থেকে বেশি' : 'Price: Low to High';
     catSortSelect.options[2].text = isBn ? 'দাম: বেশি থেকে কম' : 'Price: High to Low';
     catSortSelect.options[3].text = isBn ? 'সর্বোচ্চ ডিসকাউন্ট' : 'Top Discount';
@@ -1069,49 +1068,49 @@ let currentCategorySubType = 'all';
 const CATEGORY_SUBTYPES = {
   organic_grocery: [
     { id: 'all', label: 'All Organic Products', labelBn: 'সব অর্গানিক পণ্য', match: () => true },
-    { id: 'honey', label: '🍯 Pure Honey', labelBn: '🍯 খাঁটি মধু', match: p => p.category === 'honey' },
-    { id: 'oil_ghee', label: '🧈 Ghee & Mustard Oil', labelBn: '🧈 ঘি ও ঘানিভাঙা তেল', match: p => p.category === 'ghee' || p.category === 'oil' },
-    { id: 'nuts', label: '🥜 Nuts & Dates', labelBn: '🥜 বাদাম ও খেজুর', match: p => p.category === 'nuts' },
-    { id: 'superfood', label: '🌱 Superfoods & Seeds', labelBn: '🌱 সুপারফুড ও বীজ', match: p => p.category === 'superfood' },
-    { id: 'spices', label: '🍵 Spices & Organic Tea', labelBn: '🍵 মসলা ও অর্গানিক চা', match: p => p.category === 'spices' }
+    { id: 'honey', label: 'Pure Honey', labelBn: 'খাঁটি মধু', match: p => p.category === 'honey' },
+    { id: 'oil_ghee', label: 'Ghee & Mustard Oil', labelBn: 'ঘি ও ঘানিভাঙা তেল', match: p => p.category === 'ghee' || p.category === 'oil' },
+    { id: 'nuts', label: 'Nuts & Dates', labelBn: 'বাদাম ও খেজুর', match: p => p.category === 'nuts' },
+    { id: 'superfood', label: 'Superfoods & Seeds', labelBn: 'সুপারফুড ও বীজ', match: p => p.category === 'superfood' },
+    { id: 'spices', label: 'Spices & Organic Tea', labelBn: 'মসলা ও অর্গানিক চা', match: p => p.category === 'spices' }
   ],
   fashion_dress: [
     { id: 'all', label: 'All Dress & Fashion', labelBn: 'সব ড্রেস ও ফ্যাশন', match: () => true },
-    { id: 'panjabi', label: '👔 Panjabi Collection', labelBn: '👔 পাঞ্জাবি কালেকশন', match: p => p.id.includes('panjabi') },
-    { id: 'shirt', label: '👕 Formal & Casual Shirts', labelBn: '👕 ফরমাল ও ক্যাজুয়াল শার্ট', match: p => p.id.includes('shirt') },
-    { id: 'women_ethnic', label: '👗 Saree, Kurti & 3-Piece', labelBn: '👗 শাড়ি, কুর্তি ও থ্রি-পিস', match: p => /saree|kurti|salwar|abaya/.test(p.id) },
-    { id: 'shoes', label: '👟 Shoes & Sneakers', labelBn: '👟 জুতা ও স্নিকার্স', match: p => p.id.includes('shoes') }
+    { id: 'panjabi', label: 'Panjabi Collection', labelBn: 'পাঞ্জাবি কালেকশন', match: p => p.id.includes('panjabi') },
+    { id: 'shirt', label: 'Formal & Casual Shirts', labelBn: 'ফরমাল ও ক্যাজুয়াল শার্ট', match: p => p.id.includes('shirt') },
+    { id: 'women_ethnic', label: 'Saree, Kurti & 3-Piece', labelBn: 'শাড়ি, কুর্তি ও থ্রি-পিস', match: p => /saree|kurti|salwar|abaya/.test(p.id) },
+    { id: 'shoes', label: 'Shoes & Sneakers', labelBn: 'জুতা ও স্নিকার্স', match: p => p.id.includes('shoes') }
   ],
   accessories: [
     { id: 'all', label: 'All Watches & Bags', labelBn: 'সব ঘড়ি ও এক্সেসরিজ', match: () => true },
-    { id: 'watch', label: '⌚ Wrist Watches', labelBn: '⌚ হাতঘড়ি কালেকশন', match: p => p.id.includes('watch') },
-    { id: 'bag', label: '🎒 Backpacks & Handbags', labelBn: '🎒 ব্যাকপ্যাক ও হ্যান্ডব্যাগ', match: p => p.id.includes('bag') },
-    { id: 'wallet', label: '👛 Leather Wallets', labelBn: '👛 লেদার মানিব্যাগ', match: p => p.id.includes('wallet') },
-    { id: 'sunglasses', label: '🕶️ Sunglasses', labelBn: '🕶️ সানগ্লাস', match: p => p.id.includes('sunglasses') },
-    { id: 'perfume', label: '✨ Perfumes & Attar', labelBn: '✨ পারফিউম ও আতর', match: p => p.id.includes('perfume') }
+    { id: 'watch', label: 'Wrist Watches', labelBn: 'হাতঘড়ি কালেকশন', match: p => p.id.includes('watch') },
+    { id: 'bag', label: 'Backpacks & Handbags', labelBn: 'ব্যাকপ্যাক ও হ্যান্ডব্যাগ', match: p => p.id.includes('bag') },
+    { id: 'wallet', label: 'Leather Wallets', labelBn: 'লেদার মানিব্যাগ', match: p => p.id.includes('wallet') },
+    { id: 'sunglasses', label: 'Sunglasses', labelBn: 'সানগ্লাস', match: p => p.id.includes('sunglasses') },
+    { id: 'perfume', label: 'Perfumes & Attar', labelBn: 'পারফিউম ও আতর', match: p => p.id.includes('perfume') }
   ],
   personalcare: [
     { id: 'all', label: 'All Personal Care', labelBn: 'সব পার্সোনাল কেয়ার', match: () => true },
-    { id: 'facewash', label: '🧼 Face Wash & Cleanser', labelBn: '🧼 ফেসওয়াশ ও ক্লিনজার', match: p => p.id.includes('facewash') },
-    { id: 'shampoo', label: '🧴 Herbal Shampoo', labelBn: '🧴 হার্বাল শ্যাম্পু', match: p => p.id.includes('shampoo') },
-    { id: 'hair_beard_oil', label: '💧 Hair & Beard Oil', labelBn: '💧 হেয়ার ও বিয়ার্ড অয়েল', match: p => /hairoil|beard-oil|neem-oil/.test(p.id) },
-    { id: 'serum_sunscreen', label: '✨ Serums, Gels & Sunscreen', labelBn: '✨ সিরাম, জেল ও সানস্ক্রিন', match: p => /serum|sunscreen|aloe|ubtan|lotion|rosewater/.test(p.id) },
-    { id: 'soap_oral', label: '🌿 Organic Soap & Toothpaste', labelBn: '🌿 অর্গানিক সাবান ও টুথপেস্ট', match: p => /soap|toothpaste|lipbalm|tea-tree/.test(p.id) }
+    { id: 'facewash', label: 'Face Wash & Cleanser', labelBn: 'ফেসওয়াশ ও ক্লিনজার', match: p => p.id.includes('facewash') },
+    { id: 'shampoo', label: 'Herbal Shampoo', labelBn: 'হার্বাল শ্যাম্পু', match: p => p.id.includes('shampoo') },
+    { id: 'hair_beard_oil', label: 'Hair & Beard Oil', labelBn: 'হেয়ার ও বিয়ার্ড অয়েল', match: p => /hairoil|beard-oil|neem-oil/.test(p.id) },
+    { id: 'serum_sunscreen', label: 'Serums, Gels & Sunscreen', labelBn: 'সিরাম, জেল ও সানস্ক্রিন', match: p => /serum|sunscreen|aloe|ubtan|lotion|rosewater/.test(p.id) },
+    { id: 'soap_oral', label: 'Organic Soap & Toothpaste', labelBn: 'অর্গানিক সাবান ও টুথপেস্ট', match: p => /soap|toothpaste|lipbalm|tea-tree/.test(p.id) }
   ],
   home_living: [
     { id: 'all', label: 'All Home & Kitchen', labelBn: 'সব হোম ও কিচেন', match: () => true },
-    { id: 'cookware', label: '🍳 Cookware & Pans', labelBn: '🍳 ফ্রাইং প্যান ও কুকওয়্যার', match: p => /pan|cookware/.test(p.id) },
-    { id: 'bottles', label: '🥤 Bottles & Flasks', labelBn: '🥤 পানির বোতল ও ফ্লাস্ক', match: p => /bottle|mug|lunchbox/.test(p.id) },
-    { id: 'dinnerware', label: '🍽️ Ceramic Dinnerware', labelBn: '🍽️ সিরামিক ডিনার সেট', match: p => p.id.includes('dinnerware') },
-    { id: 'bedding', label: '🛏️ Bedsheets & Pillows', labelBn: '🛏️ বেডশিট ও বালিশ', match: p => /bedsheet|pillow/.test(p.id) },
-    { id: 'decor_prayer', label: '🕌 Lamps & Prayer Mats', labelBn: '🕌 ল্যাম্প ও জায়নামাজ', match: p => /lamp|jainamaz/.test(p.id) }
+    { id: 'cookware', label: 'Cookware & Pans', labelBn: 'ফ্রাইং প্যান ও কুকওয়্যার', match: p => /pan|cookware/.test(p.id) },
+    { id: 'bottles', label: 'Bottles & Flasks', labelBn: 'পানির বোতল ও ফ্লাস্ক', match: p => /bottle|mug|lunchbox/.test(p.id) },
+    { id: 'dinnerware', label: 'Ceramic Dinnerware', labelBn: 'সিরামিক ডিনার সেট', match: p => p.id.includes('dinnerware') },
+    { id: 'bedding', label: 'Bedsheets & Pillows', labelBn: 'বেডশিট ও বালিশ', match: p => /bedsheet|pillow/.test(p.id) },
+    { id: 'decor_prayer', label: 'Lamps & Prayer Mats', labelBn: 'ল্যাম্প ও জায়নামাজ', match: p => /lamp|jainamaz/.test(p.id) }
   ],
   gadgets_essentials: [
     { id: 'all', label: 'All Gadgets & Tech', labelBn: 'সব গ্যাজেট ও টেক', match: () => true },
-    { id: 'audio', label: '🎧 Earbuds & Speakers', labelBn: '🎧 ইয়ারবাডস, হেডফোন ও স্পিকার', match: p => /earbuds|headphones|speaker|neckband/.test(p.id) },
-    { id: 'power', label: '🔋 Power Banks & Chargers', labelBn: '🔋 পাওয়ার ব্যাংক ও চার্জার', match: p => /powerbank|charger/.test(p.id) },
-    { id: 'computer', label: '💻 USB Hubs, Cables & Mouse', labelBn: '💻 ইউএসবি হাব, কেবল ও মাউস', match: p => /cable|powerstrip|hub|mouse/.test(p.id) },
-    { id: 'appliances', label: '⚡ Kettles & Desk Lamps', labelBn: '⚡ ইলেকট্রিক কেটলি ও ডেস্ক ল্যাম্প', match: p => /kettle|lamp/.test(p.id) }
+    { id: 'audio', label: 'Earbuds & Speakers', labelBn: 'ইয়ারবাডস, হেডফোন ও স্পিকার', match: p => /earbuds|headphones|speaker|neckband/.test(p.id) },
+    { id: 'power', label: 'Power Banks & Chargers', labelBn: 'পাওয়ার ব্যাংক ও চার্জার', match: p => /powerbank|charger/.test(p.id) },
+    { id: 'computer', label: 'USB Hubs, Cables & Mouse', labelBn: 'ইউএসবি হাব, কেবল ও মাউস', match: p => /cable|powerstrip|hub|mouse/.test(p.id) },
+    { id: 'appliances', label: 'Kettles & Desk Lamps', labelBn: 'ইলেকট্রিক কেটলি ও ডেস্ক ল্যাম্প', match: p => /kettle|lamp/.test(p.id) }
   ]
 };
 
@@ -1121,12 +1120,12 @@ function getSubTypesForCategory(catId) {
   if (cfg.navKey && CATEGORY_SUBTYPES[cfg.navKey]) return CATEGORY_SUBTYPES[cfg.navKey];
   return [
     { id: 'all', label: 'All Categories', labelBn: 'সব ক্যাটাগরি', match: () => true },
-    { id: 'organic', label: '🍯 Organic & Grocery', labelBn: '🍯 অর্গানিক ও গ্রোসারি', match: p => ['honey', 'ghee', 'oil', 'nuts', 'superfood', 'spices'].includes(p.category) },
-    { id: 'dress', label: '👔 Dress & Fashion', labelBn: '👔 ড্রেস ও ফ্যাশন', match: p => p.category === 'dress' },
-    { id: 'accessories', label: '⌚ Watches & Bags', labelBn: '⌚ ঘড়ি ও ব্যাগ', match: p => p.category === 'accessories' },
-    { id: 'personalcare', label: '🌿 Personal Care', labelBn: '🌿 পার্সোনাল কেয়ার', match: p => p.category === 'personalcare' },
-    { id: 'home_living', label: '🏠 Home & Kitchen', labelBn: '🏠 হোম ও কিচেন', match: p => p.category === 'home_living' },
-    { id: 'gadgets_essentials', label: '🎧 Gadgets & Tech', labelBn: '🎧 গ্যাজেটস ও টেক', match: p => p.category === 'gadgets_essentials' }
+    { id: 'organic', label: 'Organic & Grocery', labelBn: 'অর্গানিক ও গ্রোসারি', match: p => ['honey', 'ghee', 'oil', 'nuts', 'superfood', 'spices'].includes(p.category) },
+    { id: 'dress', label: 'Dress & Fashion', labelBn: 'ড্রেস ও ফ্যাশন', match: p => p.category === 'dress' },
+    { id: 'accessories', label: 'Watches & Bags', labelBn: 'ঘড়ি ও ব্যাগ', match: p => p.category === 'accessories' },
+    { id: 'personalcare', label: 'Personal Care', labelBn: 'পার্সোনাল কেয়ার', match: p => p.category === 'personalcare' },
+    { id: 'home_living', label: 'Home & Kitchen', labelBn: 'হোম ও কিচেন', match: p => p.category === 'home_living' },
+    { id: 'gadgets_essentials', label: 'Gadgets & Tech', labelBn: 'গ্যাজেটস ও টেক', match: p => p.category === 'gadgets_essentials' }
   ];
 }
 
