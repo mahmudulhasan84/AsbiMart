@@ -482,17 +482,15 @@
     <div id="categoryBannerSlot" class="mb-6"></div>
 
     <!-- ক্যাটাগরি হেডার কার্ড ও সর্টিং -->
-    <div class="bg-white rounded-3xl border border-[#E5DACB] p-4 sm:p-5 shadow-sm mb-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-      <div class="flex items-center gap-3.5">
-        <div>
-          <h1 id="catPageTitle" class="text-xl sm:text-2xl font-black text-slate-900 tracking-tight font-brand">
-            All Products
-          </h1>
-        </div>
+    <div class="bg-white rounded-2xl sm:rounded-3xl border border-[#E5DACB] p-3.5 sm:p-5 shadow-sm mb-4 sm:mb-6 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+      <div class="flex items-center justify-between gap-3">
+        <h1 id="catPageTitle" class="text-lg sm:text-2xl font-black text-slate-900 tracking-tight font-brand">
+          All Products
+        </h1>
       </div>
 
-      <!-- সর্ট ড্রপডাউন -->
-      <div class="flex items-center gap-2 flex-shrink-0">
+      <!-- ডেস্কটপ সর্ট ড্রপডাউন -->
+      <div class="hidden sm:flex items-center gap-2 flex-shrink-0">
         <label for="catSortSelect" class="text-xs font-bold text-slate-600 font-brand">Sort by:</label>
         <select id="catSortSelect" onchange="handleCategorySortChange(this.value)" class="text-xs font-bold py-2 px-3.5 bg-slate-50 border border-slate-300 rounded-xl text-slate-800 focus:outline-none focus:border-[#1E3A8A] font-brand cursor-pointer">
           <option value="featured" selected hidden>Default</option>
@@ -500,6 +498,33 @@
           <option value="price_desc">Price: High to Low</option>
           <option value="discount">Top Discount</option>
         </select>
+      </div>
+
+      <!-- মোবাইল: বাম সাইডে Sort বাটন + ডানে Types ড্রপডাউন -->
+      <div class="flex sm:hidden items-center justify-between gap-2 pt-2 border-t border-slate-100 w-full">
+        <!-- বাম দিকে: Sort বাটন (চাপ দিলে আসবে, আবার চলে যাবে) -->
+        <div class="relative" id="mobileSortMenuContainer">
+          <button type="button" onclick="toggleMobileSortMenu(event)" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-800 border border-slate-200 text-xs font-bold active:scale-95 cursor-pointer">
+            <svg class="w-3.5 h-3.5 stroke-current" fill="none" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M3 4h13M3 8h9m-9 4h6m4 0l4-4m0 0l4 4m-4-4v12"/></svg>
+            <span id="mobileSortBtnLabel">Sort</span>
+          </button>
+          <div id="mobileSortDropdown" class="hidden absolute left-0 top-full mt-2 w-48 bg-white rounded-2xl shadow-2xl border border-slate-200 py-1.5 z-[75] divide-y divide-slate-100">
+            <button type="button" data-sidebar-sort="price_asc" onclick="handleCategorySortChange('price_asc'); closeMobileSortMenu();" class="w-full text-left px-3.5 py-2.5 text-xs font-bold text-slate-700 hover:bg-blue-50">Price: Low to High</button>
+            <button type="button" data-sidebar-sort="price_desc" onclick="handleCategorySortChange('price_desc'); closeMobileSortMenu();" class="w-full text-left px-3.5 py-2.5 text-xs font-bold text-slate-700 hover:bg-blue-50">Price: High to Low</button>
+            <button type="button" data-sidebar-sort="discount" onclick="handleCategorySortChange('discount'); closeMobileSortMenu();" class="w-full text-left px-3.5 py-2.5 text-xs font-bold text-slate-700 hover:bg-blue-50">Top Discount</button>
+          </div>
+        </div>
+
+        <!-- ডান দিকে: Types ড্রপডাউন (ক্যাটাগরির ভেতরের সব ধরন) -->
+        <div class="relative" id="mobileTypesMenuContainer">
+          <button type="button" onclick="toggleMobileTypesMenu(event)" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-blue-50 hover:bg-blue-100 text-[#1E3A8A] border border-blue-200 text-xs font-bold active:scale-95 cursor-pointer">
+            <span id="mobileTypesBtnLabel">Types</span>
+            <svg class="w-3.5 h-3.5 stroke-current" fill="none" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M19 9l-7 7-7-7"/></svg>
+          </button>
+          <div id="mobileTypesDropdown" class="hidden absolute right-0 top-full mt-2 w-56 bg-white rounded-2xl shadow-2xl border border-slate-200 py-1.5 z-[75] max-h-72 overflow-y-auto divide-y divide-slate-100">
+            <!-- JS rendered mobile sub-types -->
+          </div>
+        </div>
       </div>
     </div>
 
@@ -518,10 +543,15 @@
       </button>
     </div>
 
-    <!-- ২-কলাম লেআউট: বাম দিকে প্রোডাক্টের ধরন ও সর্টিং সাইডবার + ডানে প্রোডাক্ট গ্রিড -->
+    <!-- ২-কলাম লেআউট: বাম দিকে প্রোডাক্টের ধরন ও সর্টিং সাইডবার (মোবাইলে বাম দিকের স্লাইড ড্রয়ার) + ডানে প্রোডাক্ট গ্রিড -->
+    <div id="mobileFilterDrawerBackdrop" onclick="closeMobileFilterDrawer()" class="hidden fixed inset-0 z-[75] modal-backdrop lg:hidden"></div>
     <div class="flex flex-col lg:flex-row gap-6 items-start">
       <!-- বাম সাইডবার: প্রোডাক্টের ধরন অনুযায়ী সর্টিং ও ফিল্টারিং -->
-      <aside id="categoryFilterSidebar" class="w-full lg:w-64 flex-shrink-0 bg-white rounded-2xl sm:rounded-3xl border border-[#E5DACB] p-3.5 sm:p-5 shadow-sm lg:sticky lg:top-24 space-y-3.5 sm:space-y-5 font-brand">
+      <aside id="categoryFilterSidebar" class="hidden lg:block w-72 lg:w-64 flex-shrink-0 bg-white rounded-r-3xl lg:rounded-3xl border border-[#E5DACB] p-4 sm:p-5 shadow-2xl lg:shadow-sm lg:sticky lg:top-28 space-y-4 sm:space-y-5 font-brand fixed lg:static inset-y-0 left-0 z-[80] overflow-y-auto">
+        <div class="flex items-center justify-between border-b border-slate-100 pb-2.5 lg:hidden">
+          <span class="font-black text-slate-900 text-sm">Filter &amp; Categories</span>
+          <button type="button" onclick="closeMobileFilterDrawer()" class="w-7 h-7 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-600 flex items-center justify-center font-bold text-xs">✕</button>
+        </div>
         <div>
           <div class="flex items-center justify-between border-b border-slate-100 pb-2.5 mb-3">
             <h2 class="text-sm font-black text-slate-900">

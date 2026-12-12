@@ -519,10 +519,14 @@ function syncSiteLangUi() {
   const mCats = document.getElementById('mobileNavCatsLabel');
   const mProf = document.getElementById('mobileNavProfileLabel');
   const mSearch = document.getElementById('mobileNavSearchLabel');
+  const mSort = document.getElementById('mobileSortBtnLabel');
+  const mTypes = document.getElementById('mobileTypesBtnLabel');
   if (mHome) mHome.textContent = isBn ? 'হোম' : 'Home';
   if (mCats) mCats.textContent = isBn ? 'ক্যাটাগরি' : 'Categories';
   if (mProf && !localStorage.getItem('asbi_auth_token')) mProf.textContent = isBn ? 'প্রোফাইল' : 'Profile';
   if (mSearch) mSearch.textContent = isBn ? 'সার্চ' : 'Search';
+  if (mSort) mSort.textContent = isBn ? 'সর্ট' : 'Sort';
+  if (mTypes) mTypes.textContent = isBn ? 'টাইপস' : 'Types';
 
   // Nav Bar Categories
   const navMap = {
@@ -1200,6 +1204,7 @@ function renderCategoryBanner(catId) {
 
 function selectCategorySubType(subId) {
   currentCategorySubType = subId || 'all';
+  if (typeof closeMobileFilterDrawer === 'function') closeMobileFilterDrawer();
   renderCategoryPage(currentCategoryPageId, currentCategorySort);
 }
 
@@ -1225,6 +1230,28 @@ function renderCategorySidebar(catId) {
           }"
         >
           <span class="truncate">${text}</span>
+        </button>
+      `;
+    }).join('');
+  }
+
+  const mobileTypesList = document.getElementById('mobileTypesDropdown');
+  if (mobileTypesList) {
+    const isBn = getSiteLang() === 'bn';
+    mobileTypesList.innerHTML = subTypes.map(sub => {
+      const isActive = currentCategorySubType === sub.id;
+      const text = isBn && sub.labelBn ? sub.labelBn : sub.label;
+      return `
+        <button
+          type="button"
+          onclick="selectCategorySubType('${sub.id}'); closeMobileTypesMenu();"
+          class="w-full text-left px-3.5 py-2.5 text-xs font-bold transition-colors ${
+            isActive
+              ? 'bg-blue-50 text-[#1E3A8A]'
+              : 'text-slate-700 hover:bg-blue-50'
+          }"
+        >
+          ${text}
         </button>
       `;
     }).join('');
@@ -1384,6 +1411,8 @@ function renderCategoryPage(catId, sortBy = 'featured', customProducts = null, s
 }
 
 function handleCategorySortChange(sortBy) {
+  if (typeof closeMobileSortMenu === 'function') closeMobileSortMenu();
+  if (typeof closeMobileFilterDrawer === 'function') closeMobileFilterDrawer();
   renderCategoryPage(currentCategoryPageId, sortBy);
 }
 
@@ -4446,6 +4475,10 @@ document.addEventListener('DOMContentLoaded', () => {
   document.addEventListener('click', (e) => {
     const langCont = document.getElementById('langDropdownContainer');
     if (langCont && !langCont.contains(e.target)) closeLangMenu();
+    const mSortCont = document.getElementById('mobileSortMenuContainer');
+    if (mSortCont && !mSortCont.contains(e.target)) closeMobileSortMenu();
+    const mTypesCont = document.getElementById('mobileTypesMenuContainer');
+    if (mTypesCont && !mTypesCont.contains(e.target)) closeMobileTypesMenu();
     if (!e.target.closest || !e.target.closest('.nav-item-dropdown')) {
       closeAllNavDropdowns();
     }
@@ -4519,4 +4552,42 @@ function openMobileCategoriesSheet() {
 function closeMobileCategoriesSheet() {
   const sheet = document.getElementById('mobileCategoriesSheet');
   if (sheet) sheet.classList.add('hidden');
+}
+
+function openMobileFilterDrawer() {
+  const sidebar = document.getElementById('categoryFilterSidebar');
+  const backdrop = document.getElementById('mobileFilterDrawerBackdrop');
+  if (sidebar) sidebar.classList.remove('hidden');
+  if (backdrop) backdrop.classList.remove('hidden');
+}
+
+function closeMobileFilterDrawer() {
+  const sidebar = document.getElementById('categoryFilterSidebar');
+  const backdrop = document.getElementById('mobileFilterDrawerBackdrop');
+  if (sidebar && window.innerWidth < 1024) sidebar.classList.add('hidden');
+  if (backdrop) backdrop.classList.add('hidden');
+}
+
+function toggleMobileSortMenu(e) {
+  if (e) e.stopPropagation();
+  closeMobileTypesMenu();
+  const dd = document.getElementById('mobileSortDropdown');
+  if (dd) dd.classList.toggle('hidden');
+}
+
+function closeMobileSortMenu() {
+  const dd = document.getElementById('mobileSortDropdown');
+  if (dd) dd.classList.add('hidden');
+}
+
+function toggleMobileTypesMenu(e) {
+  if (e) e.stopPropagation();
+  closeMobileSortMenu();
+  const dd = document.getElementById('mobileTypesDropdown');
+  if (dd) dd.classList.toggle('hidden');
+}
+
+function closeMobileTypesMenu() {
+  const dd = document.getElementById('mobileTypesDropdown');
+  if (dd) dd.classList.add('hidden');
 }
