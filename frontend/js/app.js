@@ -530,6 +530,49 @@ function syncSiteLangUi() {
     if (span && navMap[key]) span.textContent = navMap[key];
   });
 
+  // Nav Dropdown Menu Items (Products + Sub-categories + View All)
+  if (typeof PRODUCTS_DATA !== 'undefined' && Array.isArray(PRODUCTS_DATA)) {
+    document.querySelectorAll('.nav-item-dropdown .dropdown-menu a[onclick*="openProductDetailPage"]').forEach(link => {
+      const match = (link.getAttribute('onclick') || '').match(/openProductDetailPage\(['"]([^'"]+)['"]\)/);
+      if (match && match[1]) {
+        const prod = PRODUCTS_DATA.find(p => p.id === match[1]);
+        if (prod) {
+          link.textContent = isBn ? (prod.banglaName || prod.name) : (prod.name || prod.banglaName);
+        }
+      }
+    });
+  }
+
+  const navSubCatLabels = {
+    honey: isBn ? 'খাঁটি মধু' : 'Pure Raw Honey',
+    oil_ghee: isBn ? 'খাঁটি ঘি ও ঘানিভাঙা তেল' : 'Pure Ghee & Mustard Oil',
+    nuts: isBn ? 'বাদাম ও প্রিমিয়াম খেজুর' : 'Nuts & Premium Dates',
+    superfood: isBn ? 'অর্গানিক সুপারফুড ও বীজ' : 'Organic Superfoods & Seeds',
+    spices: isBn ? 'খাঁটি মসলা ও অর্গানিক চা' : 'Pure Spices & Organic Tea'
+  };
+  const navTopCatHeaders = {
+    organic_grocery: isBn ? 'অর্গানিক ফুড ও গ্রোসারি' : 'Organic Foods & Grocery',
+    fashion_dress: isBn ? 'ড্রেস ও ফ্যাশন' : 'Dress & Fashion',
+    accessories: isBn ? 'ব্যাগ, ঘড়ি ও অ্যাক্সেসরিজ' : 'Bags, Watches & Accessories',
+    personalcare: isBn ? 'বিউটি ও পার্সোনাল কেয়ার' : 'Beauty & Personal Care',
+    home_living: isBn ? 'হোম, কিচেন ও লিভিং' : 'Home, Kitchen & Living',
+    gadgets_essentials: isBn ? 'গ্যাজেটস ও ইলেকট্রনিক্স' : 'Gadgets & Electronics'
+  };
+  document.querySelectorAll('.nav-item-dropdown .dropdown-menu a[onclick*="filterAndScrollToCategory"]').forEach(link => {
+    const match = (link.getAttribute('onclick') || '').match(/filterAndScrollToCategory\(['"]([^'"]+)['"]\)/);
+    if (!match || !match[1]) return;
+    const catKey = match[1];
+    if (navSubCatLabels[catKey]) {
+      link.textContent = navSubCatLabels[catKey];
+    } else if (navTopCatHeaders[catKey]) {
+      const spans = link.querySelectorAll('span');
+      if (spans.length >= 2) {
+        spans[0].textContent = navTopCatHeaders[catKey];
+        spans[1].textContent = isBn ? 'সব দেখুন →' : 'View All →';
+      }
+    }
+  });
+
   // Home Page Main Section Headings
   const featHeading = document.querySelector('#featuredCategoriesList')?.closest('section')?.querySelector('h2');
   if (featHeading) featHeading.textContent = isBn ? 'জনপ্রিয় ক্যাটাগরি' : 'Featured Categories';
