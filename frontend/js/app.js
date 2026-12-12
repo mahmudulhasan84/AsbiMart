@@ -960,12 +960,9 @@ function renderProductGrid(customProducts = null, bannerText = null) {
 
     return `
       <div id="cat-section-${cat.id}" class="cat-row-block space-y-4 pt-2">
-        <!-- সারি হেডার (বামে শুধুই ইংলিশ নাম ও আইকন, ডানে View All বোতাম) -->
+        <!-- সারি হেডার (বামে শুধুই ক্যাটাগরির নাম, ডানে View All বোতাম) -->
         <div class="flex items-center justify-between pb-3 border-b-2 border-slate-200">
           <div class="flex items-center gap-3">
-            <div class="w-10 h-10 rounded-2xl bg-amber-50 text-amber-900 border border-amber-200 flex items-center justify-center text-xl shadow-2xs">
-              ${cat.icon}
-            </div>
             <div>
               <h3 class="text-lg sm:text-xl font-black text-slate-900 tracking-tight ${getSiteLang() === 'bn' ? 'font-bangla' : 'font-brand'}">
                 ${getSiteLang() === 'bn' ? (cat.banglaName || cat.englishName) : cat.englishName}
