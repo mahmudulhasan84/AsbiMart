@@ -580,6 +580,9 @@ function syncSiteLangUi() {
   const bestHeading = document.querySelector('#topProductsSection h2');
   if (bestHeading) bestHeading.textContent = isBn ? 'সেরা বিক্রিত পণ্য' : 'Best Selling Products';
 
+  const staticBanner1Cta = document.querySelector('#staticBanner1Cta span:first-child');
+  if (staticBanner1Cta) staticBanner1Cta.textContent = isBn ? 'অর্গানিক পণ্য দেখুন' : 'Shop Organic Foods';
+
   const ourHeading = document.querySelector('#ourProductsSection h2');
   if (ourHeading) ourHeading.textContent = isBn ? 'আমাদের সকল পণ্য' : 'Our Products';
 
@@ -640,21 +643,21 @@ function toggleSiteTheme() {
   applySiteTheme(next);
 }
 
-// ব্যানার ১: Organic Foods & Grocery (Banner title always Bangla; CTA button switches EN/BN)
+// ব্যানার ১: Organic Foods & Grocery (Banner title always Bangla, larger & colorful; CTA button switches EN/BN)
 function getAsbiMartBanner1Html() {
   const isBn = getSiteLang() === 'bn';
   return `
     <div id="asbimart-banner-1" class="relative w-full rounded-2xl sm:rounded-3xl overflow-hidden shadow-lg border border-amber-900/15 bg-gradient-to-r from-[#FFF8EC] via-[#FBF3E4] to-[#F3E5CE]">
       <div class="grid grid-cols-1 sm:grid-cols-12 items-center min-h-[240px] sm:min-h-[290px] md:min-h-[320px]">
         <div class="sm:col-span-6 p-5 sm:p-8 md:p-10 flex flex-col items-start justify-center z-10">
-          <h2 class="font-bangla-title text-2xl sm:text-3xl md:text-[38px] font-black leading-[1.2] tracking-tight text-slate-900">
+          <h2 class="font-bangla-title text-3xl sm:text-4xl md:text-[42px] font-black leading-[1.2] tracking-tight text-[#065F46]">
             প্রকৃতির সেরা উপহার,<br>
-            <span class="inline-block mt-1.5 px-2.5 py-0.5 rounded-lg bg-amber-200/75 text-[#7A3E0A]">
+            <span class="inline-block mt-2 px-3.5 py-1 rounded-xl bg-gradient-to-r from-amber-500 to-orange-500 text-white shadow-md">
               শতভাগ খাঁটি অর্গানিক!
             </span>
           </h2>
-          <div class="mt-5 sm:mt-6">
-            <a href="category.html?cat=organic_grocery" onclick="filterAndScrollToCategory('organic_grocery'); return false;" class="order-btn-warm order-btn-sheen inline-flex items-center gap-2 px-5 sm:px-7 py-2.5 sm:py-3 rounded-full text-xs sm:text-sm md:text-base font-bold tracking-wide transition">
+          <div class="mt-5 sm:mt-7">
+            <a href="category.html?cat=organic_grocery" onclick="filterAndScrollToCategory('organic_grocery'); return false;" class="order-btn-warm order-btn-sheen inline-flex items-center gap-2 px-6 sm:px-8 py-3 rounded-full text-xs sm:text-sm md:text-base font-bold tracking-wide transition">
               <span>${isBn ? 'অর্গানিক পণ্য দেখুন' : 'Shop Organic Foods'}</span>
               <span>→</span>
             </a>
@@ -707,15 +710,15 @@ function getAsbiMartBanner2Html() {
         </div>
 
         <div class="sm:col-span-6 p-5 sm:p-8 md:p-10 flex flex-col items-start sm:items-end text-left sm:text-right justify-center z-10 order-1 sm:order-2">
-          <h2 class="font-bangla-title text-2xl sm:text-3xl md:text-[38px] font-black leading-[1.2] tracking-tight text-slate-900">
+          <h2 class="font-bangla-title text-3xl sm:text-4xl md:text-[42px] font-black leading-[1.2] tracking-tight text-[#1E3A8A]">
             আভিজাত্য ও স্টাইলে<br>
-            <span class="inline-block mt-1.5 px-2.5 py-0.5 rounded-lg bg-indigo-200/75 text-[#1E3A8A]">
+            <span class="inline-block mt-2 px-3.5 py-1 rounded-xl bg-gradient-to-r from-indigo-600 to-blue-700 text-white shadow-md">
               অনন্য ফ্যাশন কালেকশন!
             </span>
           </h2>
 
-          <div class="mt-5 sm:mt-6">
-            <a href="category.html?cat=fashion_dress" onclick="filterAndScrollToCategory('fashion_dress'); return false;" class="order-btn-navy order-btn-sheen inline-flex items-center gap-2 px-5 sm:px-7 py-2.5 sm:py-3 rounded-full text-xs sm:text-sm md:text-base font-bold tracking-wide transition">
+          <div class="mt-5 sm:mt-7">
+            <a href="category.html?cat=fashion_dress" onclick="filterAndScrollToCategory('fashion_dress'); return false;" class="order-btn-navy order-btn-sheen inline-flex items-center gap-2 px-6 sm:px-8 py-3 rounded-full text-xs sm:text-sm md:text-base font-bold tracking-wide transition">
               <span>${isBn ? 'ফ্যাশন কালেকশন দেখুন' : 'Shop Dress & Fashion'}</span>
               <span>→</span>
             </a>
@@ -733,15 +736,15 @@ function getAsbiMartBanner3Html() {
     <div id="asbimart-banner-3" class="relative w-full rounded-2xl sm:rounded-3xl overflow-hidden shadow-lg border border-stone-800/15 bg-gradient-to-r from-[#F5EFE6] via-[#FAF7F2] to-[#E7E5E4]">
       <div class="grid grid-cols-1 sm:grid-cols-12 items-center min-h-[240px] sm:min-h-[290px] md:min-h-[320px]">
         <div class="sm:col-span-6 p-5 sm:p-8 md:p-10 flex flex-col items-start justify-center z-10">
-          <h2 class="font-bangla-title text-2xl sm:text-3xl md:text-[38px] font-black leading-[1.2] tracking-tight text-slate-900">
+          <h2 class="font-bangla-title text-3xl sm:text-4xl md:text-[42px] font-black leading-[1.2] tracking-tight text-[#78350F]">
             ব্যক্তিত্বে আভিজাত্যের ছোঁয়া,<br>
-            <span class="inline-block mt-1.5 px-2.5 py-0.5 rounded-lg bg-amber-200/75 text-[#78350F]">
+            <span class="inline-block mt-2 px-3.5 py-1 rounded-xl bg-gradient-to-r from-amber-600 to-yellow-600 text-white shadow-md">
               ঘড়ি, ব্যাগ ও অ্যাক্সেসরিজ!
             </span>
           </h2>
 
-          <div class="mt-5 sm:mt-6">
-            <a href="category.html?cat=accessories" onclick="filterAndScrollToCategory('accessories'); return false;" class="order-btn-warm order-btn-sheen inline-flex items-center gap-2 px-5 sm:px-7 py-2.5 sm:py-3 rounded-full text-xs sm:text-sm md:text-base font-bold tracking-wide transition">
+          <div class="mt-5 sm:mt-7">
+            <a href="category.html?cat=accessories" onclick="filterAndScrollToCategory('accessories'); return false;" class="order-btn-warm order-btn-sheen inline-flex items-center gap-2 px-6 sm:px-8 py-3 rounded-full text-xs sm:text-sm md:text-base font-bold tracking-wide transition">
               <span>${isBn ? 'অ্যাক্সেসরিজ দেখুন' : 'Shop Accessories'}</span>
               <span>→</span>
             </a>
@@ -787,15 +790,15 @@ function getAsbiMartBanner4Html() {
         </div>
 
         <div class="sm:col-span-6 p-5 sm:p-8 md:p-10 flex flex-col items-start sm:items-end text-left sm:text-right justify-center z-10 order-1 sm:order-2">
-          <h2 class="font-bangla-title text-2xl sm:text-3xl md:text-[38px] font-black leading-[1.2] tracking-tight text-slate-900">
+          <h2 class="font-bangla-title text-3xl sm:text-4xl md:text-[42px] font-black leading-[1.2] tracking-tight text-[#065F46]">
             প্রাকৃতিক যত্নে সতেজ ও উজ্জ্বল,<br>
-            <span class="inline-block mt-1.5 px-2.5 py-0.5 rounded-lg bg-emerald-200/80 text-[#065F46]">
+            <span class="inline-block mt-2 px-3.5 py-1 rounded-xl bg-gradient-to-r from-emerald-600 to-teal-500 text-white shadow-md">
               হার্বাল বিউটি ও স্কিন কেয়ার!
             </span>
           </h2>
 
-          <div class="mt-5 sm:mt-6">
-            <a href="category.html?cat=personalcare" onclick="filterAndScrollToCategory('personalcare'); return false;" class="order-btn-green order-btn-sheen inline-flex items-center gap-2 px-5 sm:px-7 py-2.5 sm:py-3 rounded-full text-xs sm:text-sm md:text-base font-bold tracking-wide transition">
+          <div class="mt-5 sm:mt-7">
+            <a href="category.html?cat=personalcare" onclick="filterAndScrollToCategory('personalcare'); return false;" class="order-btn-green order-btn-sheen inline-flex items-center gap-2 px-6 sm:px-8 py-3 rounded-full text-xs sm:text-sm md:text-base font-bold tracking-wide transition">
               <span>${isBn ? 'পার্সোনাল কেয়ার দেখুন' : 'Shop Personal Care'}</span>
               <span>→</span>
             </a>
@@ -813,15 +816,15 @@ function getAsbiMartBanner5Html() {
     <div id="asbimart-banner-5" class="relative w-full rounded-2xl sm:rounded-3xl overflow-hidden shadow-lg border border-emerald-900/15 bg-gradient-to-r from-[#ECFDF5] via-[#FAF7F0] to-[#FEF3C7]">
       <div class="grid grid-cols-1 sm:grid-cols-12 items-center min-h-[240px] sm:min-h-[290px] md:min-h-[320px]">
         <div class="sm:col-span-6 p-5 sm:p-8 md:p-10 flex flex-col items-start justify-center z-10">
-          <h2 class="font-bangla-title text-2xl sm:text-3xl md:text-[38px] font-black leading-[1.2] tracking-tight text-slate-900">
+          <h2 class="font-bangla-title text-3xl sm:text-4xl md:text-[42px] font-black leading-[1.2] tracking-tight text-[#0F766E]">
             ঘর ও রান্নাঘর সাজান আধুনিকতায়,<br>
-            <span class="inline-block mt-1.5 px-2.5 py-0.5 rounded-lg bg-emerald-200/75 text-[#065F46]">
+            <span class="inline-block mt-2 px-3.5 py-1 rounded-xl bg-gradient-to-r from-emerald-600 to-green-600 text-white shadow-md">
               হোম ও কিচেন কালেকশন!
             </span>
           </h2>
 
-          <div class="mt-5 sm:mt-6">
-            <a href="category.html?cat=home_living" onclick="filterAndScrollToCategory('home_living'); return false;" class="order-btn-green order-btn-sheen inline-flex items-center gap-2 px-5 sm:px-7 py-2.5 sm:py-3 rounded-full text-xs sm:text-sm md:text-base font-bold tracking-wide transition">
+          <div class="mt-5 sm:mt-7">
+            <a href="category.html?cat=home_living" onclick="filterAndScrollToCategory('home_living'); return false;" class="order-btn-green order-btn-sheen inline-flex items-center gap-2 px-6 sm:px-8 py-3 rounded-full text-xs sm:text-sm md:text-base font-bold tracking-wide transition">
               <span>${isBn ? 'হোম ও কিচেন দেখুন' : 'Shop Home & Kitchen'}</span>
               <span>→</span>
             </a>
@@ -870,15 +873,15 @@ function getAsbiMartBanner6Html() {
         </div>
 
         <div class="sm:col-span-6 p-5 sm:p-8 md:p-10 flex flex-col items-start sm:items-end text-left sm:text-right justify-center z-10 order-1 sm:order-2">
-          <h2 class="font-bangla-title text-2xl sm:text-3xl md:text-[38px] font-black leading-[1.2] tracking-tight text-slate-900">
+          <h2 class="font-bangla-title text-3xl sm:text-4xl md:text-[42px] font-black leading-[1.2] tracking-tight text-[#1E3A8A]">
             স্মার্ট লাইফস্টাইলের সেরা সঙ্গী,<br>
-            <span class="inline-block mt-1.5 px-2.5 py-0.5 rounded-lg bg-blue-200/75 text-[#1E3A8A]">
+            <span class="inline-block mt-2 px-3.5 py-1 rounded-xl bg-gradient-to-r from-blue-600 to-indigo-700 text-white shadow-md">
               প্রিমিয়াম গ্যাজেটস ও টেক!
             </span>
           </h2>
 
-          <div class="mt-5 sm:mt-6">
-            <a href="category.html?cat=gadgets_essentials" onclick="filterAndScrollToCategory('gadgets_essentials'); return false;" class="order-btn-navy order-btn-sheen inline-flex items-center gap-2 px-5 sm:px-7 py-2.5 sm:py-3 rounded-full text-xs sm:text-sm md:text-base font-bold tracking-wide transition">
+          <div class="mt-5 sm:mt-7">
+            <a href="category.html?cat=gadgets_essentials" onclick="filterAndScrollToCategory('gadgets_essentials'); return false;" class="order-btn-navy order-btn-sheen inline-flex items-center gap-2 px-6 sm:px-8 py-3 rounded-full text-xs sm:text-sm md:text-base font-bold tracking-wide transition">
               <span>${isBn ? 'গ্যাজেটস ও টেক দেখুন' : 'Shop Gadgets & Tech'}</span>
               <span>→</span>
             </a>
