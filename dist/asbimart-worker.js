@@ -4356,6 +4356,25 @@ async function onRequest(context) {
     await setStore(env, "reviews", filtered);
     return jsonResponse({ success: true, message: "\u09B0\u09BF\u09AD\u09BF\u0989\u099F\u09BF \u09B8\u09AB\u09B2\u09AD\u09BE\u09AC\u09C7 \u09AE\u09C1\u099B\u09C7 \u09AB\u09C7\u09B2\u09BE \u09B9\u09DF\u09C7\u099B\u09C7\u0964" });
   }
+  const DEFAULT_ADMIN_CONFIG = {
+    customPassHash: null,
+    settings: {
+      storeName: "AsbiMart",
+      supportEmail: "asby056@gmail.com",
+      hotline: "01821-296056",
+      whatsapp: "+8801821-296056",
+      dhakaDeliveryCharge: 60,
+      outsideDeliveryCharge: 120,
+      freeDeliveryMin: 2e3,
+      orderAlerts: true,
+      maintenanceMode: false
+    }
+  };
+  async function hashAdminSecret(val) {
+    const data = new TextEncoder().encode(String(val));
+    const digest = await crypto.subtle.digest("SHA-256", data);
+    return Array.from(new Uint8Array(digest)).map((b) => b.toString(16).padStart(2, "0")).join("");
+  }
   if (pathname === "/api/admin/login" && method === "POST") {
     const { username, password } = body;
     const adminUser = env.ADMIN_USER || "asbi";
@@ -4363,8 +4382,16 @@ async function onRequest(context) {
     if (!username || !password) {
       return jsonResponse({ success: false, message: "\u0987\u0989\u099C\u09BE\u09B0\u09A8\u09C7\u09AE \u0993 \u09AA\u09BE\u09B8\u0993\u09DF\u09BE\u09B0\u09CD\u09A1 \u09AA\u09CD\u09B0\u09A6\u09BE\u09A8 \u0995\u09B0\u09C1\u09A8\u0964" }, 400);
     }
-    const isValidAdmin = (username === adminUser || username === "asbi") && (password === adminPass || password === "asbi123" || password === "AsbiMart@2026");
-    if (isValidAdmin) {
+    const adminConfig = await getStore(env, "admin_config", DEFAULT_ADMIN_CONFIG);
+    const isUserValid = username === adminUser || username === "asbi";
+    let isPassValid = false;
+    if (adminConfig && adminConfig.customPassHash) {
+      const inputHash = await hashAdminSecret(password);
+      isPassValid = inputHash === adminConfig.customPassHash;
+    } else {
+      isPassValid = password === adminPass || password === "asbi123" || password === "AsbiMart@2026";
+    }
+    if (isUserValid && isPassValid) {
       const token = await signJwt({
         id: "admin_" + username,
         name: "AsbiMart Super Admin",
@@ -4382,6 +4409,76 @@ async function onRequest(context) {
       });
     }
     return jsonResponse({ success: false, message: "\u09AD\u09C1\u09B2 \u0987\u0989\u099C\u09BE\u09B0 \u0986\u0987\u09A1\u09BF \u0985\u09A5\u09AC\u09BE \u09AA\u09BE\u09B8\u0993\u09DF\u09BE\u09B0\u09CD\u09A1\u0964" }, 401);
+  }
+  if (pathname === "/api/admin/change-password" && method === "POST") {
+    const token = extractToken(request, url);
+    if (!token) return jsonResponse({ success: false, message: "\u0985\u09CD\u09AF\u09BE\u09A1\u09AE\u09BF\u09A8 \u098F\u0995\u09CD\u09B8\u09C7\u09B8 \u0985\u09A8\u09C1\u09AE\u09CB\u09A6\u09BF\u09A4 \u09A8\u09DF (\u099F\u09CB\u0995\u09C7\u09A8 \u0985\u09A8\u09C1\u09AA\u09B8\u09CD\u09A5\u09BF\u09A4)\u0964" }, 401);
+    const admin = await verifyJwt(token, secret);
+    if (!admin || admin.role !== "admin") return jsonResponse({ success: false, message: "\u0985\u09AC\u09C8\u09A7 \u0985\u09A5\u09AC\u09BE \u09AE\u09C7\u09DF\u09BE\u09A6\u09CB\u09A4\u09CD\u09A4\u09C0\u09B0\u09CD\u09A3 \u0985\u09CD\u09AF\u09BE\u09A1\u09AE\u09BF\u09A8 \u09B8\u09C7\u09B6\u09A8\u0964" }, 403);
+    const { currentPassword, newPassword } = body || {};
+    if (!currentPassword || !newPassword || String(newPassword).length < 6) {
+      return jsonResponse({ success: false, message: "\u09AC\u09B0\u09CD\u09A4\u09AE\u09BE\u09A8 \u09AA\u09BE\u09B8\u0993\u09DF\u09BE\u09B0\u09CD\u09A1 \u0993 \u0995\u09AE\u09AA\u0995\u09CD\u09B7\u09C7 \u09EC \u0985\u0995\u09CD\u09B7\u09B0\u09C7\u09B0 \u09A8\u09A4\u09C1\u09A8 \u09AA\u09BE\u09B8\u0993\u09DF\u09BE\u09B0\u09CD\u09A1 \u09AA\u09CD\u09B0\u09A6\u09BE\u09A8 \u0995\u09B0\u09C1\u09A8\u0964" }, 400);
+    }
+    const adminPass = env.ADMIN_PASS || "asbi123";
+    const adminConfig = await getStore(env, "admin_config", DEFAULT_ADMIN_CONFIG);
+    let isCurrentValid = false;
+    if (adminConfig && adminConfig.customPassHash) {
+      const curHash = await hashAdminSecret(currentPassword);
+      isCurrentValid = curHash === adminConfig.customPassHash;
+    } else {
+      isCurrentValid = currentPassword === adminPass || currentPassword === "asbi123" || currentPassword === "AsbiMart@2026";
+    }
+    if (!isCurrentValid) {
+      return jsonResponse({ success: false, message: "\u09AC\u09B0\u09CD\u09A4\u09AE\u09BE\u09A8 \u09AA\u09BE\u09B8\u0993\u09DF\u09BE\u09B0\u09CD\u09A1\u099F\u09BF \u09B8\u09A0\u09BF\u0995 \u09A8\u09DF\u0964" }, 401);
+    }
+    const nextConfig = {
+      ...DEFAULT_ADMIN_CONFIG,
+      ...adminConfig || {},
+      customPassHash: await hashAdminSecret(newPassword)
+    };
+    await setStore(env, "admin_config", nextConfig);
+    return jsonResponse({ success: true, message: "\u0985\u09CD\u09AF\u09BE\u09A1\u09AE\u09BF\u09A8 \u09AA\u09BE\u09B8\u0993\u09DF\u09BE\u09B0\u09CD\u09A1 \u09B8\u09AB\u09B2\u09AD\u09BE\u09AC\u09C7 \u09AA\u09B0\u09BF\u09AC\u09B0\u09CD\u09A4\u09A8 \u0995\u09B0\u09BE \u09B9\u09DF\u09C7\u099B\u09C7!" });
+  }
+  if (pathname === "/api/admin/settings" && method === "GET") {
+    const token = extractToken(request, url);
+    if (!token) return jsonResponse({ success: false, message: "\u0985\u09CD\u09AF\u09BE\u09A1\u09AE\u09BF\u09A8 \u098F\u0995\u09CD\u09B8\u09C7\u09B8 \u0985\u09A8\u09C1\u09AE\u09CB\u09A6\u09BF\u09A4 \u09A8\u09DF (\u099F\u09CB\u0995\u09C7\u09A8 \u0985\u09A8\u09C1\u09AA\u09B8\u09CD\u09A5\u09BF\u09A4)\u0964" }, 401);
+    const admin = await verifyJwt(token, secret);
+    if (!admin || admin.role !== "admin") return jsonResponse({ success: false, message: "\u0985\u09AC\u09C8\u09A7 \u0985\u09A5\u09AC\u09BE \u09AE\u09C7\u09DF\u09BE\u09A6\u09CB\u09A4\u09CD\u09A4\u09C0\u09B0\u09CD\u09A3 \u0985\u09CD\u09AF\u09BE\u09A1\u09AE\u09BF\u09A8 \u09B8\u09C7\u09B6\u09A8\u0964" }, 403);
+    const adminConfig = await getStore(env, "admin_config", DEFAULT_ADMIN_CONFIG);
+    return jsonResponse({
+      success: true,
+      settings: { ...DEFAULT_ADMIN_CONFIG.settings, ...adminConfig?.settings || {} }
+    });
+  }
+  if (pathname === "/api/admin/settings" && method === "PUT") {
+    const token = extractToken(request, url);
+    if (!token) return jsonResponse({ success: false, message: "\u0985\u09CD\u09AF\u09BE\u09A1\u09AE\u09BF\u09A8 \u098F\u0995\u09CD\u09B8\u09C7\u09B8 \u0985\u09A8\u09C1\u09AE\u09CB\u09A6\u09BF\u09A4 \u09A8\u09DF (\u099F\u09CB\u0995\u09C7\u09A8 \u0985\u09A8\u09C1\u09AA\u09B8\u09CD\u09A5\u09BF\u09A4)\u0964" }, 401);
+    const admin = await verifyJwt(token, secret);
+    if (!admin || admin.role !== "admin") return jsonResponse({ success: false, message: "\u0985\u09AC\u09C8\u09A7 \u0985\u09A5\u09AC\u09BE \u09AE\u09C7\u09DF\u09BE\u09A6\u09CB\u09A4\u09CD\u09A4\u09C0\u09B0\u09CD\u09A3 \u0985\u09CD\u09AF\u09BE\u09A1\u09AE\u09BF\u09A8 \u09B8\u09C7\u09B6\u09A8\u0964" }, 403);
+    const adminConfig = await getStore(env, "admin_config", DEFAULT_ADMIN_CONFIG);
+    const prevSettings = { ...DEFAULT_ADMIN_CONFIG.settings, ...adminConfig?.settings || {} };
+    const updatedSettings = {
+      ...prevSettings,
+      storeName: String(body.storeName || prevSettings.storeName).slice(0, 80),
+      supportEmail: String(body.supportEmail || prevSettings.supportEmail).slice(0, 120),
+      hotline: String(body.hotline || prevSettings.hotline).slice(0, 40),
+      whatsapp: String(body.whatsapp || prevSettings.whatsapp).slice(0, 40),
+      dhakaDeliveryCharge: Math.max(0, Number(body.dhakaDeliveryCharge ?? prevSettings.dhakaDeliveryCharge)),
+      outsideDeliveryCharge: Math.max(0, Number(body.outsideDeliveryCharge ?? prevSettings.outsideDeliveryCharge)),
+      freeDeliveryMin: Math.max(0, Number(body.freeDeliveryMin ?? prevSettings.freeDeliveryMin)),
+      orderAlerts: body.orderAlerts !== void 0 ? Boolean(body.orderAlerts) : prevSettings.orderAlerts,
+      maintenanceMode: body.maintenanceMode !== void 0 ? Boolean(body.maintenanceMode) : prevSettings.maintenanceMode
+    };
+    await setStore(env, "admin_config", {
+      ...DEFAULT_ADMIN_CONFIG,
+      ...adminConfig || {},
+      settings: updatedSettings
+    });
+    return jsonResponse({
+      success: true,
+      message: "\u09B8\u09CD\u099F\u09CB\u09B0 \u09B8\u09C7\u099F\u09BF\u0982\u09B8 \u09B8\u09AB\u09B2\u09AD\u09BE\u09AC\u09C7 \u09B8\u0982\u09B0\u0995\u09CD\u09B7\u09A3 \u0995\u09B0\u09BE \u09B9\u09DF\u09C7\u099B\u09C7!",
+      settings: updatedSettings
+    });
   }
   if (pathname === "/api/admin/orders" && method === "GET") {
     const token = extractToken(request, url);
@@ -4744,12 +4841,12 @@ async function onRequest(context) {
       phone: cleanPhone,
       email: cleanEmail,
       passwordHash: await hashPassword(password, secret),
-      avatar: "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23E2E8F0'/%3E%3Ccircle cx='50' cy='38' r='18' fill='%2364748B'/%3E%3Cpath d='M20 88c0-18 13-28 30-28s30 10 30 28' fill='%2364748B'/%3E%3C/svg%3E",
-      city: "Dhaka",
-      division: "Dhaka",
-      district: "Dhaka",
-      upazila: "Uttara",
-      address: "",
+      avatar: body.avatar || "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23E2E8F0'/%3E%3Ccircle cx='50' cy='38' r='18' fill='%2364748B'/%3E%3Cpath d='M20 88c0-18 13-28 30-28s30 10 30 28' fill='%2364748B'/%3E%3C/svg%3E",
+      city: sanitizeText(body.city || body.division || "Dhaka"),
+      division: sanitizeText(body.division || "Dhaka"),
+      district: sanitizeText(body.district || "Dhaka"),
+      upazila: sanitizeText(body.upazila || "Uttara"),
+      address: body.address ? sanitizeText(body.address) : "",
       role: "customer",
       createdAt: (/* @__PURE__ */ new Date()).toISOString()
     };

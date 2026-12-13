@@ -32,7 +32,7 @@ if (typeof window !== 'undefined') {
           try {
             cart = JSON.parse(localStorage.getItem('asbi_cart')) || [];
             if (typeof updateBadges === 'function') updateBadges();
-            if (typeof renderCartModal === 'function') renderCartModal();
+            if (typeof renderCartDrawer === 'function') renderCartDrawer();
           } catch (e) {}
         }
       };
@@ -46,7 +46,7 @@ if (typeof window !== 'undefined') {
       try {
         cart = JSON.parse(e.newValue || '[]');
         if (typeof updateBadges === 'function') updateBadges();
-        if (typeof renderCartModal === 'function') renderCartModal();
+        if (typeof renderCartDrawer === 'function') renderCartDrawer();
       } catch (err) {}
     }
   });
@@ -413,8 +413,8 @@ function generateSingleProductCardHtml(product) {
       <!-- নিচের অংশ: পণ্যের নাম, ছোট করে মূল্য এবং শুধুই অ্যাড টু কার্ট বোতাম -->
       <div class="asbi-card-body p-3.5 text-center flex flex-col justify-between flex-grow bg-white">
         <div onclick="openProductDetailPage('${product.id}')" class="cursor-pointer">
-          <h3 class="font-black text-slate-900 text-xs sm:text-sm leading-snug line-clamp-1 group-hover:text-[#1E3A8A] transition-colors font-bangla-title" title="${product.banglaName}">
-            ${product.banglaName}
+          <h3 class="font-black text-slate-900 text-xs sm:text-sm leading-snug line-clamp-1 group-hover:text-[#1E3A8A] transition-colors ${getSiteLang() === 'bn' ? 'font-bangla-title' : 'font-brand'}" title="${getSiteLang() === 'bn' ? product.banglaName : (product.name || product.banglaName)}">
+            ${getSiteLang() === 'bn' ? product.banglaName : (product.name || product.banglaName)}
           </h3>
           
           <!-- ছোট করে মূল্য (ইংরেজি সংখ্যায়) -->
@@ -436,10 +436,10 @@ function generateSingleProductCardHtml(product) {
           <button 
             onclick="addCardProductToCart('${product.id}'); event.stopPropagation();"
             class="w-full py-2 px-2 bg-emerald-50 hover:bg-emerald-600 text-emerald-800 hover:text-white font-bold text-xs rounded-xl border border-emerald-300 hover:border-emerald-600 transition-all flex items-center justify-center gap-1.5 font-brand shadow-2xs active:scale-95 group/btn"
-            title="কার্টে যোগ করুন"
+            title="${getSiteLang() === 'bn' ? 'কার্টে যোগ করুন' : 'Add to Cart'}"
           >
             <svg class="w-3.5 h-3.5 stroke-current transition-transform group-hover/btn:scale-110" fill="none" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"/></svg>
-            <span>Add to Cart</span>
+            <span>${getSiteLang() === 'bn' ? 'কার্টে যোগ করুন' : 'Add to Cart'}</span>
           </button>
         </div>
       </div>
@@ -456,44 +456,264 @@ function handleOrderClick(event) {
   }
 }
 
-// ব্যানার ১: Organic Foods & Grocery
-function getAsbiMartBanner1Html() {
+// ============================================================================
+// Site Language (Default: English 'en', Optional: Bangla 'bn') & Night/Light Theme
+// ============================================================================
+function getSiteLang() {
+  try {
+    return localStorage.getItem('asbi_site_lang') === 'bn' ? 'bn' : 'en';
+  } catch (e) {
+    return 'en';
+  }
+}
+
+function syncSiteLangUi() {
+  const lang = getSiteLang();
+  const isBn = lang === 'bn';
+  const labelEl = document.getElementById('headerLangLabel');
+  if (labelEl) labelEl.textContent = isBn ? 'Bangla' : 'English';
+
+  const optEn = document.getElementById('langOptEn');
+  const optBn = document.getElementById('langOptBn');
+  const checkEn = document.querySelector('.lang-check-en');
+  const checkBn = document.querySelector('.lang-check-bn');
+  if (optEn) optEn.classList.toggle('bg-blue-50/70', !isBn);
+  if (optEn) optEn.classList.toggle('text-[#1E3A8A]', !isBn);
+  if (optBn) optBn.classList.toggle('bg-blue-50/70', isBn);
+  if (optBn) optBn.classList.toggle('text-[#1E3A8A]', isBn);
+  if (checkEn) checkEn.classList.toggle('hidden', isBn);
+  if (checkBn) checkBn.classList.toggle('hidden', !isBn);
+
+  // Sync Category Page Sidebar Static Labels & Sort Dropdown
+  const subHeading = document.getElementById('sidebarSubTypeHeading');
+  const sortHeading = document.getElementById('sidebarSortHeading');
+  if (subHeading) subHeading.textContent = isBn ? 'প্রোডাক্টের ধরন' : 'Product Types';
+  if (sortHeading) sortHeading.textContent = isBn ? 'সর্টিং' : 'Sort By';
+
+  const sortLabels = {
+    price_asc: isBn ? 'কম থেকে বেশি দাম' : 'Price: Low to High',
+    price_desc: isBn ? 'বেশি থেকে কম দাম' : 'Price: High to Low',
+    discount: isBn ? 'সর্বোচ্চ ডিসকাউন্ট' : 'Top Discount'
+  };
+  document.querySelectorAll('[data-sidebar-sort]').forEach(btn => {
+    const key = btn.getAttribute('data-sidebar-sort');
+    if (sortLabels[key]) btn.textContent = sortLabels[key];
+  });
+
+  // Sync Header Search, Cart, More, Sign In, Nav Categories & Main Section Headings
+  const searchPlaceholder = isBn ? 'পণ্য খুঁজুন (মধু, ঘি, পাঞ্জাবি, ঘড়ি...)' : 'Search products (honey, ghee, watch, panjabi...)';
+  const searchInp = document.getElementById('mainSearchInput');
+  if (searchInp) searchInp.placeholder = searchPlaceholder;
+  const mobSearchInp = document.getElementById('mobileSearchInput');
+  if (mobSearchInp) mobSearchInp.placeholder = searchPlaceholder;
+
+  const cartBtn = document.querySelector('button[onclick="openCartDrawer()"] > span:last-child');
+  if (cartBtn) cartBtn.textContent = isBn ? 'কার্ট' : 'Cart';
+
+  const moreBtn = document.querySelector('#moreMenuBtn > span:last-child');
+  if (moreBtn) moreBtn.textContent = isBn ? 'আরও' : 'More';
+
+  const signInLabel = document.getElementById('headerAuthLabel');
+  if (signInLabel && !localStorage.getItem('asbi_auth_token')) {
+    signInLabel.textContent = isBn ? 'সাইন ইন' : 'Sign In';
+  }
+
+  const mHome = document.getElementById('mobileNavHomeLabel');
+  const mCats = document.getElementById('mobileNavCatsLabel');
+  const mProf = document.getElementById('mobileNavProfileLabel');
+  const mSearch = document.getElementById('mobileNavSearchLabel');
+  const mSort = document.getElementById('mobileSortBtnLabel');
+  const mTypes = document.getElementById('mobileTypesBtnLabel');
+  if (mHome) mHome.textContent = isBn ? 'হোম' : 'Home';
+  if (mCats) mCats.textContent = isBn ? 'ক্যাটাগরি' : 'Categories';
+  if (mProf && !localStorage.getItem('asbi_auth_token')) mProf.textContent = isBn ? 'প্রোফাইল' : 'Profile';
+  if (mSearch) mSearch.textContent = isBn ? 'সার্চ' : 'Search';
+  if (mSort) mSort.textContent = isBn ? 'সর্ট' : 'Sort';
+  if (mTypes) mTypes.textContent = isBn ? 'টাইপস' : 'Types';
+
+  // Nav Bar Categories
+  const navMap = {
+    organic_grocery: isBn ? 'অর্গানিক ও গ্রোসারি' : 'Organic & Grocery',
+    fashion_dress: isBn ? 'ড্রেস ও ফ্যাশন' : 'Dress & Fashion',
+    accessories: isBn ? 'ঘড়ি ও ব্যাগ' : 'Watches & Bags',
+    personalcare: isBn ? 'পার্সোনাল কেয়ার' : 'Personal Care',
+    home_living: isBn ? 'হোম ও কিচেন' : 'Home & Kitchen',
+    gadgets_essentials: isBn ? 'গ্যাজেটস ও টেক' : 'Gadgets & Tech'
+  };
+  document.querySelectorAll('[data-nav-cat]').forEach(btn => {
+    const key = btn.getAttribute('data-nav-cat');
+    const span = btn.querySelector('span:first-child');
+    if (span && navMap[key]) span.textContent = navMap[key];
+  });
+
+  // Nav Dropdown Menu Items (Products + Sub-categories + View All)
+  if (typeof PRODUCTS_DATA !== 'undefined' && Array.isArray(PRODUCTS_DATA)) {
+    document.querySelectorAll('.nav-item-dropdown .dropdown-menu a[onclick*="openProductDetailPage"]').forEach(link => {
+      const match = (link.getAttribute('onclick') || '').match(/openProductDetailPage\(['"]([^'"]+)['"]\)/);
+      if (match && match[1]) {
+        const prod = PRODUCTS_DATA.find(p => p.id === match[1]);
+        if (prod) {
+          link.textContent = isBn ? (prod.banglaName || prod.name) : (prod.name || prod.banglaName);
+        }
+      }
+    });
+  }
+
+  const navSubCatLabels = {
+    honey: isBn ? 'খাঁটি মধু' : 'Pure Raw Honey',
+    oil_ghee: isBn ? 'খাঁটি ঘি ও ঘানিভাঙা তেল' : 'Pure Ghee & Mustard Oil',
+    nuts: isBn ? 'বাদাম ও প্রিমিয়াম খেজুর' : 'Nuts & Premium Dates',
+    superfood: isBn ? 'অর্গানিক সুপারফুড ও বীজ' : 'Organic Superfoods & Seeds',
+    spices: isBn ? 'খাঁটি মসলা ও অর্গানিক চা' : 'Pure Spices & Organic Tea'
+  };
+  const navTopCatHeaders = {
+    organic_grocery: isBn ? 'অর্গানিক ফুড ও গ্রোসারি' : 'Organic Foods & Grocery',
+    fashion_dress: isBn ? 'ড্রেস ও ফ্যাশন' : 'Dress & Fashion',
+    accessories: isBn ? 'ব্যাগ, ঘড়ি ও অ্যাক্সেসরিজ' : 'Bags, Watches & Accessories',
+    personalcare: isBn ? 'বিউটি ও পার্সোনাল কেয়ার' : 'Beauty & Personal Care',
+    home_living: isBn ? 'হোম, কিচেন ও লিভিং' : 'Home, Kitchen & Living',
+    gadgets_essentials: isBn ? 'গ্যাজেটস ও ইলেকট্রনিক্স' : 'Gadgets & Electronics'
+  };
+  document.querySelectorAll('.nav-item-dropdown .dropdown-menu a[onclick*="filterAndScrollToCategory"]').forEach(link => {
+    const match = (link.getAttribute('onclick') || '').match(/filterAndScrollToCategory\(['"]([^'"]+)['"]\)/);
+    if (!match || !match[1]) return;
+    const catKey = match[1];
+    if (navSubCatLabels[catKey]) {
+      link.textContent = navSubCatLabels[catKey];
+    } else if (navTopCatHeaders[catKey]) {
+      const spans = link.querySelectorAll('span');
+      if (spans.length >= 2) {
+        spans[0].textContent = navTopCatHeaders[catKey];
+        spans[1].textContent = isBn ? 'সব দেখুন →' : 'View All →';
+      }
+    }
+  });
+
+  // Home Page Main Section Headings
+  const featHeading = document.querySelector('#featuredCategoriesList')?.closest('section')?.querySelector('h2');
+  if (featHeading) featHeading.textContent = isBn ? 'জনপ্রিয় ক্যাটাগরি' : 'Featured Categories';
+
+  const bestHeading = document.querySelector('#topProductsSection h2');
+  if (bestHeading) bestHeading.textContent = isBn ? 'সেরা বিক্রিত পণ্য' : 'Best Selling Products';
+
+  const staticBanner1Cta = document.querySelector('#staticBanner1Cta span:first-child');
+  if (staticBanner1Cta) staticBanner1Cta.textContent = isBn ? 'অর্গানিক পণ্য দেখুন' : 'Shop Organic Foods';
+
+  const ourHeading = document.querySelector('#ourProductsSection h2');
+  if (ourHeading) ourHeading.textContent = isBn ? 'আমাদের সকল পণ্য' : 'Our Products';
+
+  const catSortSelect = document.getElementById('catSortSelect');
+  if (catSortSelect && catSortSelect.options.length >= 4) {
+    catSortSelect.options[0].text = isBn ? 'ডিফল্ট' : 'Default';
+    catSortSelect.options[1].text = isBn ? 'দাম: কম থেকে বেশি' : 'Price: Low to High';
+    catSortSelect.options[2].text = isBn ? 'দাম: বেশি থেকে কম' : 'Price: High to Low';
+    catSortSelect.options[3].text = isBn ? 'সর্বোচ্চ ডিসকাউন্ট' : 'Top Discount';
+  }
+}
+
+function toggleLangMenu(e) {
+  if (e) e.stopPropagation();
+  if (typeof closeMoreMenu === 'function') closeMoreMenu();
+  if (typeof closeSearchSuggestions === 'function') closeSearchSuggestions();
+  const menu = document.getElementById('langDropdownMenu');
+  const btn = document.getElementById('langMenuBtn');
+  if (!menu) return;
+  const isHidden = menu.classList.contains('hidden');
+  menu.classList.toggle('hidden', !isHidden);
+  if (btn) btn.setAttribute('aria-expanded', isHidden ? 'true' : 'false');
+}
+
+function closeLangMenu() {
+  const menu = document.getElementById('langDropdownMenu');
+  const btn = document.getElementById('langMenuBtn');
+  if (menu) menu.classList.add('hidden');
+  if (btn) btn.setAttribute('aria-expanded', 'false');
+}
+
+function setSiteLanguage(lang) {
+  const safeLang = lang === 'bn' ? 'bn' : 'en';
+  try { localStorage.setItem('asbi_site_lang', safeLang); } catch (e) {}
+  closeLangMenu();
+  syncSiteLangUi();
+  if (typeof renderFeaturedCategories === 'function') renderFeaturedCategories();
+  if (typeof renderTopProductsGrid === 'function') renderTopProductsGrid();
+  if (typeof isOnCategoryPage === 'function' && isOnCategoryPage()) {
+    const qParam = new URLSearchParams(window.location.search).get('q');
+    if (qParam && qParam.trim()) {
+      handleSearch(qParam);
+    } else {
+      renderCategoryPage(currentCategoryPageId, currentCategorySort);
+    }
+  } else if (typeof renderProductGrid === 'function') {
+    const qParam = new URLSearchParams(window.location.search).get('q');
+    if (qParam && qParam.trim()) {
+      handleSearch(qParam);
+    } else {
+      renderProductGrid();
+    }
+  }
+}
+
+function applySiteTheme(theme) {
+  const isDark = theme === 'dark';
+  document.body.classList.toggle('asbi-dark', isDark);
+  const icon = document.getElementById('siteThemeIcon');
+  const label = document.getElementById('siteThemeLabel');
+  const subLabel = document.getElementById('siteThemeSubLabel');
+  if (icon) icon.textContent = isDark ? '☀️' : '🌙';
+  if (label) label.textContent = isDark ? 'Light Mode' : 'Night Mode';
+  if (subLabel) subLabel.textContent = isDark ? 'Switch to light theme' : 'Switch to dark theme';
+}
+
+function initSiteTheme() {
+  let saved = 'light';
+  try { saved = localStorage.getItem('asbi_site_theme') || 'light'; } catch (e) {}
+  applySiteTheme(saved);
+}
+
+function toggleSiteTheme() {
+  const next = document.body.classList.contains('asbi-dark') ? 'light' : 'dark';
+  try { localStorage.setItem('asbi_site_theme', next); } catch (e) {}
+  applySiteTheme(next);
+}
+
+// ব্যানার ১: Organic Foods & Grocery (Banner title always Bangla, stylish font & colorful; CTA shown only on Home)
+function getAsbiMartBanner1Html(options = {}) {
+  const isBn = getSiteLang() === 'bn';
+  const hideCta = !!options.hideCta;
   return `
     <div id="asbimart-banner-1" class="relative w-full rounded-2xl sm:rounded-3xl overflow-hidden shadow-lg border border-amber-900/15 bg-gradient-to-r from-[#FFF8EC] via-[#FBF3E4] to-[#F3E5CE]">
-      <div class="grid grid-cols-1 sm:grid-cols-12 items-center min-h-[250px] sm:min-h-[310px] md:min-h-[340px]">
+      <div class="grid grid-cols-1 sm:grid-cols-12 items-center min-h-[220px] sm:min-h-[280px] md:min-h-[310px]">
         <div class="sm:col-span-6 p-5 sm:p-8 md:p-10 flex flex-col items-start justify-center z-10">
-          <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-amber-100 border border-amber-300/80 text-amber-900 text-[11px] sm:text-xs font-extrabold tracking-wide mb-2.5 shadow-sm font-brand">
-            <span>🍯</span>
-            <span>Organic Foods &amp; Grocery</span>
-          </div>
-          <h2 class="font-bangla-title text-2xl sm:text-3xl md:text-[38px] font-black leading-[1.22] tracking-tight text-slate-900">
-            প্রকৃতির সেরা উপহার,<br>
-            <span class="inline-block mt-1 px-2.5 py-0.5 rounded-lg bg-amber-200/75 text-[#7A3E0A]">শতভাগ খাঁটি অর্গানিক!</span>
+          <h2 style="font-family: 'Noto Serif Bengali', 'Hind Siliguri', serif;" class="${hideCta ? 'text-3xl sm:text-4xl md:text-[46px]' : 'text-3xl sm:text-4xl md:text-[42px]'} font-black leading-[1.22] tracking-tight">
+            <span class="text-[#065F46]">প্রকৃতির</span> <span class="text-[#B45309]">সেরা উপহার,</span><br>
+            <span class="inline-block mt-2.5 px-4 py-1 rounded-xl bg-gradient-to-r from-amber-500 via-orange-500 to-amber-600 text-white shadow-md">
+              শতভাগ খাঁটি অর্গানিক!
+            </span>
           </h2>
-          <p class="mt-2.5 text-xs sm:text-sm text-slate-700 font-medium leading-relaxed max-w-md">
-            সুন্দরবনের কাঁচা মধু, পাবনার দানাদার গাওয়া ঘি, ঘানিভাঙা সরিষার তেল ও প্রিমিয়াম ড্রাই ফ্রুটস।
-          </p>
-          <div class="mt-4 sm:mt-6">
-            <a href="category.html?cat=organic_grocery" onclick="filterAndScrollToCategory('organic_grocery'); return false;" class="order-btn-warm order-btn-sheen inline-flex items-center gap-2 px-5 sm:px-7 py-2.5 sm:py-3 rounded-full text-xs sm:text-sm md:text-base font-bold tracking-wide transition">
-              <span>অর্গানিক পণ্য দেখুন</span>
-              <span>→</span>
-            </a>
-          </div>
+          ${hideCta ? '' : `
+            <div class="mt-5 sm:mt-7">
+              <a href="category.html?cat=organic_grocery" onclick="filterAndScrollToCategory('organic_grocery'); return false;" class="order-btn-warm order-btn-sheen inline-flex items-center gap-2 px-6 sm:px-8 py-3 rounded-full text-xs sm:text-sm md:text-base font-bold tracking-wide transition">
+                <span>${isBn ? 'অর্গানিক পণ্য দেখুন' : 'Shop Organic Foods'}</span>
+                <span>→</span>
+              </a>
+            </div>
+          `}
         </div>
         <div class="sm:col-span-6 h-full p-3 sm:p-4 md:p-5 flex items-center justify-center">
           <div class="grid grid-cols-12 grid-rows-2 gap-2 sm:gap-3 w-full h-[210px] sm:h-[275px] md:h-[300px]">
             <div class="col-span-7 row-span-2 rounded-xl overflow-hidden shadow-md ring-2 ring-white/90">
-              <img src="https://images.unsplash.com/photo-1558642452-9d2a7deb7f62?auto=format&amp;fit=crop&amp;w=700&amp;q=85" onerror="this.src='https://placehold.co/600x600/F3DFC1/5A3512?text=Pure+Honey'" alt="সুন্দরবনের কাঁচা মধু" class="w-full h-full object-cover hover:scale-105 transition duration-500">
+              <img src="https://images.unsplash.com/photo-1558642452-9d2a7deb7f62?auto=format&amp;fit=crop&amp;w=700&amp;q=85" onerror="this.src='https://placehold.co/600x600/F3DFC1/5A3512?text=Pure+Honey'" alt="Pure Raw Honey" class="w-full h-full object-cover hover:scale-105 transition duration-500">
             </div>
             <div class="col-span-5 row-span-1 rounded-xl overflow-hidden shadow-md ring-2 ring-white/90">
-              <img src="https://images.unsplash.com/photo-1514537193821-ed4955693802?auto=format&amp;fit=crop&amp;w=500&amp;q=85" onerror="this.src='https://placehold.co/400x300/EFE4D2/5A3512?text=Mixed+Nuts'" alt="প্রিমিয়াম ড্রাই ফ্রুটস ও বাদাম" class="w-full h-full object-cover hover:scale-105 transition duration-500">
+              <img src="https://images.unsplash.com/photo-1514537193821-ed4955693802?auto=format&amp;fit=crop&amp;w=500&amp;q=85" onerror="this.src='https://placehold.co/400x300/EFE4D2/5A3512?text=Mixed+Nuts'" alt="Premium Dry Fruits & Nuts" class="w-full h-full object-cover hover:scale-105 transition duration-500">
             </div>
             <div class="col-span-5 row-span-1 grid grid-cols-2 gap-2 sm:gap-3">
               <div class="rounded-xl overflow-hidden shadow-md ring-2 ring-white/90">
-                <img src="https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?auto=format&amp;fit=crop&amp;w=400&amp;q=85" onerror="this.src='https://placehold.co/300x300/F7E6A3/6B4F00?text=Pure+Oil'" alt="ঘানিভাঙা সরিষার তেল" class="w-full h-full object-cover hover:scale-105 transition duration-500">
+                <img src="https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?auto=format&amp;fit=crop&amp;w=400&amp;q=85" onerror="this.src='https://placehold.co/300x300/F7E6A3/6B4F00?text=Pure+Oil'" alt="Cold Pressed Mustard Oil" class="w-full h-full object-cover hover:scale-105 transition duration-500">
               </div>
               <div class="rounded-xl overflow-hidden shadow-md ring-2 ring-white/90">
-                <img src="https://images.unsplash.com/photo-1589985270826-4b7bb135bc9d?auto=format&amp;fit=crop&amp;w=400&amp;q=85" onerror="this.src='https://placehold.co/300x300/FEF3C7/78350F?text=Pure+Ghee'" alt="পাবনার দানাদার গাওয়া ঘি" class="w-full h-full object-cover hover:scale-105 transition duration-500">
+                <img src="https://images.unsplash.com/photo-1589985270826-4b7bb135bc9d?auto=format&amp;fit=crop&amp;w=400&amp;q=85" onerror="this.src='https://placehold.co/300x300/FEF3C7/78350F?text=Pure+Ghee'" alt="Pure Organic Ghee" class="w-full h-full object-cover hover:scale-105 transition duration-500">
               </div>
             </div>
           </div>
@@ -503,96 +723,87 @@ function getAsbiMartBanner1Html() {
   `;
 }
 
-// ক্যাটাগরি-ভিত্তিক প্রমোশনাল ব্যানার ২ থেকে ৬ (প্রতিটি ক্যাটাগরির নিজস্ব পণ্য ও ডিজাইনসহ)
-function getAsbiMartBanner2Html() {
+// ব্যানার ২: Dress & Fashion (Banner title always Bangla, stylish font & colorful; CTA shown only on Home)
+function getAsbiMartBanner2Html(options = {}) {
+  const isBn = getSiteLang() === 'bn';
+  const hideCta = !!options.hideCta;
   return `
     <div id="asbimart-banner-2" class="relative w-full rounded-2xl sm:rounded-3xl overflow-hidden shadow-lg border border-indigo-900/15 bg-gradient-to-l from-[#EEF2FF] via-[#F8F7F4] to-[#E0E7FF]">
-      <div class="grid grid-cols-1 sm:grid-cols-12 items-center min-h-[250px] sm:min-h-[310px] md:min-h-[340px]">
-        <!-- Left: 2x2 Dress & Fashion Product Grid (No Human Faces) -->
+      <div class="grid grid-cols-1 sm:grid-cols-12 items-center min-h-[220px] sm:min-h-[280px] md:min-h-[310px]">
         <div class="sm:col-span-6 h-full p-3 sm:p-4 md:p-5 flex items-center justify-center order-2 sm:order-1">
           <div class="grid grid-cols-2 grid-rows-2 gap-2 sm:gap-3 w-full h-[210px] sm:h-[275px] md:h-[300px]">
             <div class="rounded-xl overflow-hidden shadow-md ring-2 ring-white/90">
-              <img src="https://images.unsplash.com/photo-1603400521630-9f2de124b33b?auto=format&amp;fit=crop&amp;w=600&amp;q=85" onerror="this.src='https://placehold.co/400x300/E0E7FF/1E3A8A?text=Fashion+Apparel'" alt="প্রিমিয়াম ফ্যাশন কালেকশন" class="w-full h-full object-cover hover:scale-105 transition duration-500">
+              <img src="https://images.unsplash.com/photo-1603400521630-9f2de124b33b?auto=format&amp;fit=crop&amp;w=600&amp;q=85" onerror="this.src='https://placehold.co/400x300/E0E7FF/1E3A8A?text=Fashion+Apparel'" alt="Fashion Apparel" class="w-full h-full object-cover hover:scale-105 transition duration-500">
             </div>
             <div class="rounded-xl overflow-hidden shadow-md ring-2 ring-white/90">
-              <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&amp;fit=crop&amp;w=500&amp;q=85" onerror="this.src='https://placehold.co/400x300/FEE2E2/991B1B?text=Sport+Sneakers'" alt="স্পোর্টস রানিং স্নিকার্স" class="w-full h-full object-cover hover:scale-105 transition duration-500">
+              <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&amp;fit=crop&amp;w=500&amp;q=85" onerror="this.src='https://placehold.co/400x300/FEE2E2/991B1B?text=Sport+Sneakers'" alt="Running Sneakers" class="w-full h-full object-cover hover:scale-105 transition duration-500">
             </div>
             <div class="rounded-xl overflow-hidden shadow-md ring-2 ring-white/90">
-              <img src="https://images.unsplash.com/photo-1600269452121-4f2416e55c28?auto=format&amp;fit=crop&amp;w=500&amp;q=85" onerror="this.src='https://placehold.co/400x300/F1F5F9/1E293B?text=White+Sneakers'" alt="হোয়াইট ক্যাজুয়াল স্নিকার্স" class="w-full h-full object-cover hover:scale-105 transition duration-500">
+              <img src="https://images.unsplash.com/photo-1600269452121-4f2416e55c28?auto=format&amp;fit=crop&amp;w=500&amp;q=85" onerror="this.src='https://placehold.co/400x300/F1F5F9/1E293B?text=White+Sneakers'" alt="Casual Sneakers" class="w-full h-full object-cover hover:scale-105 transition duration-500">
             </div>
             <div class="rounded-xl overflow-hidden shadow-md ring-2 ring-white/90">
-              <img src="https://images.unsplash.com/photo-1629937757554-84e1271f0507?auto=format&amp;fit=crop&amp;w=500&amp;q=85" onerror="this.src='https://placehold.co/400x300/E2E8F0/0F172A?text=Leather+Shoes'" alt="ক্লাসিক ব্ল্যাক লেদার জুতা" class="w-full h-full object-cover hover:scale-105 transition duration-500">
+              <img src="https://images.unsplash.com/photo-1629937757554-84e1271f0507?auto=format&amp;fit=crop&amp;w=500&amp;q=85" onerror="this.src='https://placehold.co/400x300/E2E8F0/0F172A?text=Leather+Shoes'" alt="Leather Shoes" class="w-full h-full object-cover hover:scale-105 transition duration-500">
             </div>
           </div>
         </div>
 
-        <!-- Right: Category Badge + Highlighted Headline + Subtext + CTA -->
         <div class="sm:col-span-6 p-5 sm:p-8 md:p-10 flex flex-col items-start sm:items-end text-left sm:text-right justify-center z-10 order-1 sm:order-2">
-          <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-indigo-100 border border-indigo-300/80 text-[#1E3A8A] text-[11px] sm:text-xs font-extrabold tracking-wide mb-2.5 shadow-sm font-brand">
-            <span>👔</span>
-            <span>Dress &amp; Fashion</span>
-          </div>
-
-          <h2 class="font-bangla-title text-2xl sm:text-3xl md:text-[38px] font-black leading-[1.22] tracking-tight text-slate-900">
-            আভিজাত্য ও স্টাইলে<br>
-            <span class="inline-block mt-1 px-2.5 py-0.5 rounded-lg bg-indigo-200/75 text-[#1E3A8A]">অনন্য ফ্যাশন কালেকশন!</span>
+          <h2 style="font-family: 'Noto Serif Bengali', 'Hind Siliguri', serif;" class="${hideCta ? 'text-3xl sm:text-4xl md:text-[46px]' : 'text-3xl sm:text-4xl md:text-[42px]'} font-black leading-[1.22] tracking-tight">
+            <span class="text-[#1E3A8A]">আভিজাত্য</span> <span class="text-[#6D28D9]">ও স্টাইলে</span><br>
+            <span class="inline-block mt-2.5 px-4 py-1 rounded-xl bg-gradient-to-r from-indigo-600 via-blue-700 to-violet-700 text-white shadow-md">
+              অনন্য ফ্যাশন কালেকশন!
+            </span>
           </h2>
 
-          <p class="mt-2.5 text-xs sm:text-sm text-slate-700 font-medium leading-relaxed max-w-md">
-            প্রিমিয়াম কটন পাঞ্জাবি, ফরমাল ও ক্যাজুয়াল শার্ট এবং ট্রেন্ডি স্নিকার্স ও লেদার শু।
-          </p>
-
-          <div class="mt-4 sm:mt-6">
-            <a href="category.html?cat=fashion_dress" onclick="filterAndScrollToCategory('fashion_dress'); return false;" class="order-btn-navy order-btn-sheen inline-flex items-center gap-2 px-5 sm:px-7 py-2.5 sm:py-3 rounded-full text-xs sm:text-sm md:text-base font-bold tracking-wide transition">
-              <span>ফ্যাশন কালেকশন দেখুন</span>
-              <span>→</span>
-            </a>
-          </div>
+          ${hideCta ? '' : `
+            <div class="mt-5 sm:mt-7">
+              <a href="category.html?cat=fashion_dress" onclick="filterAndScrollToCategory('fashion_dress'); return false;" class="order-btn-navy order-btn-sheen inline-flex items-center gap-2 px-6 sm:px-8 py-3 rounded-full text-xs sm:text-sm md:text-base font-bold tracking-wide transition">
+                <span>${isBn ? 'ফ্যাশন কালেকশন দেখুন' : 'Shop Dress & Fashion'}</span>
+                <span>→</span>
+              </a>
+            </div>
+          `}
         </div>
       </div>
     </div>
   `;
 }
 
-function getAsbiMartBanner3Html() {
+// ব্যানার ৩: Bags, Watches & Accessories (Banner title always Bangla, stylish font & colorful; CTA shown only on Home)
+function getAsbiMartBanner3Html(options = {}) {
+  const isBn = getSiteLang() === 'bn';
+  const hideCta = !!options.hideCta;
   return `
     <div id="asbimart-banner-3" class="relative w-full rounded-2xl sm:rounded-3xl overflow-hidden shadow-lg border border-stone-800/15 bg-gradient-to-r from-[#F5EFE6] via-[#FAF7F2] to-[#E7E5E4]">
-      <div class="grid grid-cols-1 sm:grid-cols-12 items-center min-h-[250px] sm:min-h-[310px] md:min-h-[340px]">
-        <!-- Left: Category Badge + Highlighted Headline + Subtext + CTA -->
+      <div class="grid grid-cols-1 sm:grid-cols-12 items-center min-h-[220px] sm:min-h-[280px] md:min-h-[310px]">
         <div class="sm:col-span-6 p-5 sm:p-8 md:p-10 flex flex-col items-start justify-center z-10">
-          <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-stone-200/80 border border-stone-400/50 text-stone-900 text-[11px] sm:text-xs font-extrabold tracking-wide mb-2.5 shadow-sm font-brand">
-            <span>⌚</span>
-            <span>Bags, Watches &amp; Accessories</span>
-          </div>
-
-          <h2 class="font-bangla-title text-2xl sm:text-3xl md:text-[38px] font-black leading-[1.22] tracking-tight text-slate-900">
-            ব্যক্তিত্বে আভিজাত্যের ছোঁয়া,<br>
-            <span class="inline-block mt-1 px-2.5 py-0.5 rounded-lg bg-amber-200/75 text-[#78350F]">ঘড়ি, ব্যাগ ও অ্যাক্সেসরিজ!</span>
+          <h2 style="font-family: 'Noto Serif Bengali', 'Hind Siliguri', serif;" class="${hideCta ? 'text-3xl sm:text-4xl md:text-[46px]' : 'text-3xl sm:text-4xl md:text-[42px]'} font-black leading-[1.22] tracking-tight">
+            <span class="text-[#78350F]">ব্যক্তিত্বে</span> <span class="text-[#1E3A8A]">আভিজাত্যের ছোঁয়া,</span><br>
+            <span class="inline-block mt-2.5 px-4 py-1 rounded-xl bg-gradient-to-r from-amber-600 via-orange-600 to-yellow-600 text-white shadow-md">
+              ঘড়ি, ব্যাগ ও অ্যাক্সেসরিজ!
+            </span>
           </h2>
 
-          <p class="mt-2.5 text-xs sm:text-sm text-slate-700 font-medium leading-relaxed max-w-md">
-            লাক্সারি এনালগ ও ক্রোনোগ্রাফ ঘড়ি, খাঁটি চামড়ার ব্যাগ, সানগ্লাস ও রয়্যাল পারফিউম।
-          </p>
-
-          <div class="mt-4 sm:mt-6">
-            <a href="category.html?cat=accessories" onclick="filterAndScrollToCategory('accessories'); return false;" class="order-btn-warm order-btn-sheen inline-flex items-center gap-2 px-5 sm:px-7 py-2.5 sm:py-3 rounded-full text-xs sm:text-sm md:text-base font-bold tracking-wide transition">
-              <span>অ্যাক্সেসরিজ দেখুন</span>
-              <span>→</span>
-            </a>
-          </div>
+          ${hideCta ? '' : `
+            <div class="mt-5 sm:mt-7">
+              <a href="category.html?cat=accessories" onclick="filterAndScrollToCategory('accessories'); return false;" class="order-btn-warm order-btn-sheen inline-flex items-center gap-2 px-6 sm:px-8 py-3 rounded-full text-xs sm:text-sm md:text-base font-bold tracking-wide transition">
+                <span>${isBn ? 'অ্যাক্সেসরিজ দেখুন' : 'Shop Accessories'}</span>
+                <span>→</span>
+              </a>
+            </div>
+          `}
         </div>
 
-        <!-- Right: 3-Column Staggered Vertical Strip (Watch + Leather Bag + Sunglasses) -->
         <div class="sm:col-span-6 h-full p-3 sm:p-4 md:p-5 flex items-center justify-center">
           <div class="grid grid-cols-3 gap-2 sm:gap-3 w-full h-[210px] sm:h-[275px] md:h-[300px]">
             <div class="rounded-xl overflow-hidden shadow-md ring-2 ring-white/90 translate-y-2">
-              <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&amp;fit=crop&amp;w=500&amp;q=85" onerror="this.src='https://placehold.co/300x500/F5F5F4/1C1917?text=Watch'" alt="মিনিমালিস্ট ক্লাসিক এনালগ ঘড়ি" class="w-full h-full object-cover hover:scale-105 transition duration-500">
+              <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&amp;fit=crop&amp;w=500&amp;q=85" onerror="this.src='https://placehold.co/300x500/F5F5F4/1C1917?text=Watch'" alt="Classic Watch" class="w-full h-full object-cover hover:scale-105 transition duration-500">
             </div>
             <div class="rounded-xl overflow-hidden shadow-lg ring-2 ring-amber-300/90 -translate-y-1">
-              <img src="https://images.unsplash.com/photo-1605733513597-a8f8341084e6?auto=format&amp;fit=crop&amp;w=500&amp;q=85" onerror="this.src='https://placehold.co/300x500/FEF3C7/78350F?text=Leather+Bag'" alt="প্রিমিয়াম লেদার হ্যান্ডব্যাগ" class="w-full h-full object-cover hover:scale-105 transition duration-500">
+              <img src="https://images.unsplash.com/photo-1605733513597-a8f8341084e6?auto=format&amp;fit=crop&amp;w=500&amp;q=85" onerror="this.src='https://placehold.co/300x500/FEF3C7/78350F?text=Leather+Bag'" alt="Leather Bag" class="w-full h-full object-cover hover:scale-105 transition duration-500">
             </div>
             <div class="rounded-xl overflow-hidden shadow-md ring-2 ring-white/90 translate-y-2">
-              <img src="https://images.unsplash.com/photo-1577803645773-f96470509666?auto=format&amp;fit=crop&amp;w=500&amp;q=85" onerror="this.src='https://placehold.co/300x500/E7E5E4/1C1917?text=Sunglasses'" alt="পোলারাইজড এভিয়েটর সানগ্লাস" class="w-full h-full object-cover hover:scale-105 transition duration-500">
+              <img src="https://images.unsplash.com/photo-1577803645773-f96470509666?auto=format&amp;fit=crop&amp;w=500&amp;q=85" onerror="this.src='https://placehold.co/300x500/E7E5E4/1C1917?text=Sunglasses'" alt="Aviator Sunglasses" class="w-full h-full object-cover hover:scale-105 transition duration-500">
             </div>
           </div>
         </div>
@@ -601,95 +812,87 @@ function getAsbiMartBanner3Html() {
   `;
 }
 
-function getAsbiMartBanner4Html() {
+// ব্যানার ৪: Beauty & Personal Care (Banner title always Bangla, stylish font & colorful; CTA shown only on Home)
+function getAsbiMartBanner4Html(options = {}) {
+  const isBn = getSiteLang() === 'bn';
+  const hideCta = !!options.hideCta;
   return `
     <div id="asbimart-banner-4" class="relative w-full rounded-2xl sm:rounded-3xl overflow-hidden shadow-lg border border-emerald-900/15 bg-gradient-to-l from-[#ECFEFF] via-[#F4FBF9] to-[#D1FAE5]">
-      <div class="grid grid-cols-1 sm:grid-cols-12 items-center min-h-[250px] sm:min-h-[310px] md:min-h-[340px]">
-        <!-- Left: 1+2 Botanical Skincare Bottle Collage (Product-Only, No Faces) -->
+      <div class="grid grid-cols-1 sm:grid-cols-12 items-center min-h-[220px] sm:min-h-[280px] md:min-h-[310px]">
         <div class="sm:col-span-6 h-full p-3 sm:p-4 md:p-5 flex items-center justify-center order-2 sm:order-1">
           <div class="grid grid-cols-12 grid-rows-2 gap-2 sm:gap-3 w-full h-[210px] sm:h-[275px] md:h-[300px]">
             <div class="col-span-7 row-span-2 rounded-xl overflow-hidden shadow-md ring-2 ring-white/90">
-              <img src="https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&amp;fit=crop&amp;w=700&amp;q=85" onerror="this.src='https://placehold.co/600x600/D1FAE5/065F46?text=Personal+Care'" alt="অর্গানিক স্কিন কেয়ার কালেকশন" class="w-full h-full object-cover hover:scale-105 transition duration-500">
+              <img src="https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&amp;fit=crop&amp;w=700&amp;q=85" onerror="this.src='https://placehold.co/600x600/D1FAE5/065F46?text=Personal+Care'" alt="Organic Skincare Collection" class="w-full h-full object-cover hover:scale-105 transition duration-500">
             </div>
             <div class="col-span-5 row-span-1 rounded-xl overflow-hidden shadow-md ring-2 ring-white/90">
-              <img src="https://images.unsplash.com/photo-1608248597279-f99d160bfcbc?auto=format&amp;fit=crop&amp;w=500&amp;q=85" onerror="this.src='https://placehold.co/400x300/CCFBF1/0F766E?text=Tea+Tree+Care'" alt="টি ট্রি ফেসওয়াশ ও সিরাম" class="w-full h-full object-cover hover:scale-105 transition duration-500">
+              <img src="https://images.unsplash.com/photo-1608248597279-f99d160bfcbc?auto=format&amp;fit=crop&amp;w=500&amp;q=85" onerror="this.src='https://placehold.co/400x300/CCFBF1/0F766E?text=Tea+Tree+Care'" alt="Face Wash & Serum" class="w-full h-full object-cover hover:scale-105 transition duration-500">
             </div>
             <div class="col-span-5 row-span-1 rounded-xl overflow-hidden shadow-md ring-2 ring-white/90">
-              <img src="https://images.unsplash.com/photo-1630077318421-5ceace7f0676?auto=format&amp;fit=crop&amp;w=500&amp;q=85" onerror="this.src='https://placehold.co/400x300/ECFDF5/065F46?text=Hair+Oil'" alt="রোজমেরি ও আমন্ড হেয়ার অয়েল" class="w-full h-full object-cover hover:scale-105 transition duration-500">
+              <img src="https://images.unsplash.com/photo-1630077318421-5ceace7f0676?auto=format&amp;fit=crop&amp;w=500&amp;q=85" onerror="this.src='https://placehold.co/400x300/ECFDF5/065F46?text=Hair+Oil'" alt="Herbal Hair Oil" class="w-full h-full object-cover hover:scale-105 transition duration-500">
             </div>
           </div>
         </div>
 
-        <!-- Right: Category Badge + Highlighted Headline + Subtext + CTA -->
         <div class="sm:col-span-6 p-5 sm:p-8 md:p-10 flex flex-col items-start sm:items-end text-left sm:text-right justify-center z-10 order-1 sm:order-2">
-          <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-100 border border-emerald-300/80 text-emerald-900 text-[11px] sm:text-xs font-extrabold tracking-wide mb-2.5 shadow-sm font-brand">
-            <span>🧴</span>
-            <span>Beauty &amp; Personal Care</span>
-          </div>
-
-          <h2 class="font-bangla-title text-2xl sm:text-3xl md:text-[38px] font-black leading-[1.22] tracking-tight text-slate-900">
-            প্রাকৃতিক যত্নে সতেজ ও উজ্জ্বল,<br>
-            <span class="inline-block mt-1 px-2.5 py-0.5 rounded-lg bg-emerald-200/80 text-[#065F46]">হার্বাল বিউটি ও স্কিন কেয়ার!</span>
+          <h2 style="font-family: 'Noto Serif Bengali', 'Hind Siliguri', serif;" class="${hideCta ? 'text-3xl sm:text-4xl md:text-[46px]' : 'text-3xl sm:text-4xl md:text-[42px]'} font-black leading-[1.22] tracking-tight">
+            <span class="text-[#065F46]">প্রাকৃতিক যত্নে</span> <span class="text-[#0F766E]">সতেজ ও উজ্জ্বল,</span><br>
+            <span class="inline-block mt-2.5 px-4 py-1 rounded-xl bg-gradient-to-r from-emerald-600 via-teal-500 to-cyan-600 text-white shadow-md">
+              হার্বাল বিউটি ও স্কিন কেয়ার!
+            </span>
           </h2>
 
-          <p class="mt-2.5 text-xs sm:text-sm text-slate-700 font-medium leading-relaxed max-w-md">
-            ভিটামিন সি গ্লো সিরাম, রোজমেরি হেয়ার অয়েল, চারকোল ফেসওয়াশ ও হার্বাল শ্যাম্পু।
-          </p>
-
-          <div class="mt-4 sm:mt-6">
-            <a href="category.html?cat=personalcare" onclick="filterAndScrollToCategory('personalcare'); return false;" class="order-btn-green order-btn-sheen inline-flex items-center gap-2 px-5 sm:px-7 py-2.5 sm:py-3 rounded-full text-xs sm:text-sm md:text-base font-bold tracking-wide transition">
-              <span>পার্সোনাল কেয়ার দেখুন</span>
-              <span>→</span>
-            </a>
-          </div>
+          ${hideCta ? '' : `
+            <div class="mt-5 sm:mt-7">
+              <a href="category.html?cat=personalcare" onclick="filterAndScrollToCategory('personalcare'); return false;" class="order-btn-green order-btn-sheen inline-flex items-center gap-2 px-6 sm:px-8 py-3 rounded-full text-xs sm:text-sm md:text-base font-bold tracking-wide transition">
+                <span>${isBn ? 'পার্সোনাল কেয়ার দেখুন' : 'Shop Personal Care'}</span>
+                <span>→</span>
+              </a>
+            </div>
+          `}
         </div>
       </div>
     </div>
   `;
 }
 
-function getAsbiMartBanner5Html() {
+// ব্যানার ৫: Home, Kitchen & Living (Banner title always Bangla, stylish font & colorful; CTA shown only on Home)
+function getAsbiMartBanner5Html(options = {}) {
+  const isBn = getSiteLang() === 'bn';
+  const hideCta = !!options.hideCta;
   return `
     <div id="asbimart-banner-5" class="relative w-full rounded-2xl sm:rounded-3xl overflow-hidden shadow-lg border border-emerald-900/15 bg-gradient-to-r from-[#ECFDF5] via-[#FAF7F0] to-[#FEF3C7]">
-      <div class="grid grid-cols-1 sm:grid-cols-12 items-center min-h-[250px] sm:min-h-[310px] md:min-h-[340px]">
-        <!-- Left: Category Badge + Highlighted Headline + Subtext + CTA -->
+      <div class="grid grid-cols-1 sm:grid-cols-12 items-center min-h-[220px] sm:min-h-[280px] md:min-h-[310px]">
         <div class="sm:col-span-6 p-5 sm:p-8 md:p-10 flex flex-col items-start justify-center z-10">
-          <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-teal-100 border border-teal-300/80 text-teal-900 text-[11px] sm:text-xs font-extrabold tracking-wide mb-2.5 shadow-sm font-brand">
-            <span>🏠</span>
-            <span>Home, Kitchen &amp; Living</span>
-          </div>
-
-          <h2 class="font-bangla-title text-2xl sm:text-3xl md:text-[38px] font-black leading-[1.22] tracking-tight text-slate-900">
-            ঘর ও রান্নাঘর সাজান আধুনিকতায়,<br>
-            <span class="inline-block mt-1 px-2.5 py-0.5 rounded-lg bg-emerald-200/75 text-[#065F46]">হোম ও কিচেন কালেকশন!</span>
+          <h2 style="font-family: 'Noto Serif Bengali', 'Hind Siliguri', serif;" class="${hideCta ? 'text-3xl sm:text-4xl md:text-[46px]' : 'text-3xl sm:text-4xl md:text-[42px]'} font-black leading-[1.22] tracking-tight">
+            <span class="text-[#0F766E]">ঘর ও রান্নাঘর</span> <span class="text-[#B45309]">সাজান আধুনিকতায়,</span><br>
+            <span class="inline-block mt-2.5 px-4 py-1 rounded-xl bg-gradient-to-r from-emerald-600 via-teal-600 to-green-600 text-white shadow-md">
+              হোম ও কিচেন কালেকশন!
+            </span>
           </h2>
 
-          <p class="mt-2.5 text-xs sm:text-sm text-slate-700 font-medium leading-relaxed max-w-md">
-            নন-স্টিক গ্রানাইট কুকওয়্যার, সিরামিক ডিনার সেট, কটন বেডশিট ও নর্ডিক টেবিল ল্যাম্প।
-          </p>
-
-          <div class="mt-4 sm:mt-6">
-            <a href="category.html?cat=home_living" onclick="filterAndScrollToCategory('home_living'); return false;" class="order-btn-green order-btn-sheen inline-flex items-center gap-2 px-5 sm:px-7 py-2.5 sm:py-3 rounded-full text-xs sm:text-sm md:text-base font-bold tracking-wide transition">
-              <span>হোম ও কিচেন দেখুন</span>
-              <span>→</span>
-            </a>
-          </div>
+          ${hideCta ? '' : `
+            <div class="mt-5 sm:mt-7">
+              <a href="category.html?cat=home_living" onclick="filterAndScrollToCategory('home_living'); return false;" class="order-btn-green order-btn-sheen inline-flex items-center gap-2 px-6 sm:px-8 py-3 rounded-full text-xs sm:text-sm md:text-base font-bold tracking-wide transition">
+                <span>${isBn ? 'হোম ও কিচেন দেখুন' : 'Shop Home & Kitchen'}</span>
+                <span>→</span>
+              </a>
+            </div>
+          `}
         </div>
 
-        <!-- Right: 2x2 Home & Kitchen Product Grid -->
         <div class="sm:col-span-6 h-full p-3 sm:p-4 md:p-5 flex items-center justify-center">
           <div class="grid grid-cols-2 grid-rows-2 gap-2 sm:gap-3 w-full h-[210px] sm:h-[275px] md:h-[300px]">
             <div class="rounded-xl overflow-hidden shadow-md ring-2 ring-white/90">
-              <img src="https://images.unsplash.com/photo-1592156328757-ae2941276b2c?auto=format&amp;fit=crop&amp;w=500&amp;q=85" onerror="this.src='https://placehold.co/400x300/D1FAE5/065F46?text=Granite+Pan'" alt="নন-স্টিক গ্রানাইট ফ্রাইং প্যান" class="w-full h-full object-cover hover:scale-105 transition duration-500">
+              <img src="https://images.unsplash.com/photo-1592156328757-ae2941276b2c?auto=format&amp;fit=crop&amp;w=500&amp;q=85" onerror="this.src='https://placehold.co/400x300/D1FAE5/065F46?text=Granite+Pan'" alt="Granite Cookware" class="w-full h-full object-cover hover:scale-105 transition duration-500">
             </div>
             <div class="rounded-xl overflow-hidden shadow-md ring-2 ring-white/90">
-              <img src="https://images.unsplash.com/photo-1550252225-69800809ba78?auto=format&amp;fit=crop&amp;w=500&amp;q=85" onerror="this.src='https://placehold.co/400x300/FEF3C7/92400E?text=Cotton+Bedsheet'" alt="কিং সাইজ কটন বেডশিট সেট" class="w-full h-full object-cover hover:scale-105 transition duration-500">
+              <img src="https://images.unsplash.com/photo-1550252225-69800809ba78?auto=format&amp;fit=crop&amp;w=500&amp;q=85" onerror="this.src='https://placehold.co/400x300/FEF3C7/92400E?text=Cotton+Bedsheet'" alt="Cotton Bedsheet" class="w-full h-full object-cover hover:scale-105 transition duration-500">
             </div>
             <div class="rounded-xl overflow-hidden shadow-md ring-2 ring-white/90">
-              <img src="https://images.unsplash.com/photo-1488381397757-59d6261610f4?auto=format&amp;fit=crop&amp;w=500&amp;q=85" onerror="this.src='https://placehold.co/400x300/F1F5F9/1E293B?text=Ceramic+Mug'" alt="সিরামিক কফি মগ সেট" class="w-full h-full object-cover hover:scale-105 transition duration-500">
+              <img src="https://images.unsplash.com/photo-1488381397757-59d6261610f4?auto=format&amp;fit=crop&amp;w=500&amp;q=85" onerror="this.src='https://placehold.co/400x300/F1F5F9/1E293B?text=Ceramic+Mug'" alt="Ceramic Mug Set" class="w-full h-full object-cover hover:scale-105 transition duration-500">
             </div>
             <div class="rounded-xl overflow-hidden shadow-md ring-2 ring-white/90">
-              <img src="https://images.unsplash.com/photo-1632244189802-05ddea4709ec?auto=format&amp;fit=crop&amp;w=500&amp;q=85" onerror="this.src='https://placehold.co/400x300/ECFDF5/065F46?text=Table+Lamp'" alt="নর্ডিক উডেন টেবিল ল্যাম্প" class="w-full h-full object-cover hover:scale-105 transition duration-500">
+              <img src="https://images.unsplash.com/photo-1632244189802-05ddea4709ec?auto=format&amp;fit=crop&amp;w=500&amp;q=85" onerror="this.src='https://placehold.co/400x300/ECFDF5/065F46?text=Table+Lamp'" alt="Nordic Table Lamp" class="w-full h-full object-cover hover:scale-105 transition duration-500">
             </div>
           </div>
         </div>
@@ -698,47 +901,43 @@ function getAsbiMartBanner5Html() {
   `;
 }
 
-function getAsbiMartBanner6Html() {
+// ব্যানার ৬: Gadgets & Electronics (Banner title always Bangla, stylish font & colorful; CTA shown only on Home)
+function getAsbiMartBanner6Html(options = {}) {
+  const isBn = getSiteLang() === 'bn';
+  const hideCta = !!options.hideCta;
   return `
     <div id="asbimart-banner-6" class="relative w-full rounded-2xl sm:rounded-3xl overflow-hidden shadow-lg border border-blue-900/15 bg-gradient-to-l from-[#EFF6FF] via-[#F8FAFC] to-[#DBEAFE]">
-      <div class="grid grid-cols-1 sm:grid-cols-12 items-center min-h-[250px] sm:min-h-[310px] md:min-h-[340px]">
-        <!-- Left: 3-Column Staggered Vertical Tech Strip (Earbuds + Speaker + Power Bank) -->
+      <div class="grid grid-cols-1 sm:grid-cols-12 items-center min-h-[220px] sm:min-h-[280px] md:min-h-[310px]">
         <div class="sm:col-span-6 h-full p-3 sm:p-4 md:p-5 flex items-center justify-center order-2 sm:order-1">
           <div class="grid grid-cols-3 gap-2 sm:gap-3 w-full h-[210px] sm:h-[275px] md:h-[300px]">
             <div class="rounded-xl overflow-hidden shadow-md ring-2 ring-white/90 translate-y-2">
-              <img src="https://images.unsplash.com/photo-1606220588913-b3aacb4d2f46?auto=format&amp;fit=crop&amp;w=500&amp;q=85" onerror="this.src='https://placehold.co/300x500/DBEAFE/1E3A8A?text=Earbuds'" alt="ওয়্যারলেস ব্লুটুথ ইয়ারবাডস" class="w-full h-full object-cover hover:scale-105 transition duration-500">
+              <img src="https://images.unsplash.com/photo-1606220588913-b3aacb4d2f46?auto=format&amp;fit=crop&amp;w=500&amp;q=85" onerror="this.src='https://placehold.co/300x500/DBEAFE/1E3A8A?text=Earbuds'" alt="Wireless Earbuds" class="w-full h-full object-cover hover:scale-105 transition duration-500">
             </div>
             <div class="rounded-xl overflow-hidden shadow-lg ring-2 ring-blue-300/90 -translate-y-1">
-              <img src="https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?auto=format&amp;fit=crop&amp;w=500&amp;q=85" onerror="this.src='https://placehold.co/300x500/E0E7FF/1E3A8A?text=Bluetooth+Speaker'" alt="পোর্টেবল ব্লুটুথ স্পিকার" class="w-full h-full object-cover hover:scale-105 transition duration-500">
+              <img src="https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?auto=format&amp;fit=crop&amp;w=500&amp;q=85" onerror="this.src='https://placehold.co/300x500/E0E7FF/1E3A8A?text=Bluetooth+Speaker'" alt="Bluetooth Speaker" class="w-full h-full object-cover hover:scale-105 transition duration-500">
             </div>
             <div class="rounded-xl overflow-hidden shadow-md ring-2 ring-white/90 translate-y-2">
-              <img src="https://images.unsplash.com/photo-1593259037198-c720f4420d7f?auto=format&amp;fit=crop&amp;w=500&amp;q=85" onerror="this.src='https://placehold.co/300x500/EFF6FF/1E3A8A?text=Power+Bank'" alt="২০,০০০mAh ফাস্ট পাওয়ার ব্যাংক" class="w-full h-full object-cover hover:scale-105 transition duration-500">
+              <img src="https://images.unsplash.com/photo-1593259037198-c720f4420d7f?auto=format&amp;fit=crop&amp;w=500&amp;q=85" onerror="this.src='https://placehold.co/300x500/EFF6FF/1E3A8A?text=Power+Bank'" alt="Fast Power Bank" class="w-full h-full object-cover hover:scale-105 transition duration-500">
             </div>
           </div>
         </div>
 
-        <!-- Right: Category Badge + Highlighted Headline + Subtext + CTA -->
         <div class="sm:col-span-6 p-5 sm:p-8 md:p-10 flex flex-col items-start sm:items-end text-left sm:text-right justify-center z-10 order-1 sm:order-2">
-          <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-blue-100 border border-blue-300/80 text-[#1E3A8A] text-[11px] sm:text-xs font-extrabold tracking-wide mb-2.5 shadow-sm font-brand">
-            <span>🎧</span>
-            <span>Gadgets &amp; Electronics</span>
-          </div>
-
-          <h2 class="font-bangla-title text-2xl sm:text-3xl md:text-[38px] font-black leading-[1.22] tracking-tight text-slate-900">
-            স্মার্ট লাইফস্টাইলের সেরা সঙ্গী,<br>
-            <span class="inline-block mt-1 px-2.5 py-0.5 rounded-lg bg-blue-200/75 text-[#1E3A8A]">প্রিমিয়াম গ্যাজেটস ও টেক!</span>
+          <h2 style="font-family: 'Noto Serif Bengali', 'Hind Siliguri', serif;" class="${hideCta ? 'text-3xl sm:text-4xl md:text-[46px]' : 'text-3xl sm:text-4xl md:text-[42px]'} font-black leading-[1.22] tracking-tight">
+            <span class="text-[#1E3A8A]">স্মার্ট লাইফস্টাইলের</span> <span class="text-[#0284C7]">সেরা সঙ্গী,</span><br>
+            <span class="inline-block mt-2.5 px-4 py-1 rounded-xl bg-gradient-to-r from-blue-600 via-indigo-600 to-cyan-600 text-white shadow-md">
+              প্রিমিয়াম গ্যাজেটস ও টেক!
+            </span>
           </h2>
 
-          <p class="mt-2.5 text-xs sm:text-sm text-slate-700 font-medium leading-relaxed max-w-md">
-            ANC ওয়্যারলেস ইয়ারবাডস, ২০,০০০mAh ফাস্ট পাওয়ার ব্যাংক, ব্লুটুথ স্পিকার ও স্মার্ট গ্যাজেট।
-          </p>
-
-          <div class="mt-4 sm:mt-6">
-            <a href="category.html?cat=gadgets_essentials" onclick="filterAndScrollToCategory('gadgets_essentials'); return false;" class="order-btn-navy order-btn-sheen inline-flex items-center gap-2 px-5 sm:px-7 py-2.5 sm:py-3 rounded-full text-xs sm:text-sm md:text-base font-bold tracking-wide transition">
-              <span>গ্যাজেটস ও টেক দেখুন</span>
-              <span>→</span>
-            </a>
-          </div>
+          ${hideCta ? '' : `
+            <div class="mt-5 sm:mt-7">
+              <a href="category.html?cat=gadgets_essentials" onclick="filterAndScrollToCategory('gadgets_essentials'); return false;" class="order-btn-navy order-btn-sheen inline-flex items-center gap-2 px-6 sm:px-8 py-3 rounded-full text-xs sm:text-sm md:text-base font-bold tracking-wide transition">
+                <span>${isBn ? 'গ্যাজেটস ও টেক দেখুন' : 'Shop Gadgets & Tech'}</span>
+                <span>→</span>
+              </a>
+            </div>
+          `}
         </div>
       </div>
     </div>
@@ -816,31 +1015,26 @@ function renderProductGrid(customProducts = null, bannerText = null) {
 
     return `
       <div id="cat-section-${cat.id}" class="cat-row-block space-y-4 pt-2">
-        <!-- সারি হেডার (বামে শুধুই ইংলিশ নাম ও আইকন, ডানে View All বোতাম) -->
+        <!-- সারি হেডার (বামে শুধুই ক্যাটাগরির নাম, ডানে View All বোতাম) -->
         <div class="flex items-center justify-between pb-3 border-b-2 border-slate-200">
           <div class="flex items-center gap-3">
-            <div class="w-10 h-10 rounded-2xl bg-amber-50 text-amber-900 border border-amber-200 flex items-center justify-center text-xl shadow-2xs">
-              ${cat.icon}
-            </div>
             <div>
-              <h3 class="text-lg sm:text-xl font-black text-slate-900 tracking-tight font-brand">
-                ${cat.englishName}
+              <h3 class="text-lg sm:text-xl font-black text-slate-900 tracking-tight ${getSiteLang() === 'bn' ? 'font-bangla' : 'font-brand'}">
+                ${getSiteLang() === 'bn' ? (cat.banglaName || cat.englishName) : cat.englishName}
               </h3>
             </div>
           </div>
           
-          <!-- ৫টির বেশি পণ্য থাকলে View All বোতাম -->
+          <!-- ৫টির বেশি পণ্য থাকলে View All বোতাম (সংখ্যা ছাড়া) -->
           ${catProducts.length > 5 ? `
             <button 
               onclick="toggleCategoryExpand('${cat.id}')" 
               class="text-xs sm:text-sm font-bold text-[#1E3A8A] hover:text-blue-900 bg-blue-50/80 hover:bg-blue-100 px-3 sm:px-4 py-1.5 rounded-full border border-blue-200 transition-all flex items-center gap-1.5 shadow-2xs"
             >
-              <span>${isExpanded ? 'Show Less' : `View All (${toBanglaNum(catProducts.length)})`}</span>
+              <span>${isExpanded ? (getSiteLang() === 'bn' ? 'সংক্ষিপ্ত করুন' : 'Show Less') : (getSiteLang() === 'bn' ? 'সব দেখুন' : 'View All')}</span>
               <svg class="w-3.5 h-3.5 transition-transform ${isExpanded ? 'rotate-180' : ''}" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M19 9l-7 7-7-7"/></svg>
             </button>
-          ` : `
-            <span class="text-xs font-semibold text-slate-400 font-brand">${toBanglaNum(catProducts.length)} Products</span>
-          `}
+          ` : ''}
         </div>
 
         <!-- পণ্যের গ্রিড (এক সারিতে ৫টি পণ্য) -->
@@ -968,50 +1162,50 @@ let currentCategorySubType = 'all';
 
 const CATEGORY_SUBTYPES = {
   organic_grocery: [
-    { id: 'all', label: 'সব অর্গানিক পণ্য', match: () => true },
-    { id: 'honey', label: '🍯 খাঁটি মধু', match: p => p.category === 'honey' },
-    { id: 'oil_ghee', label: '🧈 ঘি ও ঘানিভাঙা তেল', match: p => p.category === 'ghee' || p.category === 'oil' },
-    { id: 'nuts', label: '🥜 বাদাম ও খেজুর', match: p => p.category === 'nuts' },
-    { id: 'superfood', label: '🌱 সুপারফুড ও বীজ', match: p => p.category === 'superfood' },
-    { id: 'spices', label: '🍵 মসলা ও অর্গানিক চা', match: p => p.category === 'spices' }
+    { id: 'all', label: 'All Organic Products', labelBn: 'সব অর্গানিক পণ্য', match: () => true },
+    { id: 'honey', label: 'Pure Honey', labelBn: 'খাঁটি মধু', match: p => p.category === 'honey' },
+    { id: 'oil_ghee', label: 'Ghee & Mustard Oil', labelBn: 'ঘি ও ঘানিভাঙা তেল', match: p => p.category === 'ghee' || p.category === 'oil' },
+    { id: 'nuts', label: 'Nuts & Dates', labelBn: 'বাদাম ও খেজুর', match: p => p.category === 'nuts' },
+    { id: 'superfood', label: 'Superfoods & Seeds', labelBn: 'সুপারফুড ও বীজ', match: p => p.category === 'superfood' },
+    { id: 'spices', label: 'Spices & Organic Tea', labelBn: 'মসলা ও অর্গানিক চা', match: p => p.category === 'spices' }
   ],
   fashion_dress: [
-    { id: 'all', label: 'সব ড্রেস ও ফ্যাশন', match: () => true },
-    { id: 'panjabi', label: '👔 পাঞ্জাবি কালেকশন', match: p => p.id.includes('panjabi') },
-    { id: 'shirt', label: '👕 ফরমাল ও ক্যাজুয়াল শার্ট', match: p => p.id.includes('shirt') },
-    { id: 'women_ethnic', label: '👗 শাড়ি, কুর্তি ও থ্রি-পিস', match: p => /saree|kurti|salwar|abaya/.test(p.id) },
-    { id: 'shoes', label: '👟 জুতা ও স্নিকার্স', match: p => p.id.includes('shoes') }
+    { id: 'all', label: 'All Dress & Fashion', labelBn: 'সব ড্রেস ও ফ্যাশন', match: () => true },
+    { id: 'panjabi', label: 'Panjabi Collection', labelBn: 'পাঞ্জাবি কালেকশন', match: p => p.id.includes('panjabi') },
+    { id: 'shirt', label: 'Formal & Casual Shirts', labelBn: 'ফরমাল ও ক্যাজুয়াল শার্ট', match: p => p.id.includes('shirt') },
+    { id: 'women_ethnic', label: 'Saree, Kurti & 3-Piece', labelBn: 'শাড়ি, কুর্তি ও থ্রি-পিস', match: p => /saree|kurti|salwar|abaya/.test(p.id) },
+    { id: 'shoes', label: 'Shoes & Sneakers', labelBn: 'জুতা ও স্নিকার্স', match: p => p.id.includes('shoes') }
   ],
   accessories: [
-    { id: 'all', label: 'সব ঘড়ি ও এক্সেসরিজ', match: () => true },
-    { id: 'watch', label: '⌚ হাতঘড়ি কালেকশন', match: p => p.id.includes('watch') },
-    { id: 'bag', label: '🎒 ব্যাকপ্যাক ও হ্যান্ডব্যাগ', match: p => p.id.includes('bag') },
-    { id: 'wallet', label: '👛 লেদার মানিব্যাগ', match: p => p.id.includes('wallet') },
-    { id: 'sunglasses', label: '🕶️ সানগ্লাস', match: p => p.id.includes('sunglasses') },
-    { id: 'perfume', label: '✨ পারফিউম ও আতর', match: p => p.id.includes('perfume') }
+    { id: 'all', label: 'All Watches & Bags', labelBn: 'সব ঘড়ি ও এক্সেসরিজ', match: () => true },
+    { id: 'watch', label: 'Wrist Watches', labelBn: 'হাতঘড়ি কালেকশন', match: p => p.id.includes('watch') },
+    { id: 'bag', label: 'Backpacks & Handbags', labelBn: 'ব্যাকপ্যাক ও হ্যান্ডব্যাগ', match: p => p.id.includes('bag') },
+    { id: 'wallet', label: 'Leather Wallets', labelBn: 'লেদার মানিব্যাগ', match: p => p.id.includes('wallet') },
+    { id: 'sunglasses', label: 'Sunglasses', labelBn: 'সানগ্লাস', match: p => p.id.includes('sunglasses') },
+    { id: 'perfume', label: 'Perfumes & Attar', labelBn: 'পারফিউম ও আতর', match: p => p.id.includes('perfume') }
   ],
   personalcare: [
-    { id: 'all', label: 'সব পার্সোনাল কেয়ার', match: () => true },
-    { id: 'facewash', label: '🧼 ফেসওয়াশ ও ক্লিনজার', match: p => p.id.includes('facewash') },
-    { id: 'shampoo', label: '🧴 হার্বাল শ্যাম্পু', match: p => p.id.includes('shampoo') },
-    { id: 'hair_beard_oil', label: '💧 হেয়ার ও বিয়ার্ড অয়েল', match: p => /hairoil|beard-oil|neem-oil/.test(p.id) },
-    { id: 'serum_sunscreen', label: '✨ সিরাম, জেল ও সানস্ক্রিন', match: p => /serum|sunscreen|aloe|ubtan|lotion|rosewater/.test(p.id) },
-    { id: 'soap_oral', label: '🌿 অর্গানিক সাবান ও টুথপেস্ট', match: p => /soap|toothpaste|lipbalm|tea-tree/.test(p.id) }
+    { id: 'all', label: 'All Personal Care', labelBn: 'সব পার্সোনাল কেয়ার', match: () => true },
+    { id: 'facewash', label: 'Face Wash & Cleanser', labelBn: 'ফেসওয়াশ ও ক্লিনজার', match: p => p.id.includes('facewash') },
+    { id: 'shampoo', label: 'Herbal Shampoo', labelBn: 'হার্বাল শ্যাম্পু', match: p => p.id.includes('shampoo') },
+    { id: 'hair_beard_oil', label: 'Hair & Beard Oil', labelBn: 'হেয়ার ও বিয়ার্ড অয়েল', match: p => /hairoil|beard-oil|neem-oil/.test(p.id) },
+    { id: 'serum_sunscreen', label: 'Serums, Gels & Sunscreen', labelBn: 'সিরাম, জেল ও সানস্ক্রিন', match: p => /serum|sunscreen|aloe|ubtan|lotion|rosewater/.test(p.id) },
+    { id: 'soap_oral', label: 'Organic Soap & Toothpaste', labelBn: 'অর্গানিক সাবান ও টুথপেস্ট', match: p => /soap|toothpaste|lipbalm|tea-tree/.test(p.id) }
   ],
   home_living: [
-    { id: 'all', label: 'সব হোম ও কিচেন', match: () => true },
-    { id: 'cookware', label: '🍳 ফ্রাইং প্যান ও কুকওয়্যার', match: p => /pan|cookware/.test(p.id) },
-    { id: 'bottles', label: '🥤 পানির বোতল ও ফ্লাস্ক', match: p => /bottle|mug|lunchbox/.test(p.id) },
-    { id: 'dinnerware', label: '🍽️ সিরামিক ডিনার সেট', match: p => p.id.includes('dinnerware') },
-    { id: 'bedding', label: '🛏️ বেডশিট ও বালিশ', match: p => /bedsheet|pillow/.test(p.id) },
-    { id: 'decor_prayer', label: '🕌 ল্যাম্প ও জায়নামাজ', match: p => /lamp|jainamaz/.test(p.id) }
+    { id: 'all', label: 'All Home & Kitchen', labelBn: 'সব হোম ও কিচেন', match: () => true },
+    { id: 'cookware', label: 'Cookware & Pans', labelBn: 'ফ্রাইং প্যান ও কুকওয়্যার', match: p => /pan|cookware/.test(p.id) },
+    { id: 'bottles', label: 'Bottles & Flasks', labelBn: 'পানির বোতল ও ফ্লাস্ক', match: p => /bottle|mug|lunchbox/.test(p.id) },
+    { id: 'dinnerware', label: 'Ceramic Dinnerware', labelBn: 'সিরামিক ডিনার সেট', match: p => p.id.includes('dinnerware') },
+    { id: 'bedding', label: 'Bedsheets & Pillows', labelBn: 'বেডশিট ও বালিশ', match: p => /bedsheet|pillow/.test(p.id) },
+    { id: 'decor_prayer', label: 'Lamps & Prayer Mats', labelBn: 'ল্যাম্প ও জায়নামাজ', match: p => /lamp|jainamaz/.test(p.id) }
   ],
   gadgets_essentials: [
-    { id: 'all', label: 'সব গ্যাজেট ও টেক', match: () => true },
-    { id: 'audio', label: '🎧 ইয়ারবাডস, হেডফোন ও স্পিকার', match: p => /earbuds|headphones|speaker|neckband/.test(p.id) },
-    { id: 'power', label: '🔋 পাওয়ার ব্যাংক ও চার্জার', match: p => /powerbank|charger/.test(p.id) },
-    { id: 'computer', label: '💻 ইউএসবি হাব, কেবল ও মাউস', match: p => /cable|powerstrip|hub|mouse/.test(p.id) },
-    { id: 'appliances', label: '⚡ ইলেকট্রিক কেটলি ও ডেস্ক ল্যাম্প', match: p => /kettle|lamp/.test(p.id) }
+    { id: 'all', label: 'All Gadgets & Tech', labelBn: 'সব গ্যাজেট ও টেক', match: () => true },
+    { id: 'audio', label: 'Earbuds & Speakers', labelBn: 'ইয়ারবাডস, হেডফোন ও স্পিকার', match: p => /earbuds|headphones|speaker|neckband/.test(p.id) },
+    { id: 'power', label: 'Power Banks & Chargers', labelBn: 'পাওয়ার ব্যাংক ও চার্জার', match: p => /powerbank|charger/.test(p.id) },
+    { id: 'computer', label: 'USB Hubs, Cables & Mouse', labelBn: 'ইউএসবি হাব, কেবল ও মাউস', match: p => /cable|powerstrip|hub|mouse/.test(p.id) },
+    { id: 'appliances', label: 'Kettles & Desk Lamps', labelBn: 'ইলেকট্রিক কেটলি ও ডেস্ক ল্যাম্প', match: p => /kettle|lamp/.test(p.id) }
   ]
 };
 
@@ -1020,13 +1214,13 @@ function getSubTypesForCategory(catId) {
   if (CATEGORY_SUBTYPES[catId]) return CATEGORY_SUBTYPES[catId];
   if (cfg.navKey && CATEGORY_SUBTYPES[cfg.navKey]) return CATEGORY_SUBTYPES[cfg.navKey];
   return [
-    { id: 'all', label: 'সব ক্যাটাগরি', match: () => true },
-    { id: 'organic', label: '🍯 Organic & Grocery', match: p => ['honey', 'ghee', 'oil', 'nuts', 'superfood', 'spices'].includes(p.category) },
-    { id: 'dress', label: '👔 Dress & Fashion', match: p => p.category === 'dress' },
-    { id: 'accessories', label: '⌚ Watches & Bags', match: p => p.category === 'accessories' },
-    { id: 'personalcare', label: '🌿 Personal Care', match: p => p.category === 'personalcare' },
-    { id: 'home_living', label: '🏠 Home & Kitchen', match: p => p.category === 'home_living' },
-    { id: 'gadgets_essentials', label: '🎧 Gadgets & Tech', match: p => p.category === 'gadgets_essentials' }
+    { id: 'all', label: 'All Categories', labelBn: 'সব ক্যাটাগরি', match: () => true },
+    { id: 'organic', label: 'Organic & Grocery', labelBn: 'অর্গানিক ও গ্রোসারি', match: p => ['honey', 'ghee', 'oil', 'nuts', 'superfood', 'spices'].includes(p.category) },
+    { id: 'dress', label: 'Dress & Fashion', labelBn: 'ড্রেস ও ফ্যাশন', match: p => p.category === 'dress' },
+    { id: 'accessories', label: 'Watches & Bags', labelBn: 'ঘড়ি ও ব্যাগ', match: p => p.category === 'accessories' },
+    { id: 'personalcare', label: 'Personal Care', labelBn: 'পার্সোনাল কেয়ার', match: p => p.category === 'personalcare' },
+    { id: 'home_living', label: 'Home & Kitchen', labelBn: 'হোম ও কিচেন', match: p => p.category === 'home_living' },
+    { id: 'gadgets_essentials', label: 'Gadgets & Tech', labelBn: 'গ্যাজেটস ও টেক', match: p => p.category === 'gadgets_essentials' }
   ];
 }
 
@@ -1044,11 +1238,12 @@ function renderCategoryBanner(catId) {
     gadgets_essentials: getAsbiMartBanner6Html
   };
   const renderer = bannerMap[key] || getAsbiMartBanner1Html;
-  slot.innerHTML = renderer();
+  slot.innerHTML = renderer({ hideCta: true });
 }
 
 function selectCategorySubType(subId) {
   currentCategorySubType = subId || 'all';
+  if (typeof closeMobileFilterDrawer === 'function') closeMobileFilterDrawer();
   renderCategoryPage(currentCategoryPageId, currentCategorySort);
 }
 
@@ -1059,21 +1254,43 @@ function renderCategorySidebar(catId) {
   const subTypes = getSubTypesForCategory(catId);
 
   if (subListEl) {
+    const isBn = getSiteLang() === 'bn';
     subListEl.innerHTML = subTypes.map(sub => {
-      const count = baseProducts.filter(sub.match).length;
       const isActive = currentCategorySubType === sub.id;
+      const text = isBn && sub.labelBn ? sub.labelBn : sub.label;
       return `
         <button
           type="button"
           onclick="selectCategorySubType('${sub.id}')"
-          class="w-auto lg:w-full flex items-center justify-between gap-2 px-3 py-2 rounded-xl text-xs font-bold transition-all cursor-pointer ${
+          class="w-auto lg:w-full flex items-center justify-start gap-2 px-3 py-2 rounded-xl text-xs font-bold transition-all cursor-pointer ${
             isActive
               ? 'bg-[#1E3A8A] text-white shadow-sm'
               : 'bg-slate-50 hover:bg-blue-50 text-slate-700 hover:text-[#1E3A8A] border border-slate-200/70'
           }"
         >
-          <span class="truncate">${sub.label}</span>
-          <span class="px-1.5 py-0.5 rounded-full text-[10px] font-black ${isActive ? 'bg-white/20 text-white' : 'bg-white text-slate-500 border border-slate-200'}">${toBanglaNum(count)}</span>
+          <span class="truncate">${text}</span>
+        </button>
+      `;
+    }).join('');
+  }
+
+  const mobileTypesList = document.getElementById('mobileTypesDropdown');
+  if (mobileTypesList) {
+    const isBn = getSiteLang() === 'bn';
+    mobileTypesList.innerHTML = subTypes.map(sub => {
+      const isActive = currentCategorySubType === sub.id;
+      const text = isBn && sub.labelBn ? sub.labelBn : sub.label;
+      return `
+        <button
+          type="button"
+          onclick="selectCategorySubType('${sub.id}'); closeMobileTypesMenu();"
+          class="w-full text-left px-3.5 py-2.5 text-xs font-bold transition-colors ${
+            isActive
+              ? 'bg-blue-50 text-[#1E3A8A]'
+              : 'text-slate-700 hover:bg-blue-50'
+          }"
+        >
+          ${text}
         </button>
       `;
     }).join('');
@@ -1094,7 +1311,15 @@ function isOnCategoryPage() {
 }
 
 // নেভিগেশন মেনু বা ক্যাটাগরি কার্ডে ক্লিক করলে আলাদা ক্যাটাগরি পেজ ওপেন হবে
+function closeAllNavDropdowns() {
+  document.querySelectorAll('.nav-item-dropdown.active').forEach(el => el.classList.remove('active'));
+  if (document.activeElement && document.activeElement.closest && document.activeElement.closest('.nav-item-dropdown')) {
+    document.activeElement.blur();
+  }
+}
+
 function filterAndScrollToCategory(catId) {
+  closeAllNavDropdowns();
   const safeCat = (catId && CATEGORY_PAGE_CONFIG[catId]) ? catId : 'all';
 
   if (isOnCategoryPage()) {
@@ -1107,10 +1332,7 @@ function filterAndScrollToCategory(catId) {
     if (sortSelect) sortSelect.value = 'featured';
     currentCategorySort = 'featured';
     currentCategorySubType = 'all';
-    const mainInput = document.getElementById('mainSearchInput');
-    const mobInput = document.getElementById('mobileSearchInput');
-    if (mainInput) mainInput.value = '';
-    if (mobInput) mobInput.value = '';
+    syncSearchInputs('');
     closeSearchSuggestions();
     renderCategoryPage(safeCat, 'featured');
     window.scrollTo({ top: 0, behavior: 'smooth' });
@@ -1162,24 +1384,35 @@ function renderCategoryPage(catId, sortBy = 'featured', customProducts = null, s
 
   const config = CATEGORY_PAGE_CONFIG[safeCat];
   const productsToShow = customProducts !== null
-    ? sortPromoVideosFirst(customProducts)
+    ? customProducts
     : getCategoryProductsSorted(safeCat, currentCategorySort);
 
-  // ক্যাটাগরি পেজের উপরের দিকে ওই ক্যাটাগরির ব্যানার ও বাম দিকে ধরন-ভিত্তিক সাইডবার রেন্ডার
-  renderCategoryBanner(safeCat);
+  // সার্চ মোডে ব্যানার হাইড রাখা, আর স্বাভাবিক ক্যাটাগরি মোডে ব্যানার দেখানো
+  const bannerSlot = document.getElementById('categoryBannerSlot');
+  if (bannerSlot) {
+    if (customProducts !== null) {
+      bannerSlot.classList.add('hidden');
+      bannerSlot.innerHTML = '';
+    } else {
+      bannerSlot.classList.remove('hidden');
+      renderCategoryBanner(safeCat);
+    }
+  }
   renderCategorySidebar(safeCat);
 
-  // পেজ টাইটেল ও হেডার তথ্য আপডেট (শুধুমাত্র আইটেম মেনুর মূল টাইটেল)
-  document.title = `${config.title} — AsbiMart`;
+  // পেজ টাইটেল ও হেডার তথ্য আপডেট
+  const isSearchMode = customProducts !== null;
+  document.title = isSearchMode && searchBannerText ? `${searchBannerText} — AsbiMart` : `${config.title} — AsbiMart`;
   const breadcrumbEl = document.getElementById('catBreadcrumbName');
   const iconEl = document.getElementById('catPageIcon');
   const titleEl = document.getElementById('catPageTitle');
   const countEl = document.getElementById('catPageCountText');
 
-  if (breadcrumbEl) breadcrumbEl.textContent = config.title;
+  const isBn = getSiteLang() === 'bn';
+  if (breadcrumbEl) breadcrumbEl.textContent = isSearchMode ? (isBn ? 'সার্চ ফলাফল' : 'Search Results') : config.title;
   if (iconEl) iconEl.textContent = config.icon;
-  if (titleEl) titleEl.textContent = config.title;
-  if (countEl) countEl.textContent = `মোট ${toBanglaNum(productsToShow.length)}টি পণ্য (প্রোমো ভিডিওগুলো উপরে)`;
+  if (titleEl) titleEl.textContent = isSearchMode && searchBannerText ? searchBannerText : config.title;
+  if (countEl) countEl.textContent = '';
 
   // নেভিগেশন বারে অ্যাক্টিভ ক্যাটাগরি হাইলাইট
   document.querySelectorAll('[data-nav-cat]').forEach(btn => {
@@ -1216,35 +1449,155 @@ function renderCategoryPage(catId, sortBy = 'featured', customProducts = null, s
         </button>
       </div>
     `;
+    renderRelatedProductsSection([], safeCat, isSearchMode);
     return;
   }
 
   // মেইন পেজের হুবহু ৫-কলাম কার্ড স্টাইলে প্রোডাক্ট রেন্ডার
   grid.innerHTML = productsToShow.map(p => generateSingleProductCardHtml(p)).join('');
+  renderRelatedProductsSection(productsToShow, safeCat, isSearchMode);
   initBestsellerVideoHovers();
 }
 
+const RELATED_CATEGORY_MAP = {
+  honey: ['ghee', 'oil', 'nuts', 'superfood', 'spices'],
+  ghee: ['honey', 'oil', 'spices', 'nuts', 'superfood'],
+  oil: ['ghee', 'honey', 'spices', 'personalcare', 'superfood'],
+  nuts: ['honey', 'superfood', 'ghee', 'spices', 'oil'],
+  superfood: ['honey', 'nuts', 'oil', 'spices', 'personalcare'],
+  spices: ['ghee', 'oil', 'honey', 'superfood', 'home_living'],
+  dress: ['accessories', 'personalcare', 'watches_bags'],
+  accessories: ['dress', 'gadgets_essentials', 'personalcare'],
+  personalcare: ['oil', 'honey', 'superfood', 'accessories', 'dress'],
+  home_living: ['gadgets_essentials', 'spices', 'ghee', 'oil'],
+  gadgets_essentials: ['accessories', 'home_living', 'dress'],
+  organic_grocery: ['honey', 'ghee', 'oil', 'nuts', 'superfood', 'spices'],
+  fashion_dress: ['dress', 'accessories', 'personalcare'],
+  watches_bags: ['accessories', 'dress', 'gadgets_essentials'],
+  personal_care: ['personalcare', 'oil', 'honey', 'superfood'],
+  home_kitchen: ['home_living', 'spices', 'ghee', 'gadgets_essentials'],
+  gadgets_tech: ['gadgets_essentials', 'accessories', 'home_living'],
+  all: ['honey', 'ghee', 'oil', 'nuts', 'dress', 'accessories', 'personalcare', 'home_living', 'gadgets_essentials']
+};
+
+/**
+ * সার্চ বা ক্যাটাগরি গ্রিডের নিচে সিমিলার প্রোডাক্টস / ফর ইউ সাজেশন সেকশন রেন্ডার করে।
+ */
+function renderRelatedProductsSection(displayedProducts, catId, isSearchMode) {
+  const section = document.getElementById('relatedProductsSection');
+  const grid = document.getElementById('relatedProductsGrid');
+  const headingEl = document.getElementById('relatedProductsHeading');
+  const subEl = document.getElementById('relatedProductsSubtext');
+  if (!section || !grid || typeof PRODUCTS_DATA === 'undefined') return;
+
+  const displayedIds = new Set((displayedProducts || []).map(p => p.id));
+  const isSubFiltered = !isSearchMode && typeof currentCategorySubType !== 'undefined' && currentCategorySubType !== 'all';
+  const useSimilarLabel = (isSearchMode && displayedIds.size > 0) || isSubFiltered;
+  const isBn = getSiteLang() === 'bn';
+
+  if (headingEl) {
+    headingEl.textContent = useSimilarLabel
+      ? (isBn ? 'সিমিলার প্রোডাক্টস' : 'Similar Products')
+      : (isBn ? 'আপনার জন্য (For You)' : 'For You');
+  }
+  if (subEl) {
+    subEl.textContent = useSimilarLabel
+      ? (isBn ? 'আপনার সার্চ ও পছন্দের সাথে সামঞ্জস্যপূর্ণ আরও পণ্য' : 'Related picks matching your search and selection')
+      : (isBn ? 'কাছাকাছি ক্যাটাগরি থেকে বাছাইকৃত জনপ্রিয় পণ্য' : 'Recommended picks from nearby categories');
+  }
+
+  // টার্গেট ক্যাটাগরি প্রায়োরিটি লিস্ট তৈরি
+  const targetCategories = [];
+  const pushUniqueCats = (cats) => {
+    (cats || []).forEach(c => {
+      if (c && !targetCategories.includes(c)) targetCategories.push(c);
+    });
+  };
+
+  if (isSearchMode && displayedProducts && displayedProducts.length > 0) {
+    const freq = {};
+    displayedProducts.forEach(p => {
+      if (p.category) freq[p.category] = (freq[p.category] || 0) + 1;
+    });
+    const matchedCats = Object.keys(freq).sort((a, b) => freq[b] - freq[a]);
+    pushUniqueCats(matchedCats);
+    matchedCats.forEach(c => pushUniqueCats(RELATED_CATEGORY_MAP[c]));
+  } else if (isSubFiltered) {
+    const config = typeof CATEGORY_CONFIG !== 'undefined' ? CATEGORY_CONFIG[catId] : null;
+    if (config && Array.isArray(config.categories)) {
+      pushUniqueCats(config.categories);
+    }
+    pushUniqueCats(RELATED_CATEGORY_MAP[currentCategorySubType]);
+    pushUniqueCats(RELATED_CATEGORY_MAP[catId]);
+  } else {
+    pushUniqueCats(RELATED_CATEGORY_MAP[catId]);
+  }
+  pushUniqueCats(RELATED_CATEGORY_MAP.all);
+
+  // ডুপ্লিকেট বাদ দিয়ে প্রাসঙ্গিক প্রোডাক্ট সংগ্রহ
+  const candidates = [];
+  const addedIds = new Set(displayedIds);
+  targetCategories.forEach(cat => {
+    const matches = PRODUCTS_DATA.filter(p => p.category === cat && !addedIds.has(p.id));
+    matches.forEach(p => {
+      addedIds.add(p.id);
+      candidates.push(p);
+    });
+  });
+
+  if (candidates.length === 0) {
+    section.classList.add('hidden');
+    grid.innerHTML = '';
+    return;
+  }
+
+  const prioritized = sortPromoVideosFirst(
+    candidates.slice().sort((a, b) => {
+      const scoreA = (a.isBestSeller ? 2 : 0) + (a.discountPercent ? 1 : 0);
+      const scoreB = (b.isBestSeller ? 2 : 0) + (b.discountPercent ? 1 : 0);
+      return scoreB - scoreA;
+    })
+  ).slice(0, 10);
+
+  grid.innerHTML = prioritized.map(p => generateSingleProductCardHtml(p)).join('');
+  section.classList.remove('hidden');
+}
+
 function handleCategorySortChange(sortBy) {
+  if (typeof closeMobileSortMenu === 'function') closeMobileSortMenu();
+  if (typeof closeMobileFilterDrawer === 'function') closeMobileFilterDrawer();
   renderCategoryPage(currentCategoryPageId, sortBy);
 }
 
 function initCategoryPage() {
   if (!isOnCategoryPage()) return;
   const params = new URLSearchParams(window.location.search);
-  const catParam = (params.get('cat') || 'all').trim();
-  const sortSelect = document.getElementById('catSortSelect');
-  const initialSort = sortSelect ? sortSelect.value : 'featured';
-  renderCategoryPage(catParam, initialSort);
+  const qParam = (params.get('q') || params.get('search') || '').trim();
+  if (qParam) {
+    syncSearchInputs(qParam);
+    handleSearch(qParam, true);
+  } else {
+    const catParam = (params.get('cat') || 'all').trim();
+    const sortSelect = document.getElementById('catSortSelect');
+    const initialSort = sortSelect ? sortSelect.value : 'featured';
+    renderCategoryPage(catParam, initialSort);
+  }
 
   window.addEventListener('popstate', () => {
     const p = new URLSearchParams(window.location.search);
+    const q = (p.get('q') || p.get('search') || '').trim();
+    if (q) {
+      syncSearchInputs(q);
+      handleSearch(q, true);
+      return;
+    }
     const c = (p.get('cat') || 'all').trim();
     renderCategoryPage(c, currentCategorySort);
   });
 }
 
 // ==========================================
-// ৪. স্মার্ট দ্বিভাষিক সার্চ ইঞ্জিন (English + বাংলা + Banglish) ও লাইভ সাজেশন
+// ৪. প্রফেশনাল দ্বিভাষিক স্মার্ট সার্চ ইঞ্জিন (English + বাংলা + Banglish + Fuzzy + Live UX)
 // ==========================================
 const SEARCH_SYNONYM_GROUPS = [
   ['honey', 'modhu', 'madhu', 'modu', 'modhoo', 'mou', 'mow', 'মধু', 'হানি', 'মধূ', 'sweet', 'sweets', 'মিষ্টি'],
@@ -1280,6 +1633,10 @@ const SEARCH_SYNONYM_GROUPS = [
   ['toothbrush', 'brush', 'bamboo', 'bambu', 'টুথব্রাশ', 'ব্রাশ', 'ব্যাম্বু'],
   ['aloe', 'aloevera', 'gel', 'jel', 'ghritokumari', 'অ্যালোভেরা', 'এলোভেরা', 'জেল', 'ঘৃতকুমারী'],
   ['lotion', 'shea', 'cream', 'লোশন', 'বডি লোশন'],
+  ['ubtan', 'besan', 'উবটান'],
+  ['rosewater', 'rose water', 'golapjol', 'golap', 'গোলাপজল', 'গোলাপ জল'],
+  ['lipbalm', 'lip balm', 'লিপবাম', 'লিপ বাম'],
+  ['tea tree', 'teatree', 'টি ট্রি', 'টি-ট্রি'],
   ['turmeric', 'holud', 'halud', 'haldi', 'হলুদ', 'টার্মারিক'],
   ['chilli', 'chili', 'morich', 'marich', 'mirch', 'মরিচ'],
   ['cumin', 'jira', 'jeera', 'জিরা', 'জিরার'],
@@ -1295,31 +1652,112 @@ const SEARCH_SYNONYM_GROUPS = [
   ['panjabi', 'punjabi', 'kurta', 'পাঞ্জাবি', 'পাঞ্জাবী'],
   ['shirt', 'shirts', 'shart', 'formal', 'casual', 'linen', 'denim', 'শার্ট', 'ড্রেস শার্ট'],
   ['saree', 'sari', 'shari', 'jamdani', 'katan', 'শাড়ি', 'শাড়ি', 'জামদানি', 'কাতান'],
-  ['dress', 'kurti', 'salwar', 'kameez', 'abaya', 'hijab', 'fashion', 'ড্রেস', 'কুর্তি', 'সালোয়ার', 'কামিজ', 'থ্রি-পিস', 'আবায়া', 'ফ্যাশন'],
-  ['shoe', 'shoes', 'sneaker', 'sneakers', 'loafer', 'loafers', 'juta', 'জুতা', 'স্নিকার্স', 'লোফার্স'],
+  ['dress', 'kurti', 'salwar', 'kameez', 'abaya', 'hijab', 'fashion', 'ড্রেস', 'কুর্তি', 'সালোয়ার', 'কামিজ', 'থ্রি-পিস', 'আবায়া', 'আবায়া', 'হিজাব', 'ফ্যাশন'],
+  ['shoe', 'shoes', 'sneaker', 'sneakers', 'loafer', 'loafers', 'juta', 'জুতা', 'স্নিকার্স', 'লোফার', 'লোফার্স'],
   ['watch', 'watches', 'wristwatch', 'ghori', 'ghari', 'smartwatch', 'ঘড়ি', 'ঘড়ি', 'হাতঘড়ি', 'স্মার্টওয়াচ'],
   ['bag', 'bags', 'backpack', 'handbag', 'tote', 'sling', 'ব্যাগ', 'ব্যাকপ্যাক', 'হ্যান্ডব্যাগ'],
-  ['wallet', 'manibag', 'purse', 'মানিব্যাগ', 'ওয়ালেট'],
+  ['wallet', 'manibag', 'purse', 'মানিব্যাগ', 'ওয়ালেট', 'ওয়ালেট'],
   ['sunglass', 'sunglasses', 'choshma', 'সানগ্লাস', 'চশমা'],
   ['perfume', 'ator', 'attar', 'oud', 'পারফিউম', 'আতর', 'উদ'],
   ['facewash', 'face wash', 'cleanser', 'ফেসওয়াশ', 'ফেসওয়াশ'],
-  ['shampoo', 'hair', 'hairoil', 'শ্যাম্পু', 'চুল', 'হেয়ার অয়েল'],
+  ['shampoo', 'hair', 'hairoil', 'beard', 'dari', 'শ্যাম্পু', 'চুল', 'হেয়ার অয়েল', 'বিয়ার্ড', 'দাড়ি'],
   ['serum', 'sunscreen', 'সিরাম', 'সানস্ক্রিন'],
-  ['pan', 'cookware', 'frying', 'skillet', 'dinnerware', 'প্যান', 'ফ্রাইং প্যান', 'কুকওয়্যার', 'ডিনার সেট'],
+  ['pan', 'cookware', 'frying', 'skillet', 'dinnerware', 'ceramic', 'প্যান', 'ফ্রাইং প্যান', 'কুকওয়্যার', 'ডিনার সেট', 'সিরামিক'],
   ['bottle', 'flask', 'thermos', 'botol', 'বোতল', 'ফ্লাস্ক', 'পানির বোতল'],
   ['mug', 'cup', 'lunchbox', 'lunch box', 'মগ', 'লাঞ্চ বক্স'],
-  ['bedsheet', 'pillow', 'lamp', 'jainamaz', 'বেডশিট', 'চাদর', 'বালিশ', 'ল্যাম্প', 'জায়নামাজ'],
-  ['earbuds', 'earbud', 'tws', 'headphone', 'headphones', 'neckband', 'speaker', 'ইয়ারবাডস', 'হেডফোন', 'নেকব্যান্ড', 'স্পিকার'],
-  ['powerbank', 'power bank', 'charger', 'cable', 'পাওয়ার ব্যাংক', 'চার্জার', 'কেবল'],
+  ['bedsheet', 'pillow', 'lamp', 'jainamaz', 'বেডশিট', 'চাদর', 'বালিশ', 'ল্যাম্প', 'জায়নামাজ', 'জায়নামাজ'],
+  ['earbuds', 'earbud', 'tws', 'headphone', 'headphones', 'neckband', 'speaker', 'ইয়ারবাডস', 'ইয়ারবাডস', 'হেডফোন', 'নেকব্যান্ড', 'স্পিকার'],
+  ['powerbank', 'power bank', 'charger', 'cable', 'powerstrip', 'usb', 'hub', 'mouse', 'পাওয়ার ব্যাংক', 'পাওয়ার ব্যাংক', 'চার্জার', 'কেবল', 'মাউস', 'হাব'],
   ['kettle', 'electric kettle', 'কেটলি', 'ইলেকট্রিক কেটলি']
 ];
 
+const BN_DIGITS_MAP = { '০':'0','১':'1','২':'2','৩':'3','৪':'4','৫':'5','৬':'6','৭':'7','৮':'8','৯':'9' };
+const POPULAR_SEARCH_TERMS = [
+  { query: 'Honey', labelEn: '🍯 Pure Honey', labelBn: '🍯 খাঁটি মধু' },
+  { query: 'Ghee', labelEn: '🧈 Cow Ghee', labelBn: '🧈 গাওয়া ঘি' },
+  { query: 'Mustard Oil', labelEn: '🫒 Mustard Oil', labelBn: '🫒 সরিষার তেল' },
+  { query: 'Panjabi', labelEn: '👔 Panjabi', labelBn: '👔 পাঞ্জাবি' },
+  { query: 'Watch', labelEn: '⌚ Watch', labelBn: '⌚ হাতঘড়ি' },
+  { query: 'Earbuds', labelEn: '🎧 Earbuds', labelBn: '🎧 ইয়ারবাডস' }
+];
+
+let searchDebounceTimer = null;
+let searchActiveIndex = -1;
+
 function normalizeSearchText(str) {
-  return String(str || '')
+  let s = String(str || '');
+  if (typeof s.normalize === 'function') s = s.normalize('NFC');
+  s = s.replace(/[০-৯]/g, d => BN_DIGITS_MAP[d] || d);
+  // Normalize decomposed Bangla nukta forms if any remain
+  s = s.replace(/\u09A1\u09BC/g, 'ড়').replace(/\u09A2\u09BC/g, 'ঢ়').replace(/\u09AF\u09BC/g, 'য়');
+  return s
     .toLowerCase()
-    .replace(/[।,.\-_()\[\]\/\\'"]/g, ' ')
+    .replace(/[।,.\-_()\[\]\/\\'"+&!?]/g, ' ')
     .replace(/\s+/g, ' ')
     .trim();
+}
+
+function getSearchRecentList() {
+  try {
+    const raw = JSON.parse(localStorage.getItem('asbi_recent_searches') || '[]');
+    return Array.isArray(raw) ? raw.slice(0, 5) : [];
+  } catch (e) {
+    return [];
+  }
+}
+
+function saveSearchRecentTerm(term) {
+  const clean = (term || '').trim();
+  if (!clean || clean.length < 2) return;
+  try {
+    const prev = getSearchRecentList().filter(x => x.toLowerCase() !== clean.toLowerCase());
+    prev.unshift(clean);
+    localStorage.setItem('asbi_recent_searches', JSON.stringify(prev.slice(0, 5)));
+  } catch (e) {}
+}
+
+function clearSearchRecentList(e, targetId) {
+  if (e) e.stopPropagation();
+  try { localStorage.removeItem('asbi_recent_searches'); } catch (err) {}
+  renderEmptySearchSuggestions(targetId);
+}
+
+function syncSearchInputs(val, sourceId) {
+  const mainInput = document.getElementById('mainSearchInput');
+  const mobInput = document.getElementById('mobileSearchInput');
+  const mainClear = document.getElementById('mainSearchClearBtn');
+  const mobClear = document.getElementById('mobileSearchClearBtn');
+  if (mainInput && sourceId !== 'mainSearchInput' && mainInput.value !== val) mainInput.value = val;
+  if (mobInput && sourceId !== 'mobileSearchInput' && mobInput.value !== val) mobInput.value = val;
+  const hasVal = String(val || '').trim().length > 0;
+  if (mainClear) mainClear.classList.toggle('hidden', !hasVal);
+  if (mobClear) mobClear.classList.toggle('hidden', !hasVal);
+}
+
+function clearSearchInput(targetId) {
+  syncSearchInputs('');
+  searchActiveIndex = -1;
+  const input = document.getElementById(targetId === 'mobileSearchSuggestions' ? 'mobileSearchInput' : 'mainSearchInput');
+  if (input) input.focus();
+  renderEmptySearchSuggestions(targetId);
+}
+
+function damerauLevenshtein(a, b) {
+  const la = a.length, lb = b.length;
+  if (Math.abs(la - lb) > 2) return 99;
+  const dp = Array.from({ length: la + 1 }, () => new Array(lb + 1).fill(0));
+  for (let i = 0; i <= la; i++) dp[i][0] = i;
+  for (let j = 0; j <= lb; j++) dp[0][j] = j;
+  for (let i = 1; i <= la; i++) {
+    for (let j = 1; j <= lb; j++) {
+      const cost = a[i - 1] === b[j - 1] ? 0 : 1;
+      dp[i][j] = Math.min(dp[i - 1][j] + 1, dp[i][j - 1] + 1, dp[i - 1][j - 1] + cost);
+      if (i > 1 && j > 1 && a[i - 1] === b[j - 2] && a[i - 2] === b[j - 1]) {
+        dp[i][j] = Math.min(dp[i][j], dp[i - 2][j - 2] + cost);
+      }
+    }
+  }
+  return dp[la][lb];
 }
 
 function expandSearchToken(token) {
@@ -1337,7 +1775,6 @@ function expandSearchToken(token) {
 
   for (const group of SEARCH_SYNONYM_GROUPS) {
     const matched = group.some(word => {
-      // উপসর্গ ম্যাচিং (যেমন: "mod" -> "modhu", "মধ" -> "মধু", "হান" -> "হানি")
       if (token.length >= 2 && word.startsWith(token)) return true;
       if (word.length >= 3 && token.startsWith(word)) return true;
       return false;
@@ -1355,24 +1792,36 @@ function buildProductSearchFields(p) {
   const catBn = normalizeSearchText(p.categoryBangla);
   const catEn = normalizeSearchText(p.category);
   const desc = normalizeSearchText(p.description);
+  const benefits = normalizeSearchText((p.benefits || []).join(' '));
+  const variants = normalizeSearchText((p.variants || []).map(v => v.size).join(' '));
+  const idText = normalizeSearchText((p.id || '').replace(/-/g, ' '));
   const titleWords = new Set([...titleBn.split(' '), ...titleEn.split(' ')].filter(Boolean));
-  return { titleBn, titleEn, catBn, catEn, desc, titleWords };
+  const allWords = new Set([...titleWords, ...catBn.split(' '), ...catEn.split(' '), ...idText.split(' ')].filter(Boolean));
+  return { titleBn, titleEn, catBn, catEn, desc, benefits, variants, idText, titleWords, allWords };
 }
 
 function matchInText(text, wordsSet, term) {
   if (!term) return 0;
-  // ছোট শব্দের (১-২ অক্ষর যেমন 'চা', 'ঘি', 'তিল') জন্য সম্পূর্ণ শব্দ ম্যাচ নিশ্চিত করা
-  if (term.length <= 2) {
-    if (wordsSet && wordsSet.has(term)) return 140;
-    return 0;
-  }
-  if (wordsSet && wordsSet.has(term)) return 140;
+  if (wordsSet && wordsSet.has(term)) return 150;
   if (wordsSet) {
     for (const w of wordsSet) {
-      if (w.startsWith(term)) return 115;
+      if (w.startsWith(term)) {
+        if (term.length >= 3) return 120;
+        if (term.length === 2) return 95;
+        return 70;
+      }
     }
   }
-  if (text.includes(term)) return 85;
+  if (term.length >= 2 && text.includes(term)) return 85;
+  // Fuzzy typo tolerance for longer tokens
+  if (term.length >= 4 && wordsSet) {
+    const maxDist = term.length >= 7 ? 2 : 1;
+    for (const w of wordsSet) {
+      if (w.length >= 4 && damerauLevenshtein(term, w) <= maxDist) {
+        return 55;
+      }
+    }
+  }
   return 0;
 }
 
@@ -1388,10 +1837,12 @@ function scoreProductAgainstTerms(fields, expandedTerms) {
       best = titleScore;
       continue;
     }
-    if (term.length > 2) {
-      if (fields.catBn.includes(term) || fields.catEn.includes(term)) {
-        if (best < 45) best = 45;
-      } else if (fields.desc.includes(term)) {
+    if (term.length >= 2) {
+      if (fields.catBn.includes(term) || fields.catEn.includes(term) || fields.idText.includes(term)) {
+        if (best < 50) best = 50;
+      } else if (fields.benefits.includes(term) || fields.variants.includes(term)) {
+        if (best < 30) best = 30;
+      } else if (term.length > 2 && fields.desc.includes(term)) {
         if (best < 15) best = 15;
       }
     }
@@ -1401,7 +1852,7 @@ function scoreProductAgainstTerms(fields, expandedTerms) {
 
 function searchProductsSmart(query) {
   const norm = normalizeSearchText(query);
-  if (!norm) return [];
+  if (!norm || typeof PRODUCTS_DATA === 'undefined' || !Array.isArray(PRODUCTS_DATA)) return [];
 
   const tokens = norm.split(' ').filter(Boolean);
   const expandedPerToken = tokens.map(t => expandSearchToken(t));
@@ -1418,7 +1869,7 @@ function searchProductsSmart(query) {
 
     // পুরো বাক্য ম্যাচ হলে বাড়তি অগ্রাধিকার
     const phraseScore = scoreProductAgainstTerms(fields, fullPhraseTerms);
-    if (phraseScore > 0) totalScore += phraseScore;
+    if (phraseScore > 0) totalScore += phraseScore + 35;
 
     for (const expanded of expandedPerToken) {
       const s = scoreProductAgainstTerms(fields, expanded);
@@ -1429,6 +1880,8 @@ function searchProductsSmart(query) {
         allTokensMatched = false;
       }
     }
+
+    if (p.isBestSeller && totalScore > 0) totalScore += 6;
 
     if (allTokensMatched && totalScore > 0) {
       strictMatches.push({ product: p, score: totalScore });
@@ -1442,73 +1895,260 @@ function searchProductsSmart(query) {
   return finalList.map(item => item.product);
 }
 
+function highlightSearchMatch(text, query) {
+  const rawText = String(text || '');
+  const tokens = normalizeSearchText(query).split(' ').filter(t => t.length >= 1);
+  if (tokens.length === 0) return escapeHtml(rawText);
+
+  const safePatterns = tokens
+    .map(t => t.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'))
+    .filter(Boolean);
+  if (safePatterns.length === 0) return escapeHtml(rawText);
+
+  try {
+    const regex = new RegExp(`(${safePatterns.join('|')})`, 'gi');
+    let result = '';
+    let lastIndex = 0;
+    let match;
+    while ((match = regex.exec(rawText)) !== null) {
+      if (match.index > lastIndex) {
+        result += escapeHtml(rawText.slice(lastIndex, match.index));
+      }
+      result += `<mark class="bg-amber-200/80 text-slate-900 rounded px-0.5 font-black">${escapeHtml(match[0])}</mark>`;
+      lastIndex = regex.lastIndex;
+      if (match[0].length === 0) {
+        regex.lastIndex++;
+      }
+    }
+    if (lastIndex < rawText.length) {
+      result += escapeHtml(rawText.slice(lastIndex));
+    }
+    return result || escapeHtml(rawText);
+  } catch (e) {
+    return escapeHtml(rawText);
+  }
+}
+
+function renderEmptySearchSuggestions(targetId) {
+  const container = document.getElementById(targetId);
+  if (!container) return;
+  const isBn = getSiteLang() === 'bn';
+  const recent = getSearchRecentList();
+
+  const recentHtml = recent.length > 0 ? `
+    <div class="p-3 border-b border-slate-100">
+      <div class="flex items-center justify-between mb-2">
+        <span class="text-[11px] font-bold text-slate-500 uppercase tracking-wide">${isBn ? 'সাম্প্রতিক সার্চ' : 'Recent Searches'}</span>
+        <button type="button" onclick="clearSearchRecentList(event, '${targetId}')" class="text-[10px] font-bold text-rose-500 hover:text-rose-700 cursor-pointer">${isBn ? 'মুছুন' : 'Clear'}</button>
+      </div>
+      <div class="flex flex-wrap gap-1.5">
+        ${recent.map(term => `
+          <button type="button" data-query="${escapeHtml(term)}" onclick="applyQuickSearchTerm(this.dataset.query)" class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-slate-100 hover:bg-blue-50 text-slate-700 hover:text-[#1E3A8A] text-[11px] font-semibold border border-slate-200 transition-colors cursor-pointer">
+            <span>🕒</span>
+            <span>${escapeHtml(term)}</span>
+          </button>
+        `).join('')}
+      </div>
+    </div>
+  ` : '';
+
+  const popularHtml = `
+    <div class="p-3">
+      <div class="text-[11px] font-bold text-slate-500 uppercase tracking-wide mb-2">${isBn ? 'জনপ্রিয় সার্চ' : 'Popular Searches'}</div>
+      <div class="flex flex-wrap gap-1.5">
+        ${POPULAR_SEARCH_TERMS.map(item => `
+          <button type="button" onclick="applyQuickSearchTerm('${item.query}')" class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-amber-50/80 hover:bg-amber-100 text-amber-900 text-[11px] font-bold border border-amber-200/80 transition-colors cursor-pointer">
+            ${isBn ? item.labelBn : item.labelEn}
+          </button>
+        `).join('')}
+      </div>
+    </div>
+  `;
+
+  container.innerHTML = recentHtml + popularHtml;
+  container.classList.remove('hidden');
+}
+
+function applyQuickSearchTerm(term) {
+  syncSearchInputs(term);
+  handleSearch(term);
+}
+
+function handleSearchFocus(query, targetId) {
+  if (typeof closeLangMenu === 'function') closeLangMenu();
+  if (typeof closeMoreMenu === 'function') closeMoreMenu();
+  const q = (query || '').trim();
+  if (!q) {
+    renderEmptySearchSuggestions(targetId);
+  } else {
+    renderLiveSearchSuggestionsImmediate(q, targetId);
+  }
+}
+
 function handleLiveSearchSuggestions(query, targetId) {
+  const sourceId = targetId === 'mobileSearchSuggestions' ? 'mobileSearchInput' : 'mainSearchInput';
+  syncSearchInputs(query, sourceId);
+  searchActiveIndex = -1;
+
+  if (searchDebounceTimer) clearTimeout(searchDebounceTimer);
+  const q = (query || '').trim();
+  if (q.length === 0) {
+    renderEmptySearchSuggestions(targetId);
+    return;
+  }
+  searchDebounceTimer = setTimeout(() => {
+    renderLiveSearchSuggestionsImmediate(query, targetId);
+  }, 90);
+}
+
+function renderLiveSearchSuggestionsImmediate(query, targetId) {
   const container = document.getElementById(targetId);
   if (!container) return;
   const q = (query || '').trim();
+  const isBn = getSiteLang() === 'bn';
 
   if (q.length === 0) {
-    container.classList.add('hidden');
-    container.innerHTML = '';
+    renderEmptySearchSuggestions(targetId);
     return;
   }
 
-  // বাংলা, ইংলিশ ও বাংলিশ — সব ভাষাতেই লাইভ সাজেশন (টাইপ করার সময় নিচের পেজ পরিবর্তন হবে না)
   const allMatches = searchProductsSmart(q);
-  const matches = allMatches.slice(0, 6);
+  const matches = allMatches.slice(0, 7);
 
-  if (matches.length === 0) {
+  // Matching Categories Quick Links
+  const normQ = normalizeSearchText(q);
+  const matchingCats = (typeof CATEGORY_DEFINITIONS !== 'undefined' ? CATEGORY_DEFINITIONS : []).filter(cat => {
+    const en = normalizeSearchText(cat.englishName);
+    const bn = normalizeSearchText(cat.banglaName);
+    return en.includes(normQ) || bn.includes(normQ);
+  }).slice(0, 2);
+
+  if (matches.length === 0 && matchingCats.length === 0) {
     container.innerHTML = `
-      <div class="p-3.5 text-center text-xs text-slate-500">
-        কোনো সাজেশন পাওয়া যায়নি! <br/>
-        <span class="text-[10px] text-slate-400">মধু / modhu / honey, ঘি / ghee, সরিষার তেল বা বাদাম লিখে খুঁজুন</span>
+      <div class="p-4 text-center text-xs text-slate-500">
+        <div class="text-2xl mb-1">🔍</div>
+        <p class="font-bold text-slate-700">${isBn ? `"${escapeHtml(q)}" এর জন্য কোনো পণ্য পাওয়া যায়নি!` : `No products found for "${escapeHtml(q)}"`}</p>
+        <p class="text-[11px] text-slate-400 mt-1">${isBn ? 'মধু / honey, ঘি / ghee, সরিষার তেল, পাঞ্জাবি বা ঘড়ি লিখে খুঁজুন' : 'Try searching: Honey, Ghee, Mustard Oil, Panjabi, Watch, Earbuds'}</p>
       </div>
     `;
     container.classList.remove('hidden');
     return;
   }
 
-  const safeQueryAttr = q.replace(/\\/g, '\\\\').replace(/'/g, "\\'").replace(/"/g, '&quot;');
-
-  container.innerHTML = `
-    <div class="p-2 bg-slate-50 border-b border-slate-100 flex items-center justify-between text-[11px] text-slate-500 font-semibold">
-      <span>সাজেশন (${toBanglaNum(matches.length)})</span>
-      <span class="text-[10px] text-slate-400">ক্লিক করুন বা Enter চাপুন</span>
-    </div>
-    <div class="divide-y divide-slate-100">
-      ${matches.map(p => `
-        <div 
-          onclick="selectSearchSuggestion('${p.banglaName.replace(/'/g, "\\'")}')" 
-          class="p-2.5 hover:bg-blue-50/70 cursor-pointer flex items-center gap-3 transition-colors group"
-        >
-          <img src="${p.image}" alt="${p.banglaName}" class="w-10 h-10 rounded-lg object-cover border border-slate-200 flex-shrink-0" />
-          <div class="flex-grow min-w-0">
-            <p class="text-xs font-bold text-slate-800 group-hover:text-[#1E3A8A] truncate font-bangla-title">${p.banglaName}</p>
-            <p class="text-[10px] text-slate-400 font-brand truncate">${p.name}</p>
-          </div>
-        </div>
+  const catHtml = matchingCats.length > 0 ? `
+    <div class="px-3 py-2 bg-slate-50/80 border-b border-slate-100 flex flex-wrap items-center gap-1.5">
+      <span class="text-[10px] font-bold text-slate-400 uppercase">${isBn ? 'ক্যাটাগরি:' : 'Categories:'}</span>
+      ${matchingCats.map(c => `
+        <button type="button" onclick="closeSearchSuggestions(); filterAndScrollToCategory('${c.id}')" class="px-2.5 py-0.5 rounded-full bg-blue-50 hover:bg-[#1E3A8A] text-[#1E3A8A] hover:text-white text-[11px] font-bold border border-blue-200 transition-colors cursor-pointer">
+          ${c.icon} ${isBn ? c.banglaName : c.englishName} →
+        </button>
       `).join('')}
     </div>
+  ` : '';
+
+  container.innerHTML = `
+    <div class="px-3 py-2 bg-slate-50 border-b border-slate-100 flex items-center justify-between text-[11px] text-slate-500 font-semibold">
+      <span>${isBn ? `সাজেশন (${toBanglaNum(allMatches.length)}টি পণ্য)` : `Suggestions (${allMatches.length} results)`}</span>
+      <span class="text-[10px] text-slate-400 hidden sm:inline">${isBn ? '↑↓ বাছাই ও Enter চাপুন' : '↑↓ Navigate • Enter to select'}</span>
+    </div>
+    ${catHtml}
+    <div class="divide-y divide-slate-100">
+      ${matches.map((p, idx) => {
+        const primaryTitle = isBn ? (p.banglaName || p.name) : (p.name || p.banglaName);
+        return `
+          <div 
+            data-sug-index="${idx}"
+            data-product-id="${escapeHtml(p.id)}"
+            data-query="${escapeHtml(q)}"
+            onclick="selectSearchProduct(this.dataset.productId, this.dataset.query)" 
+            class="search-suggestion-item p-2.5 hover:bg-blue-50/70 cursor-pointer flex items-center gap-3 transition-colors group"
+          >
+            <img src="${p.image}" alt="${escapeHtml(primaryTitle)}" class="w-10 h-10 rounded-xl object-cover border border-slate-200 flex-shrink-0 bg-slate-50" />
+            <div class="flex-grow min-w-0">
+              <p class="text-xs sm:text-sm font-bold text-slate-800 group-hover:text-[#1E3A8A] truncate ${isBn ? 'font-bangla-title' : 'font-brand'}">${highlightSearchMatch(primaryTitle, q)}</p>
+            </div>
+          </div>
+        `;
+      }).join('')}
+    </div>
     <div 
-      onclick="handleSearch('${safeQueryAttr}');" 
+      data-query="${escapeHtml(q)}"
+      onclick="handleSearch(this.dataset.query);" 
       class="p-2.5 bg-blue-50 text-center text-xs font-bold text-[#1E3A8A] hover:bg-blue-100 cursor-pointer transition-colors"
     >
-      🔍 "${q.replace(/</g, '&lt;')}" এর সকল পণ্য দেখুন (${toBanglaNum(allMatches.length)}) →
+      🔍 ${isBn
+        ? `"${escapeHtml(q)}" এর সকল পণ্য দেখুন (${toBanglaNum(allMatches.length)}) →`
+        : `View all ${allMatches.length} results for "${escapeHtml(q)}" →`}
     </div>
   `;
   container.classList.remove('hidden');
 }
 
+function handleSearchKeydown(event, targetId) {
+  const container = document.getElementById(targetId);
+  const items = container && !container.classList.contains('hidden')
+    ? Array.from(container.querySelectorAll('.search-suggestion-item'))
+    : [];
+
+  if (event.key === 'ArrowDown' && items.length > 0) {
+    event.preventDefault();
+    searchActiveIndex = (searchActiveIndex + 1) % items.length;
+    updateSearchHighlight(items);
+    return;
+  }
+  if (event.key === 'ArrowUp' && items.length > 0) {
+    event.preventDefault();
+    searchActiveIndex = (searchActiveIndex - 1 + items.length) % items.length;
+    updateSearchHighlight(items);
+    return;
+  }
+  if (event.key === 'Escape') {
+    closeSearchSuggestions();
+    return;
+  }
+  if (event.key === 'Enter') {
+    event.preventDefault();
+    if (searchActiveIndex >= 0 && items[searchActiveIndex]) {
+      items[searchActiveIndex].click();
+      return;
+    }
+    const input = event.target;
+    handleSearch(input ? input.value : '');
+    closeSearchSuggestions();
+  }
+}
+
+function updateSearchHighlight(items) {
+  items.forEach((el, idx) => {
+    const active = idx === searchActiveIndex;
+    el.classList.toggle('bg-blue-50', active);
+    el.classList.toggle('ring-1', active);
+    el.classList.toggle('ring-inset', active);
+    el.classList.toggle('ring-[#1E3A8A]/25', active);
+    if (active) {
+      try { el.scrollIntoView({ block: 'nearest' }); } catch (e) {}
+    }
+  });
+}
+
+function selectSearchProduct(productId, queryText) {
+  if (queryText) saveSearchRecentTerm(queryText);
+  closeSearchSuggestions();
+  if (typeof openProductDetailPage === 'function') {
+    openProductDetailPage(productId);
+  } else {
+    handleSearch(queryText || productId);
+  }
+}
+
 function selectSearchSuggestion(productName) {
-  const mainInput = document.getElementById('mainSearchInput');
-  const mobInput = document.getElementById('mobileSearchInput');
-  if (mainInput) mainInput.value = productName;
-  if (mobInput) mobInput.value = productName;
+  syncSearchInputs(productName);
   closeSearchSuggestions();
   handleSearch(productName);
 }
 
 function closeSearchSuggestions() {
+  searchActiveIndex = -1;
   const mainSug = document.getElementById('mainSearchSuggestions');
   const mobSug = document.getElementById('mobileSearchSuggestions');
   if (mainSug) mainSug.classList.add('hidden');
@@ -1517,23 +2157,31 @@ function closeSearchSuggestions() {
 
 // বাইরে ক্লিক করলে সাজেশন বন্ধ হবে
 document.addEventListener('click', (e) => {
-  if (!e.target.closest('#mainSearchInput') && !e.target.closest('#mainSearchSuggestions') &&
-      !e.target.closest('#mobileSearchInput') && !e.target.closest('#mobileSearchSuggestions')) {
+  if (!e.target.closest('#mainSearchInput') && !e.target.closest('#mainSearchSuggestions') && !e.target.closest('#mainSearchClearBtn') &&
+      !e.target.closest('#mobileSearchInput') && !e.target.closest('#mobileSearchSuggestions') && !e.target.closest('#mobileSearchClearBtn')) {
     closeSearchSuggestions();
   }
 });
 
-// এন্টার বা সার্চ বোতামে চাপ দিলে বাংলা/ইংলিশ/বাংলিশ স্মার্ট ফিল্টার কার্যকর হবে
-function handleSearch(query) {
+// এন্টার বা সার্চ বোতামে চাপ দিলে বাংলা/ইংলিশ/বাংলিশ স্মার্ট ফিল্টার হয়ে আলাদা পেজে ওপেন হবে
+function handleSearch(query, skipPushState = false) {
   closeSearchSuggestions();
   const q = (query || '').trim();
+  syncSearchInputs(q);
   if (!q) {
     resetProductSearchAndFilter();
     return;
   }
+  saveSearchRecentTerm(q);
+
+  // হোম পেজ বা অন্য যেকোনো পেজ থেকে সার্চ করলে স্ক্রল না হয়ে সরাসরি আলাদা সার্চ রেজাল্ট পেজে রাউটিং হবে
+  if (!isOnCategoryPage()) {
+    window.location.href = `category.html?q=${encodeURIComponent(q)}`;
+    return;
+  }
 
   // সার্চ স্টেট ও শেয়ারযোগ্য ইউআরএল আপডেট (Shareable Search Query Permalinks)
-  if (typeof window !== 'undefined' && window.history && window.history.pushState) {
+  if (!skipPushState && typeof window !== 'undefined' && window.history && window.history.pushState) {
     try {
       const currentUrl = new URL(window.location.href);
       currentUrl.searchParams.set('q', q);
@@ -1542,32 +2190,22 @@ function handleSearch(query) {
   }
 
   const filtered = searchProductsSmart(q);
+  const isBn = getSiteLang() === 'bn';
+  const bannerLabel = isBn
+    ? `"${q}" এর সার্চ ফলাফল`
+    : `Search results for "${q}"`;
 
-  if (isOnCategoryPage()) {
-    renderCategoryPage(
-      currentCategoryPageId,
-      currentCategorySort,
-      filtered,
-      `"${q}" এর জন্য মোট ${toBanglaNum(filtered.length)}টি পণ্য পাওয়া গেছে`
-    );
-    const catMain = document.getElementById('categoryPageMain');
-    if (catMain) catMain.scrollIntoView({ behavior: 'smooth' });
-    return;
-  }
-
-  renderProductGrid(filtered, `"${q}" এর জন্য মোট ${toBanglaNum(filtered.length)}টি পণ্য পাওয়া গেছে`);
-  
-  const prodSection = document.getElementById('ourProductsSection');
-  if (prodSection) {
-    prodSection.scrollIntoView({ behavior: 'smooth' });
-  }
+  renderCategoryPage(
+    currentCategoryPageId,
+    currentCategorySort,
+    filtered,
+    bannerLabel
+  );
+  window.scrollTo({ top: 0, behavior: 'smooth' });
 }
 
 function resetProductSearchAndFilter() {
-  const mainInput = document.getElementById('mainSearchInput');
-  const mobInput = document.getElementById('mobileSearchInput');
-  if (mainInput) mainInput.value = '';
-  if (mobInput) mobInput.value = '';
+  syncSearchInputs('');
   closeSearchSuggestions();
 
   if (typeof window !== 'undefined' && window.history && window.history.pushState) {
@@ -1612,6 +2250,8 @@ function renderTopProductsGrid() {
 
   container.innerHTML = topProducts.map(product => {
     const defaultVar = product.variants[0];
+    const isBn = getSiteLang() === 'bn';
+    const displayTitle = isBn ? product.banglaName : (product.name || product.banglaName);
     return `
       <div class="product-card-horizontal relative group asbi-card-with-video">
         <!-- উপরের ডান কোনায় লোগোর ৩য় রঙ (মিন্ট গ্রিন #10B981) দিয়ে আকর্ষণীয় Best Seller সাইন -->
@@ -1624,7 +2264,7 @@ function renderTopProductsGrid() {
         <div onclick="openProductDetailPage('${product.id}')" class="card-img-col w-1/2 relative bg-slate-50 overflow-hidden flex-shrink-0 cursor-pointer" title="বিস্তারিত দেখতে ক্লিক করুন">
           <img 
             src="${product.image}" 
-            alt="${product.banglaName}" 
+            alt="${escapeHtml(displayTitle)}" 
             loading="lazy"
             class="bestseller-static-img w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
           />
@@ -1658,9 +2298,9 @@ function renderTopProductsGrid() {
         <!-- ডান দিকের ৫০% অংশ: ড্রপডাউন ছাড়া পরিচ্ছন্নভাবে শুধু নাম, প্রাইস, ছোট ডিসকাউন্ট হাইলাইট ও বাটনসমূহ -->
         <div class="top-card-info-col w-1/2 p-3 sm:p-4 sm:pt-9 flex flex-col justify-between">
           <div class="space-y-2">
-            <!-- বড় ও স্পষ্ট বাংলা নাম (ক্লিক করলে বিস্তারিত পেজ খুলবে) -->
-            <h3 onclick="openProductDetailPage('${product.id}')" class="font-black text-slate-900 text-base sm:text-lg leading-snug line-clamp-2 hover:text-[#1E3A8A] transition-colors font-bangla-title tracking-wide cursor-pointer" title="${product.banglaName}">
-              ${product.banglaName}
+            <!-- বড় ও স্পষ্ট নাম (ক্লিক করলে বিস্তারিত পেজ খুলবে) -->
+            <h3 onclick="openProductDetailPage('${product.id}')" class="font-black text-slate-900 text-base sm:text-lg leading-snug line-clamp-2 hover:text-[#1E3A8A] transition-colors ${isBn ? 'font-bangla-title' : 'font-brand'} tracking-wide cursor-pointer" title="${escapeHtml(displayTitle)}">
+              ${escapeHtml(displayTitle)}
             </h3>
 
             <!-- প্রাইস ও ছোট ডিসকাউন্ট হাইলাইট -->
@@ -1691,7 +2331,7 @@ function renderTopProductsGrid() {
               class="py-2 px-1 bg-emerald-50 hover:bg-emerald-100 text-emerald-800 font-bold text-[11px] rounded-lg border border-emerald-200 transition-colors flex items-center justify-center gap-1 font-brand cursor-pointer"
             >
               <svg class="w-3.5 h-3.5 stroke-current" fill="none" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"/></svg>
-              <span>Add to Cart</span>
+              <span>${isBn ? 'কার্ট' : 'Add to Cart'}</span>
             </button>
 
             <button 
@@ -1699,7 +2339,7 @@ function renderTopProductsGrid() {
               class="py-2 px-1 bg-gradient-to-r from-amber-500 to-amber-600 hover:from-amber-600 text-white font-black text-[11px] rounded-lg shadow-sm transition-all flex items-center justify-center gap-1 active:scale-95 font-brand cursor-pointer"
             >
               <svg class="w-3 h-3 fill-current" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M11.3 1.046A1 1 0 0112 2v5h4a1 1 0 01.82 1.573l-7 10A1 1 0 018 18v-5H4a1 1 0 01-.82-1.573l7-10a1 1 0 011.12-.38z" clip-rule="evenodd"/></svg>
-              <span>Order Now</span>
+              <span>${isBn ? 'অর্ডার' : 'Order Now'}</span>
             </button>
           </div>
         </div>
@@ -2701,10 +3341,26 @@ function autofillCheckoutFromProfile() {
   if (badgeEl) badgeEl.classList.remove('hidden');
 }
 
+function resetCheckoutCouponState() {
+  appliedCoupon = null;
+  const input = document.getElementById('checkoutCouponInput');
+  const feedback = document.getElementById('couponFeedback');
+  const discountRow = document.getElementById('checkoutDiscountRow');
+  const discountAmt = document.getElementById('checkoutDiscountAmount');
+  if (input) input.value = '';
+  if (feedback) {
+    feedback.textContent = '';
+    feedback.className = 'hidden text-[11px] mt-1 font-semibold';
+  }
+  if (discountRow) discountRow.classList.add('hidden');
+  if (discountAmt) discountAmt.textContent = '-৳0';
+}
+
 function openCheckoutModal() {
   closeCartDrawer();
   const modal = document.getElementById('checkoutModal');
   if (!modal) return;
+  resetCheckoutCouponState();
   autofillCheckoutFromProfile();
   renderCheckoutSummary();
   onPaymentMethodChange('cod'); // ডিফল্ট ক্যাশ অন ডেলিভারি
@@ -2715,6 +3371,7 @@ function closeCheckoutModal() {
   const modal = document.getElementById('checkoutModal');
   if (modal) modal.classList.add('hidden');
   checkoutProduct = null;
+  resetCheckoutCouponState();
 }
 
 function onPaymentMethodChange(method) {
@@ -2800,7 +3457,8 @@ function renderCheckoutSummary() {
 
   const areaSelect = document.getElementById('checkoutAreaSelect');
   const deliveryCharge = areaSelect && areaSelect.value === 'dhaka_outside' ? 120 : 60;
-  const total = subtotal + deliveryCharge;
+  const couponDiscount = (typeof appliedCoupon !== 'undefined' && appliedCoupon && appliedCoupon.discount) ? Number(appliedCoupon.discount) : 0;
+  const total = Math.max(0, subtotal + deliveryCharge - couponDiscount);
 
   itemsContainer.innerHTML = items.map(i => `
     <div class="flex items-center justify-between py-1.5 border-b border-slate-100 text-xs">
@@ -2832,6 +3490,7 @@ async function handleCheckoutSubmit(e) {
   }
 
   const deliveryCharge = area === 'dhaka_outside' ? 120 : 60;
+  const couponDiscount = (typeof appliedCoupon !== 'undefined' && appliedCoupon && appliedCoupon.discount) ? Number(appliedCoupon.discount) : 0;
   let items = [];
   let totalAmount = 0;
 
@@ -2845,17 +3504,17 @@ async function handleCheckoutSubmit(e) {
       quantity: qty,
       image: checkoutProduct.image
     }];
-    totalAmount = (checkoutProduct.selectedVariant.price * qty) + deliveryCharge;
+    totalAmount = Math.max(0, (checkoutProduct.selectedVariant.price * qty) + deliveryCharge - couponDiscount);
   } else {
     items = cart.map(i => ({
-      id: i.id,
+      id: i.productId || i.id,
       name: i.banglaName,
       size: i.size,
       price: i.price * i.quantity,
       quantity: i.quantity,
       image: i.image
     }));
-    totalAmount = cart.reduce((sum, i) => sum + (i.price * i.quantity), 0) + deliveryCharge;
+    totalAmount = Math.max(0, cart.reduce((sum, i) => sum + (i.price * i.quantity), 0) + deliveryCharge - couponDiscount);
   }
 
   if (items.length === 0) {
@@ -3393,7 +4052,7 @@ function sendChatMessage(presetText = '') {
   userMsg.className = 'flex justify-end';
   userMsg.innerHTML = `
     <div class="bg-emerald-600 text-white text-xs px-3 py-2 rounded-2xl rounded-tr-none max-w-[80%]">
-      ${text}
+      ${escapeHtml(text)}
     </div>
   `;
   messagesContainer.appendChild(userMsg);
@@ -3442,6 +4101,8 @@ function toggleMoreMenu(event) {
   if (event) {
     event.stopPropagation();
   }
+  if (typeof closeLangMenu === 'function') closeLangMenu();
+  if (typeof closeSearchSuggestions === 'function') closeSearchSuggestions();
   const menu = document.getElementById('moreDropdownMenu');
   const btn = document.getElementById('moreMenuBtn');
   if (!menu) return;
@@ -3664,39 +4325,7 @@ function socialLogin(provider) {
   }
 
   if (key === 'facebook') {
-    // Facebook SDK Popup (আগে FB.init নিশ্চিত করা)
-    if (window.FB && typeof window.FB.login === 'function') {
-      try {
-        if (!window.__asbiFbInited) {
-          window.FB.init({ appId: FB_APP_ID, cookie: true, xfbml: true, version: 'v19.0' });
-          window.__asbiFbInited = true;
-        }
-        showToast('ফেসবুক একাউন্ট উইন্ডো খোলা হচ্ছে...');
-        window.FB.login(async function(response) {
-          if (response.authResponse && response.authResponse.accessToken) {
-            showToast('ফেসবুক ক্রেডেনশিয়াল ভেরিফাই করা হচ্ছে...');
-            try {
-              const res = await fetch('/api/auth/facebook/verify-token', {
-                method: 'POST',
-                headers: { 'Content-Type': 'application/json' },
-                body: JSON.stringify({ accessToken: response.authResponse.accessToken })
-              });
-              const data = await res.json();
-              if (data.success) {
-                await handleSocialLoginSuccess(data, 'ফেসবুক');
-              } else {
-                showToast(data.message || 'ফেসবুক সাইন-ইন সম্পন্ন করা যায়নি।', 'error');
-              }
-            } catch (err) {
-              showToast('সার্ভারের সাথে যোগাযোগ ব্যর্থ হয়েছে। আবার চেষ্টা করুন।', 'error');
-            }
-          } else {
-            showToast('ফেসবুক সাইন-ইন বাতিল করা হয়েছে।');
-          }
-        }, { scope: 'public_profile,email' });
-        return;
-      } catch (e) {}
-    }
+    showToast('ফেসবুক লগইন পেজে নেওয়া হচ্ছে...');
     window.location.href = `/api/auth/facebook?returnTo=${returnTo}`;
     return;
   }
@@ -3918,11 +4547,11 @@ function renderWishlistModal() {
     <div class="flex items-center gap-3.5 py-3">
       <img src="${product.image}" class="w-16 h-16 rounded-xl object-cover border border-slate-200">
       <div class="flex-grow min-w-0">
-        <h4 class="text-xs font-bold text-slate-800 truncate">${product.banglaName}</h4>
+        <h4 class="text-xs font-bold text-slate-800 truncate">${escapeHtml(product.banglaName)}</h4>
         <p class="text-[11px] text-emerald-700 font-black font-brand">৳${product.variants[0]?.price || 0}</p>
       </div>
       <div class="flex items-center gap-2 flex-shrink-0">
-        <button onclick="addToCart('${product.id}', 0); showToast('${product.banglaName} কার্ট-এ যোগ হয়েছে!');" class="py-1.5 px-3 bg-[#1E3A8A] hover:bg-blue-800 text-white font-bold text-[11px] rounded-lg shadow-sm transition-all">
+        <button onclick="addToCart('${escapeHtml(product.id)}', 0);" class="py-1.5 px-3 bg-[#1E3A8A] hover:bg-blue-800 text-white font-bold text-[11px] rounded-lg shadow-sm transition-all">
           কার্টে যোগ
         </button>
         <button onclick="toggleWishlist('${product.id}'); renderWishlistModal();" class="p-1.5 text-slate-400 hover:text-rose-600 transition-colors" title="Remove">
@@ -3989,7 +4618,7 @@ function syncMobileBottomProfile() {
     if (label) label.textContent = (user.name || 'Profile').split(' ')[0];
   } else {
     link.href = 'login.html';
-    if (label) label.textContent = 'Profile';
+    if (label) label.textContent = getSiteLang() === 'bn' ? 'প্রোফাইল' : 'Profile';
   }
 }
 
@@ -4091,11 +4720,14 @@ async function applyCheckoutCoupon() {
     return;
   }
 
-  const subtotal = (typeof cart !== 'undefined' && Array.isArray(cart))
-    ? cart.reduce((sum, item) => sum + (Number(item.price) || 0) * (Number(item.quantity) || 1), 0)
-    : 0;
+  const subtotal = checkoutProduct
+    ? ((Number(checkoutProduct.selectedVariant?.price) || 0) * (Number(checkoutProduct.quantity) || 1))
+    : ((typeof cart !== 'undefined' && Array.isArray(cart))
+        ? cart.reduce((sum, item) => sum + (Number(item.price) || 0) * (Number(item.quantity) || 1), 0)
+        : 0);
 
-  const area = (document.getElementById('custArea') && document.getElementById('custArea').value) || 'dhaka_inside';
+  const areaEl = document.getElementById('checkoutAreaSelect') || document.getElementById('custArea');
+  const area = (areaEl && areaEl.value) || 'dhaka_inside';
 
   try {
     const res = await fetch('/api/coupons/validate', {
@@ -4162,9 +4794,15 @@ async function syncMasterCatalogFromBackend() {
         window.PRODUCTS_DATA = merged;
         if (typeof renderFeaturedCategories === 'function') renderFeaturedCategories();
         if (typeof renderTopProductsGrid === 'function') renderTopProductsGrid();
-        if (typeof renderProductGrid === 'function') renderProductGrid();
-        if (typeof initCategoryPage === 'function' && typeof isOnCategoryPage === 'function' && isOnCategoryPage()) {
-          initCategoryPage();
+        const urlQ = new URLSearchParams(window.location.search).get('q') || new URLSearchParams(window.location.search).get('search');
+        if (urlQ && urlQ.trim()) {
+          syncSearchInputs(urlQ.trim());
+          handleSearch(urlQ.trim(), true);
+        } else {
+          if (typeof renderProductGrid === 'function') renderProductGrid();
+          if (typeof initCategoryPage === 'function' && typeof isOnCategoryPage === 'function' && isOnCategoryPage()) {
+            initCategoryPage();
+          }
         }
         if (typeof initBestsellerVideoHovers === 'function') {
           setTimeout(initBestsellerVideoHovers, 80);
@@ -4278,10 +4916,9 @@ document.addEventListener('DOMContentLoaded', () => {
     const qParam = params.get('q') || params.get('search');
     if (qParam) {
       setTimeout(() => {
-        const mainInput = document.getElementById('mainSearchInput');
-        if (mainInput) mainInput.value = qParam;
-        handleSearch(qParam);
-      }, 300);
+        syncSearchInputs(qParam);
+        handleSearch(qParam, true);
+      }, 200);
     }
   } catch (e) {}
 
@@ -4316,8 +4953,56 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
+  document.addEventListener('click', (e) => {
+    const langCont = document.getElementById('langDropdownContainer');
+    if (langCont && !langCont.contains(e.target)) closeLangMenu();
+    const mSortCont = document.getElementById('mobileSortMenuContainer');
+    if (mSortCont && !mSortCont.contains(e.target)) closeMobileSortMenu();
+    const mTypesCont = document.getElementById('mobileTypesMenuContainer');
+    if (mTypesCont && !mTypesCont.contains(e.target)) closeMobileTypesMenu();
+    if (!e.target.closest || !e.target.closest('.nav-item-dropdown')) {
+      closeAllNavDropdowns();
+    }
+  });
+
+  // হেডারের Language ও More ড্রপডাউন থেকে মাউস সরিয়ে নিলে স্বয়ংক্রিয়ভাবে বন্ধ হবে
+  const bindHoverAutoClose = (containerId, closeFn) => {
+    const container = document.getElementById(containerId);
+    if (!container) return;
+    let hoverCloseTimer = null;
+    container.addEventListener('mouseenter', () => {
+      if (hoverCloseTimer) {
+        clearTimeout(hoverCloseTimer);
+        hoverCloseTimer = null;
+      }
+    });
+    container.addEventListener('mouseleave', () => {
+      if (hoverCloseTimer) clearTimeout(hoverCloseTimer);
+      hoverCloseTimer = setTimeout(() => {
+        closeFn();
+        hoverCloseTimer = null;
+      }, 180);
+    });
+  };
+  bindHoverAutoClose('langDropdownContainer', closeLangMenu);
+  bindHoverAutoClose('moreMenuContainer', closeMoreMenu);
+  document.querySelectorAll('.nav-item-dropdown').forEach(dd => {
+    dd.addEventListener('mouseenter', () => {
+      document.querySelectorAll('.nav-item-dropdown.active').forEach(other => {
+        if (other !== dd) other.classList.remove('active');
+      });
+      if (document.activeElement && document.activeElement.closest && document.activeElement.closest('.nav-item-dropdown') !== dd) {
+        if (document.activeElement.closest('.nav-item-dropdown')) document.activeElement.blur();
+      }
+    });
+  });
+  initSiteTheme();
+  syncSiteLangUi();
+
   document.addEventListener('keydown', (e) => {
     if (e.key === 'Escape') {
+      closeLangMenu();
+      if (typeof closeMobileCategoriesSheet === 'function') closeMobileCategoriesSheet();
       closeMoreMenu();
       closeSearchSuggestions();
       closeProductDetailPage();
@@ -4334,3 +5019,78 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   });
 });
+
+function openMobileCategoriesSheet() {
+  const sheet = document.getElementById('mobileCategoriesSheet');
+  const list = document.getElementById('mobileCatsSheetList');
+  const titleEl = document.getElementById('mobileCatsSheetTitle');
+  if (!sheet || !list) return;
+
+  const isBn = getSiteLang() === 'bn';
+  if (titleEl) titleEl.textContent = isBn ? 'সকল ক্যাটাগরি' : 'All Categories';
+
+  const items = [
+    { id: 'organic_grocery', name: isBn ? 'অর্গানিক ও গ্রোসারি' : 'Organic & Grocery' },
+    { id: 'fashion_dress', name: isBn ? 'ড্রেস ও ফ্যাশন' : 'Dress & Fashion' },
+    { id: 'accessories', name: isBn ? 'ঘড়ি ও ব্যাগ' : 'Watches & Bags' },
+    { id: 'personalcare', name: isBn ? 'পার্সোনাল কেয়ার' : 'Personal Care' },
+    { id: 'home_living', name: isBn ? 'হোম ও কিচেন' : 'Home & Kitchen' },
+    { id: 'gadgets_essentials', name: isBn ? 'গ্যাজেটস ও টেক' : 'Gadgets & Tech' },
+    { id: 'all', name: isBn ? 'সব পণ্য দেখুন' : 'All Products' }
+  ];
+
+  list.innerHTML = items.map(item => `
+    <button
+      type="button"
+      onclick="closeMobileCategoriesSheet(); filterAndScrollToCategory('${item.id}');"
+      class="w-full text-left px-3.5 py-3 rounded-2xl bg-slate-50 hover:bg-blue-50 text-slate-800 hover:text-[#1E3A8A] border border-slate-200 font-bold text-xs transition-all active:scale-95 cursor-pointer"
+    >
+      ${item.name}
+    </button>
+  `).join('');
+
+  sheet.classList.remove('hidden');
+}
+
+function closeMobileCategoriesSheet() {
+  const sheet = document.getElementById('mobileCategoriesSheet');
+  if (sheet) sheet.classList.add('hidden');
+}
+
+function openMobileFilterDrawer() {
+  const sidebar = document.getElementById('categoryFilterSidebar');
+  const backdrop = document.getElementById('mobileFilterDrawerBackdrop');
+  if (sidebar) sidebar.classList.remove('hidden');
+  if (backdrop) backdrop.classList.remove('hidden');
+}
+
+function closeMobileFilterDrawer() {
+  const sidebar = document.getElementById('categoryFilterSidebar');
+  const backdrop = document.getElementById('mobileFilterDrawerBackdrop');
+  if (sidebar && window.innerWidth < 1024) sidebar.classList.add('hidden');
+  if (backdrop) backdrop.classList.add('hidden');
+}
+
+function toggleMobileSortMenu(e) {
+  if (e) e.stopPropagation();
+  closeMobileTypesMenu();
+  const dd = document.getElementById('mobileSortDropdown');
+  if (dd) dd.classList.toggle('hidden');
+}
+
+function closeMobileSortMenu() {
+  const dd = document.getElementById('mobileSortDropdown');
+  if (dd) dd.classList.add('hidden');
+}
+
+function toggleMobileTypesMenu(e) {
+  if (e) e.stopPropagation();
+  closeMobileSortMenu();
+  const dd = document.getElementById('mobileTypesDropdown');
+  if (dd) dd.classList.toggle('hidden');
+}
+
+function closeMobileTypesMenu() {
+  const dd = document.getElementById('mobileTypesDropdown');
+  if (dd) dd.classList.add('hidden');
+}

@@ -1449,12 +1449,118 @@ function renderCategoryPage(catId, sortBy = 'featured', customProducts = null, s
         </button>
       </div>
     `;
+    renderRelatedProductsSection([], safeCat, isSearchMode);
     return;
   }
 
   // মেইন পেজের হুবহু ৫-কলাম কার্ড স্টাইলে প্রোডাক্ট রেন্ডার
   grid.innerHTML = productsToShow.map(p => generateSingleProductCardHtml(p)).join('');
+  renderRelatedProductsSection(productsToShow, safeCat, isSearchMode);
   initBestsellerVideoHovers();
+}
+
+const RELATED_CATEGORY_MAP = {
+  honey: ['ghee', 'oil', 'nuts', 'superfood', 'spices'],
+  ghee: ['honey', 'oil', 'spices', 'nuts', 'superfood'],
+  oil: ['ghee', 'honey', 'spices', 'personalcare', 'superfood'],
+  nuts: ['honey', 'superfood', 'ghee', 'spices', 'oil'],
+  superfood: ['honey', 'nuts', 'oil', 'spices', 'personalcare'],
+  spices: ['ghee', 'oil', 'honey', 'superfood', 'home_living'],
+  dress: ['accessories', 'personalcare', 'watches_bags'],
+  accessories: ['dress', 'gadgets_essentials', 'personalcare'],
+  personalcare: ['oil', 'honey', 'superfood', 'accessories', 'dress'],
+  home_living: ['gadgets_essentials', 'spices', 'ghee', 'oil'],
+  gadgets_essentials: ['accessories', 'home_living', 'dress'],
+  organic_grocery: ['honey', 'ghee', 'oil', 'nuts', 'superfood', 'spices'],
+  fashion_dress: ['dress', 'accessories', 'personalcare'],
+  watches_bags: ['accessories', 'dress', 'gadgets_essentials'],
+  personal_care: ['personalcare', 'oil', 'honey', 'superfood'],
+  home_kitchen: ['home_living', 'spices', 'ghee', 'gadgets_essentials'],
+  gadgets_tech: ['gadgets_essentials', 'accessories', 'home_living'],
+  all: ['honey', 'ghee', 'oil', 'nuts', 'dress', 'accessories', 'personalcare', 'home_living', 'gadgets_essentials']
+};
+
+/**
+ * সার্চ বা ক্যাটাগরি গ্রিডের নিচে সিমিলার প্রোডাক্টস / ফর ইউ সাজেশন সেকশন রেন্ডার করে।
+ */
+function renderRelatedProductsSection(displayedProducts, catId, isSearchMode) {
+  const section = document.getElementById('relatedProductsSection');
+  const grid = document.getElementById('relatedProductsGrid');
+  const headingEl = document.getElementById('relatedProductsHeading');
+  const subEl = document.getElementById('relatedProductsSubtext');
+  if (!section || !grid || typeof PRODUCTS_DATA === 'undefined') return;
+
+  const displayedIds = new Set((displayedProducts || []).map(p => p.id));
+  const isSubFiltered = !isSearchMode && typeof currentCategorySubType !== 'undefined' && currentCategorySubType !== 'all';
+  const useSimilarLabel = (isSearchMode && displayedIds.size > 0) || isSubFiltered;
+  const isBn = getSiteLang() === 'bn';
+
+  if (headingEl) {
+    headingEl.textContent = useSimilarLabel
+      ? (isBn ? 'সিমিলার প্রোডাক্টস' : 'Similar Products')
+      : (isBn ? 'আপনার জন্য (For You)' : 'For You');
+  }
+  if (subEl) {
+    subEl.textContent = useSimilarLabel
+      ? (isBn ? 'আপনার সার্চ ও পছন্দের সাথে সামঞ্জস্যপূর্ণ আরও পণ্য' : 'Related picks matching your search and selection')
+      : (isBn ? 'কাছাকাছি ক্যাটাগরি থেকে বাছাইকৃত জনপ্রিয় পণ্য' : 'Recommended picks from nearby categories');
+  }
+
+  // টার্গেট ক্যাটাগরি প্রায়োরিটি লিস্ট তৈরি
+  const targetCategories = [];
+  const pushUniqueCats = (cats) => {
+    (cats || []).forEach(c => {
+      if (c && !targetCategories.includes(c)) targetCategories.push(c);
+    });
+  };
+
+  if (isSearchMode && displayedProducts && displayedProducts.length > 0) {
+    const freq = {};
+    displayedProducts.forEach(p => {
+      if (p.category) freq[p.category] = (freq[p.category] || 0) + 1;
+    });
+    const matchedCats = Object.keys(freq).sort((a, b) => freq[b] - freq[a]);
+    pushUniqueCats(matchedCats);
+    matchedCats.forEach(c => pushUniqueCats(RELATED_CATEGORY_MAP[c]));
+  } else if (isSubFiltered) {
+    const config = typeof CATEGORY_CONFIG !== 'undefined' ? CATEGORY_CONFIG[catId] : null;
+    if (config && Array.isArray(config.categories)) {
+      pushUniqueCats(config.categories);
+    }
+    pushUniqueCats(RELATED_CATEGORY_MAP[currentCategorySubType]);
+    pushUniqueCats(RELATED_CATEGORY_MAP[catId]);
+  } else {
+    pushUniqueCats(RELATED_CATEGORY_MAP[catId]);
+  }
+  pushUniqueCats(RELATED_CATEGORY_MAP.all);
+
+  // ডুপ্লিকেট বাদ দিয়ে প্রাসঙ্গিক প্রোডাক্ট সংগ্রহ
+  const candidates = [];
+  const addedIds = new Set(displayedIds);
+  targetCategories.forEach(cat => {
+    const matches = PRODUCTS_DATA.filter(p => p.category === cat && !addedIds.has(p.id));
+    matches.forEach(p => {
+      addedIds.add(p.id);
+      candidates.push(p);
+    });
+  });
+
+  if (candidates.length === 0) {
+    section.classList.add('hidden');
+    grid.innerHTML = '';
+    return;
+  }
+
+  const prioritized = sortPromoVideosFirst(
+    candidates.slice().sort((a, b) => {
+      const scoreA = (a.isBestSeller ? 2 : 0) + (a.discountPercent ? 1 : 0);
+      const scoreB = (b.isBestSeller ? 2 : 0) + (b.discountPercent ? 1 : 0);
+      return scoreB - scoreA;
+    })
+  ).slice(0, 10);
+
+  grid.innerHTML = prioritized.map(p => generateSingleProductCardHtml(p)).join('');
+  section.classList.remove('hidden');
 }
 
 function handleCategorySortChange(sortBy) {
