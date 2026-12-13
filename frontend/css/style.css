@@ -481,66 +481,80 @@ body.asbi-dark [id^="asbimart-banner-"] h2 {
 }
 
 /* ==============================================================
-   Mobile 3-Col Related Products Grid (#relatedProductsGrid)
+   Mobile 3-Col Product Grids (#relatedProductsGrid, #categoryPageGrid)
    অর্ধেক উচ্চতা ও কম্প্যাক্ট সাইজিং (সব তথ্য অক্ষুণ্ণ রেখে)
    ============================================================== */
 @media (max-width: 639px) {
-  #relatedProductsGrid {
+  #relatedProductsGrid,
+  #categoryPageGrid {
     gap: 0.45rem !important;
   }
-  #relatedProductsGrid > div {
+  #relatedProductsGrid > div,
+  #categoryPageGrid > div {
     border-radius: 0.875rem !important;
   }
-  #relatedProductsGrid .asbi-card-img-wrap {
+  #relatedProductsGrid .asbi-card-img-wrap,
+  #categoryPageGrid .asbi-card-img-wrap {
     height: 6rem !important;
   }
-  #relatedProductsGrid .asbi-card-img-wrap .video-play-tap-btn {
+  #relatedProductsGrid .asbi-card-img-wrap .video-play-tap-btn,
+  #categoryPageGrid .asbi-card-img-wrap .video-play-tap-btn {
     width: 1.35rem !important;
     height: 1.35rem !important;
     bottom: 0.35rem !important;
     left: 0.35rem !important;
   }
-  #relatedProductsGrid .asbi-card-img-wrap .video-play-tap-btn svg {
+  #relatedProductsGrid .asbi-card-img-wrap .video-play-tap-btn svg,
+  #categoryPageGrid .asbi-card-img-wrap .video-play-tap-btn svg {
     width: 0.625rem !important;
     height: 0.625rem !important;
   }
-  #relatedProductsGrid .asbi-card-img-wrap > div.bg-rose-600 {
+  #relatedProductsGrid .asbi-card-img-wrap > div.bg-rose-600,
+  #categoryPageGrid .asbi-card-img-wrap > div.bg-rose-600 {
     top: 0.3rem !important;
     left: 0.3rem !important;
     font-size: 8.5px !important;
     padding: 0.1rem 0.3rem !important;
     border-radius: 0.3rem !important;
   }
-  #relatedProductsGrid .asbi-card-body {
+  #relatedProductsGrid .asbi-card-body,
+  #categoryPageGrid .asbi-card-body {
     padding: 0.4rem 0.35rem !important;
   }
-  #relatedProductsGrid .asbi-card-body h3 {
+  #relatedProductsGrid .asbi-card-body h3,
+  #categoryPageGrid .asbi-card-body h3 {
     font-size: 10.5px !important;
     line-height: 1.25 !important;
   }
-  #relatedProductsGrid .asbi-card-price {
+  #relatedProductsGrid .asbi-card-price,
+  #categoryPageGrid .asbi-card-price {
     margin-top: 0.2rem !important;
     gap: 0.2rem !important;
     font-size: 10px !important;
   }
-  #relatedProductsGrid .asbi-card-price span:nth-child(2) {
+  #relatedProductsGrid .asbi-card-price span:nth-child(2),
+  #categoryPageGrid .asbi-card-price span:nth-child(2) {
     font-size: 11.5px !important;
   }
-  #relatedProductsGrid .asbi-card-price span:nth-child(3) {
+  #relatedProductsGrid .asbi-card-price span:nth-child(3),
+  #categoryPageGrid .asbi-card-price span:nth-child(3) {
     font-size: 9px !important;
   }
-  #relatedProductsGrid .asbi-card-btn-wrap {
+  #relatedProductsGrid .asbi-card-btn-wrap,
+  #categoryPageGrid .asbi-card-btn-wrap {
     margin-top: 0.3rem !important;
     padding-top: 0.3rem !important;
   }
-  #relatedProductsGrid .asbi-card-btn-wrap button {
+  #relatedProductsGrid .asbi-card-btn-wrap button,
+  #categoryPageGrid .asbi-card-btn-wrap button {
     padding: 0.3rem 0.25rem !important;
     font-size: 9.5px !important;
     border-radius: 0.5rem !important;
     gap: 0.2rem !important;
     white-space: nowrap !important;
   }
-  #relatedProductsGrid .asbi-card-btn-wrap button svg {
+  #relatedProductsGrid .asbi-card-btn-wrap button svg,
+  #categoryPageGrid .asbi-card-btn-wrap button svg {
     width: 0.65rem !important;
     height: 0.65rem !important;
     flex-shrink: 0;
