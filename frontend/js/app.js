@@ -1387,20 +1387,31 @@ function renderCategoryPage(catId, sortBy = 'featured', customProducts = null, s
     ? customProducts
     : getCategoryProductsSorted(safeCat, currentCategorySort);
 
-  // ক্যাটাগরি পেজের উপরের দিকে ওই ক্যাটাগরির ব্যানার ও বাম দিকে ধরন-ভিত্তিক সাইডবার রেন্ডার
-  renderCategoryBanner(safeCat);
+  // সার্চ মোডে ব্যানার হাইড রাখা, আর স্বাভাবিক ক্যাটাগরি মোডে ব্যানার দেখানো
+  const bannerSlot = document.getElementById('categoryBannerSlot');
+  if (bannerSlot) {
+    if (customProducts !== null) {
+      bannerSlot.classList.add('hidden');
+      bannerSlot.innerHTML = '';
+    } else {
+      bannerSlot.classList.remove('hidden');
+      renderCategoryBanner(safeCat);
+    }
+  }
   renderCategorySidebar(safeCat);
 
-  // পেজ টাইটেল ও হেডার তথ্য আপডেট (শুধুমাত্র আইটেম মেনুর মূল টাইটেল)
-  document.title = `${config.title} — AsbiMart`;
+  // পেজ টাইটেল ও হেডার তথ্য আপডেট
+  const isSearchMode = customProducts !== null;
+  document.title = isSearchMode && searchBannerText ? `${searchBannerText} — AsbiMart` : `${config.title} — AsbiMart`;
   const breadcrumbEl = document.getElementById('catBreadcrumbName');
   const iconEl = document.getElementById('catPageIcon');
   const titleEl = document.getElementById('catPageTitle');
   const countEl = document.getElementById('catPageCountText');
 
-  if (breadcrumbEl) breadcrumbEl.textContent = config.title;
+  const isBn = getSiteLang() === 'bn';
+  if (breadcrumbEl) breadcrumbEl.textContent = isSearchMode ? (isBn ? 'সার্চ ফলাফল' : 'Search Results') : config.title;
   if (iconEl) iconEl.textContent = config.icon;
-  if (titleEl) titleEl.textContent = config.title;
+  if (titleEl) titleEl.textContent = isSearchMode && searchBannerText ? searchBannerText : config.title;
   if (countEl) countEl.textContent = '';
 
   // নেভিগেশন বারে অ্যাক্টিভ ক্যাটাগরি হাইলাইট
@@ -1455,10 +1466,16 @@ function handleCategorySortChange(sortBy) {
 function initCategoryPage() {
   if (!isOnCategoryPage()) return;
   const params = new URLSearchParams(window.location.search);
-  const catParam = (params.get('cat') || 'all').trim();
-  const sortSelect = document.getElementById('catSortSelect');
-  const initialSort = sortSelect ? sortSelect.value : 'featured';
-  renderCategoryPage(catParam, initialSort);
+  const qParam = (params.get('q') || params.get('search') || '').trim();
+  if (qParam) {
+    syncSearchInputs(qParam);
+    handleSearch(qParam, true);
+  } else {
+    const catParam = (params.get('cat') || 'all').trim();
+    const sortSelect = document.getElementById('catSortSelect');
+    const initialSort = sortSelect ? sortSelect.value : 'featured';
+    renderCategoryPage(catParam, initialSort);
+  }
 
   window.addEventListener('popstate', () => {
     const p = new URLSearchParams(window.location.search);
@@ -2040,7 +2057,7 @@ document.addEventListener('click', (e) => {
   }
 });
 
-// এন্টার বা সার্চ বোতামে চাপ দিলে বাংলা/ইংলিশ/বাংলিশ স্মার্ট ফিল্টার কার্যকর হবে
+// এন্টার বা সার্চ বোতামে চাপ দিলে বাংলা/ইংলিশ/বাংলিশ স্মার্ট ফিল্টার হয়ে আলাদা পেজে ওপেন হবে
 function handleSearch(query, skipPushState = false) {
   closeSearchSuggestions();
   const q = (query || '').trim();
@@ -2050,6 +2067,12 @@ function handleSearch(query, skipPushState = false) {
     return;
   }
   saveSearchRecentTerm(q);
+
+  // হোম পেজ বা অন্য যেকোনো পেজ থেকে সার্চ করলে স্ক্রল না হয়ে সরাসরি আলাদা সার্চ রেজাল্ট পেজে রাউটিং হবে
+  if (!isOnCategoryPage()) {
+    window.location.href = `category.html?q=${encodeURIComponent(q)}`;
+    return;
+  }
 
   // সার্চ স্টেট ও শেয়ারযোগ্য ইউআরএল আপডেট (Shareable Search Query Permalinks)
   if (!skipPushState && typeof window !== 'undefined' && window.history && window.history.pushState) {
@@ -2063,27 +2086,16 @@ function handleSearch(query, skipPushState = false) {
   const filtered = searchProductsSmart(q);
   const isBn = getSiteLang() === 'bn';
   const bannerLabel = isBn
-    ? `"${q}" এর জন্য মোট ${toBanglaNum(filtered.length)}টি পণ্য পাওয়া গেছে`
-    : `Found ${filtered.length} matching product${filtered.length === 1 ? '' : 's'} for "${q}"`;
+    ? `"${q}" এর সার্চ ফলাফল`
+    : `Search results for "${q}"`;
 
-  if (isOnCategoryPage()) {
-    renderCategoryPage(
-      currentCategoryPageId,
-      currentCategorySort,
-      filtered,
-      bannerLabel
-    );
-    const catMain = document.getElementById('categoryPageMain');
-    if (catMain) catMain.scrollIntoView({ behavior: 'smooth' });
-    return;
-  }
-
-  renderProductGrid(filtered, bannerLabel);
-  
-  const prodSection = document.getElementById('ourProductsSection');
-  if (prodSection) {
-    prodSection.scrollIntoView({ behavior: 'smooth' });
-  }
+  renderCategoryPage(
+    currentCategoryPageId,
+    currentCategorySort,
+    filtered,
+    bannerLabel
+  );
+  window.scrollTo({ top: 0, behavior: 'smooth' });
 }
 
 function resetProductSearchAndFilter() {
