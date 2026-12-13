@@ -67,10 +67,9 @@
 <body class="bg-[#F4ECE1] text-slate-800 antialiased">
 
   <!-- ==========================================================================
-       ১ ও ২. স্টিকি টপ হেডার ও নেভিগেশন বার (স্ক্রল করলেও সবসময় উপরে স্থির থাকবে)
+       ১. টপ হেডার (স্ক্রল করলে উপরে উঠে যাবে) ও ২. স্টিকি ক্যাটাগরি নেভিগেশন বার
        ========================================================================== -->
-  <div id="stickyTopHeaderWrapper" class="sticky top-0 z-50 w-full shadow-sm">
-  <header id="mainHeader" class="bg-[#F4ECE1] border-b border-[#E5DACB] relative z-50 transition-all duration-300">
+  <header id="mainHeader" class="bg-[#F4ECE1] border-b border-[#E5DACB] relative z-40 transition-all duration-300">
     <div class="asbi-container py-2.5 sm:py-4">
       <div class="flex items-center justify-between gap-2 sm:gap-6">
         
@@ -104,13 +103,24 @@
               id="mainSearchInput"
               placeholder="Search in..." 
               autocomplete="off"
+              aria-label="Search products"
+              onfocus="handleSearchFocus(this.value, 'mainSearchSuggestions')"
               oninput="handleLiveSearchSuggestions(this.value, 'mainSearchSuggestions')"
-              onkeydown="if(event.key==='Enter'){ handleSearch(this.value); closeSearchSuggestions(); }"
-              class="w-full py-2.5 pl-5 pr-12 text-xs md:text-sm bg-white border-2 border-[#1E3A8A] rounded-full focus:outline-none focus:ring-2 focus:ring-[#1E3A8A]/25 transition-all text-slate-800 placeholder-slate-400 shadow-sm"
+              onkeydown="handleSearchKeydown(event, 'mainSearchSuggestions')"
+              class="w-full py-2.5 pl-5 pr-20 text-xs md:text-sm bg-white border-2 border-[#1E3A8A] rounded-full focus:outline-none focus:ring-2 focus:ring-[#1E3A8A]/25 transition-all text-slate-800 placeholder-slate-400 shadow-sm"
             />
+            <button
+              type="button"
+              id="mainSearchClearBtn"
+              onclick="clearSearchInput('mainSearchSuggestions')"
+              class="hidden absolute right-11 top-1/2 -translate-y-1/2 w-6 h-6 rounded-full text-slate-400 hover:text-slate-700 hover:bg-slate-100 flex items-center justify-center text-xs font-bold transition-colors cursor-pointer"
+              title="Clear search"
+              aria-label="Clear search"
+            >✕</button>
             <button 
+              type="button"
               onclick="handleSearch(document.getElementById('mainSearchInput').value); closeSearchSuggestions();"
-              class="absolute right-1.5 top-1/2 -translate-y-1/2 w-8 h-8 rounded-full bg-[#1E3A8A] text-white flex items-center justify-center hover:bg-blue-900 transition-colors shadow-sm"
+              class="absolute right-1.5 top-1/2 -translate-y-1/2 w-8 h-8 rounded-full bg-[#1E3A8A] text-white flex items-center justify-center hover:bg-blue-900 transition-colors shadow-sm cursor-pointer"
               title="Search"
             >
               <svg class="w-4 h-4 stroke-current" stroke-width="2.5" fill="none" viewBox="0 0 24 24">
@@ -119,7 +129,7 @@
             </button>
           </div>
           <!-- Live Suggestion Dropdown -->
-          <div id="mainSearchSuggestions" class="hidden absolute top-full left-0 right-0 mt-2 bg-white rounded-2xl shadow-2xl border border-slate-200 overflow-hidden z-[70] max-h-96 overflow-y-auto divide-y divide-slate-100"></div>
+          <div id="mainSearchSuggestions" class="hidden absolute top-full left-0 right-0 mt-2 bg-white rounded-2xl shadow-2xl border border-slate-200 overflow-hidden z-[70] max-h-[26rem] overflow-y-auto divide-y divide-slate-100"></div>
         </div>
 
         <!-- ডানে অ্যাকশন বাটনসমূহ (Language, Cart, More মেনু ও Sign In / Profile) -->
@@ -282,13 +292,24 @@
             id="mobileSearchInput"
             placeholder="Search in..." 
             autocomplete="off"
+            aria-label="Search products"
+            onfocus="handleSearchFocus(this.value, 'mobileSearchSuggestions')"
             oninput="handleLiveSearchSuggestions(this.value, 'mobileSearchSuggestions')"
-            onkeydown="if(event.key==='Enter'){ handleSearch(this.value); closeSearchSuggestions(); }"
-            class="w-full py-2 pl-4 pr-10 text-xs bg-white border-2 border-[#1E3A8A] rounded-full focus:outline-none focus:ring-2 focus:ring-[#1E3A8A]/25 text-slate-800 shadow-sm"
+            onkeydown="handleSearchKeydown(event, 'mobileSearchSuggestions')"
+            class="w-full py-2 pl-4 pr-16 text-xs bg-white border-2 border-[#1E3A8A] rounded-full focus:outline-none focus:ring-2 focus:ring-[#1E3A8A]/25 text-slate-800 shadow-sm"
           />
+          <button
+            type="button"
+            id="mobileSearchClearBtn"
+            onclick="clearSearchInput('mobileSearchSuggestions')"
+            class="hidden absolute right-9 top-1/2 -translate-y-1/2 w-6 h-6 rounded-full text-slate-400 hover:text-slate-700 hover:bg-slate-100 flex items-center justify-center text-xs font-bold transition-colors cursor-pointer"
+            title="Clear search"
+            aria-label="Clear search"
+          >✕</button>
           <button 
+            type="button"
             onclick="handleSearch(document.getElementById('mobileSearchInput').value); closeSearchSuggestions();"
-            class="absolute right-1 top-1/2 -translate-y-1/2 w-7 h-7 rounded-full bg-[#1E3A8A] text-white flex items-center justify-center shadow-sm"
+            class="absolute right-1 top-1/2 -translate-y-1/2 w-7 h-7 rounded-full bg-[#1E3A8A] text-white flex items-center justify-center shadow-sm cursor-pointer"
             title="Search"
           >
             <svg class="w-3.5 h-3.5 stroke-current" stroke-width="2.5" fill="none" viewBox="0 0 24 24">
@@ -297,7 +318,7 @@
           </button>
         </div>
         <!-- Mobile Live Suggestion Dropdown -->
-        <div id="mobileSearchSuggestions" class="hidden absolute top-full left-0 right-0 mt-2 bg-white rounded-2xl shadow-2xl border border-slate-200 overflow-hidden z-50 max-h-80 overflow-y-auto divide-y divide-slate-100"></div>
+        <div id="mobileSearchSuggestions" class="hidden absolute top-full left-0 right-0 mt-2 bg-white rounded-2xl shadow-2xl border border-slate-200 overflow-hidden z-[70] max-h-80 overflow-y-auto divide-y divide-slate-100"></div>
       </div>
 
     </div>
@@ -306,7 +327,7 @@
   <!-- ==========================================================================
        ২. নেভিগেশন বার (আসবি লোগোর নেভি ব্লু ব্যাকগ্রাউন্ডে চিকন ও এক লাইনে সব ক্যাটাগরি মেনু)
        ========================================================================== -->
-  <nav class="bg-[#1E3A8A] text-white shadow-lg relative z-40 py-2 sm:py-2.5 transition-all">
+  <nav id="mainCategoryNav" class="bg-[#1E3A8A] text-white shadow-lg sticky top-0 z-50 py-2 sm:py-2.5 transition-all">
     <div class="asbi-container relative flex items-center gap-1.5">
       <!-- মোবাইল ভিউ: বাম দিকে প্রিভিয়াস অ্যারো বাটন (❮) -->
       <button
@@ -487,7 +508,6 @@
       </button>
     </div>
   </nav>
-  </div>
 
   <!-- ==========================================================================
        ৩. Hero Section (60% Auto-play Carousel + 40% Static Promotional Banner)

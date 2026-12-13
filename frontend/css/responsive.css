@@ -48,15 +48,11 @@
     max-width: 100vw !important;
   }
 
-  /* ১. কমপ্যাক্ট হেডার ও লোগো (মোবাইলে কেবল মেইন হেডার স্টিকি থাকবে, নীল ক্যাটাগরি বার স্ক্রলে সরে যাবে) */
-  #stickyTopHeaderWrapper {
-    position: static !important;
-  }
-
-  #mainHeader {
-    position: sticky !important;
-    top: 0 !important;
-    z-index: 50 !important;
+  /* ১. কমপ্যাক্ট হেডার ও লোগো (মোবাইলে স্ক্রল করলে হেডার ও ক্যাটাগরি বার উপরে উঠে যাবে; নিচে বটম বার থাকবে) */
+  #mainHeader,
+  #mainCategoryNav {
+    position: relative !important;
+    top: auto !important;
   }
 
   #mainHeader .asbi-container {
