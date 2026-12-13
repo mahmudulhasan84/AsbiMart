@@ -561,5 +561,78 @@ body.asbi-dark [id^="asbimart-banner-"] h2 {
   }
 }
 
+/* ==============================================================
+   Compact Header & Category Nav (~2/3 Height, 1/3 Reduction)
+   ============================================================== */
+#mainHeader > .asbi-container {
+  padding-top: 0.45rem !important;
+  padding-bottom: 0.45rem !important;
+}
+#mainHeader a.group > div:first-child {
+  width: 2.25rem !important;
+  height: 2.25rem !important;
+}
+#mainHeader a.group > span {
+  font-size: 1.375rem !important;
+}
+#mainHeader #mainSearchInput {
+  padding-top: 0.38rem !important;
+  padding-bottom: 0.38rem !important;
+  font-size: 0.8125rem !important;
+}
+#mainHeader #mainSearchInput ~ button[title="Search"] {
+  width: 1.75rem !important;
+  height: 1.75rem !important;
+}
+#mainHeader #langMenuBtn span.text-base {
+  font-size: 0.95rem !important;
+}
+#mainHeader #langMenuBtn span#headerLangLabel,
+#mainHeader button[onclick="openCartDrawer()"] > span,
+#mainHeader #moreMenuBtn > span,
+#mainHeader #headerAuthBtn span {
+  font-size: 10.5px !important;
+  margin-top: 1px !important;
+}
+#mainHeader button[onclick="openCartDrawer()"] svg,
+#mainHeader #moreMenuBtn svg {
+  width: 1.2rem !important;
+  height: 1.2rem !important;
+}
+#mainHeader #headerAuthBtn img,
+#mainHeader #headerAuthBtn .rounded-full {
+  width: 1.65rem !important;
+  height: 1.65rem !important;
+}
+#mainCategoryNav {
+  padding-top: 0.25rem !important;
+  padding-bottom: 0.25rem !important;
+}
+#mainCategoryNav [data-nav-cat] {
+  padding-top: 0.25rem !important;
+  padding-bottom: 0.25rem !important;
+  font-size: 0.8125rem !important;
+}
+@media (max-width: 639px) {
+  #mainHeader > .asbi-container {
+    padding-top: 0.35rem !important;
+    padding-bottom: 0.35rem !important;
+  }
+  #mainHeader a.group > div:first-child {
+    width: 1.75rem !important;
+    height: 1.75rem !important;
+  }
+  #mainHeader a.group > span {
+    font-size: 1.125rem !important;
+  }
+  #mainHeader #mobileSearchInput {
+    padding-top: 0.3rem !important;
+    padding-bottom: 0.3rem !important;
+  }
+  #mainHeader .mt-2\.5.sm\:hidden {
+    margin-top: 0.35rem !important;
+  }
+}
+
 
 
