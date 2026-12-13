@@ -6270,8 +6270,8 @@ var EDGE_SEED_PRODUCTS = [
   },
   {
     "id": "superfood-mexican-chia-138",
-    "name": "Organic Mexican Black Chia Seeds",
-    "banglaName": "\u0985\u09B0\u09CD\u0997\u09BE\u09A8\u09BF\u0995 \u09AE\u09C7\u0995\u09CD\u09B8\u09BF\u0995\u09BE\u09A8 \u099A\u09BF\u09DF\u09BE \u09B8\u09BF\u09A1",
+    "name": "Black Chia Seeds Reserve (Cup Pack)",
+    "banglaName": "\u09AC\u09CD\u09B2\u09CD\u09AF\u09BE\u0995 \u099A\u09BF\u09DF\u09BE \u09B8\u09BF\u09A1 \u09B0\u09BF\u099C\u09BE\u09B0\u09CD\u09AD",
     "category": "superfood",
     "categoryBangla": "\u09B8\u09C1\u09AA\u09BE\u09B0\u09AB\u09C1\u09A1",
     "isBestSeller": true,
@@ -6318,8 +6318,8 @@ var EDGE_SEED_PRODUCTS = [
   },
   {
     "id": "superfood-chia-classic-139",
-    "name": "Raw Superfood Chia Seeds Pack",
-    "banglaName": "\u0996\u09BE\u0981\u099F\u09BF \u09B8\u09C1\u09AA\u09BE\u09B0\u09AB\u09C1\u09A1 \u099A\u09BF\u09DF\u09BE \u09B8\u09BF\u09A1 \u09AA\u09CD\u09AF\u09BE\u0995",
+    "name": "Natural Raw Chia Seeds Jar",
+    "banglaName": "\u09A8\u09CD\u09AF\u09BE\u099A\u09BE\u09B0\u09BE\u09B2 \u09B0 \u099A\u09BF\u09DF\u09BE \u09B8\u09BF\u09A1 \u099C\u09BE\u09B0",
     "category": "superfood",
     "categoryBangla": "\u09B8\u09C1\u09AA\u09BE\u09B0\u09AB\u09C1\u09A1",
     "isBestSeller": false,
@@ -6366,8 +6366,8 @@ var EDGE_SEED_PRODUCTS = [
   },
   {
     "id": "superfood-brown-flax-140",
-    "name": "Organic Brown Flax Seeds (Tishi)",
-    "banglaName": "\u0985\u09B0\u09CD\u0997\u09BE\u09A8\u09BF\u0995 \u09A4\u09BF\u09B8\u09BF \u09AC\u09C0\u099C (\u09AB\u09CD\u09B2\u09CD\u09AF\u09BE\u0995\u09CD\u09B8 \u09B8\u09BF\u09A1)",
+    "name": "Golden Roasted Flax Seeds",
+    "banglaName": "\u09AD\u09BE\u099C\u09BE \u0997\u09CB\u09B2\u09CD\u09A1\u09C7\u09A8 \u09AB\u09CD\u09B2\u09CD\u09AF\u09BE\u0995\u09CD\u09B8 \u09B8\u09BF\u09A1 (\u09A4\u09BF\u09B8\u09BF)",
     "category": "superfood",
     "categoryBangla": "\u09B8\u09C1\u09AA\u09BE\u09B0\u09AB\u09C1\u09A1",
     "isBestSeller": false,
@@ -6411,102 +6411,6 @@ var EDGE_SEED_PRODUCTS = [
     "stock": 52,
     "sku": "ASBI-SUP-1022",
     "barcode": "890123451022"
-  },
-  {
-    "id": "superfood-red-quinoa-141",
-    "name": "Organic Andean Red Quinoa",
-    "banglaName": "\u0985\u09B0\u09CD\u0997\u09BE\u09A8\u09BF\u0995 \u09B0\u09C7\u09A1 \u0995\u09BF\u09A8\u09CB\u09DF\u09BE \u0997\u09CD\u09B0\u09C7\u09A8",
-    "category": "superfood",
-    "categoryBangla": "\u09B8\u09C1\u09AA\u09BE\u09B0\u09AB\u09C1\u09A1",
-    "isBestSeller": false,
-    "rating": 4.9,
-    "reviewsCount": 37,
-    "discountPercent": 16,
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Chenopodium_quinoa_-red_faro-_MHNT.BOT.2007.43.66.jpg/1280px-Chenopodium_quinoa_-red_faro-_MHNT.BOT.2007.43.66.jpg",
-    "gallery": [
-      "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Chenopodium_quinoa_-red_faro-_MHNT.BOT.2007.43.66.jpg/1280px-Chenopodium_quinoa_-red_faro-_MHNT.BOT.2007.43.66.jpg"
-    ],
-    "description": "\u0989\u099A\u09CD\u099A \u09AA\u09CD\u09B0\u09CB\u099F\u09BF\u09A8 \u0993 \u0997\u09CD\u09B2\u09C1\u099F\u09C7\u09A8-\u09AE\u09C1\u0995\u09CD\u09A4 \u0985\u09B0\u09CD\u0997\u09BE\u09A8\u09BF\u0995 \u09B0\u09C7\u09A1 \u0995\u09BF\u09A8\u09CB\u09DF\u09BE\u0964",
-    "benefits": [
-      "\u09B8\u09AE\u09CD\u09AA\u09C2\u09B0\u09CD\u09A3 \u09AA\u09CD\u09B2\u09CD\u09AF\u09BE\u09A8\u09CD\u099F-\u09AC\u09C7\u099C\u09A1 \u09AA\u09CD\u09B0\u09CB\u099F\u09BF\u09A8",
-      "\u09A1\u09BE\u09DF\u09BE\u09AC\u09C7\u099F\u09BF\u09B8 \u0993 \u09A1\u09BE\u09DF\u09C7\u099F \u09B0\u09CB\u0997\u09C0\u09A6\u09C7\u09B0 \u099C\u09A8\u09CD\u09AF \u0989\u09AA\u0995\u09BE\u09B0\u09C0"
-    ],
-    "variants": [
-      {
-        "label": "\u09EB\u09E6\u09E6 \u0997\u09CD\u09B0\u09BE\u09AE",
-        "price": 690,
-        "originalPrice": 820,
-        "stock": 28,
-        "sku": "ASBI-SUP-254-V1"
-      },
-      {
-        "label": "\u09E7 \u0995\u09C7\u099C\u09BF",
-        "price": 1290,
-        "originalPrice": 1550,
-        "stock": 28,
-        "sku": "ASBI-SUP-254-V2"
-      }
-    ],
-    "reviews": [
-      {
-        "id": "rev-superfood-red-quinoa-141-1",
-        "author": "\u09AE\u09BE\u09B9\u09AE\u09C1\u09A6 \u09B9\u09BE\u09B8\u09BE\u09A8",
-        "rating": 5,
-        "comment": "\u099B\u09AC\u09BF\u09B0 \u09B8\u09BE\u09A5\u09C7 \u09AA\u09CD\u09B0\u09CB\u09A1\u09BE\u0995\u09CD\u099F\u09C7\u09B0 \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF \u09B9\u09C1\u09AC\u09B9\u09C1 \u09AE\u09BF\u09B2\u09C7\u099B\u09C7, \u0985\u09B8\u09BE\u09A7\u09BE\u09B0\u09A3!",
-        "date": "2026-12-10"
-      }
-    ],
-    "stock": 53,
-    "sku": "ASBI-SUP-1023",
-    "barcode": "890123451023"
-  },
-  {
-    "id": "superfood-white-quinoa-142",
-    "name": "Natural White Quinoa Supergrain",
-    "banglaName": "\u0996\u09BE\u0981\u099F\u09BF \u09B8\u09BE\u09A6\u09BE \u0995\u09BF\u09A8\u09CB\u09DF\u09BE \u09B8\u09C1\u09AA\u09BE\u09B0\u0997\u09CD\u09B0\u09C7\u09A8",
-    "category": "superfood",
-    "categoryBangla": "\u09B8\u09C1\u09AA\u09BE\u09B0\u09AB\u09C1\u09A1",
-    "isBestSeller": true,
-    "rating": 4.6,
-    "reviewsCount": 38,
-    "discountPercent": 17,
-    "image": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Chenopodium_quinoa0.jpg",
-    "gallery": [
-      "https://upload.wikimedia.org/wikipedia/commons/f/f4/Chenopodium_quinoa0.jpg"
-    ],
-    "description": "\u09B8\u09B9\u099C\u09C7 \u09B0\u09BE\u09A8\u09CD\u09A8\u09BE\u09AF\u09CB\u0997\u09CD\u09AF \u09B9\u09BE\u09B2\u0995\u09BE \u0993 \u09AA\u09C1\u09B7\u09CD\u099F\u09BF\u0995\u09B0 \u09B9\u09CB\u09DF\u09BE\u0987\u099F \u0995\u09BF\u09A8\u09CB\u09DF\u09BE\u0964",
-    "benefits": [
-      "\u09AD\u09BE\u09A4\u09C7\u09B0 \u09B8\u09CD\u09AC\u09BE\u09B8\u09CD\u09A5\u09CD\u09AF\u0995\u09B0 \u09AC\u09BF\u0995\u09B2\u09CD\u09AA",
-      "\u0986\u09DF\u09B0\u09A8 \u0993 \u09AE\u09CD\u09AF\u09BE\u0997\u09A8\u09C7\u09B8\u09BF\u09DF\u09BE\u09AE \u09B8\u09AE\u09C3\u09A6\u09CD\u09A7"
-    ],
-    "variants": [
-      {
-        "label": "\u09EB\u09E6\u09E6 \u0997\u09CD\u09B0\u09BE\u09AE",
-        "price": 650,
-        "originalPrice": 780,
-        "stock": 29,
-        "sku": "ASBI-SUP-255-V1"
-      },
-      {
-        "label": "\u09E7 \u0995\u09C7\u099C\u09BF",
-        "price": 1220,
-        "originalPrice": 1480,
-        "stock": 29,
-        "sku": "ASBI-SUP-255-V2"
-      }
-    ],
-    "reviews": [
-      {
-        "id": "rev-superfood-white-quinoa-142-1",
-        "author": "\u09B0\u09BE\u0995\u09BF\u09AC\u09C1\u09B2 \u0987\u09B8\u09B2\u09BE\u09AE",
-        "rating": 5,
-        "comment": "\u099B\u09AC\u09BF\u09B0 \u09B8\u09BE\u09A5\u09C7 \u09AA\u09CD\u09B0\u09CB\u09A1\u09BE\u0995\u09CD\u099F\u09C7\u09B0 \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF \u09B9\u09C1\u09AC\u09B9\u09C1 \u09AE\u09BF\u09B2\u09C7\u099B\u09C7, \u0985\u09B8\u09BE\u09A7\u09BE\u09B0\u09A3!",
-        "date": "2026-12-10"
-      }
-    ],
-    "stock": 54,
-    "sku": "ASBI-SUP-1024",
-    "barcode": "890123451024"
   },
   {
     "id": "spices-turmeric-pure-143",
@@ -7121,9 +7025,9 @@ var EDGE_SEED_PRODUCTS = [
   {
     "id": "personalcare-calvin-klein-ck-one-158",
     "name": "Calvin Klein CK One",
-    "banglaName": "Calvin Klein CK One",
-    "category": "personalcare",
-    "categoryBangla": "\u09AA\u09BE\u09B0\u09CD\u09B8\u09CB\u09A8\u09BE\u09B2 \u0995\u09C7\u09DF\u09BE\u09B0",
+    "banglaName": "\u0995\u09CD\u09AF\u09BE\u09B2\u09AD\u09BF\u09A8 \u0995\u09CD\u09B2\u09C7\u0987\u09A8 \u09B8\u09BF\u0995\u09C7 \u0993\u09DF\u09BE\u09A8 \u09AA\u09BE\u09B0\u09AB\u09BF\u0989\u09AE",
+    "category": "accessories",
+    "categoryBangla": "\u0998\u09DC\u09BF \u0993 \u09AC\u09CD\u09AF\u09BE\u0997",
     "isBestSeller": true,
     "rating": 4.6,
     "reviewsCount": 19,
@@ -7163,7 +7067,7 @@ var EDGE_SEED_PRODUCTS = [
   {
     "id": "home_living-family-tree-photo-frame-159",
     "name": "Family Tree Photo Frame",
-    "banglaName": "Family Tree Photo Frame",
+    "banglaName": "\u09AB\u09CD\u09AF\u09BE\u09AE\u09BF\u09B2\u09BF \u099F\u09CD\u09B0\u09BF \u09AB\u099F\u09CB \u09AB\u09CD\u09B0\u09C7\u09AE",
     "category": "home_living",
     "categoryBangla": "\u09B9\u09CB\u09AE \u0993 \u0995\u09BF\u099A\u09C7\u09A8",
     "isBestSeller": false,
@@ -7205,7 +7109,7 @@ var EDGE_SEED_PRODUCTS = [
   {
     "id": "home_living-house-showpiece-plant-160",
     "name": "House Showpiece Plant",
-    "banglaName": "House Showpiece Plant",
+    "banglaName": "\u0987\u09A8\u09A1\u09CB\u09B0 \u09B6\u09CB\u09AA\u09BF\u09B8 \u09AA\u09CD\u09B2\u09CD\u09AF\u09BE\u09A8\u09CD\u099F",
     "category": "home_living",
     "categoryBangla": "\u09B9\u09CB\u09AE \u0993 \u0995\u09BF\u099A\u09C7\u09A8",
     "isBestSeller": false,
@@ -7247,7 +7151,7 @@ var EDGE_SEED_PRODUCTS = [
   {
     "id": "home_living-plant-pot-161",
     "name": "Plant Pot",
-    "banglaName": "Plant Pot",
+    "banglaName": "\u09AE\u09A1\u09BE\u09B0\u09CD\u09A8 \u09B8\u09BF\u09B0\u09BE\u09AE\u09BF\u0995 \u09AA\u09CD\u09B2\u09CD\u09AF\u09BE\u09A8\u09CD\u099F \u09AA\u099F",
     "category": "home_living",
     "categoryBangla": "\u09B9\u09CB\u09AE \u0993 \u0995\u09BF\u099A\u09C7\u09A8",
     "isBestSeller": false,
@@ -7289,7 +7193,7 @@ var EDGE_SEED_PRODUCTS = [
   {
     "id": "home_living-table-lamp-162",
     "name": "Table Lamp",
-    "banglaName": "Table Lamp",
+    "banglaName": "\u09AE\u09A1\u09BE\u09B0\u09CD\u09A8 \u09AC\u09C7\u09A1\u09B8\u09BE\u0987\u09A1 \u099F\u09C7\u09AC\u09BF\u09B2 \u09B2\u09CD\u09AF\u09BE\u09AE\u09CD\u09AA",
     "category": "home_living",
     "categoryBangla": "\u09B9\u09CB\u09AE \u0993 \u0995\u09BF\u099A\u09C7\u09A8",
     "isBestSeller": true,
@@ -7331,7 +7235,7 @@ var EDGE_SEED_PRODUCTS = [
   {
     "id": "home_living-bamboo-spatula-163",
     "name": "Bamboo Spatula",
-    "banglaName": "Bamboo Spatula",
+    "banglaName": "\u09AA\u09CD\u09B0\u09BE\u0995\u09C3\u09A4\u09BF\u0995 \u09AC\u09BE\u0981\u09B6\u09C7\u09B0 \u09B8\u09CD\u09AA\u09CD\u09AF\u09BE\u099A\u09C1\u09B2\u09BE",
     "category": "home_living",
     "categoryBangla": "\u09B9\u09CB\u09AE \u0993 \u0995\u09BF\u099A\u09C7\u09A8",
     "isBestSeller": false,
@@ -7373,7 +7277,7 @@ var EDGE_SEED_PRODUCTS = [
   {
     "id": "home_living-black-aluminium-cup-164",
     "name": "Black Aluminium Cup",
-    "banglaName": "Black Aluminium Cup",
+    "banglaName": "\u09AE\u09CD\u09AF\u09BE\u099F \u09AC\u09CD\u09B2\u09CD\u09AF\u09BE\u0995 \u0985\u09CD\u09AF\u09BE\u09B2\u09C1\u09AE\u09BF\u09A8\u09BF\u09DF\u09BE\u09AE \u0995\u09BE\u09AA",
     "category": "home_living",
     "categoryBangla": "\u09B9\u09CB\u09AE \u0993 \u0995\u09BF\u099A\u09C7\u09A8",
     "isBestSeller": false,
@@ -7415,7 +7319,7 @@ var EDGE_SEED_PRODUCTS = [
   {
     "id": "home_living-black-whisk-165",
     "name": "Black Whisk",
-    "banglaName": "Black Whisk",
+    "banglaName": "\u09B8\u09CD\u099F\u09C7\u0987\u09A8\u09B2\u09C7\u09B8 \u09B8\u09CD\u099F\u09BF\u09B2 \u09AC\u09CD\u09B2\u09CD\u09AF\u09BE\u0995 \u09B9\u09C1\u0987\u09B8\u09CD\u0995",
     "category": "home_living",
     "categoryBangla": "\u09B9\u09CB\u09AE \u0993 \u0995\u09BF\u099A\u09C7\u09A8",
     "isBestSeller": false,
@@ -7457,7 +7361,7 @@ var EDGE_SEED_PRODUCTS = [
   {
     "id": "home_living-boxed-blender-166",
     "name": "Boxed Blender",
-    "banglaName": "Boxed Blender",
+    "banglaName": "\u09B9\u09BE\u0987-\u09B8\u09CD\u09AA\u09BF\u09A1 \u0995\u09BF\u099A\u09C7\u09A8 \u09AC\u09CD\u09B2\u09C7\u09A8\u09CD\u09A1\u09BE\u09B0",
     "category": "home_living",
     "categoryBangla": "\u09B9\u09CB\u09AE \u0993 \u0995\u09BF\u099A\u09C7\u09A8",
     "isBestSeller": true,
@@ -7499,7 +7403,7 @@ var EDGE_SEED_PRODUCTS = [
   {
     "id": "home_living-carbon-steel-wok-167",
     "name": "Carbon Steel Wok",
-    "banglaName": "Carbon Steel Wok",
+    "banglaName": "\u0995\u09BE\u09B0\u09CD\u09AC\u09A8 \u09B8\u09CD\u099F\u09BF\u09B2 \u0995\u09DC\u09BE\u0987 / \u0993\u09DF\u09BE\u0995 \u09AA\u09CD\u09AF\u09BE\u09A8",
     "category": "home_living",
     "categoryBangla": "\u09B9\u09CB\u09AE \u0993 \u0995\u09BF\u099A\u09C7\u09A8",
     "isBestSeller": false,
@@ -7541,7 +7445,7 @@ var EDGE_SEED_PRODUCTS = [
   {
     "id": "home_living-chopping-board-168",
     "name": "Chopping Board",
-    "banglaName": "Chopping Board",
+    "banglaName": "\u09AE\u099C\u09AC\u09C1\u09A4 \u0995\u09BE\u09A0\u09C7\u09B0 \u099A\u09AA\u09BF\u0982 \u09AC\u09CB\u09B0\u09CD\u09A1",
     "category": "home_living",
     "categoryBangla": "\u09B9\u09CB\u09AE \u0993 \u0995\u09BF\u099A\u09C7\u09A8",
     "isBestSeller": false,
@@ -7583,7 +7487,7 @@ var EDGE_SEED_PRODUCTS = [
   {
     "id": "home_living-citrus-squeezer-yellow-169",
     "name": "Citrus Squeezer Yellow",
-    "banglaName": "Citrus Squeezer Yellow",
+    "banglaName": "\u09B2\u09C7\u09AC\u09C1 \u0993 \u0995\u09AE\u09B2\u09BE \u09B0\u09B8 \u0995\u09B0\u09BE\u09B0 \u09B8\u09CD\u0995\u09C1\u0987\u099C\u09BE\u09B0",
     "category": "home_living",
     "categoryBangla": "\u09B9\u09CB\u09AE \u0993 \u0995\u09BF\u099A\u09C7\u09A8",
     "isBestSeller": false,
@@ -7625,7 +7529,7 @@ var EDGE_SEED_PRODUCTS = [
   {
     "id": "home_living-egg-slicer-170",
     "name": "Egg Slicer",
-    "banglaName": "Egg Slicer",
+    "banglaName": "\u09B8\u09CD\u099F\u09C7\u0987\u09A8\u09B2\u09C7\u09B8 \u09B8\u09CD\u099F\u09BF\u09B2 \u098F\u0997 \u09B8\u09CD\u09B2\u09BE\u0987\u09B8\u09BE\u09B0",
     "category": "home_living",
     "categoryBangla": "\u09B9\u09CB\u09AE \u0993 \u0995\u09BF\u099A\u09C7\u09A8",
     "isBestSeller": true,
@@ -7667,7 +7571,7 @@ var EDGE_SEED_PRODUCTS = [
   {
     "id": "home_living-electric-stove-171",
     "name": "Electric Stove",
-    "banglaName": "Electric Stove",
+    "banglaName": "\u09AA\u09CB\u09B0\u09CD\u099F\u09C7\u09AC\u09B2 \u0987\u09B2\u09C7\u0995\u099F\u09CD\u09B0\u09BF\u0995 \u099A\u09C1\u09B2\u09BE",
     "category": "home_living",
     "categoryBangla": "\u09B9\u09CB\u09AE \u0993 \u0995\u09BF\u099A\u09C7\u09A8",
     "isBestSeller": false,
@@ -7709,7 +7613,7 @@ var EDGE_SEED_PRODUCTS = [
   {
     "id": "home_living-fine-mesh-strainer-172",
     "name": "Fine Mesh Strainer",
-    "banglaName": "Fine Mesh Strainer",
+    "banglaName": "\u09AB\u09BE\u0987\u09A8 \u09AE\u09C7\u09B6 \u099B\u09BE\u0981\u0995\u09A8\u09BF (\u09B8\u09CD\u099F\u09CD\u09B0\u09C7\u0987\u09A8\u09BE\u09B0)",
     "category": "home_living",
     "categoryBangla": "\u09B9\u09CB\u09AE \u0993 \u0995\u09BF\u099A\u09C7\u09A8",
     "isBestSeller": false,
@@ -7751,7 +7655,7 @@ var EDGE_SEED_PRODUCTS = [
   {
     "id": "home_living-fork-173",
     "name": "Fork",
-    "banglaName": "Fork",
+    "banglaName": "\u09AA\u09CD\u09B0\u09BF\u09AE\u09BF\u09DF\u09BE\u09AE \u09B8\u09CD\u099F\u09C7\u0987\u09A8\u09B2\u09C7\u09B8 \u09B8\u09CD\u099F\u09BF\u09B2 \u0995\u09BE\u0981\u099F\u09BE\u099A\u09BE\u09AE\u099A",
     "category": "home_living",
     "categoryBangla": "\u09B9\u09CB\u09AE \u0993 \u0995\u09BF\u099A\u09C7\u09A8",
     "isBestSeller": false,
@@ -7793,7 +7697,7 @@ var EDGE_SEED_PRODUCTS = [
   {
     "id": "home_living-glass-174",
     "name": "Glass",
-    "banglaName": "Glass",
+    "banglaName": "\u0995\u09CD\u09B0\u09BF\u09B8\u09CD\u099F\u09BE\u09B2 \u0995\u09CD\u09B2\u09BF\u09DF\u09BE\u09B0 \u09A1\u09CD\u09B0\u09BF\u0982\u0995\u09BF\u0982 \u0997\u09CD\u09B2\u09BE\u09B8",
     "category": "home_living",
     "categoryBangla": "\u09B9\u09CB\u09AE \u0993 \u0995\u09BF\u099A\u09C7\u09A8",
     "isBestSeller": true,
@@ -7835,7 +7739,7 @@ var EDGE_SEED_PRODUCTS = [
   {
     "id": "home_living-grater-black-175",
     "name": "Grater Black",
-    "banglaName": "Grater Black",
+    "banglaName": "\u09AE\u09BE\u09B2\u09CD\u099F\u09BF-\u09AA\u09BE\u09B0\u09AA\u09BE\u09B8 \u09AC\u09CD\u09B2\u09CD\u09AF\u09BE\u0995 \u0997\u09CD\u09B0\u09C7\u099F\u09BE\u09B0",
     "category": "home_living",
     "categoryBangla": "\u09B9\u09CB\u09AE \u0993 \u0995\u09BF\u099A\u09C7\u09A8",
     "isBestSeller": false,
@@ -7877,7 +7781,7 @@ var EDGE_SEED_PRODUCTS = [
   {
     "id": "home_living-hand-blender-176",
     "name": "Hand Blender",
-    "banglaName": "Hand Blender",
+    "banglaName": "\u0987\u09B2\u09C7\u0995\u099F\u09CD\u09B0\u09BF\u0995 \u09B9\u09CD\u09AF\u09BE\u09A8\u09CD\u09A1 \u09AC\u09CD\u09B2\u09C7\u09A8\u09CD\u09A1\u09BE\u09B0",
     "category": "home_living",
     "categoryBangla": "\u09B9\u09CB\u09AE \u0993 \u0995\u09BF\u099A\u09C7\u09A8",
     "isBestSeller": false,
@@ -7919,7 +7823,7 @@ var EDGE_SEED_PRODUCTS = [
   {
     "id": "home_living-ice-cube-tray-177",
     "name": "Ice Cube Tray",
-    "banglaName": "Ice Cube Tray",
+    "banglaName": "\u09B8\u09BF\u09B2\u09BF\u0995\u09A8 \u0986\u0987\u09B8 \u0995\u09BF\u0989\u09AC \u099F\u09CD\u09B0\u09C7",
     "category": "home_living",
     "categoryBangla": "\u09B9\u09CB\u09AE \u0993 \u0995\u09BF\u099A\u09C7\u09A8",
     "isBestSeller": false,
@@ -7961,7 +7865,7 @@ var EDGE_SEED_PRODUCTS = [
   {
     "id": "home_living-kitchen-sieve-178",
     "name": "Kitchen Sieve",
-    "banglaName": "Kitchen Sieve",
+    "banglaName": "\u0995\u09BF\u099A\u09C7\u09A8 \u09AE\u09DF\u09A6\u09BE \u0993 \u099A\u09BE \u099B\u09BE\u0981\u0995\u09A8\u09BF",
     "category": "home_living",
     "categoryBangla": "\u09B9\u09CB\u09AE \u0993 \u0995\u09BF\u099A\u09C7\u09A8",
     "isBestSeller": true,
@@ -8003,7 +7907,7 @@ var EDGE_SEED_PRODUCTS = [
   {
     "id": "home_living-knife-179",
     "name": "Knife",
-    "banglaName": "Knife",
+    "banglaName": "\u09B6\u09BE\u09B0\u09CD\u09AA \u09B6\u09C7\u09AB \u0995\u09BF\u099A\u09C7\u09A8 \u099B\u09C1\u09B0\u09BF",
     "category": "home_living",
     "categoryBangla": "\u09B9\u09CB\u09AE \u0993 \u0995\u09BF\u099A\u09C7\u09A8",
     "isBestSeller": false,
@@ -8045,7 +7949,7 @@ var EDGE_SEED_PRODUCTS = [
   {
     "id": "home_living-lunch-box-180",
     "name": "Lunch Box",
-    "banglaName": "Lunch Box",
+    "banglaName": "\u09B2\u09BF\u0995\u09AA\u09CD\u09B0\u09C1\u09AB \u099F\u09BF\u09AB\u09BF\u09A8 \u09B2\u09BE\u099E\u09CD\u099A \u09AC\u0995\u09CD\u09B8",
     "category": "home_living",
     "categoryBangla": "\u09B9\u09CB\u09AE \u0993 \u0995\u09BF\u099A\u09C7\u09A8",
     "isBestSeller": false,
@@ -8087,7 +7991,7 @@ var EDGE_SEED_PRODUCTS = [
   {
     "id": "home_living-microwave-oven-181",
     "name": "Microwave Oven",
-    "banglaName": "Microwave Oven",
+    "banglaName": "\u09A1\u09BF\u099C\u09BF\u099F\u09BE\u09B2 \u09AE\u09BE\u0987\u0995\u09CD\u09B0\u09CB\u0993\u09DF\u09C7\u09AD \u0993\u09AD\u09C7\u09A8",
     "category": "home_living",
     "categoryBangla": "\u09B9\u09CB\u09AE \u0993 \u0995\u09BF\u099A\u09C7\u09A8",
     "isBestSeller": false,
@@ -8129,7 +8033,7 @@ var EDGE_SEED_PRODUCTS = [
   {
     "id": "home_living-mug-tree-stand-182",
     "name": "Mug Tree Stand",
-    "banglaName": "Mug Tree Stand",
+    "banglaName": "\u0995\u09BE\u09A0\u09C7\u09B0 \u09AE\u0997 \u09B8\u09CD\u099F\u09CD\u09AF\u09BE\u09A8\u09CD\u09A1 (\u09AE\u0997 \u099F\u09CD\u09B0\u09BF)",
     "category": "home_living",
     "categoryBangla": "\u09B9\u09CB\u09AE \u0993 \u0995\u09BF\u099A\u09C7\u09A8",
     "isBestSeller": true,
@@ -8171,7 +8075,7 @@ var EDGE_SEED_PRODUCTS = [
   {
     "id": "home_living-pan-183",
     "name": "Pan",
-    "banglaName": "Pan",
+    "banglaName": "\u09A8\u09A8-\u09B8\u09CD\u099F\u09BF\u0995 \u09AB\u09CD\u09B0\u09BE\u0987\u0982 \u09AA\u09CD\u09AF\u09BE\u09A8",
     "category": "home_living",
     "categoryBangla": "\u09B9\u09CB\u09AE \u0993 \u0995\u09BF\u099A\u09C7\u09A8",
     "isBestSeller": false,
@@ -8213,7 +8117,7 @@ var EDGE_SEED_PRODUCTS = [
   {
     "id": "home_living-plate-184",
     "name": "Plate",
-    "banglaName": "Plate",
+    "banglaName": "\u09AE\u09BF\u09A8\u09BF\u09AE\u09BE\u09B2\u09BF\u09B8\u09CD\u099F \u09B8\u09BF\u09B0\u09BE\u09AE\u09BF\u0995 \u09A1\u09BF\u09A8\u09BE\u09B0 \u09AA\u09CD\u09B2\u09C7\u099F",
     "category": "home_living",
     "categoryBangla": "\u09B9\u09CB\u09AE \u0993 \u0995\u09BF\u099A\u09C7\u09A8",
     "isBestSeller": false,
@@ -8255,7 +8159,7 @@ var EDGE_SEED_PRODUCTS = [
   {
     "id": "home_living-red-tongs-185",
     "name": "Red Tongs",
-    "banglaName": "Red Tongs",
+    "banglaName": "\u09B8\u09BF\u09B2\u09BF\u0995\u09A8 \u0997\u09CD\u09B0\u09BF\u09AA \u0995\u09BF\u099A\u09C7\u09A8 \u099F\u0982\u09B8",
     "category": "home_living",
     "categoryBangla": "\u09B9\u09CB\u09AE \u0993 \u0995\u09BF\u099A\u09C7\u09A8",
     "isBestSeller": false,
@@ -8297,7 +8201,7 @@ var EDGE_SEED_PRODUCTS = [
   {
     "id": "home_living-silver-pot-with-glass-ca-186",
     "name": "Silver Pot With Glass Cap",
-    "banglaName": "Silver Pot With Glass Cap",
+    "banglaName": "\u0995\u09BE\u099A\u09C7\u09B0 \u09A2\u09BE\u0995\u09A8\u09BE\u09B8\u09B9 \u09B8\u09CD\u099F\u09BF\u09B2 \u09B8\u09B8\u09AA\u09CD\u09AF\u09BE\u09A8",
     "category": "home_living",
     "categoryBangla": "\u09B9\u09CB\u09AE \u0993 \u0995\u09BF\u099A\u09C7\u09A8",
     "isBestSeller": true,
@@ -8339,7 +8243,7 @@ var EDGE_SEED_PRODUCTS = [
   {
     "id": "home_living-slotted-turner-187",
     "name": "Slotted Turner",
-    "banglaName": "Slotted Turner",
+    "banglaName": "\u09A8\u09A8-\u09B8\u09CD\u099F\u09BF\u0995 \u09B8\u09CD\u09B2\u099F\u09C7\u09A1 \u099F\u09BE\u09B0\u09CD\u09A8\u09BE\u09B0 \u099A\u09BE\u09AE\u099A",
     "category": "home_living",
     "categoryBangla": "\u09B9\u09CB\u09AE \u0993 \u0995\u09BF\u099A\u09C7\u09A8",
     "isBestSeller": false,
@@ -8381,7 +8285,7 @@ var EDGE_SEED_PRODUCTS = [
   {
     "id": "home_living-spice-rack-188",
     "name": "Spice Rack",
-    "banglaName": "Spice Rack",
+    "banglaName": "\u09AE\u09B8\u09B2\u09BE \u09B0\u09BE\u0996\u09BE\u09B0 \u09B0\u200D\u09CD\u09AF\u09BE\u0995 \u09B8\u09C7\u099F",
     "category": "home_living",
     "categoryBangla": "\u09B9\u09CB\u09AE \u0993 \u0995\u09BF\u099A\u09C7\u09A8",
     "isBestSeller": false,
@@ -8423,7 +8327,7 @@ var EDGE_SEED_PRODUCTS = [
   {
     "id": "home_living-spoon-189",
     "name": "Spoon",
-    "banglaName": "Spoon",
+    "banglaName": "\u09AA\u09CD\u09B0\u09BF\u09AE\u09BF\u09DF\u09BE\u09AE \u099F\u09C7\u09AC\u09BF\u09B2 \u099A\u09BE\u09AE\u099A",
     "category": "home_living",
     "categoryBangla": "\u09B9\u09CB\u09AE \u0993 \u0995\u09BF\u099A\u09C7\u09A8",
     "isBestSeller": false,
@@ -8465,7 +8369,7 @@ var EDGE_SEED_PRODUCTS = [
   {
     "id": "home_living-tray-190",
     "name": "Tray",
-    "banglaName": "Tray",
+    "banglaName": "\u09AE\u09A1\u09BE\u09B0\u09CD\u09A8 \u09B8\u09BE\u09B0\u09CD\u09AD\u09BF\u0982 \u099F\u09CD\u09B0\u09C7",
     "category": "home_living",
     "categoryBangla": "\u09B9\u09CB\u09AE \u0993 \u0995\u09BF\u099A\u09C7\u09A8",
     "isBestSeller": true,
@@ -8507,7 +8411,7 @@ var EDGE_SEED_PRODUCTS = [
   {
     "id": "home_living-wooden-rolling-pin-191",
     "name": "Wooden Rolling Pin",
-    "banglaName": "Wooden Rolling Pin",
+    "banglaName": "\u0995\u09BE\u09A0\u09C7\u09B0 \u09B0\u09C1\u099F\u09BF \u09AC\u09C7\u09B2\u09BE\u09B0 \u09AC\u09C7\u09B2\u09C1\u09A8",
     "category": "home_living",
     "categoryBangla": "\u09B9\u09CB\u09AE \u0993 \u0995\u09BF\u099A\u09C7\u09A8",
     "isBestSeller": false,
@@ -8549,7 +8453,7 @@ var EDGE_SEED_PRODUCTS = [
   {
     "id": "home_living-yellow-peeler-192",
     "name": "Yellow Peeler",
-    "banglaName": "Yellow Peeler",
+    "banglaName": "\u09B8\u09AC\u099C\u09BF \u0993 \u09AB\u09B2 \u099B\u09BF\u09B2\u09BE\u09B0 \u09AA\u09BF\u09B2\u09BE\u09B0",
     "category": "home_living",
     "categoryBangla": "\u09B9\u09CB\u09AE \u0993 \u0995\u09BF\u099A\u09C7\u09A8",
     "isBestSeller": false,
@@ -8591,7 +8495,7 @@ var EDGE_SEED_PRODUCTS = [
   {
     "id": "dress-blue-black-check-shirt-193",
     "name": "Blue & Black Check Shirt",
-    "banglaName": "Blue & Black Check Shirt",
+    "banglaName": "\u09AC\u09CD\u09B2\u09C1 \u0993 \u09AC\u09CD\u09B2\u09CD\u09AF\u09BE\u0995 \u099A\u09C7\u0995 \u0995\u09CD\u09AF\u09BE\u099C\u09C1\u09DF\u09BE\u09B2 \u09B6\u09BE\u09B0\u09CD\u099F",
     "category": "dress",
     "categoryBangla": "\u09A1\u09CD\u09B0\u09C7\u09B8 \u0993 \u09AB\u09CD\u09AF\u09BE\u09B6\u09A8",
     "isBestSeller": false,
@@ -8647,7 +8551,7 @@ var EDGE_SEED_PRODUCTS = [
   {
     "id": "dress-gigabyte-aorus-men-tshir-194",
     "name": "Gigabyte Aorus Men Tshirt",
-    "banglaName": "Gigabyte Aorus Men Tshirt",
+    "banglaName": "\u0985\u09B0\u09BE\u09B8 \u09AA\u09CD\u09B0\u09BF\u09AE\u09BF\u09DF\u09BE\u09AE \u09AA\u09CD\u09B0\u09BF\u09A8\u09CD\u099F\u09C7\u09A1 \u099F\u09BF-\u09B6\u09BE\u09B0\u09CD\u099F",
     "category": "dress",
     "categoryBangla": "\u09A1\u09CD\u09B0\u09C7\u09B8 \u0993 \u09AB\u09CD\u09AF\u09BE\u09B6\u09A8",
     "isBestSeller": true,
@@ -8703,7 +8607,7 @@ var EDGE_SEED_PRODUCTS = [
   {
     "id": "dress-man-plaid-shirt-195",
     "name": "Man Plaid Shirt",
-    "banglaName": "Man Plaid Shirt",
+    "banglaName": "\u0995\u09CD\u09B2\u09BE\u09B8\u09BF\u0995 \u09AA\u09CD\u09B2\u09C7\u0987\u09A1 \u09AB\u09C1\u09B2-\u09B9\u09BE\u09A4\u09BE \u09B6\u09BE\u09B0\u09CD\u099F",
     "category": "dress",
     "categoryBangla": "\u09A1\u09CD\u09B0\u09C7\u09B8 \u0993 \u09AB\u09CD\u09AF\u09BE\u09B6\u09A8",
     "isBestSeller": false,
@@ -8759,7 +8663,7 @@ var EDGE_SEED_PRODUCTS = [
   {
     "id": "dress-man-short-sleeve-shirt-196",
     "name": "Man Short Sleeve Shirt",
-    "banglaName": "Man Short Sleeve Shirt",
+    "banglaName": "\u09B8\u09BE\u09AE\u09BE\u09B0 \u09B6\u09B0\u09CD\u099F-\u09B8\u09CD\u09B2\u09BF\u09AD \u0995\u09CD\u09AF\u09BE\u099C\u09C1\u09DF\u09BE\u09B2 \u09B6\u09BE\u09B0\u09CD\u099F",
     "category": "dress",
     "categoryBangla": "\u09A1\u09CD\u09B0\u09C7\u09B8 \u0993 \u09AB\u09CD\u09AF\u09BE\u09B6\u09A8",
     "isBestSeller": false,
@@ -8815,7 +8719,7 @@ var EDGE_SEED_PRODUCTS = [
   {
     "id": "dress-men-check-shirt-197",
     "name": "Men Check Shirt",
-    "banglaName": "Men Check Shirt",
+    "banglaName": "\u09B8\u09CD\u09AE\u09BE\u09B0\u09CD\u099F \u099A\u09C7\u0995 \u0995\u099F\u09A8 \u09B6\u09BE\u09B0\u09CD\u099F",
     "category": "dress",
     "categoryBangla": "\u09A1\u09CD\u09B0\u09C7\u09B8 \u0993 \u09AB\u09CD\u09AF\u09BE\u09B6\u09A8",
     "isBestSeller": false,
@@ -8871,7 +8775,7 @@ var EDGE_SEED_PRODUCTS = [
   {
     "id": "dress-nike-air-jordan-1-red-an-198",
     "name": "Nike Air Jordan 1 Red And Black",
-    "banglaName": "Nike Air Jordan 1 Red And Black",
+    "banglaName": "\u09B0\u09C7\u09A1 \u0985\u09CD\u09AF\u09BE\u09A8\u09CD\u09A1 \u09AC\u09CD\u09B2\u09CD\u09AF\u09BE\u0995 \u09B9\u09BE\u0987-\u099F\u09AA \u09B8\u09CD\u09A8\u09BF\u0995\u09BE\u09B0\u09CD\u09B8",
     "category": "dress",
     "categoryBangla": "\u09A1\u09CD\u09B0\u09C7\u09B8 \u0993 \u09AB\u09CD\u09AF\u09BE\u09B6\u09A8",
     "isBestSeller": true,
@@ -8927,7 +8831,7 @@ var EDGE_SEED_PRODUCTS = [
   {
     "id": "dress-nike-baseball-cleats-199",
     "name": "Nike Baseball Cleats",
-    "banglaName": "Nike Baseball Cleats",
+    "banglaName": "\u09B8\u09CD\u09AA\u09CB\u09B0\u09CD\u099F\u09B8 \u0985\u09CD\u09AF\u09BE\u09A5\u09B2\u09C7\u099F\u09BF\u0995 \u0995\u09CD\u09B2\u09BF\u099F\u09B8 \u09B6\u09C1",
     "category": "dress",
     "categoryBangla": "\u09A1\u09CD\u09B0\u09C7\u09B8 \u0993 \u09AB\u09CD\u09AF\u09BE\u09B6\u09A8",
     "isBestSeller": false,
@@ -8983,7 +8887,7 @@ var EDGE_SEED_PRODUCTS = [
   {
     "id": "dress-puma-future-rider-traine-200",
     "name": "Puma Future Rider Trainers",
-    "banglaName": "Puma Future Rider Trainers",
+    "banglaName": "\u09AB\u09BF\u0989\u099A\u09BE\u09B0 \u09B0\u09BE\u0987\u09A1\u09BE\u09B0 \u0995\u09CD\u09AF\u09BE\u099C\u09C1\u09DF\u09BE\u09B2 \u099F\u09CD\u09B0\u09C7\u0987\u09A8\u09BE\u09B0\u09CD\u09B8",
     "category": "dress",
     "categoryBangla": "\u09A1\u09CD\u09B0\u09C7\u09B8 \u0993 \u09AB\u09CD\u09AF\u09BE\u09B6\u09A8",
     "isBestSeller": false,
@@ -9039,7 +8943,7 @@ var EDGE_SEED_PRODUCTS = [
   {
     "id": "dress-sports-sneakers-off-whit-201",
     "name": "Sports Sneakers Off White & Red",
-    "banglaName": "Sports Sneakers Off White & Red",
+    "banglaName": "\u0985\u09AB-\u09B9\u09CB\u09DF\u09BE\u0987\u099F \u0985\u09CD\u09AF\u09BE\u09A8\u09CD\u09A1 \u09B0\u09C7\u09A1 \u0995\u09CB\u09B0\u09CD\u099F \u09B8\u09CD\u09A8\u09BF\u0995\u09BE\u09B0\u09CD\u09B8",
     "category": "dress",
     "categoryBangla": "\u09A1\u09CD\u09B0\u09C7\u09B8 \u0993 \u09AB\u09CD\u09AF\u09BE\u09B6\u09A8",
     "isBestSeller": false,
@@ -9095,7 +8999,7 @@ var EDGE_SEED_PRODUCTS = [
   {
     "id": "dress-sports-sneakers-off-whit-202",
     "name": "Sports Sneakers Off White Red",
-    "banglaName": "Sports Sneakers Off White Red",
+    "banglaName": "\u0995\u09CD\u09B0\u09BF\u09AE\u09B8\u09A8 \u09B0\u09BE\u09A8\u09BF\u0982 \u09B8\u09CD\u09AA\u09CB\u09B0\u09CD\u099F\u09B8 \u099F\u09CD\u09B0\u09C7\u0987\u09A8\u09BE\u09B0\u09CD\u09B8",
     "category": "dress",
     "categoryBangla": "\u09A1\u09CD\u09B0\u09C7\u09B8 \u0993 \u09AB\u09CD\u09AF\u09BE\u09B6\u09A8",
     "isBestSeller": true,
@@ -9151,7 +9055,7 @@ var EDGE_SEED_PRODUCTS = [
   {
     "id": "accessories-brown-leather-belt-watch-203",
     "name": "Brown Leather Belt Watch",
-    "banglaName": "Brown Leather Belt Watch",
+    "banglaName": "\u09AC\u09CD\u09B0\u09BE\u0989\u09A8 \u09B2\u09C7\u09A6\u09BE\u09B0 \u09B8\u09CD\u099F\u09CD\u09B0\u09CD\u09AF\u09BE\u09AA \u0985\u09CD\u09AF\u09BE\u09A8\u09BE\u09B2\u0997 \u0998\u09DC\u09BF",
     "category": "accessories",
     "categoryBangla": "\u0998\u09DC\u09BF \u0993 \u09AC\u09CD\u09AF\u09BE\u0997",
     "isBestSeller": false,
@@ -9193,7 +9097,7 @@ var EDGE_SEED_PRODUCTS = [
   {
     "id": "accessories-longines-master-collecti-204",
     "name": "Longines Master Collection",
-    "banglaName": "Longines Master Collection",
+    "banglaName": "\u09AE\u09BE\u09B8\u09CD\u099F\u09BE\u09B0 \u0995\u09BE\u09B2\u09C7\u0995\u09B6\u09A8 \u09B2\u09BE\u0995\u09CD\u09B8\u09BE\u09B0\u09BF \u0998\u09DC\u09BF",
     "category": "accessories",
     "categoryBangla": "\u0998\u09DC\u09BF \u0993 \u09AC\u09CD\u09AF\u09BE\u0997",
     "isBestSeller": false,
@@ -9235,7 +9139,7 @@ var EDGE_SEED_PRODUCTS = [
   {
     "id": "accessories-rolex-cellini-date-black-205",
     "name": "Rolex Cellini Date Black Dial",
-    "banglaName": "Rolex Cellini Date Black Dial",
+    "banglaName": "\u09AC\u09CD\u09B2\u09CD\u09AF\u09BE\u0995 \u09A1\u09BE\u09DF\u09BE\u09B2 \u0995\u09CD\u09B2\u09BE\u09B8\u09BF\u0995 \u09A1\u09CD\u09B0\u09C7\u09B8 \u0998\u09DC\u09BF",
     "category": "accessories",
     "categoryBangla": "\u0998\u09DC\u09BF \u0993 \u09AC\u09CD\u09AF\u09BE\u0997",
     "isBestSeller": false,
@@ -9277,7 +9181,7 @@ var EDGE_SEED_PRODUCTS = [
   {
     "id": "accessories-rolex-cellini-moonphase-206",
     "name": "Rolex Cellini Moonphase",
-    "banglaName": "Rolex Cellini Moonphase",
+    "banglaName": "\u09AE\u09C1\u09A8\u09AB\u09C7\u099C \u09AA\u09CD\u09B0\u09BF\u09AE\u09BF\u09DF\u09BE\u09AE \u09B2\u09C7\u09A6\u09BE\u09B0 \u0998\u09DC\u09BF",
     "category": "accessories",
     "categoryBangla": "\u0998\u09DC\u09BF \u0993 \u09AC\u09CD\u09AF\u09BE\u0997",
     "isBestSeller": true,
@@ -9319,7 +9223,7 @@ var EDGE_SEED_PRODUCTS = [
   {
     "id": "accessories-rolex-datejust-207",
     "name": "Rolex Datejust",
-    "banglaName": "Rolex Datejust",
+    "banglaName": "\u09B8\u09BF\u09B2\u09AD\u09BE\u09B0 \u09A1\u09C7\u099F\u099C\u09BE\u09B8\u09CD\u099F \u09AE\u09C7\u099F\u09BE\u09B2 \u0998\u09DC\u09BF",
     "category": "accessories",
     "categoryBangla": "\u0998\u09DC\u09BF \u0993 \u09AC\u09CD\u09AF\u09BE\u0997",
     "isBestSeller": false,
@@ -9361,7 +9265,7 @@ var EDGE_SEED_PRODUCTS = [
   {
     "id": "accessories-rolex-submariner-watch-208",
     "name": "Rolex Submariner Watch",
-    "banglaName": "Rolex Submariner Watch",
+    "banglaName": "\u09B8\u09BE\u09AC\u09AE\u09C7\u09B0\u09BF\u09A8\u09BE\u09B0 \u09B8\u09CD\u099F\u09BF\u09B2 \u0995\u09CD\u09B0\u09CB\u09A8\u09CB\u0997\u09CD\u09B0\u09BE\u09AB \u0998\u09DC\u09BF",
     "category": "accessories",
     "categoryBangla": "\u0998\u09DC\u09BF \u0993 \u09AC\u09CD\u09AF\u09BE\u0997",
     "isBestSeller": false,
@@ -9403,7 +9307,7 @@ var EDGE_SEED_PRODUCTS = [
   {
     "id": "gadgets_essentials-amazon-echo-plus-209",
     "name": "Amazon Echo Plus",
-    "banglaName": "Amazon Echo Plus",
+    "banglaName": "\u09B8\u09CD\u09AE\u09BE\u09B0\u09CD\u099F \u09AD\u09DF\u09C7\u09B8 \u09B8\u09CD\u09AA\u09BF\u0995\u09BE\u09B0 (\u0987\u0995\u09CB \u09AA\u09CD\u09B2\u09BE\u09B8)",
     "category": "gadgets_essentials",
     "categoryBangla": "\u0997\u09CD\u09AF\u09BE\u099C\u09C7\u099F\u09B8 \u0993 \u099F\u09C7\u0995",
     "isBestSeller": false,
@@ -9445,7 +9349,7 @@ var EDGE_SEED_PRODUCTS = [
   {
     "id": "gadgets_essentials-apple-airpods-210",
     "name": "Apple Airpods",
-    "banglaName": "Apple Airpods",
+    "banglaName": "\u0993\u09DF\u09CD\u09AF\u09BE\u09B0\u09B2\u09C7\u09B8 \u09AC\u09CD\u09B2\u09C1\u099F\u09C1\u09A5 \u098F\u09DF\u09BE\u09B0\u09AA\u09A1\u09B8",
     "category": "gadgets_essentials",
     "categoryBangla": "\u0997\u09CD\u09AF\u09BE\u099C\u09C7\u099F\u09B8 \u0993 \u099F\u09C7\u0995",
     "isBestSeller": true,
@@ -9487,7 +9391,7 @@ var EDGE_SEED_PRODUCTS = [
   {
     "id": "gadgets_essentials-apple-airpods-max-silver-211",
     "name": "Apple AirPods Max Silver",
-    "banglaName": "Apple AirPods Max Silver",
+    "banglaName": "\u09B8\u09BF\u09B2\u09AD\u09BE\u09B0 \u0993\u09AD\u09BE\u09B0-\u0987\u09DF\u09BE\u09B0 \u09B8\u09CD\u099F\u09C1\u09A1\u09BF\u0993 \u09B9\u09C7\u09A1\u09AB\u09CB\u09A8",
     "category": "gadgets_essentials",
     "categoryBangla": "\u0997\u09CD\u09AF\u09BE\u099C\u09C7\u099F\u09B8 \u0993 \u099F\u09C7\u0995",
     "isBestSeller": false,
@@ -9529,7 +9433,7 @@ var EDGE_SEED_PRODUCTS = [
   {
     "id": "gadgets_essentials-apple-airpower-wireless--212",
     "name": "Apple Airpower Wireless Charger",
-    "banglaName": "Apple Airpower Wireless Charger",
+    "banglaName": "\u09AE\u09BE\u09B2\u09CD\u099F\u09BF-\u09A1\u09BF\u09AD\u09BE\u0987\u09B8 \u0993\u09DF\u09CD\u09AF\u09BE\u09B0\u09B2\u09C7\u09B8 \u099A\u09BE\u09B0\u09CD\u099C\u09BF\u0982 \u09AA\u09CD\u09AF\u09BE\u09A1",
     "category": "gadgets_essentials",
     "categoryBangla": "\u0997\u09CD\u09AF\u09BE\u099C\u09C7\u099F\u09B8 \u0993 \u099F\u09C7\u0995",
     "isBestSeller": false,
@@ -9571,7 +9475,7 @@ var EDGE_SEED_PRODUCTS = [
   {
     "id": "gadgets_essentials-apple-homepod-mini-cosmi-213",
     "name": "Apple HomePod Mini Cosmic Grey",
-    "banglaName": "Apple HomePod Mini Cosmic Grey",
+    "banglaName": "\u0995\u09B8\u09AE\u09BF\u0995 \u0997\u09CD\u09B0\u09C7 \u09AE\u09BF\u09A8\u09BF \u09B8\u09CD\u09AE\u09BE\u09B0\u09CD\u099F \u09B8\u09CD\u09AA\u09BF\u0995\u09BE\u09B0",
     "category": "gadgets_essentials",
     "categoryBangla": "\u0997\u09CD\u09AF\u09BE\u099C\u09C7\u099F\u09B8 \u0993 \u099F\u09C7\u0995",
     "isBestSeller": false,
@@ -9613,7 +9517,7 @@ var EDGE_SEED_PRODUCTS = [
   {
     "id": "gadgets_essentials-apple-iphone-charger-214",
     "name": "Apple iPhone Charger",
-    "banglaName": "Apple iPhone Charger",
+    "banglaName": "\u09AB\u09BE\u09B8\u09CD\u099F \u099A\u09BE\u09B0\u09CD\u099C\u09BF\u0982 \u0987\u0989\u098F\u09B8\u09AC\u09BF \u0985\u09CD\u09AF\u09BE\u09A1\u09BE\u09AA\u09CD\u099F\u09BE\u09B0",
     "category": "gadgets_essentials",
     "categoryBangla": "\u0997\u09CD\u09AF\u09BE\u099C\u09C7\u099F\u09B8 \u0993 \u099F\u09C7\u0995",
     "isBestSeller": true,
@@ -9655,7 +9559,7 @@ var EDGE_SEED_PRODUCTS = [
   {
     "id": "gadgets_essentials-apple-magsafe-battery-pa-215",
     "name": "Apple MagSafe Battery Pack",
-    "banglaName": "Apple MagSafe Battery Pack",
+    "banglaName": "\u09AE\u09CD\u09AF\u09BE\u0997\u09B8\u09C7\u09AB \u09AE\u09CD\u09AF\u09BE\u0997\u09A8\u09C7\u099F\u09BF\u0995 \u09AA\u09BE\u0993\u09DF\u09BE\u09B0 \u09AC\u09CD\u09AF\u09BE\u0982\u0995",
     "category": "gadgets_essentials",
     "categoryBangla": "\u0997\u09CD\u09AF\u09BE\u099C\u09C7\u099F\u09B8 \u0993 \u099F\u09C7\u0995",
     "isBestSeller": false,
@@ -9697,7 +9601,7 @@ var EDGE_SEED_PRODUCTS = [
   {
     "id": "gadgets_essentials-apple-watch-series-4-gol-216",
     "name": "Apple Watch Series 4 Gold",
-    "banglaName": "Apple Watch Series 4 Gold",
+    "banglaName": "\u0997\u09CB\u09B2\u09CD\u09A1 \u098F\u09A1\u09BF\u09B6\u09A8 \u09B8\u09CD\u09AE\u09BE\u09B0\u09CD\u099F\u0993\u09DF\u09BE\u099A",
     "category": "gadgets_essentials",
     "categoryBangla": "\u0997\u09CD\u09AF\u09BE\u099C\u09C7\u099F\u09B8 \u0993 \u099F\u09C7\u0995",
     "isBestSeller": false,
@@ -9739,7 +9643,7 @@ var EDGE_SEED_PRODUCTS = [
   {
     "id": "gadgets_essentials-beats-flex-wireless-earp-217",
     "name": "Beats Flex Wireless Earphones",
-    "banglaName": "Beats Flex Wireless Earphones",
+    "banglaName": "\u09AE\u09CD\u09AF\u09BE\u0997\u09A8\u09C7\u099F\u09BF\u0995 \u0993\u09DF\u09CD\u09AF\u09BE\u09B0\u09B2\u09C7\u09B8 \u09A8\u09C7\u0995\u09AC\u09CD\u09AF\u09BE\u09A8\u09CD\u09A1 \u0987\u09DF\u09BE\u09B0\u09AB\u09CB\u09A8",
     "category": "gadgets_essentials",
     "categoryBangla": "\u0997\u09CD\u09AF\u09BE\u099C\u09C7\u099F\u09B8 \u0993 \u099F\u09C7\u0995",
     "isBestSeller": false,
@@ -9781,7 +9685,7 @@ var EDGE_SEED_PRODUCTS = [
   {
     "id": "gadgets_essentials-iphone-12-silicone-case--218",
     "name": "iPhone 12 Silicone Case with MagSafe Plum",
-    "banglaName": "iPhone 12 Silicone Case with MagSafe Plum",
+    "banglaName": "\u09AE\u09CD\u09AF\u09BE\u0997\u09B8\u09C7\u09AB \u09B8\u09BF\u09B2\u09BF\u0995\u09A8 \u09AA\u09CD\u09B0\u09CB\u099F\u09C7\u0995\u09CD\u099F\u09BF\u09AD \u0995\u09C7\u09B8",
     "category": "gadgets_essentials",
     "categoryBangla": "\u0997\u09CD\u09AF\u09BE\u099C\u09C7\u099F\u09B8 \u0993 \u099F\u09C7\u0995",
     "isBestSeller": true,
@@ -9822,8 +9726,8 @@ var EDGE_SEED_PRODUCTS = [
   },
   {
     "id": "gadgets_essentials-monopod-219",
-    "name": "Monopod",
-    "banglaName": "Monopod",
+    "name": "Telescopic Camera Tripod Monopod",
+    "banglaName": "\u099F\u09C7\u09B2\u09BF\u09B8\u09CD\u0995\u09CB\u09AA\u09BF\u0995 \u0995\u09CD\u09AF\u09BE\u09AE\u09C7\u09B0\u09BE \u09AE\u09A8\u09CB\u09AA\u09A1",
     "category": "gadgets_essentials",
     "categoryBangla": "\u0997\u09CD\u09AF\u09BE\u099C\u09C7\u099F\u09B8 \u0993 \u099F\u09C7\u0995",
     "isBestSeller": false,
@@ -9865,7 +9769,7 @@ var EDGE_SEED_PRODUCTS = [
   {
     "id": "gadgets_essentials-selfie-lamp-with-iphone-220",
     "name": "Selfie Lamp with iPhone",
-    "banglaName": "Selfie Lamp with iPhone",
+    "banglaName": "\u09B0\u09BF\u0982 \u098F\u09B2\u0987\u09A1\u09BF \u09B8\u09C7\u09B2\u09AB\u09BF \u09B2\u09BE\u0987\u099F \u0993 \u09B8\u09CD\u099F\u09CD\u09AF\u09BE\u09A8\u09CD\u09A1",
     "category": "gadgets_essentials",
     "categoryBangla": "\u0997\u09CD\u09AF\u09BE\u099C\u09C7\u099F\u09B8 \u0993 \u099F\u09C7\u0995",
     "isBestSeller": false,
@@ -9906,8 +9810,8 @@ var EDGE_SEED_PRODUCTS = [
   },
   {
     "id": "gadgets_essentials-selfie-stick-monopod-221",
-    "name": "Selfie Stick Monopod",
-    "banglaName": "Selfie Stick Monopod",
+    "name": "Bluetooth Wireless Selfie Stick",
+    "banglaName": "\u09AC\u09CD\u09B2\u09C1\u099F\u09C1\u09A5 \u0993\u09DF\u09CD\u09AF\u09BE\u09B0\u09B2\u09C7\u09B8 \u09B8\u09C7\u09B2\u09AB\u09BF \u09B8\u09CD\u099F\u09BF\u0995",
     "category": "gadgets_essentials",
     "categoryBangla": "\u0997\u09CD\u09AF\u09BE\u099C\u09C7\u099F\u09B8 \u0993 \u099F\u09C7\u0995",
     "isBestSeller": false,
@@ -9991,7 +9895,7 @@ var EDGE_SEED_PRODUCTS = [
   {
     "id": "personalcare-attitude-super-leaves-ha-223",
     "name": "Attitude Super Leaves Hand Soap",
-    "banglaName": "Attitude Super Leaves Hand Soap",
+    "banglaName": "\u09A8\u09CD\u09AF\u09BE\u099A\u09BE\u09B0\u09BE\u09B2 \u09B2\u09BF\u09AD\u09B8 \u09B2\u09BF\u0995\u09C1\u0987\u09A1 \u09B9\u09CD\u09AF\u09BE\u09A8\u09CD\u09A1 \u09B8\u09CB\u09AA",
     "category": "personalcare",
     "categoryBangla": "\u09AA\u09BE\u09B0\u09CD\u09B8\u09CB\u09A8\u09BE\u09B2 \u0995\u09C7\u09DF\u09BE\u09B0",
     "isBestSeller": false,
@@ -10033,7 +9937,7 @@ var EDGE_SEED_PRODUCTS = [
   {
     "id": "personalcare-olay-ultra-moisture-shea-224",
     "name": "Olay Ultra Moisture Shea Butter Body Wash",
-    "banglaName": "Olay Ultra Moisture Shea Butter Body Wash",
+    "banglaName": "\u09B6\u09BF\u09DF\u09BE \u09AC\u09BE\u099F\u09BE\u09B0 \u09AE\u09DF\u09C7\u09B6\u09CD\u099A\u09BE\u09B0 \u09AC\u09A1\u09BF \u0993\u09DF\u09BE\u09B6",
     "category": "personalcare",
     "categoryBangla": "\u09AA\u09BE\u09B0\u09CD\u09B8\u09CB\u09A8\u09BE\u09B2 \u0995\u09C7\u09DF\u09BE\u09B0",
     "isBestSeller": false,
@@ -10075,7 +9979,7 @@ var EDGE_SEED_PRODUCTS = [
   {
     "id": "personalcare-vaseline-men-body-and-fa-225",
     "name": "Vaseline Men Body and Face Lotion",
-    "banglaName": "Vaseline Men Body and Face Lotion",
+    "banglaName": "\u09A1\u09C7\u0987\u09B2\u09BF \u09AE\u09DF\u09C7\u09B6\u09CD\u099A\u09BE\u09B0 \u09AB\u09C7\u09B8 \u0993 \u09AC\u09A1\u09BF \u09B2\u09CB\u09B6\u09A8",
     "category": "personalcare",
     "categoryBangla": "\u09AA\u09BE\u09B0\u09CD\u09B8\u09CB\u09A8\u09BE\u09B2 \u0995\u09C7\u09DF\u09BE\u09B0",
     "isBestSeller": false,
@@ -10117,7 +10021,7 @@ var EDGE_SEED_PRODUCTS = [
   {
     "id": "accessories-black-sun-glasses-226",
     "name": "Black Sun Glasses",
-    "banglaName": "Black Sun Glasses",
+    "banglaName": "\u09AE\u09CD\u09AF\u09BE\u099F \u09AC\u09CD\u09B2\u09CD\u09AF\u09BE\u0995 \u0995\u09CD\u09B2\u09BE\u09B8\u09BF\u0995 \u09B8\u09BE\u09A8\u0997\u09CD\u09B2\u09BE\u09B8",
     "category": "accessories",
     "categoryBangla": "\u0998\u09DC\u09BF \u0993 \u09AC\u09CD\u09AF\u09BE\u0997",
     "isBestSeller": true,
@@ -10159,7 +10063,7 @@ var EDGE_SEED_PRODUCTS = [
   {
     "id": "accessories-classic-sun-glasses-227",
     "name": "Classic Sun Glasses",
-    "banglaName": "Classic Sun Glasses",
+    "banglaName": "\u098F\u09AD\u09BF\u09DF\u09C7\u099F\u09B0 \u0995\u09CD\u09B2\u09BE\u09B8\u09BF\u0995 \u09B8\u09BE\u09A8\u0997\u09CD\u09B2\u09BE\u09B8",
     "category": "accessories",
     "categoryBangla": "\u0998\u09DC\u09BF \u0993 \u09AC\u09CD\u09AF\u09BE\u0997",
     "isBestSeller": false,
@@ -10201,7 +10105,7 @@ var EDGE_SEED_PRODUCTS = [
   {
     "id": "accessories-green-and-black-glasses-228",
     "name": "Green and Black Glasses",
-    "banglaName": "Green and Black Glasses",
+    "banglaName": "\u0997\u09CD\u09B0\u09BF\u09A8 \u0993 \u09AC\u09CD\u09B2\u09CD\u09AF\u09BE\u0995 \u09B8\u09CD\u09AA\u09CB\u09B0\u09CD\u099F\u09B8 \u09B8\u09BE\u09A8\u0997\u09CD\u09B2\u09BE\u09B8",
     "category": "accessories",
     "categoryBangla": "\u0998\u09DC\u09BF \u0993 \u09AC\u09CD\u09AF\u09BE\u0997",
     "isBestSeller": false,
@@ -10243,7 +10147,7 @@ var EDGE_SEED_PRODUCTS = [
   {
     "id": "accessories-party-glasses-229",
     "name": "Party Glasses",
-    "banglaName": "Party Glasses",
+    "banglaName": "\u09B8\u09CD\u099F\u09BE\u0987\u09B2\u09BF\u09B6 \u09AA\u09BE\u09B0\u09CD\u099F\u09BF \u09B8\u09BE\u09A8\u0997\u09CD\u09B2\u09BE\u09B8",
     "category": "accessories",
     "categoryBangla": "\u0998\u09DC\u09BF \u0993 \u09AC\u09CD\u09AF\u09BE\u0997",
     "isBestSeller": false,
@@ -10285,7 +10189,7 @@ var EDGE_SEED_PRODUCTS = [
   {
     "id": "accessories-sunglasses-230",
     "name": "Sunglasses",
-    "banglaName": "Sunglasses",
+    "banglaName": "\u0987\u0989\u09AD\u09BF \u09AA\u09CD\u09B0\u09CB\u099F\u09C7\u0995\u09B6\u09A8 \u09AA\u09CB\u09B2\u09BE\u09B0\u09BE\u0987\u099C\u09A1 \u09B8\u09BE\u09A8\u0997\u09CD\u09B2\u09BE\u09B8",
     "category": "accessories",
     "categoryBangla": "\u0998\u09DC\u09BF \u0993 \u09AC\u09CD\u09AF\u09BE\u0997",
     "isBestSeller": true,

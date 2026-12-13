@@ -6282,8 +6282,8 @@ const EDGE_SEED_PRODUCTS = [
   },
   {
     "id": "superfood-mexican-chia-138",
-    "name": "Organic Mexican Black Chia Seeds",
-    "banglaName": "অর্গানিক মেক্সিকান চিয়া সিড",
+    "name": "Black Chia Seeds Reserve (Cup Pack)",
+    "banglaName": "ব্ল্যাক চিয়া সিড রিজার্ভ",
     "category": "superfood",
     "categoryBangla": "সুপারফুড",
     "isBestSeller": true,
@@ -6330,8 +6330,8 @@ const EDGE_SEED_PRODUCTS = [
   },
   {
     "id": "superfood-chia-classic-139",
-    "name": "Raw Superfood Chia Seeds Pack",
-    "banglaName": "খাঁটি সুপারফুড চিয়া সিড প্যাক",
+    "name": "Natural Raw Chia Seeds Jar",
+    "banglaName": "ন্যাচারাল র চিয়া সিড জার",
     "category": "superfood",
     "categoryBangla": "সুপারফুড",
     "isBestSeller": false,
@@ -6378,8 +6378,8 @@ const EDGE_SEED_PRODUCTS = [
   },
   {
     "id": "superfood-brown-flax-140",
-    "name": "Organic Brown Flax Seeds (Tishi)",
-    "banglaName": "অর্গানিক তিসি বীজ (ফ্ল্যাক্স সিড)",
+    "name": "Golden Roasted Flax Seeds",
+    "banglaName": "ভাজা গোল্ডেন ফ্ল্যাক্স সিড (তিসি)",
     "category": "superfood",
     "categoryBangla": "সুপারফুড",
     "isBestSeller": false,
@@ -6423,102 +6423,6 @@ const EDGE_SEED_PRODUCTS = [
     "stock": 52,
     "sku": "ASBI-SUP-1022",
     "barcode": "890123451022"
-  },
-  {
-    "id": "superfood-red-quinoa-141",
-    "name": "Organic Andean Red Quinoa",
-    "banglaName": "অর্গানিক রেড কিনোয়া গ্রেন",
-    "category": "superfood",
-    "categoryBangla": "সুপারফুড",
-    "isBestSeller": false,
-    "rating": 4.9,
-    "reviewsCount": 37,
-    "discountPercent": 16,
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Chenopodium_quinoa_-red_faro-_MHNT.BOT.2007.43.66.jpg/1280px-Chenopodium_quinoa_-red_faro-_MHNT.BOT.2007.43.66.jpg",
-    "gallery": [
-      "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Chenopodium_quinoa_-red_faro-_MHNT.BOT.2007.43.66.jpg/1280px-Chenopodium_quinoa_-red_faro-_MHNT.BOT.2007.43.66.jpg"
-    ],
-    "description": "উচ্চ প্রোটিন ও গ্লুটেন-মুক্ত অর্গানিক রেড কিনোয়া।",
-    "benefits": [
-      "সম্পূর্ণ প্ল্যান্ট-বেজড প্রোটিন",
-      "ডায়াবেটিস ও ডায়েট রোগীদের জন্য উপকারী"
-    ],
-    "variants": [
-      {
-        "label": "৫০০ গ্রাম",
-        "price": 690,
-        "originalPrice": 820,
-        "stock": 28,
-        "sku": "ASBI-SUP-254-V1"
-      },
-      {
-        "label": "১ কেজি",
-        "price": 1290,
-        "originalPrice": 1550,
-        "stock": 28,
-        "sku": "ASBI-SUP-254-V2"
-      }
-    ],
-    "reviews": [
-      {
-        "id": "rev-superfood-red-quinoa-141-1",
-        "author": "মাহমুদ হাসান",
-        "rating": 5,
-        "comment": "ছবির সাথে প্রোডাক্টের কোয়ালিটি হুবহু মিলেছে, অসাধারণ!",
-        "date": "2026-12-10"
-      }
-    ],
-    "stock": 53,
-    "sku": "ASBI-SUP-1023",
-    "barcode": "890123451023"
-  },
-  {
-    "id": "superfood-white-quinoa-142",
-    "name": "Natural White Quinoa Supergrain",
-    "banglaName": "খাঁটি সাদা কিনোয়া সুপারগ্রেন",
-    "category": "superfood",
-    "categoryBangla": "সুপারফুড",
-    "isBestSeller": true,
-    "rating": 4.6,
-    "reviewsCount": 38,
-    "discountPercent": 17,
-    "image": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Chenopodium_quinoa0.jpg",
-    "gallery": [
-      "https://upload.wikimedia.org/wikipedia/commons/f/f4/Chenopodium_quinoa0.jpg"
-    ],
-    "description": "সহজে রান্নাযোগ্য হালকা ও পুষ্টিকর হোয়াইট কিনোয়া।",
-    "benefits": [
-      "ভাতের স্বাস্থ্যকর বিকল্প",
-      "আয়রন ও ম্যাগনেসিয়াম সমৃদ্ধ"
-    ],
-    "variants": [
-      {
-        "label": "৫০০ গ্রাম",
-        "price": 650,
-        "originalPrice": 780,
-        "stock": 29,
-        "sku": "ASBI-SUP-255-V1"
-      },
-      {
-        "label": "১ কেজি",
-        "price": 1220,
-        "originalPrice": 1480,
-        "stock": 29,
-        "sku": "ASBI-SUP-255-V2"
-      }
-    ],
-    "reviews": [
-      {
-        "id": "rev-superfood-white-quinoa-142-1",
-        "author": "রাকিবুল ইসলাম",
-        "rating": 5,
-        "comment": "ছবির সাথে প্রোডাক্টের কোয়ালিটি হুবহু মিলেছে, অসাধারণ!",
-        "date": "2026-12-10"
-      }
-    ],
-    "stock": 54,
-    "sku": "ASBI-SUP-1024",
-    "barcode": "890123451024"
   },
   {
     "id": "spices-turmeric-pure-143",
@@ -7133,9 +7037,9 @@ const EDGE_SEED_PRODUCTS = [
   {
     "id": "personalcare-calvin-klein-ck-one-158",
     "name": "Calvin Klein CK One",
-    "banglaName": "Calvin Klein CK One",
-    "category": "personalcare",
-    "categoryBangla": "পার্সোনাল কেয়ার",
+    "banglaName": "ক্যালভিন ক্লেইন সিকে ওয়ান পারফিউম",
+    "category": "accessories",
+    "categoryBangla": "ঘড়ি ও ব্যাগ",
     "isBestSeller": true,
     "rating": 4.6,
     "reviewsCount": 19,
@@ -7175,7 +7079,7 @@ const EDGE_SEED_PRODUCTS = [
   {
     "id": "home_living-family-tree-photo-frame-159",
     "name": "Family Tree Photo Frame",
-    "banglaName": "Family Tree Photo Frame",
+    "banglaName": "ফ্যামিলি ট্রি ফটো ফ্রেম",
     "category": "home_living",
     "categoryBangla": "হোম ও কিচেন",
     "isBestSeller": false,
@@ -7217,7 +7121,7 @@ const EDGE_SEED_PRODUCTS = [
   {
     "id": "home_living-house-showpiece-plant-160",
     "name": "House Showpiece Plant",
-    "banglaName": "House Showpiece Plant",
+    "banglaName": "ইনডোর শোপিস প্ল্যান্ট",
     "category": "home_living",
     "categoryBangla": "হোম ও কিচেন",
     "isBestSeller": false,
@@ -7259,7 +7163,7 @@ const EDGE_SEED_PRODUCTS = [
   {
     "id": "home_living-plant-pot-161",
     "name": "Plant Pot",
-    "banglaName": "Plant Pot",
+    "banglaName": "মডার্ন সিরামিক প্ল্যান্ট পট",
     "category": "home_living",
     "categoryBangla": "হোম ও কিচেন",
     "isBestSeller": false,
@@ -7301,7 +7205,7 @@ const EDGE_SEED_PRODUCTS = [
   {
     "id": "home_living-table-lamp-162",
     "name": "Table Lamp",
-    "banglaName": "Table Lamp",
+    "banglaName": "মডার্ন বেডসাইড টেবিল ল্যাম্প",
     "category": "home_living",
     "categoryBangla": "হোম ও কিচেন",
     "isBestSeller": true,
@@ -7343,7 +7247,7 @@ const EDGE_SEED_PRODUCTS = [
   {
     "id": "home_living-bamboo-spatula-163",
     "name": "Bamboo Spatula",
-    "banglaName": "Bamboo Spatula",
+    "banglaName": "প্রাকৃতিক বাঁশের স্প্যাচুলা",
     "category": "home_living",
     "categoryBangla": "হোম ও কিচেন",
     "isBestSeller": false,
@@ -7385,7 +7289,7 @@ const EDGE_SEED_PRODUCTS = [
   {
     "id": "home_living-black-aluminium-cup-164",
     "name": "Black Aluminium Cup",
-    "banglaName": "Black Aluminium Cup",
+    "banglaName": "ম্যাট ব্ল্যাক অ্যালুমিনিয়াম কাপ",
     "category": "home_living",
     "categoryBangla": "হোম ও কিচেন",
     "isBestSeller": false,
@@ -7427,7 +7331,7 @@ const EDGE_SEED_PRODUCTS = [
   {
     "id": "home_living-black-whisk-165",
     "name": "Black Whisk",
-    "banglaName": "Black Whisk",
+    "banglaName": "স্টেইনলেস স্টিল ব্ল্যাক হুইস্ক",
     "category": "home_living",
     "categoryBangla": "হোম ও কিচেন",
     "isBestSeller": false,
@@ -7469,7 +7373,7 @@ const EDGE_SEED_PRODUCTS = [
   {
     "id": "home_living-boxed-blender-166",
     "name": "Boxed Blender",
-    "banglaName": "Boxed Blender",
+    "banglaName": "হাই-স্পিড কিচেন ব্লেন্ডার",
     "category": "home_living",
     "categoryBangla": "হোম ও কিচেন",
     "isBestSeller": true,
@@ -7511,7 +7415,7 @@ const EDGE_SEED_PRODUCTS = [
   {
     "id": "home_living-carbon-steel-wok-167",
     "name": "Carbon Steel Wok",
-    "banglaName": "Carbon Steel Wok",
+    "banglaName": "কার্বন স্টিল কড়াই / ওয়াক প্যান",
     "category": "home_living",
     "categoryBangla": "হোম ও কিচেন",
     "isBestSeller": false,
@@ -7553,7 +7457,7 @@ const EDGE_SEED_PRODUCTS = [
   {
     "id": "home_living-chopping-board-168",
     "name": "Chopping Board",
-    "banglaName": "Chopping Board",
+    "banglaName": "মজবুত কাঠের চপিং বোর্ড",
     "category": "home_living",
     "categoryBangla": "হোম ও কিচেন",
     "isBestSeller": false,
@@ -7595,7 +7499,7 @@ const EDGE_SEED_PRODUCTS = [
   {
     "id": "home_living-citrus-squeezer-yellow-169",
     "name": "Citrus Squeezer Yellow",
-    "banglaName": "Citrus Squeezer Yellow",
+    "banglaName": "লেবু ও কমলা রস করার স্কুইজার",
     "category": "home_living",
     "categoryBangla": "হোম ও কিচেন",
     "isBestSeller": false,
@@ -7637,7 +7541,7 @@ const EDGE_SEED_PRODUCTS = [
   {
     "id": "home_living-egg-slicer-170",
     "name": "Egg Slicer",
-    "banglaName": "Egg Slicer",
+    "banglaName": "স্টেইনলেস স্টিল এগ স্লাইসার",
     "category": "home_living",
     "categoryBangla": "হোম ও কিচেন",
     "isBestSeller": true,
@@ -7679,7 +7583,7 @@ const EDGE_SEED_PRODUCTS = [
   {
     "id": "home_living-electric-stove-171",
     "name": "Electric Stove",
-    "banglaName": "Electric Stove",
+    "banglaName": "পোর্টেবল ইলেকট্রিক চুলা",
     "category": "home_living",
     "categoryBangla": "হোম ও কিচেন",
     "isBestSeller": false,
@@ -7721,7 +7625,7 @@ const EDGE_SEED_PRODUCTS = [
   {
     "id": "home_living-fine-mesh-strainer-172",
     "name": "Fine Mesh Strainer",
-    "banglaName": "Fine Mesh Strainer",
+    "banglaName": "ফাইন মেশ ছাঁকনি (স্ট্রেইনার)",
     "category": "home_living",
     "categoryBangla": "হোম ও কিচেন",
     "isBestSeller": false,
@@ -7763,7 +7667,7 @@ const EDGE_SEED_PRODUCTS = [
   {
     "id": "home_living-fork-173",
     "name": "Fork",
-    "banglaName": "Fork",
+    "banglaName": "প্রিমিয়াম স্টেইনলেস স্টিল কাঁটাচামচ",
     "category": "home_living",
     "categoryBangla": "হোম ও কিচেন",
     "isBestSeller": false,
@@ -7805,7 +7709,7 @@ const EDGE_SEED_PRODUCTS = [
   {
     "id": "home_living-glass-174",
     "name": "Glass",
-    "banglaName": "Glass",
+    "banglaName": "ক্রিস্টাল ক্লিয়ার ড্রিংকিং গ্লাস",
     "category": "home_living",
     "categoryBangla": "হোম ও কিচেন",
     "isBestSeller": true,
@@ -7847,7 +7751,7 @@ const EDGE_SEED_PRODUCTS = [
   {
     "id": "home_living-grater-black-175",
     "name": "Grater Black",
-    "banglaName": "Grater Black",
+    "banglaName": "মাল্টি-পারপাস ব্ল্যাক গ্রেটার",
     "category": "home_living",
     "categoryBangla": "হোম ও কিচেন",
     "isBestSeller": false,
@@ -7889,7 +7793,7 @@ const EDGE_SEED_PRODUCTS = [
   {
     "id": "home_living-hand-blender-176",
     "name": "Hand Blender",
-    "banglaName": "Hand Blender",
+    "banglaName": "ইলেকট্রিক হ্যান্ড ব্লেন্ডার",
     "category": "home_living",
     "categoryBangla": "হোম ও কিচেন",
     "isBestSeller": false,
@@ -7931,7 +7835,7 @@ const EDGE_SEED_PRODUCTS = [
   {
     "id": "home_living-ice-cube-tray-177",
     "name": "Ice Cube Tray",
-    "banglaName": "Ice Cube Tray",
+    "banglaName": "সিলিকন আইস কিউব ট্রে",
     "category": "home_living",
     "categoryBangla": "হোম ও কিচেন",
     "isBestSeller": false,
@@ -7973,7 +7877,7 @@ const EDGE_SEED_PRODUCTS = [
   {
     "id": "home_living-kitchen-sieve-178",
     "name": "Kitchen Sieve",
-    "banglaName": "Kitchen Sieve",
+    "banglaName": "কিচেন ময়দা ও চা ছাঁকনি",
     "category": "home_living",
     "categoryBangla": "হোম ও কিচেন",
     "isBestSeller": true,
@@ -8015,7 +7919,7 @@ const EDGE_SEED_PRODUCTS = [
   {
     "id": "home_living-knife-179",
     "name": "Knife",
-    "banglaName": "Knife",
+    "banglaName": "শার্প শেফ কিচেন ছুরি",
     "category": "home_living",
     "categoryBangla": "হোম ও কিচেন",
     "isBestSeller": false,
@@ -8057,7 +7961,7 @@ const EDGE_SEED_PRODUCTS = [
   {
     "id": "home_living-lunch-box-180",
     "name": "Lunch Box",
-    "banglaName": "Lunch Box",
+    "banglaName": "লিকপ্রুফ টিফিন লাঞ্চ বক্স",
     "category": "home_living",
     "categoryBangla": "হোম ও কিচেন",
     "isBestSeller": false,
@@ -8099,7 +8003,7 @@ const EDGE_SEED_PRODUCTS = [
   {
     "id": "home_living-microwave-oven-181",
     "name": "Microwave Oven",
-    "banglaName": "Microwave Oven",
+    "banglaName": "ডিজিটাল মাইক্রোওয়েভ ওভেন",
     "category": "home_living",
     "categoryBangla": "হোম ও কিচেন",
     "isBestSeller": false,
@@ -8141,7 +8045,7 @@ const EDGE_SEED_PRODUCTS = [
   {
     "id": "home_living-mug-tree-stand-182",
     "name": "Mug Tree Stand",
-    "banglaName": "Mug Tree Stand",
+    "banglaName": "কাঠের মগ স্ট্যান্ড (মগ ট্রি)",
     "category": "home_living",
     "categoryBangla": "হোম ও কিচেন",
     "isBestSeller": true,
@@ -8183,7 +8087,7 @@ const EDGE_SEED_PRODUCTS = [
   {
     "id": "home_living-pan-183",
     "name": "Pan",
-    "banglaName": "Pan",
+    "banglaName": "নন-স্টিক ফ্রাইং প্যান",
     "category": "home_living",
     "categoryBangla": "হোম ও কিচেন",
     "isBestSeller": false,
@@ -8225,7 +8129,7 @@ const EDGE_SEED_PRODUCTS = [
   {
     "id": "home_living-plate-184",
     "name": "Plate",
-    "banglaName": "Plate",
+    "banglaName": "মিনিমালিস্ট সিরামিক ডিনার প্লেট",
     "category": "home_living",
     "categoryBangla": "হোম ও কিচেন",
     "isBestSeller": false,
@@ -8267,7 +8171,7 @@ const EDGE_SEED_PRODUCTS = [
   {
     "id": "home_living-red-tongs-185",
     "name": "Red Tongs",
-    "banglaName": "Red Tongs",
+    "banglaName": "সিলিকন গ্রিপ কিচেন টংস",
     "category": "home_living",
     "categoryBangla": "হোম ও কিচেন",
     "isBestSeller": false,
@@ -8309,7 +8213,7 @@ const EDGE_SEED_PRODUCTS = [
   {
     "id": "home_living-silver-pot-with-glass-ca-186",
     "name": "Silver Pot With Glass Cap",
-    "banglaName": "Silver Pot With Glass Cap",
+    "banglaName": "কাচের ঢাকনাসহ স্টিল সসপ্যান",
     "category": "home_living",
     "categoryBangla": "হোম ও কিচেন",
     "isBestSeller": true,
@@ -8351,7 +8255,7 @@ const EDGE_SEED_PRODUCTS = [
   {
     "id": "home_living-slotted-turner-187",
     "name": "Slotted Turner",
-    "banglaName": "Slotted Turner",
+    "banglaName": "নন-স্টিক স্লটেড টার্নার চামচ",
     "category": "home_living",
     "categoryBangla": "হোম ও কিচেন",
     "isBestSeller": false,
@@ -8393,7 +8297,7 @@ const EDGE_SEED_PRODUCTS = [
   {
     "id": "home_living-spice-rack-188",
     "name": "Spice Rack",
-    "banglaName": "Spice Rack",
+    "banglaName": "মসলা রাখার র‍্যাক সেট",
     "category": "home_living",
     "categoryBangla": "হোম ও কিচেন",
     "isBestSeller": false,
@@ -8435,7 +8339,7 @@ const EDGE_SEED_PRODUCTS = [
   {
     "id": "home_living-spoon-189",
     "name": "Spoon",
-    "banglaName": "Spoon",
+    "banglaName": "প্রিমিয়াম টেবিল চামচ",
     "category": "home_living",
     "categoryBangla": "হোম ও কিচেন",
     "isBestSeller": false,
@@ -8477,7 +8381,7 @@ const EDGE_SEED_PRODUCTS = [
   {
     "id": "home_living-tray-190",
     "name": "Tray",
-    "banglaName": "Tray",
+    "banglaName": "মডার্ন সার্ভিং ট্রে",
     "category": "home_living",
     "categoryBangla": "হোম ও কিচেন",
     "isBestSeller": true,
@@ -8519,7 +8423,7 @@ const EDGE_SEED_PRODUCTS = [
   {
     "id": "home_living-wooden-rolling-pin-191",
     "name": "Wooden Rolling Pin",
-    "banglaName": "Wooden Rolling Pin",
+    "banglaName": "কাঠের রুটি বেলার বেলুন",
     "category": "home_living",
     "categoryBangla": "হোম ও কিচেন",
     "isBestSeller": false,
@@ -8561,7 +8465,7 @@ const EDGE_SEED_PRODUCTS = [
   {
     "id": "home_living-yellow-peeler-192",
     "name": "Yellow Peeler",
-    "banglaName": "Yellow Peeler",
+    "banglaName": "সবজি ও ফল ছিলার পিলার",
     "category": "home_living",
     "categoryBangla": "হোম ও কিচেন",
     "isBestSeller": false,
@@ -8603,7 +8507,7 @@ const EDGE_SEED_PRODUCTS = [
   {
     "id": "dress-blue-black-check-shirt-193",
     "name": "Blue & Black Check Shirt",
-    "banglaName": "Blue & Black Check Shirt",
+    "banglaName": "ব্লু ও ব্ল্যাক চেক ক্যাজুয়াল শার্ট",
     "category": "dress",
     "categoryBangla": "ড্রেস ও ফ্যাশন",
     "isBestSeller": false,
@@ -8659,7 +8563,7 @@ const EDGE_SEED_PRODUCTS = [
   {
     "id": "dress-gigabyte-aorus-men-tshir-194",
     "name": "Gigabyte Aorus Men Tshirt",
-    "banglaName": "Gigabyte Aorus Men Tshirt",
+    "banglaName": "অরাস প্রিমিয়াম প্রিন্টেড টি-শার্ট",
     "category": "dress",
     "categoryBangla": "ড্রেস ও ফ্যাশন",
     "isBestSeller": true,
@@ -8715,7 +8619,7 @@ const EDGE_SEED_PRODUCTS = [
   {
     "id": "dress-man-plaid-shirt-195",
     "name": "Man Plaid Shirt",
-    "banglaName": "Man Plaid Shirt",
+    "banglaName": "ক্লাসিক প্লেইড ফুল-হাতা শার্ট",
     "category": "dress",
     "categoryBangla": "ড্রেস ও ফ্যাশন",
     "isBestSeller": false,
@@ -8771,7 +8675,7 @@ const EDGE_SEED_PRODUCTS = [
   {
     "id": "dress-man-short-sleeve-shirt-196",
     "name": "Man Short Sleeve Shirt",
-    "banglaName": "Man Short Sleeve Shirt",
+    "banglaName": "সামার শর্ট-স্লিভ ক্যাজুয়াল শার্ট",
     "category": "dress",
     "categoryBangla": "ড্রেস ও ফ্যাশন",
     "isBestSeller": false,
@@ -8827,7 +8731,7 @@ const EDGE_SEED_PRODUCTS = [
   {
     "id": "dress-men-check-shirt-197",
     "name": "Men Check Shirt",
-    "banglaName": "Men Check Shirt",
+    "banglaName": "স্মার্ট চেক কটন শার্ট",
     "category": "dress",
     "categoryBangla": "ড্রেস ও ফ্যাশন",
     "isBestSeller": false,
@@ -8883,7 +8787,7 @@ const EDGE_SEED_PRODUCTS = [
   {
     "id": "dress-nike-air-jordan-1-red-an-198",
     "name": "Nike Air Jordan 1 Red And Black",
-    "banglaName": "Nike Air Jordan 1 Red And Black",
+    "banglaName": "রেড অ্যান্ড ব্ল্যাক হাই-টপ স্নিকার্স",
     "category": "dress",
     "categoryBangla": "ড্রেস ও ফ্যাশন",
     "isBestSeller": true,
@@ -8939,7 +8843,7 @@ const EDGE_SEED_PRODUCTS = [
   {
     "id": "dress-nike-baseball-cleats-199",
     "name": "Nike Baseball Cleats",
-    "banglaName": "Nike Baseball Cleats",
+    "banglaName": "স্পোর্টস অ্যাথলেটিক ক্লিটস শু",
     "category": "dress",
     "categoryBangla": "ড্রেস ও ফ্যাশন",
     "isBestSeller": false,
@@ -8995,7 +8899,7 @@ const EDGE_SEED_PRODUCTS = [
   {
     "id": "dress-puma-future-rider-traine-200",
     "name": "Puma Future Rider Trainers",
-    "banglaName": "Puma Future Rider Trainers",
+    "banglaName": "ফিউচার রাইডার ক্যাজুয়াল ট্রেইনার্স",
     "category": "dress",
     "categoryBangla": "ড্রেস ও ফ্যাশন",
     "isBestSeller": false,
@@ -9051,7 +8955,7 @@ const EDGE_SEED_PRODUCTS = [
   {
     "id": "dress-sports-sneakers-off-whit-201",
     "name": "Sports Sneakers Off White & Red",
-    "banglaName": "Sports Sneakers Off White & Red",
+    "banglaName": "অফ-হোয়াইট অ্যান্ড রেড কোর্ট স্নিকার্স",
     "category": "dress",
     "categoryBangla": "ড্রেস ও ফ্যাশন",
     "isBestSeller": false,
@@ -9107,7 +9011,7 @@ const EDGE_SEED_PRODUCTS = [
   {
     "id": "dress-sports-sneakers-off-whit-202",
     "name": "Sports Sneakers Off White Red",
-    "banglaName": "Sports Sneakers Off White Red",
+    "banglaName": "ক্রিমসন রানিং স্পোর্টস ট্রেইনার্স",
     "category": "dress",
     "categoryBangla": "ড্রেস ও ফ্যাশন",
     "isBestSeller": true,
@@ -9163,7 +9067,7 @@ const EDGE_SEED_PRODUCTS = [
   {
     "id": "accessories-brown-leather-belt-watch-203",
     "name": "Brown Leather Belt Watch",
-    "banglaName": "Brown Leather Belt Watch",
+    "banglaName": "ব্রাউন লেদার স্ট্র্যাপ অ্যানালগ ঘড়ি",
     "category": "accessories",
     "categoryBangla": "ঘড়ি ও ব্যাগ",
     "isBestSeller": false,
@@ -9205,7 +9109,7 @@ const EDGE_SEED_PRODUCTS = [
   {
     "id": "accessories-longines-master-collecti-204",
     "name": "Longines Master Collection",
-    "banglaName": "Longines Master Collection",
+    "banglaName": "মাস্টার কালেকশন লাক্সারি ঘড়ি",
     "category": "accessories",
     "categoryBangla": "ঘড়ি ও ব্যাগ",
     "isBestSeller": false,
@@ -9247,7 +9151,7 @@ const EDGE_SEED_PRODUCTS = [
   {
     "id": "accessories-rolex-cellini-date-black-205",
     "name": "Rolex Cellini Date Black Dial",
-    "banglaName": "Rolex Cellini Date Black Dial",
+    "banglaName": "ব্ল্যাক ডায়াল ক্লাসিক ড্রেস ঘড়ি",
     "category": "accessories",
     "categoryBangla": "ঘড়ি ও ব্যাগ",
     "isBestSeller": false,
@@ -9289,7 +9193,7 @@ const EDGE_SEED_PRODUCTS = [
   {
     "id": "accessories-rolex-cellini-moonphase-206",
     "name": "Rolex Cellini Moonphase",
-    "banglaName": "Rolex Cellini Moonphase",
+    "banglaName": "মুনফেজ প্রিমিয়াম লেদার ঘড়ি",
     "category": "accessories",
     "categoryBangla": "ঘড়ি ও ব্যাগ",
     "isBestSeller": true,
@@ -9331,7 +9235,7 @@ const EDGE_SEED_PRODUCTS = [
   {
     "id": "accessories-rolex-datejust-207",
     "name": "Rolex Datejust",
-    "banglaName": "Rolex Datejust",
+    "banglaName": "সিলভার ডেটজাস্ট মেটাল ঘড়ি",
     "category": "accessories",
     "categoryBangla": "ঘড়ি ও ব্যাগ",
     "isBestSeller": false,
@@ -9373,7 +9277,7 @@ const EDGE_SEED_PRODUCTS = [
   {
     "id": "accessories-rolex-submariner-watch-208",
     "name": "Rolex Submariner Watch",
-    "banglaName": "Rolex Submariner Watch",
+    "banglaName": "সাবমেরিনার স্টিল ক্রোনোগ্রাফ ঘড়ি",
     "category": "accessories",
     "categoryBangla": "ঘড়ি ও ব্যাগ",
     "isBestSeller": false,
@@ -9415,7 +9319,7 @@ const EDGE_SEED_PRODUCTS = [
   {
     "id": "gadgets_essentials-amazon-echo-plus-209",
     "name": "Amazon Echo Plus",
-    "banglaName": "Amazon Echo Plus",
+    "banglaName": "স্মার্ট ভয়েস স্পিকার (ইকো প্লাস)",
     "category": "gadgets_essentials",
     "categoryBangla": "গ্যাজেটস ও টেক",
     "isBestSeller": false,
@@ -9457,7 +9361,7 @@ const EDGE_SEED_PRODUCTS = [
   {
     "id": "gadgets_essentials-apple-airpods-210",
     "name": "Apple Airpods",
-    "banglaName": "Apple Airpods",
+    "banglaName": "ওয়্যারলেস ব্লুটুথ এয়ারপডস",
     "category": "gadgets_essentials",
     "categoryBangla": "গ্যাজেটস ও টেক",
     "isBestSeller": true,
@@ -9499,7 +9403,7 @@ const EDGE_SEED_PRODUCTS = [
   {
     "id": "gadgets_essentials-apple-airpods-max-silver-211",
     "name": "Apple AirPods Max Silver",
-    "banglaName": "Apple AirPods Max Silver",
+    "banglaName": "সিলভার ওভার-ইয়ার স্টুডিও হেডফোন",
     "category": "gadgets_essentials",
     "categoryBangla": "গ্যাজেটস ও টেক",
     "isBestSeller": false,
@@ -9541,7 +9445,7 @@ const EDGE_SEED_PRODUCTS = [
   {
     "id": "gadgets_essentials-apple-airpower-wireless--212",
     "name": "Apple Airpower Wireless Charger",
-    "banglaName": "Apple Airpower Wireless Charger",
+    "banglaName": "মাল্টি-ডিভাইস ওয়্যারলেস চার্জিং প্যাড",
     "category": "gadgets_essentials",
     "categoryBangla": "গ্যাজেটস ও টেক",
     "isBestSeller": false,
@@ -9583,7 +9487,7 @@ const EDGE_SEED_PRODUCTS = [
   {
     "id": "gadgets_essentials-apple-homepod-mini-cosmi-213",
     "name": "Apple HomePod Mini Cosmic Grey",
-    "banglaName": "Apple HomePod Mini Cosmic Grey",
+    "banglaName": "কসমিক গ্রে মিনি স্মার্ট স্পিকার",
     "category": "gadgets_essentials",
     "categoryBangla": "গ্যাজেটস ও টেক",
     "isBestSeller": false,
@@ -9625,7 +9529,7 @@ const EDGE_SEED_PRODUCTS = [
   {
     "id": "gadgets_essentials-apple-iphone-charger-214",
     "name": "Apple iPhone Charger",
-    "banglaName": "Apple iPhone Charger",
+    "banglaName": "ফাস্ট চার্জিং ইউএসবি অ্যাডাপ্টার",
     "category": "gadgets_essentials",
     "categoryBangla": "গ্যাজেটস ও টেক",
     "isBestSeller": true,
@@ -9667,7 +9571,7 @@ const EDGE_SEED_PRODUCTS = [
   {
     "id": "gadgets_essentials-apple-magsafe-battery-pa-215",
     "name": "Apple MagSafe Battery Pack",
-    "banglaName": "Apple MagSafe Battery Pack",
+    "banglaName": "ম্যাগসেফ ম্যাগনেটিক পাওয়ার ব্যাংক",
     "category": "gadgets_essentials",
     "categoryBangla": "গ্যাজেটস ও টেক",
     "isBestSeller": false,
@@ -9709,7 +9613,7 @@ const EDGE_SEED_PRODUCTS = [
   {
     "id": "gadgets_essentials-apple-watch-series-4-gol-216",
     "name": "Apple Watch Series 4 Gold",
-    "banglaName": "Apple Watch Series 4 Gold",
+    "banglaName": "গোল্ড এডিশন স্মার্টওয়াচ",
     "category": "gadgets_essentials",
     "categoryBangla": "গ্যাজেটস ও টেক",
     "isBestSeller": false,
@@ -9751,7 +9655,7 @@ const EDGE_SEED_PRODUCTS = [
   {
     "id": "gadgets_essentials-beats-flex-wireless-earp-217",
     "name": "Beats Flex Wireless Earphones",
-    "banglaName": "Beats Flex Wireless Earphones",
+    "banglaName": "ম্যাগনেটিক ওয়্যারলেস নেকব্যান্ড ইয়ারফোন",
     "category": "gadgets_essentials",
     "categoryBangla": "গ্যাজেটস ও টেক",
     "isBestSeller": false,
@@ -9793,7 +9697,7 @@ const EDGE_SEED_PRODUCTS = [
   {
     "id": "gadgets_essentials-iphone-12-silicone-case--218",
     "name": "iPhone 12 Silicone Case with MagSafe Plum",
-    "banglaName": "iPhone 12 Silicone Case with MagSafe Plum",
+    "banglaName": "ম্যাগসেফ সিলিকন প্রোটেক্টিভ কেস",
     "category": "gadgets_essentials",
     "categoryBangla": "গ্যাজেটস ও টেক",
     "isBestSeller": true,
@@ -9834,8 +9738,8 @@ const EDGE_SEED_PRODUCTS = [
   },
   {
     "id": "gadgets_essentials-monopod-219",
-    "name": "Monopod",
-    "banglaName": "Monopod",
+    "name": "Telescopic Camera Tripod Monopod",
+    "banglaName": "টেলিস্কোপিক ক্যামেরা মনোপড",
     "category": "gadgets_essentials",
     "categoryBangla": "গ্যাজেটস ও টেক",
     "isBestSeller": false,
@@ -9877,7 +9781,7 @@ const EDGE_SEED_PRODUCTS = [
   {
     "id": "gadgets_essentials-selfie-lamp-with-iphone-220",
     "name": "Selfie Lamp with iPhone",
-    "banglaName": "Selfie Lamp with iPhone",
+    "banglaName": "রিং এলইডি সেলফি লাইট ও স্ট্যান্ড",
     "category": "gadgets_essentials",
     "categoryBangla": "গ্যাজেটস ও টেক",
     "isBestSeller": false,
@@ -9918,8 +9822,8 @@ const EDGE_SEED_PRODUCTS = [
   },
   {
     "id": "gadgets_essentials-selfie-stick-monopod-221",
-    "name": "Selfie Stick Monopod",
-    "banglaName": "Selfie Stick Monopod",
+    "name": "Bluetooth Wireless Selfie Stick",
+    "banglaName": "ব্লুটুথ ওয়্যারলেস সেলফি স্টিক",
     "category": "gadgets_essentials",
     "categoryBangla": "গ্যাজেটস ও টেক",
     "isBestSeller": false,
@@ -10003,7 +9907,7 @@ const EDGE_SEED_PRODUCTS = [
   {
     "id": "personalcare-attitude-super-leaves-ha-223",
     "name": "Attitude Super Leaves Hand Soap",
-    "banglaName": "Attitude Super Leaves Hand Soap",
+    "banglaName": "ন্যাচারাল লিভস লিকুইড হ্যান্ড সোপ",
     "category": "personalcare",
     "categoryBangla": "পার্সোনাল কেয়ার",
     "isBestSeller": false,
@@ -10045,7 +9949,7 @@ const EDGE_SEED_PRODUCTS = [
   {
     "id": "personalcare-olay-ultra-moisture-shea-224",
     "name": "Olay Ultra Moisture Shea Butter Body Wash",
-    "banglaName": "Olay Ultra Moisture Shea Butter Body Wash",
+    "banglaName": "শিয়া বাটার ময়েশ্চার বডি ওয়াশ",
     "category": "personalcare",
     "categoryBangla": "পার্সোনাল কেয়ার",
     "isBestSeller": false,
@@ -10087,7 +9991,7 @@ const EDGE_SEED_PRODUCTS = [
   {
     "id": "personalcare-vaseline-men-body-and-fa-225",
     "name": "Vaseline Men Body and Face Lotion",
-    "banglaName": "Vaseline Men Body and Face Lotion",
+    "banglaName": "ডেইলি ময়েশ্চার ফেস ও বডি লোশন",
     "category": "personalcare",
     "categoryBangla": "পার্সোনাল কেয়ার",
     "isBestSeller": false,
@@ -10129,7 +10033,7 @@ const EDGE_SEED_PRODUCTS = [
   {
     "id": "accessories-black-sun-glasses-226",
     "name": "Black Sun Glasses",
-    "banglaName": "Black Sun Glasses",
+    "banglaName": "ম্যাট ব্ল্যাক ক্লাসিক সানগ্লাস",
     "category": "accessories",
     "categoryBangla": "ঘড়ি ও ব্যাগ",
     "isBestSeller": true,
@@ -10171,7 +10075,7 @@ const EDGE_SEED_PRODUCTS = [
   {
     "id": "accessories-classic-sun-glasses-227",
     "name": "Classic Sun Glasses",
-    "banglaName": "Classic Sun Glasses",
+    "banglaName": "এভিয়েটর ক্লাসিক সানগ্লাস",
     "category": "accessories",
     "categoryBangla": "ঘড়ি ও ব্যাগ",
     "isBestSeller": false,
@@ -10213,7 +10117,7 @@ const EDGE_SEED_PRODUCTS = [
   {
     "id": "accessories-green-and-black-glasses-228",
     "name": "Green and Black Glasses",
-    "banglaName": "Green and Black Glasses",
+    "banglaName": "গ্রিন ও ব্ল্যাক স্পোর্টস সানগ্লাস",
     "category": "accessories",
     "categoryBangla": "ঘড়ি ও ব্যাগ",
     "isBestSeller": false,
@@ -10255,7 +10159,7 @@ const EDGE_SEED_PRODUCTS = [
   {
     "id": "accessories-party-glasses-229",
     "name": "Party Glasses",
-    "banglaName": "Party Glasses",
+    "banglaName": "স্টাইলিশ পার্টি সানগ্লাস",
     "category": "accessories",
     "categoryBangla": "ঘড়ি ও ব্যাগ",
     "isBestSeller": false,
@@ -10297,7 +10201,7 @@ const EDGE_SEED_PRODUCTS = [
   {
     "id": "accessories-sunglasses-230",
     "name": "Sunglasses",
-    "banglaName": "Sunglasses",
+    "banglaName": "ইউভি প্রোটেকশন পোলারাইজড সানগ্লাস",
     "category": "accessories",
     "categoryBangla": "ঘড়ি ও ব্যাগ",
     "isBestSeller": true,
