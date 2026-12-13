@@ -2580,11 +2580,21 @@ let currentDetailQty = 1;
 let currentDetailActiveImage = '';
 let currentReviewRating = 5;
 
-function openProductDetailPage(productId) {
+function isOnProductPage() {
+  return !!document.getElementById('productDetailMain');
+}
+
+function openProductDetailPage(productId, skipPushState = false) {
   const product = PRODUCTS_DATA.find(p => p.id === productId);
   if (!product) return;
 
-  // মোডাল খোলার সময় পেজের সমস্ত রানিং হোভার ভিডিও পজ ও রিসেট করা
+  // অন্য পেইজ থেকে ক্লিক করলে ডেডিকেটেড প্রোডাক্ট ডিটেইল পেইজে (product.html) নিয়ে যাওয়া
+  if (!isOnProductPage()) {
+    window.location.href = `product.html?id=${encodeURIComponent(productId)}`;
+    return;
+  }
+
+  // পেজের রানিং হোভার ভিডিও পজ ও রিসেট করা
   document.querySelectorAll('.bestseller-hover-video').forEach(vid => {
     try {
       vid.pause();
@@ -2605,12 +2615,25 @@ function openProductDetailPage(productId) {
   currentDetailActiveImage = (product.gallery && product.gallery.length > 0) ? product.gallery[0] : product.image;
   currentReviewRating = 5;
 
-  const modal = document.getElementById('productDetailModal');
   const content = document.getElementById('productDetailContent');
-  if (!modal || !content) return;
+  if (!content) return;
 
   renderProductDetailView();
   loadProductReviewsFromServer(product.id);
+
+  // পেজ টাইটেল ও ব্রেডক্রাম্ব আপডেট
+  const isBn = getSiteLang() === 'bn';
+  const prodTitle = isBn ? (product.nameBn || product.nameEn) : (product.nameEn || product.nameBn);
+  document.title = `${prodTitle} — AsbiMart`;
+  const bcName = document.getElementById('prodBreadcrumbName');
+  const bcCatLink = document.getElementById('prodBreadcrumbCatLink');
+  if (bcName) bcName.textContent = prodTitle;
+  if (bcCatLink) {
+    const catId = product.category || 'all';
+    const catCfg = (typeof CATEGORY_CONFIG !== 'undefined' && CATEGORY_CONFIG[catId]) ? CATEGORY_CONFIG[catId] : null;
+    bcCatLink.href = `category.html?cat=${encodeURIComponent(catId)}`;
+    bcCatLink.textContent = catCfg ? catCfg.title : (isBn ? 'পণ্যসমূহ' : 'Products');
+  }
 
   // লগইন করা গ্রাহকের নাম রিভিউ বক্সে স্বয়ংক্রিয়ভাবে বসানো
   try {
@@ -2621,18 +2644,60 @@ function openProductDetailPage(productId) {
     }
   } catch (e) {}
 
-  modal.classList.remove('hidden');
-  document.body.classList.add('overflow-hidden');
-  modal.scrollTop = 0;
+  // নিচে সিমিলার প্রোডাক্টস সাজেশন সেকশন রেন্ডার
+  renderRelatedProductsSection([product], product.category || 'all', true);
+  window.scrollTo({ top: 0, behavior: 'smooth' });
 
   // পারমালিংক ও শেয়ারযোগ্য ইউআরএল স্টেট আপডেট (SEO & Shareable Product URL)
-  if (typeof window !== 'undefined' && window.history && window.history.pushState) {
+  if (!skipPushState && typeof window !== 'undefined' && window.history && window.history.pushState) {
     try {
       const currentUrl = new URL(window.location.href);
-      currentUrl.searchParams.set('product', productId);
+      currentUrl.searchParams.set('id', productId);
+      currentUrl.searchParams.delete('product');
       window.history.pushState({ productId }, '', currentUrl.toString());
     } catch (e) {}
   }
+}
+
+function initProductDetailPage() {
+  if (!isOnProductPage()) return;
+  const params = new URLSearchParams(window.location.search);
+  let prodId = params.get('id') || params.get('product');
+  if (!prodId && window.location.pathname.startsWith('/product/')) {
+    prodId = window.location.pathname.replace('/product/', '').replace(/\/$/, '');
+  }
+  if (prodId) {
+    prodId = decodeURIComponent(prodId).trim();
+  }
+
+  const product = prodId ? PRODUCTS_DATA.find(p => p.id === prodId) : null;
+  if (product) {
+    openProductDetailPage(product.id, true);
+  } else {
+    const content = document.getElementById('productDetailContent');
+    if (content) {
+      const isBn = getSiteLang() === 'bn';
+      content.innerHTML = `
+        <div class="py-16 text-center space-y-4">
+          <div class="text-4xl">🔍</div>
+          <h2 class="text-xl font-black text-slate-900">${isBn ? 'দুঃখিত, পণ্যটি পাওয়া যায়নি!' : 'Sorry, product not found!'}</h2>
+          <p class="text-sm text-slate-500">${isBn ? 'এই লিংকটি সঠিক নয় অথবা পণ্যটি বর্তমানে স্টকে নেই।' : 'This product link may be invalid or no longer available.'}</p>
+          <a href="index.html" class="inline-flex items-center gap-2 px-6 py-2.5 rounded-xl bg-[#1E3A8A] text-white text-xs sm:text-sm font-bold shadow-xs hover:bg-blue-900 transition-all">
+            ${isBn ? 'হোম পেজে ফিরে যান' : 'Back to Home'}
+          </a>
+        </div>
+      `;
+    }
+    renderRelatedProductsSection([], 'all', false);
+  }
+
+  window.addEventListener('popstate', () => {
+    const p = new URLSearchParams(window.location.search);
+    const nextId = p.get('id') || p.get('product');
+    if (nextId) {
+      openProductDetailPage(decodeURIComponent(nextId).trim(), true);
+    }
+  });
 }
 
 async function loadProductReviewsFromServer(productId) {
@@ -2654,14 +2719,17 @@ async function loadProductReviewsFromServer(productId) {
 }
 
 function closeProductDetailPage() {
-  const modal = document.getElementById('productDetailModal');
-  if (modal) {
-    modal.classList.add('hidden');
-  }
   const mainVideo = document.getElementById('detailMainPreviewVideo');
   if (mainVideo) {
     mainVideo.pause();
     mainVideo.currentTime = 0;
+  }
+  if (isOnProductPage()) {
+    return;
+  }
+  const modal = document.getElementById('productDetailModal');
+  if (modal) {
+    modal.classList.add('hidden');
   }
   document.body.classList.remove('overflow-hidden');
   currentDetailProduct = null;
@@ -4905,6 +4973,7 @@ document.addEventListener('DOMContentLoaded', () => {
   renderTopProductsGrid();
   renderProductGrid();
   initCategoryPage();
+  initProductDetailPage();
   updateBadges();
   updateAuthUI();
   syncCartFromServer();
@@ -4949,18 +5018,21 @@ document.addEventListener('DOMContentLoaded', () => {
   // পারমালিংক ও শেয়ারযোগ্য ইউআরএল হ্যান্ডলিং (URL Permalink & Search Auto-Restore)
   try {
     const params = new URLSearchParams(window.location.search);
-    const prodParam = params.get('product') || (window.location.pathname.startsWith('/product/') ? window.location.pathname.replace('/product/', '').replace(/\/$/, '') : null);
-    if (prodParam) {
-      setTimeout(() => {
-        openProductDetailPage(decodeURIComponent(prodParam));
-      }, 350);
+    if (!isOnProductPage()) {
+      const prodParam = params.get('product') || (window.location.pathname.startsWith('/product/') ? window.location.pathname.replace('/product/', '').replace(/\/$/, '') : null);
+      if (prodParam) {
+        window.location.replace(`product.html?id=${encodeURIComponent(decodeURIComponent(prodParam))}`);
+        return;
+      }
     }
-    const qParam = params.get('q') || params.get('search');
-    if (qParam) {
-      setTimeout(() => {
-        syncSearchInputs(qParam);
-        handleSearch(qParam, true);
-      }, 200);
+    if (!isOnCategoryPage()) {
+      const qParam = params.get('q') || params.get('search');
+      if (qParam) {
+        setTimeout(() => {
+          syncSearchInputs(qParam);
+          handleSearch(qParam, true);
+        }, 200);
+      }
     }
   } catch (e) {}
 
