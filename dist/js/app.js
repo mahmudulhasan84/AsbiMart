@@ -4467,8 +4467,11 @@ function updateAuthUI() {
 
   if (user && user.loggedIn) {
     if (signInBtn) signInBtn.classList.add('hidden');
-    if (profileBtn) profileBtn.classList.remove('hidden');
-    if (userNameEl) userNameEl.textContent = user.name.split(' ')[0] || 'আসবি';
+    if (profileBtn) {
+      profileBtn.classList.remove('hidden');
+      if (user.name) profileBtn.title = user.name;
+    }
+    if (userNameEl) userNameEl.classList.add('hidden');
     if (userAvatarEl && user.avatar) {
       userAvatarEl.src = user.avatar;
       userAvatarEl.classList.remove('hidden');
