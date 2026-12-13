@@ -40,7 +40,7 @@
   <!-- ==========================================================================
        ১. টপ হেডার (স্ক্রল করলে উপরে উঠে যাবে) ও ২. স্টিকি ক্যাটাগরি নেভিগেশন বার
        ========================================================================== -->
-  <header id="mainHeader" class="bg-[#F4ECE1] border-b border-[#E5DACB] relative z-40 transition-all duration-300">
+  <header id="mainHeader" class="bg-[#F4ECE1] border-b border-[#E5DACB] relative z-50 transition-all duration-300">
     <div class="asbi-container py-2.5 sm:py-4">
       <div class="flex items-center justify-between gap-2 sm:gap-6">
         
@@ -108,7 +108,7 @@
 
           <!-- ০. Language Dropdown (English / Bangla) -->
           <div class="relative" id="langDropdownContainer">
-            <button type="button" id="langMenuBtn" onclick="toggleLangMenu(event)" class="flex flex-col items-center justify-center hover:text-[#1E3A8A] transition-all focus:outline-none p-0.5 sm:p-1 rounded-xl hover:bg-slate-100 cursor-pointer" title="Switch Language">
+            <button type="button" id="langMenuBtn" aria-expanded="false" aria-haspopup="true" onclick="toggleLangMenu(event)" class="flex flex-col items-center justify-center hover:text-[#1E3A8A] transition-all focus:outline-none p-0.5 sm:p-1 rounded-xl hover:bg-slate-100 cursor-pointer" title="Switch Language">
               <div class="flex items-center gap-0.5 text-slate-800 hover:text-[#1E3A8A] transition-colors">
                 <span class="text-base sm:text-lg leading-none">🌐</span>
                 <svg class="w-2.5 h-2.5 sm:w-3 sm:h-3 stroke-current" fill="none" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M19 9l-7 7-7-7"/></svg>
@@ -298,7 +298,7 @@
   <!-- ==========================================================================
        ২. নেভিগেশন বার (আসবি লোগোর নেভি ব্লু ব্যাকগ্রাউন্ডে চিকন ও এক লাইনে সব ক্যাটাগরি মেনু)
        ========================================================================== -->
-  <nav id="mainCategoryNav" class="bg-[#1E3A8A] text-white shadow-lg sticky top-0 z-50 py-2 sm:py-2.5 transition-all">
+  <nav id="mainCategoryNav" class="bg-[#1E3A8A] text-white shadow-lg sticky top-0 z-40 py-2 sm:py-2.5 transition-all">
     <div class="asbi-container relative flex items-center gap-1.5">
       <!-- মোবাইল ভিউ: বাম দিকে প্রিভিয়াস অ্যারো বাটন (❮) -->
       <button

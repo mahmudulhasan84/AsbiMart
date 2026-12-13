@@ -613,13 +613,21 @@ function syncSiteLangUi() {
 
 function toggleLangMenu(e) {
   if (e) e.stopPropagation();
+  if (typeof closeMoreMenu === 'function') closeMoreMenu();
+  if (typeof closeSearchSuggestions === 'function') closeSearchSuggestions();
   const menu = document.getElementById('langDropdownMenu');
-  if (menu) menu.classList.toggle('hidden');
+  const btn = document.getElementById('langMenuBtn');
+  if (!menu) return;
+  const isHidden = menu.classList.contains('hidden');
+  menu.classList.toggle('hidden', !isHidden);
+  if (btn) btn.setAttribute('aria-expanded', isHidden ? 'true' : 'false');
 }
 
 function closeLangMenu() {
   const menu = document.getElementById('langDropdownMenu');
+  const btn = document.getElementById('langMenuBtn');
   if (menu) menu.classList.add('hidden');
+  if (btn) btn.setAttribute('aria-expanded', 'false');
 }
 
 function setSiteLanguage(lang) {
@@ -1844,6 +1852,8 @@ function applyQuickSearchTerm(term) {
 }
 
 function handleSearchFocus(query, targetId) {
+  if (typeof closeLangMenu === 'function') closeLangMenu();
+  if (typeof closeMoreMenu === 'function') closeMoreMenu();
   const q = (query || '').trim();
   if (!q) {
     renderEmptySearchSuggestions(targetId);
@@ -3973,6 +3983,8 @@ function toggleMoreMenu(event) {
   if (event) {
     event.stopPropagation();
   }
+  if (typeof closeLangMenu === 'function') closeLangMenu();
+  if (typeof closeSearchSuggestions === 'function') closeSearchSuggestions();
   const menu = document.getElementById('moreDropdownMenu');
   const btn = document.getElementById('moreMenuBtn');
   if (!menu) return;
@@ -4834,6 +4846,28 @@ document.addEventListener('DOMContentLoaded', () => {
       closeAllNavDropdowns();
     }
   });
+
+  // হেডারের Language ও More ড্রপডাউন থেকে মাউস সরিয়ে নিলে স্বয়ংক্রিয়ভাবে বন্ধ হবে
+  const bindHoverAutoClose = (containerId, closeFn) => {
+    const container = document.getElementById(containerId);
+    if (!container) return;
+    let hoverCloseTimer = null;
+    container.addEventListener('mouseenter', () => {
+      if (hoverCloseTimer) {
+        clearTimeout(hoverCloseTimer);
+        hoverCloseTimer = null;
+      }
+    });
+    container.addEventListener('mouseleave', () => {
+      if (hoverCloseTimer) clearTimeout(hoverCloseTimer);
+      hoverCloseTimer = setTimeout(() => {
+        closeFn();
+        hoverCloseTimer = null;
+      }, 180);
+    });
+  };
+  bindHoverAutoClose('langDropdownContainer', closeLangMenu);
+  bindHoverAutoClose('moreMenuContainer', closeMoreMenu);
   document.querySelectorAll('.nav-item-dropdown').forEach(dd => {
     dd.addEventListener('mouseenter', () => {
       document.querySelectorAll('.nav-item-dropdown.active').forEach(other => {

@@ -197,6 +197,17 @@ body {
   pointer-events: auto;
 }
 
+/* হেডার ড্রপডাউন (Language ও More) হোভার ব্রিজ যাতে বাটন ও মেনুর মাঝের গ্যাপে মাউস সরালে মেনু বন্ধ না হয় */
+#langDropdownMenu::before,
+#moreDropdownMenu::before {
+  content: '';
+  position: absolute;
+  top: -10px;
+  left: 0;
+  right: 0;
+  height: 10px;
+}
+
 /* ক্যারোজেল স্লাইডার */
 .carousel-track {
   display: flex;
