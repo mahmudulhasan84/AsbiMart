@@ -9,5 +9,11 @@
   "assets": {
     "directory": "./dist",
     "binding": "ASSETS"
-  }
+  },
+  "kv_namespaces": [
+    {
+      "binding": "ASBI_KV",
+      "id": "50d35c4496e64e3aa094a893368d82c5"
+    }
+  ]
 }
