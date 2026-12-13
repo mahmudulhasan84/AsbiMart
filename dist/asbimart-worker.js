@@ -10461,7 +10461,7 @@ function jsonResponse(data, status = 200, extraHeaders = {}) {
     "Content-Type": "application/json; charset=utf-8",
     "Access-Control-Allow-Origin": "*",
     "Access-Control-Allow-Methods": "GET, POST, PUT, PATCH, DELETE, OPTIONS",
-    "Access-Control-Allow-Headers": "Content-Type, Authorization, X-Requested-With",
+    "Access-Control-Allow-Headers": "Content-Type, Authorization, X-Requested-With, X-Api-Key",
     "X-Content-Type-Options": "nosniff",
     "X-Frame-Options": "SAMEORIGIN",
     "X-XSS-Protection": "1; mode=block",
@@ -10498,13 +10498,79 @@ async function setStore(env, key, val) {
     }
   }
 }
+var DEFAULT_ADMIN_CONFIG = {
+  customPassHash: null,
+  settings: {
+    storeName: "AsbiMart",
+    supportEmail: "asby056@gmail.com",
+    hotline: "01821-296056",
+    whatsapp: "+8801821-296056",
+    dhakaDeliveryCharge: 60,
+    outsideDeliveryCharge: 120,
+    freeDeliveryMin: 2e3,
+    orderAlerts: true,
+    maintenanceMode: false
+  }
+};
+async function getProductsStore(env) {
+  const stored = await getStore(env, "products", null);
+  if (Array.isArray(stored) && stored.length > 0) {
+    const storedIds = new Set(stored.map((p) => p.id));
+    const missing = EDGE_SEED_PRODUCTS.filter((p) => !storedIds.has(p.id));
+    if (missing.length > 0) {
+      const merged = [...stored, ...missing];
+      await setStore(env, "products", merged);
+      return merged;
+    }
+    return stored;
+  }
+  const cloned = JSON.parse(JSON.stringify(EDGE_SEED_PRODUCTS));
+  await setStore(env, "products", cloned);
+  return cloned;
+}
+async function isAdminOrAutomation(request, url, env, secret) {
+  const apiKey = request.headers.get("x-api-key") || url.searchParams.get("apiKey") || "";
+  const envKey = env && env.AUTOMATION_API_KEY ? String(env.AUTOMATION_API_KEY) : "";
+  if (apiKey && envKey && apiKey === envKey) {
+    return { role: "automation", via: "env-api-key" };
+  }
+  const token = extractToken(request, url);
+  if (token) {
+    const admin = await verifyJwt(token, secret);
+    if (admin && admin.role === "admin") return admin;
+  }
+  if (apiKey) {
+    const cfg = await getStore(env, "admin_config", null);
+    if (cfg && cfg.automationApiKey && apiKey === cfg.automationApiKey) {
+      return { role: "automation", via: "kv-api-key" };
+    }
+  }
+  return null;
+}
+async function dispatchAutomationWebhook(env, eventName, payload) {
+  try {
+    const cfg = await getStore(env, "admin_config", null);
+    const webhookUrl = env && env.AUTOMATION_WEBHOOK_URL || cfg && cfg.automationWebhookUrl || "";
+    if (!webhookUrl || !String(webhookUrl).startsWith("http")) return;
+    const headers = { "Content-Type": "application/json" };
+    const apiKey = env && env.AUTOMATION_API_KEY || cfg && cfg.automationApiKey || "";
+    if (apiKey) headers["x-api-key"] = apiKey;
+    await fetch(webhookUrl, {
+      method: "POST",
+      headers,
+      body: JSON.stringify({ event: eventName, timestamp: (/* @__PURE__ */ new Date()).toISOString(), data: payload })
+    }).catch(() => {
+    });
+  } catch (e) {
+  }
+}
 async function onRequestOptions() {
   return new Response(null, {
     status: 204,
     headers: {
       "Access-Control-Allow-Origin": "*",
       "Access-Control-Allow-Methods": "GET, POST, PUT, PATCH, DELETE, OPTIONS",
-      "Access-Control-Allow-Headers": "Content-Type, Authorization, X-Requested-With",
+      "Access-Control-Allow-Headers": "Content-Type, Authorization, X-Requested-With, X-Api-Key",
       "Access-Control-Max-Age": "86400"
     }
   });
@@ -10536,17 +10602,87 @@ async function onRequest(context) {
     });
   }
   if (pathname === "/api/products" && method === "GET") {
+    const products = await getProductsStore(env);
     return jsonResponse({
       success: true,
-      count: EDGE_SEED_PRODUCTS.length,
-      products: EDGE_SEED_PRODUCTS,
+      count: products.length,
+      products,
       source: "cloudflare-edge-native"
+    });
+  }
+  if (pathname === "/api/automation/catalog" && method === "GET") {
+    const products = await getProductsStore(env);
+    const catFilter = (url.searchParams.get("category") || "").trim().toLowerCase();
+    const inStockOnly = url.searchParams.get("inStock") === "true";
+    const q = (url.searchParams.get("q") || "").trim().toLowerCase();
+    const limit = Math.min(500, Math.max(1, Number(url.searchParams.get("limit")) || 500));
+    const origin = url.origin;
+    const filtered = products.filter((p) => {
+      if (catFilter && catFilter !== "all" && String(p.category || "").toLowerCase() !== catFilter) return false;
+      const totalStock = Array.isArray(p.variants) && p.variants.length > 0 ? p.variants.reduce((s, v) => s + (Number(v.stock) || 0), 0) : Number(p.stock) || 0;
+      if (inStockOnly && totalStock <= 0) return false;
+      if (q) {
+        const hay = `${p.name || ""} ${p.banglaName || ""} ${p.category || ""} ${p.sku || ""}`.toLowerCase();
+        if (!hay.includes(q)) return false;
+      }
+      return true;
+    }).slice(0, limit).map((p) => {
+      const defVar = p.variants && p.variants[0] || { price: 0, originalPrice: 0, stock: p.stock || 0 };
+      const stockCount = Number(p.stock !== void 0 ? p.stock : defVar.stock) || 0;
+      return {
+        id: p.id,
+        sku: p.sku || p.id,
+        name: p.name,
+        banglaName: p.banglaName,
+        category: p.category,
+        categoryBangla: p.categoryBangla,
+        inStock: stockCount > 0,
+        stock: stockCount,
+        price: defVar.price,
+        originalPrice: defVar.originalPrice || defVar.price,
+        discountPercent: p.discountPercent || 0,
+        image: p.image,
+        productUrl: `${origin}/product.html?id=${encodeURIComponent(p.id)}`,
+        variants: p.variants || [],
+        description: p.description || "",
+        benefits: p.benefits || []
+      };
+    });
+    return jsonResponse({
+      success: true,
+      count: filtered.length,
+      totalCatalog: products.length,
+      products: filtered,
+      source: "cloudflare-edge-automation"
+    });
+  }
+  if (pathname === "/api/automation/orders" && method === "GET") {
+    const actor = await isAdminOrAutomation(request, url, env, secret);
+    if (!actor) return jsonResponse({ success: false, message: "Unauthorized automation/admin access." }, 401);
+    const orders = await getStore(env, "orders", SEED_ORDERS);
+    return jsonResponse({ success: true, count: orders.length, orders });
+  }
+  if (pathname === "/api/automation/config" && method === "POST") {
+    const token = extractToken(request, url);
+    if (!token) return jsonResponse({ success: false, message: "\u0985\u09CD\u09AF\u09BE\u09A1\u09AE\u09BF\u09A8 \u098F\u0995\u09CD\u09B8\u09C7\u09B8 \u0985\u09A8\u09C1\u09AE\u09CB\u09A6\u09BF\u09A4 \u09A8\u09DF\u0964" }, 401);
+    const admin = await verifyJwt(token, secret);
+    if (!admin || admin.role !== "admin") return jsonResponse({ success: false, message: "\u0985\u09AC\u09C8\u09A7 \u0985\u09CD\u09AF\u09BE\u09A1\u09AE\u09BF\u09A8 \u09B8\u09C7\u09B6\u09A8\u0964" }, 403);
+    const cfg = await getStore(env, "admin_config", DEFAULT_ADMIN_CONFIG);
+    if (body.automationApiKey !== void 0) cfg.automationApiKey = String(body.automationApiKey || "").trim();
+    if (body.automationWebhookUrl !== void 0) cfg.automationWebhookUrl = String(body.automationWebhookUrl || "").trim();
+    await setStore(env, "admin_config", cfg);
+    return jsonResponse({
+      success: true,
+      message: "\u0985\u099F\u09CB\u09AE\u09C7\u09B6\u09A8 \u0995\u09A8\u09AB\u09BF\u0997\u09BE\u09B0\u09C7\u09B6\u09A8 \u09B8\u0982\u09B0\u0995\u09CD\u09B7\u09A3 \u0995\u09B0\u09BE \u09B9\u09DF\u09C7\u099B\u09C7!",
+      hasApiKey: Boolean(cfg.automationApiKey),
+      hasWebhookUrl: Boolean(cfg.automationWebhookUrl)
     });
   }
   const singleProdMatch = pathname.match(/^\/api\/products\/([^/]+)$/i);
   if (singleProdMatch && method === "GET") {
     const prodId = decodeURIComponent(singleProdMatch[1]);
-    const match = EDGE_SEED_PRODUCTS.find((p) => p.id === prodId);
+    const products = await getProductsStore(env);
+    const match = products.find((p) => p.id === prodId);
     if (match) {
       return jsonResponse({
         success: true,
@@ -10648,20 +10784,6 @@ async function onRequest(context) {
     await setStore(env, "reviews", filtered);
     return jsonResponse({ success: true, message: "\u09B0\u09BF\u09AD\u09BF\u0989\u099F\u09BF \u09B8\u09AB\u09B2\u09AD\u09BE\u09AC\u09C7 \u09AE\u09C1\u099B\u09C7 \u09AB\u09C7\u09B2\u09BE \u09B9\u09DF\u09C7\u099B\u09C7\u0964" });
   }
-  const DEFAULT_ADMIN_CONFIG = {
-    customPassHash: null,
-    settings: {
-      storeName: "AsbiMart",
-      supportEmail: "asby056@gmail.com",
-      hotline: "01821-296056",
-      whatsapp: "+8801821-296056",
-      dhakaDeliveryCharge: 60,
-      outsideDeliveryCharge: 120,
-      freeDeliveryMin: 2e3,
-      orderAlerts: true,
-      maintenanceMode: false
-    }
-  };
   async function hashAdminSecret(val) {
     const data = new TextEncoder().encode(String(val));
     const digest = await crypto.subtle.digest("SHA-256", data);
@@ -11035,9 +11157,33 @@ async function onRequest(context) {
       notes: sanitizeText(body.notes || ""),
       createdAt: (/* @__PURE__ */ new Date()).toISOString()
     };
+    const products = await getProductsStore(env);
+    let stockChanged = false;
+    items.forEach((item) => {
+      const pIdx = products.findIndex((p) => p.id === item.id || p.id === item.productId);
+      if (pIdx !== -1) {
+        const qty = Math.max(1, Number(item.quantity) || 1);
+        if (typeof products[pIdx].stock === "number") {
+          products[pIdx].stock = Math.max(0, products[pIdx].stock - qty);
+          stockChanged = true;
+        }
+        if (Array.isArray(products[pIdx].variants) && products[pIdx].variants.length > 0) {
+          const vIdx = products[pIdx].variants.findIndex((v) => v.label === (item.variantLabel || item.variant));
+          const targetV = vIdx !== -1 ? products[pIdx].variants[vIdx] : products[pIdx].variants[0];
+          if (targetV && typeof targetV.stock === "number") {
+            targetV.stock = Math.max(0, targetV.stock - qty);
+            stockChanged = true;
+          }
+        }
+      }
+    });
+    if (stockChanged) {
+      await setStore(env, "products", products);
+    }
     const orders = await getStore(env, "orders", SEED_ORDERS);
     orders.unshift(newOrder);
     await setStore(env, "orders", orders);
+    await dispatchAutomationWebhook(env, "order.created", newOrder);
     return jsonResponse({
       success: true,
       message: "\u0986\u09B2\u09B9\u09BE\u09AE\u09A6\u09C1\u09B2\u09BF\u09B2\u09CD\u09B2\u09BE\u09B9! \u0986\u09AA\u09A8\u09BE\u09B0 \u0985\u09B0\u09CD\u09A1\u09BE\u09B0\u099F\u09BF \u09B8\u09AB\u09B2\u09AD\u09BE\u09AC\u09C7 \u0997\u09CD\u09B0\u09B9\u09A3 \u0995\u09B0\u09BE \u09B9\u09DF\u09C7\u099B\u09C7\u0964",

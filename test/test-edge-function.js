@@ -336,7 +336,31 @@ async function testNativeEdgeBackend() {
   assert(sseRes.headers.get('content-type')?.includes('text/event-stream'), 'Content-Type is text/event-stream');
   console.log('  ✓ Admin SSE order stream connection returns 200 text/event-stream');
 
-  console.log('\n🎉 ALL 10 TEST SUITES PASSED! Cloudflare Pages Native Backend is 100% operational and fully self-contained!\n');
+  // --------------------------------------------------------------------------
+  console.log('\n📌 11. Automation Feed & x-api-key Protection');
+  // --------------------------------------------------------------------------
+  const feedRes = await callEdge('/api/automation/catalog?inStock=true&limit=10');
+  assert.strictEqual(feedRes.status, 200, 'GET /api/automation/catalog returns 200');
+  assert(feedRes.data.products && feedRes.data.products.length === 10, 'Automation feed honors limit=10');
+  assert(feedRes.data.products[0].productUrl?.includes('product.html?id='), 'Automation feed includes productUrl');
+
+  const unauthAuto = await callEdge('/api/automation/orders');
+  assert.strictEqual(unauthAuto.status, 401, 'GET /api/automation/orders rejects unauthenticated requests with 401');
+
+  const cfgRes = await callEdge('/api/automation/config', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json', 'Authorization': `Bearer ${adminToken}` },
+    body: { automationApiKey: 'test-auto-key-2026' }
+  });
+  assert.strictEqual(cfgRes.status, 200, 'POST /api/automation/config saves key');
+
+  const authAuto = await callEdge('/api/automation/orders', {
+    headers: { 'x-api-key': 'test-auto-key-2026' }
+  });
+  assert.strictEqual(authAuto.status, 200, 'GET /api/automation/orders accepts valid x-api-key');
+  console.log('  ✓ Automation catalog feed & x-api-key protection verified');
+
+  console.log('\n🎉 ALL 11 TEST SUITES PASSED! Cloudflare Pages Native Backend is 100% operational and fully self-contained!\n');
 }
 
 testNativeEdgeBackend().catch(err => {
