@@ -26,7 +26,7 @@ var EDGE_SEED_PRODUCTS = [
         "size": "\u09EB\u09E6\u09E6 \u0997\u09CD\u09B0\u09BE\u09AE",
         "price": 650,
         "originalPrice": 765,
-        "stock": 25
+        "stock": 0
       },
       {
         "size": "\u09E7 \u0995\u09C7\u099C\u09BF",
@@ -49,6 +49,9 @@ var EDGE_SEED_PRODUCTS = [
         "comment": "\u09AA\u09CD\u09AF\u09BE\u0995\u09C7\u099C\u09BF\u0982 \u0996\u09C1\u09AC\u0987 \u099A\u09AE\u09CE\u0995\u09BE\u09B0 \u099B\u09BF\u09B2\u0964 \u09B8\u09AE\u09CD\u09AA\u09C2\u09B0\u09CD\u09A3 \u0985\u0995\u09CD\u09B7\u09A4 \u09AA\u09C7\u09DF\u09C7\u099B\u09BF\u0964"
       }
     ],
+    "stock": 16,
+    "sku": "ASBI-HONEY-SUND",
+    "barcode": "880153399007",
     "video": "../assets/videos/honey-sundarban-01.mp4",
     "videoFallback": "https://assets.mixkit.co/videos/2801/2801-720.mp4"
   },
@@ -94,6 +97,9 @@ var EDGE_SEED_PRODUCTS = [
         "comment": "\u0997\u09BE\u09DD \u09AA\u09CD\u09B0\u09BE\u0995\u09C3\u09A4\u09BF\u0995 \u09AE\u09A7\u09C1, \u0985\u09A8\u09C7\u0995 \u09AD\u09BE\u09B2\u09CB \u09B2\u09C7\u0997\u09C7\u099B\u09C7\u0964"
       }
     ],
+    "stock": 45,
+    "sku": "ASBI-HONEY-KALO",
+    "barcode": "880764309377",
     "video": "../assets/videos/honey-kalojira-02.mp4",
     "videoFallback": "https://assets.mixkit.co/videos/46373/46373-360.mp4"
   },
@@ -139,6 +145,9 @@ var EDGE_SEED_PRODUCTS = [
         "comment": "\u09AC\u09BE\u099A\u09CD\u099A\u09BE\u09B0\u09BE \u0996\u09C1\u09AC \u09AA\u099B\u09A8\u09CD\u09A6 \u0995\u09B0\u09C7\u099B\u09C7\u0964 \u09A6\u09BE\u09B0\u09C1\u09A3 \u09B8\u09CD\u09AC\u09BE\u09A6\u0964"
       }
     ],
+    "stock": 55,
+    "sku": "ASBI-HONEY-LITC",
+    "barcode": "880294289939",
     "video": "../assets/videos/honey-litchi-03.mp4",
     "videoFallback": "https://assets.mixkit.co/videos/2690/2690-360.mp4"
   },
@@ -184,6 +193,9 @@ var EDGE_SEED_PRODUCTS = [
         "comment": "\u098F\u0995\u09A6\u09AE \u0995\u09CD\u09B0\u09BF\u09AE\u09BF \u0986\u09B8\u09B2 \u09B8\u09B0\u09BF\u09B7\u09BE \u09AB\u09C1\u09B2\u09C7\u09B0 \u09AE\u09A7\u09C1\u0964"
       }
     ],
+    "stock": 65,
+    "sku": "ASBI-HONEY-MUST",
+    "barcode": "880286855525",
     "video": "../assets/videos/honey-mustard-04.mp4",
     "videoFallback": "https://assets.mixkit.co/videos/14749/14749-360.mp4"
   },
@@ -229,6 +241,9 @@ var EDGE_SEED_PRODUCTS = [
         "comment": "\u0985\u09AC\u09BF\u09B6\u09CD\u09AC\u09BE\u09B8\u09CD\u09AF \u09B0\u0995\u09AE\u09C7\u09B0 \u09B8\u09C1\u09B8\u09CD\u09AC\u09BE\u09A6\u09C1! \u098F\u0995 \u099A\u09BE\u09AE\u099A \u0996\u09C7\u09B2\u09C7\u0987 \u09AE\u09A8 \u09AD\u09B0\u09C7 \u09AF\u09BE\u09DF\u0964"
       }
     ],
+    "stock": 60,
+    "sku": "ASBI-HONEY-NUT-",
+    "barcode": "880413450092",
     "video": "../assets/videos/honey-nut-premium-05.mp4",
     "videoFallback": "https://assets.mixkit.co/videos/43912/43912-720.mp4"
   },
@@ -274,6 +289,9 @@ var EDGE_SEED_PRODUCTS = [
         "comment": "\u0998\u09BF\u09B0 \u0998\u09CD\u09B0\u09BE\u09A3\u09C7 \u09AA\u09C1\u09B0\u09CB \u09AC\u09BE\u09DC\u09BF \u09AE \u09AE \u0995\u09B0\u099B\u09C7\u0964 \u09A6\u09BE\u09A8\u09BE\u09A6\u09BE\u09B0 \u0996\u09BE\u0981\u099F\u09BF \u0998\u09BF!"
       }
     ],
+    "stock": 65,
+    "sku": "ASBI-GHEE-PABNA",
+    "barcode": "880916103853",
     "video": "../assets/videos/ghee-pabna-06.mp4",
     "videoFallback": "https://assets.mixkit.co/videos/45895/45895-720.mp4"
   },
@@ -302,7 +320,7 @@ var EDGE_SEED_PRODUCTS = [
         "size": "\u09EB\u09E6\u09E6 \u0997\u09CD\u09B0\u09BE\u09AE",
         "price": 880,
         "originalPrice": 980,
-        "stock": 35
+        "stock": 18
       },
       {
         "size": "\u09E7 \u0995\u09C7\u099C\u09BF",
@@ -319,6 +337,9 @@ var EDGE_SEED_PRODUCTS = [
         "comment": "\u09AE\u09B9\u09BF\u09B7\u09C7\u09B0 \u0996\u09BE\u0981\u099F\u09BF \u0998\u09BF \u09AA\u09BE\u0993\u09DF\u09BE \u0996\u09C1\u09AC \u0995\u09A0\u09BF\u09A8 \u099B\u09BF\u09B2\u0964 \u0985\u09B8\u09BE\u09A7\u09BE\u09B0\u09A3 \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF\u0964"
       }
     ],
+    "stock": 33,
+    "sku": "ASBI-GHEE-BUFFA",
+    "barcode": "880126868488",
     "video": "../assets/videos/ghee-buffalo-07.mp4",
     "videoFallback": "https://assets.mixkit.co/videos/45724/45724-360.mp4"
   },
@@ -364,6 +385,9 @@ var EDGE_SEED_PRODUCTS = [
         "comment": "\u09AC\u09BF\u09B2\u09CB\u09A8\u09BE\u09B0 \u0986\u09B8\u09B2 \u0998\u09CD\u09B0\u09BE\u09A3 \u09AA\u09BE\u0993\u09DF\u09BE \u09AF\u09BE\u09DF\u0964 \u09B8\u09C7\u09B0\u09BE \u0998\u09BF!"
       }
     ],
+    "stock": 35,
+    "sku": "ASBI-GHEE-BUTTE",
+    "barcode": "880149160191",
     "video": "../assets/videos/ghee-butter-home-08.mp4",
     "videoFallback": "https://assets.mixkit.co/videos/28983/28983-360.mp4"
   },
@@ -409,6 +433,9 @@ var EDGE_SEED_PRODUCTS = [
         "comment": "\u09A4\u09BF\u09B2\u09C7\u09B0 \u099D\u09BE\u0981\u099D \u0986\u09B0 \u0986\u09B8\u09B2 \u09B8\u09B0\u09BF\u09B7\u09BE\u09B0 \u0997\u09A8\u09CD\u09A7 \u09AA\u09BE\u0993\u09DF\u09BE \u09AF\u09BE\u09DF\u0964"
       }
     ],
+    "stock": 65,
+    "sku": "ASBI-OIL-MUSTAR",
+    "barcode": "880439296507",
     "video": "../assets/videos/oil-mustard-ghani-09.mp4",
     "videoFallback": "https://assets.mixkit.co/videos/21529/21529-720.mp4"
   },
@@ -454,6 +481,9 @@ var EDGE_SEED_PRODUCTS = [
         "comment": "\u09A4\u09C7\u09B2\u099F\u09BE \u098F\u0995\u09A6\u09AE \u0986\u09B8\u09B2 \u0993 \u0998\u09A8\u0964"
       }
     ],
+    "stock": 55,
+    "sku": "ASBI-KALOJIRA-O",
+    "barcode": "880260515552",
     "video": "../assets/videos/kalojira-oil-pure-10.mp4",
     "videoFallback": "https://assets.mixkit.co/videos/13935/13935-360.mp4"
   },
@@ -499,6 +529,9 @@ var EDGE_SEED_PRODUCTS = [
         "comment": "\u09A8\u09BE\u09B0\u09BF\u0995\u09C7\u09B2\u09C7\u09B0 \u09AE\u09BF\u09B7\u09CD\u099F\u09BF \u09AA\u09CD\u09B0\u09BE\u0995\u09C3\u09A4\u09BF\u0995 \u0997\u09A8\u09CD\u09A7\u0964 \u099A\u09C1\u09B2 \u09AA\u09B0\u09BE \u0995\u09AE\u09C7 \u0997\u09C7\u099B\u09C7\u0964"
       }
     ],
+    "stock": 65,
+    "sku": "ASBI-COCONUT-OI",
+    "barcode": "880238487525",
     "video": "../assets/videos/coconut-oil-extra-virgin-11.mp4",
     "videoFallback": "https://assets.mixkit.co/videos/47785/47785-360.mp4"
   },
@@ -544,6 +577,9 @@ var EDGE_SEED_PRODUCTS = [
         "comment": "\u09AC\u09CD\u09AF\u09A5\u09BE\u09DF \u09AE\u09BE\u09B2\u09BF\u09B6 \u0995\u09B0\u09C7 \u0996\u09C1\u09AC \u0986\u09B0\u09BE\u09AE \u09AA\u09C7\u09DF\u09C7\u099B\u09BF\u0964"
       }
     ],
+    "stock": 55,
+    "sku": "ASBI-OIL-SESAME",
+    "barcode": "880583667000",
     "video": "../assets/videos/oil-sesame-til-12.mp4",
     "videoFallback": "https://assets.mixkit.co/videos/14781/14781-360.mp4"
   },
@@ -589,6 +625,9 @@ var EDGE_SEED_PRODUCTS = [
         "comment": "\u09AA\u09CD\u09B0\u09A4\u09BF\u099F\u09BF \u09AC\u09BE\u09A6\u09BE\u09AE \u0985\u09A8\u09C7\u0995 \u09AB\u09CD\u09B0\u09C7\u09B6 \u098F\u09AC\u0982 \u0995\u09CD\u09B0\u09BF\u09B8\u09CD\u09AA\u09BF\u0964"
       }
     ],
+    "stock": 70,
+    "sku": "ASBI-NUTS-DRYFR",
+    "barcode": "880307516206",
     "video": "../assets/videos/nuts-dryfruits-mix-13.mp4",
     "videoFallback": "https://assets.mixkit.co/videos/43925/43925-360.mp4"
   },
@@ -634,6 +673,9 @@ var EDGE_SEED_PRODUCTS = [
         "comment": "\u09B8\u09BE\u0987\u099C \u09AC\u09DC \u098F\u09AC\u0982 \u09B8\u09CD\u09AC\u09BE\u09A6\u09C7 \u0985\u09A4\u09C1\u09B2\u09A8\u09C0\u09DF\u0964"
       }
     ],
+    "stock": 70,
+    "sku": "ASBI-ALMOND-CAL",
+    "barcode": "880115473271",
     "video": "../assets/videos/almond-california-14.mp4",
     "videoFallback": "https://assets.mixkit.co/videos/18365/18365-360.mp4"
   },
@@ -679,6 +721,9 @@ var EDGE_SEED_PRODUCTS = [
         "comment": "\u09AE\u09C1\u099A\u09AE\u09C1\u099A\u09C7 \u098F\u09AC\u0982 \u09AE\u09BF\u09B7\u09CD\u099F\u09BF \u099F\u09C7\u09B8\u09CD\u099F\u0964"
       }
     ],
+    "stock": 60,
+    "sku": "ASBI-CASHEW-PRE",
+    "barcode": "880237355991",
     "video": "../assets/videos/cashew-premium-15.mp4",
     "videoFallback": "https://assets.mixkit.co/videos/26638/26638-360.mp4"
   },
@@ -724,6 +769,9 @@ var EDGE_SEED_PRODUCTS = [
         "comment": "\u09B9\u09BE\u09A4\u09C7 \u099A\u09BE\u09AA \u09A6\u09BF\u09B2\u09C7\u0987 \u0996\u09CB\u09B8\u09BE \u09AD\u09C7\u0999\u09C7 \u09AF\u09BE\u09DF\u0964"
       }
     ],
+    "stock": 50,
+    "sku": "ASBI-WALNUT-KAS",
+    "barcode": "880490564207",
     "video": "../assets/videos/walnut-kashmiri-16.mp4",
     "videoFallback": "https://assets.mixkit.co/videos/26594/26594-360.mp4"
   },
@@ -769,6 +817,9 @@ var EDGE_SEED_PRODUCTS = [
         "comment": "\u0985\u09B8\u09BE\u09A7\u09BE\u09B0\u09A3 \u09B8\u09CD\u09AC\u09BE\u09A6 \u0993 \u09A8\u09BF\u0996\u09C1\u0981\u09A4 \u09B8\u09BE\u0987\u099C\u0964"
       }
     ],
+    "stock": 45,
+    "sku": "ASBI-PISTA-IRAN",
+    "barcode": "880126854302",
     "video": "../assets/videos/pista-iranian-17.mp4",
     "videoFallback": "https://assets.mixkit.co/videos/18363/18363-360.mp4"
   },
@@ -814,6 +865,9 @@ var EDGE_SEED_PRODUCTS = [
         "comment": "\u0996\u09C1\u09AC \u09AE\u09BF\u09B7\u09CD\u099F\u09BF \u098F\u09AC\u0982 \u09AA\u09B0\u09BF\u099A\u09CD\u099B\u09A8\u09CD\u09A8\u0964"
       }
     ],
+    "stock": 85,
+    "sku": "ASBI-RAISIN-GOL",
+    "barcode": "880327490836",
     "video": "../assets/videos/raisin-golden-18.mp4",
     "videoFallback": "https://assets.mixkit.co/videos/10427/10427-360.mp4"
   },
@@ -859,6 +913,9 @@ var EDGE_SEED_PRODUCTS = [
         "comment": "\u09A6\u09BE\u0981\u09A4\u09C7\u09B0 \u09B6\u09BF\u09B0\u09B6\u09BF\u09B0\u09BE\u09A8\u09BF \u09AD\u09BE\u09AC \u098F\u0995\u09A6\u09AE \u0995\u09AE\u09C7 \u0997\u09C7\u099B\u09C7\u0964"
       }
     ],
+    "stock": 90,
+    "sku": "ASBI-CARE-NEEM-",
+    "barcode": "880188402296",
     "video": "../assets/videos/care-neem-toothpaste-19.mp4",
     "videoFallback": "https://assets.mixkit.co/videos/48930/48930-360.mp4"
   },
@@ -898,6 +955,9 @@ var EDGE_SEED_PRODUCTS = [
         "comment": "\u0996\u09C1\u09AC\u0987 \u09B8\u09AB\u099F \u09AC\u09CD\u09B0\u09BF\u09B8\u09B2 \u0986\u09B0 \u099A\u09AE\u09CE\u0995\u09BE\u09B0 \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF\u0964"
       }
     ],
+    "stock": 45,
+    "sku": "ASBI-CARE-BAMBO",
+    "barcode": "880759465709",
     "video": "../assets/videos/care-bamboo-brush-20.mp4",
     "videoFallback": "https://assets.mixkit.co/videos/48930/48930-360.mp4"
   },
@@ -943,6 +1003,9 @@ var EDGE_SEED_PRODUCTS = [
         "comment": "\u098F\u0995\u099F\u09C1\u0993 \u099A\u09BF\u099F\u099A\u09BF\u099F\u09C7 \u09A8\u09BE, \u09A4\u09CD\u09AC\u0995 \u09A8\u09B0\u09AE \u09B0\u09BE\u0996\u09C7\u0964"
       }
     ],
+    "stock": 60,
+    "sku": "ASBI-CARE-ORGAN",
+    "barcode": "880309640480",
     "video": "../assets/videos/care-organic-lotion-21.mp4",
     "videoFallback": "https://assets.mixkit.co/videos/45160/45160-360.mp4"
   },
@@ -988,6 +1051,9 @@ var EDGE_SEED_PRODUCTS = [
         "comment": "\u09B8\u09BE\u09AC\u09BE\u09A8\u099F\u09BE \u09AE\u09C1\u0996\u09C7 \u09A6\u09BF\u09B2\u09C7 \u09A6\u09BE\u09B0\u09C1\u09A3 \u09AB\u09CD\u09B0\u09C7\u09B6 \u09B2\u09BE\u0997\u09C7\u0964"
       }
     ],
+    "stock": 95,
+    "sku": "ASBI-CARE-NEEM-",
+    "barcode": "880616423982",
     "video": "../assets/videos/care-neem-soap-22.mp4",
     "videoFallback": "https://assets.mixkit.co/videos/33705/33705-360.mp4"
   },
@@ -1027,6 +1093,9 @@ var EDGE_SEED_PRODUCTS = [
         "comment": "\u0996\u09C1\u09AC\u0987 \u09B8\u09CD\u09A8\u09BF\u0997\u09CD\u09A7 \u098F\u09AC\u0982 \u09A4\u09CD\u09AC\u0995\u09C7 \u09A6\u09CD\u09B0\u09C1\u09A4 \u09AE\u09BF\u09B6\u09C7 \u09AF\u09BE\u09DF\u0964"
       }
     ],
+    "stock": 40,
+    "sku": "ASBI-CARE-ALOEV",
+    "barcode": "880901211498",
     "video": "../assets/videos/care-aloevera-gel-23.mp4",
     "videoFallback": "https://assets.mixkit.co/videos/14626/14626-360.mp4"
   },
@@ -1072,6 +1141,9 @@ var EDGE_SEED_PRODUCTS = [
         "comment": "\u09A6\u09BE\u09A8\u09BE\u09A6\u09BE\u09A8\u09BE \u098F\u0995\u09A6\u09AE \u09AA\u09B0\u09BF\u09B7\u09CD\u0995\u09BE\u09B0 \u0993 \u09AA\u09CD\u09B0\u09BF\u09AE\u09BF\u09DF\u09BE\u09AE\u0964"
       }
     ],
+    "stock": 70,
+    "sku": "ASBI-CHIA-SEED-",
+    "barcode": "880605001351",
     "video": "../assets/videos/chia-seed-organic-24.mp4",
     "videoFallback": "https://assets.mixkit.co/videos/21867/21867-360.mp4"
   },
@@ -1117,6 +1189,9 @@ var EDGE_SEED_PRODUCTS = [
         "comment": "\u09AA\u09B0\u09BF\u099A\u09CD\u099B\u09A8\u09CD\u09A8 \u09A6\u09BE\u09A8\u09BE, \u09AD\u09BE\u09B2\u09CB \u09AE\u09BE\u09A8\u09C7\u09B0 \u09A4\u09BF\u09B8\u09BF\u0964"
       }
     ],
+    "stock": 75,
+    "sku": "ASBI-FLAX-SEED-",
+    "barcode": "880440847964",
     "video": "../assets/videos/flax-seed-organic-25.mp4",
     "videoFallback": "https://assets.mixkit.co/videos/41148/41148-360.mp4"
   },
@@ -1162,6 +1237,9 @@ var EDGE_SEED_PRODUCTS = [
         "comment": "\u09B0\u09CB\u09B8\u09CD\u099F \u0995\u09B0\u09C7 \u0996\u09C7\u09A4\u09C7 \u09A6\u09BE\u09B0\u09C1\u09A3 \u09AE\u099C\u09BE\u0964"
       }
     ],
+    "stock": 55,
+    "sku": "ASBI-PUMPKIN-SE",
+    "barcode": "880528062062",
     "video": "../assets/videos/pumpkin-seeds-26.mp4",
     "videoFallback": "https://assets.mixkit.co/videos/30835/30835-360.mp4"
   },
@@ -1207,6 +1285,9 @@ var EDGE_SEED_PRODUCTS = [
         "comment": "\u0996\u09C1\u09AC\u0987 \u09AE\u09C1\u099A\u09AE\u09C1\u099A\u09C7 \u098F\u09AC\u0982 \u099F\u09C7\u09B8\u09CD\u099F \u09AD\u09BE\u09B2\u09CB\u0964"
       }
     ],
+    "stock": 65,
+    "sku": "ASBI-SUNFLOWER-",
+    "barcode": "880201516463",
     "video": "../assets/videos/sunflower-seeds-27.mp4",
     "videoFallback": "https://assets.mixkit.co/videos/30841/30841-360.mp4"
   },
@@ -1252,6 +1333,9 @@ var EDGE_SEED_PRODUCTS = [
         "comment": "\u0996\u09C7\u099C\u09C1\u09B0\u0997\u09C1\u09B2\u09CB \u0985\u09A4\u09CD\u09AF\u09A8\u09CD\u09A4 \u09A8\u09B0\u09AE \u0993 \u09AE\u09BF\u09B7\u09CD\u099F\u09BF\u0964"
       }
     ],
+    "stock": 55,
+    "sku": "ASBI-DATES-AJWA",
+    "barcode": "880825550980",
     "video": "../assets/videos/dates-ajwa-madinah-28.mp4",
     "videoFallback": "https://assets.mixkit.co/videos/22746/22746-360.mp4"
   },
@@ -1297,6 +1381,9 @@ var EDGE_SEED_PRODUCTS = [
         "comment": "\u09AC\u09BE\u099C\u09BE\u09B0\u09C7\u09B0 \u09AA\u09CD\u09AF\u09BE\u0995\u09C7\u099F \u09AE\u09B8\u09B2\u09BE\u09B0 \u099A\u09C7\u09DF\u09C7 \u0985\u09A8\u09C7\u0995 \u09AD\u09BE\u09B2\u09CB\u0964"
       }
     ],
+    "stock": 55,
+    "sku": "ASBI-SPICES-HAL",
+    "barcode": "880690243584",
     "video": "../assets/videos/spices-haldi-morich-29.mp4",
     "videoFallback": "https://assets.mixkit.co/videos/28392/28392-360.mp4"
   },
@@ -1336,6 +1423,9 @@ var EDGE_SEED_PRODUCTS = [
         "comment": "\u0998\u09BF\u09DF\u09C7 \u09AD\u09BE\u099C\u09BE\u09B0 \u099A\u09AE\u09CE\u0995\u09BE\u09B0 \u0998\u09CD\u09B0\u09BE\u09A3 \u0986\u09B8\u09C7\u0964"
       }
     ],
+    "stock": 40,
+    "sku": "ASBI-SPICES-CUM",
+    "barcode": "880230792828",
     "video": "../assets/videos/spices-cumin-jeera-30.mp4",
     "videoFallback": "https://assets.mixkit.co/videos/34634/34634-360.mp4"
   },
@@ -1381,6 +1471,9 @@ var EDGE_SEED_PRODUCTS = [
         "comment": "\u09A6\u09BE\u09B0\u09C1\u09A3 \u09B8\u09A4\u09C7\u099C \u0998\u09CD\u09B0\u09BE\u09A3\u0964"
       }
     ],
+    "stock": 70,
+    "sku": "ASBI-TEA-SREEMA",
+    "barcode": "880634910514",
     "video": "../assets/videos/tea-sreemangal-green-31.mp4",
     "videoFallback": "https://assets.mixkit.co/videos/9267/9267-360.mp4"
   },
@@ -1426,6 +1519,9 @@ var EDGE_SEED_PRODUCTS = [
         "comment": "\u09B8\u09BF\u09B2\u09C7\u099F\u09C7\u09B0 \u099A\u09BE\u09DF\u09C7\u09B0 \u0986\u09B8\u09B2 \u09B8\u09CD\u09AC\u09BE\u09A6! \u09B2\u09BF\u0995\u09BE\u09B0 \u0985\u09A8\u09C7\u0995 \u0995\u09DC\u09BE\u0964"
       }
     ],
+    "stock": 80,
+    "sku": "ASBI-TEA-MASALA",
+    "barcode": "880673695788",
     "video": "../assets/videos/tea-masala-black-32.mp4",
     "videoFallback": "https://assets.mixkit.co/videos/9369/9369-360.mp4"
   },
@@ -1471,6 +1567,9 @@ var EDGE_SEED_PRODUCTS = [
         "comment": "\u09B8\u0995\u09BE\u09B2\u09C7 \u09B9\u09BE\u09B2\u0995\u09BE \u0997\u09B0\u09AE \u09AA\u09BE\u09A8\u09BF\u09A4\u09C7 \u09AE\u09BF\u09B6\u09BF\u09DF\u09C7 \u0996\u09BE\u0987, \u09B8\u09BE\u09B0\u09BE\u09A6\u09BF\u09A8 \u0985\u09A8\u09C7\u0995 \u098F\u09A8\u09BE\u09B0\u09CD\u099C\u09BF \u09AA\u09BE\u0987\u0964"
       }
     ],
+    "stock": 65,
+    "sku": "ASBI-SUPERFOOD-",
+    "barcode": "880481123273",
     "video": "../assets/videos/superfood-moringa-powder-33.mp4",
     "videoFallback": "https://assets.mixkit.co/videos/901/901-360.mp4"
   },
@@ -1516,6 +1615,9 @@ var EDGE_SEED_PRODUCTS = [
         "comment": "\u099A\u09BE\u0995\u09C7\u09B0 \u09AE\u09CB\u09AE \u099A\u09BF\u09AC\u09BF\u09DF\u09C7 \u0996\u09BE\u0993\u09DF\u09BE\u09B0 \u09AB\u09BF\u09B2\u099F\u09BE\u0987 \u0986\u09B2\u09BE\u09A6\u09BE! \u09A6\u09BE\u09B0\u09C1\u09A3 \u0985\u09B0\u09BF\u099C\u09BF\u09A8\u09BE\u09B2\u0964"
       }
     ],
+    "stock": 32,
+    "sku": "ASBI-HONEY-COMB",
+    "barcode": "880625288874",
     "video": "../assets/videos/honey-comb-wild-34.mp4",
     "videoFallback": "https://assets.mixkit.co/videos/46375/46375-360.mp4"
   },
@@ -1561,6 +1663,9 @@ var EDGE_SEED_PRODUCTS = [
         "comment": "\u09B0\u09BE\u09A8\u09CD\u09A8\u09BE\u09DF \u09B8\u09BE\u09A7\u09BE\u09B0\u09A3 \u09B2\u09AC\u09A3\u09C7\u09B0 \u09AC\u09A6\u09B2\u09C7 \u09AA\u09BF\u0982\u0995 \u09B8\u09B2\u09CD\u099F \u09AC\u09CD\u09AF\u09AC\u09B9\u09BE\u09B0 \u0995\u09B0\u099B\u09BF, \u09B8\u09CD\u09AC\u09BE\u09A6 \u0996\u09C1\u09AC \u09AD\u09BE\u09B2\u09CB\u0964"
       }
     ],
+    "stock": 95,
+    "sku": "ASBI-SALT-HIMAL",
+    "barcode": "880515144020",
     "video": "../assets/videos/salt-himalayan-pink-35.mp4",
     "videoFallback": "https://assets.mixkit.co/videos/28390/28390-360.mp4"
   },
@@ -1606,6 +1711,9 @@ var EDGE_SEED_PRODUCTS = [
         "comment": "\u0996\u09C7\u099C\u09C1\u09B0\u0997\u09C1\u09B2\u09CB \u0996\u09C1\u09AC \u09AB\u09CD\u09B0\u09C7\u09B6 \u0993 \u09B8\u09C1\u09B8\u09CD\u09AC\u09BE\u09A6\u09C1 \u099B\u09BF\u09B2\u0964"
       }
     ],
+    "stock": 48,
+    "sku": "ASBI-DATES-MABR",
+    "barcode": "880839194911",
     "video": "../assets/videos/dates-mabroom-saudi-36.mp4",
     "videoFallback": "https://assets.mixkit.co/videos/10424/10424-360.mp4"
   },
@@ -1645,6 +1753,9 @@ var EDGE_SEED_PRODUCTS = [
         "comment": "\u098F\u0995 \u09B8\u09BE\u09A5\u09C7 \u0996\u09BE\u0981\u099F\u09BF \u09AE\u09A7\u09C1, \u0998\u09BF \u0993 \u09B8\u09B0\u09BF\u09B7\u09BE\u09B0 \u09A4\u09C7\u09B2 \u09AA\u09C7\u09DF\u09C7 \u0985\u09A8\u09C7\u0995 \u099F\u09BE\u0995\u09BE \u09AC\u09BE\u0981\u099A\u09B2\u0964 \u09AA\u09A3\u09CD\u09AF\u09C7\u09B0 \u09AE\u09BE\u09A8 \u099F\u09AA \u09A8\u099A\u0964"
       }
     ],
+    "stock": 25,
+    "sku": "ASBI-COMBO-HEAL",
+    "barcode": "880266091373",
     "video": "../assets/videos/combo-health-pack-37.mp4",
     "videoFallback": "https://assets.mixkit.co/videos/3795/3795-720.mp4"
   },
@@ -1684,6 +1795,9 @@ var EDGE_SEED_PRODUCTS = [
         "comment": "\u09AA\u09CD\u09AF\u09BE\u0995\u09C7\u099C\u09BF\u0982 \u0986\u09B0 \u09AC\u09BE\u09A6\u09BE\u09AE\u09C7\u09B0 \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF \u09B8\u09A4\u09CD\u09AF\u09BF\u0987 \u0985\u09B8\u09BE\u09A7\u09BE\u09B0\u09A3\u0964 \u09A7\u09A8\u09CD\u09AF\u09AC\u09BE\u09A6 \u0986\u09B8\u09AC\u09BF\u09AE\u09BE\u09B0\u09CD\u099F\u0964"
       }
     ],
+    "stock": 20,
+    "sku": "ASBI-COMBO-ROYA",
+    "barcode": "880683801054",
     "video": "../assets/videos/combo-royal-nuts-38.mp4",
     "videoFallback": "https://assets.mixkit.co/videos/3796/3796-720.mp4"
   },
@@ -1729,6 +1843,9 @@ var EDGE_SEED_PRODUCTS = [
         "comment": "\u098F\u09B2\u09BE\u099A\u09C7\u09B0 \u0998\u09CD\u09B0\u09BE\u09A3 \u0985\u09B8\u09BE\u09A7\u09BE\u09B0\u09A3! \u098F\u0995\u09A6\u09AE \u09AB\u09CD\u09B0\u09C7\u09B6 \u0993 \u09AC\u09DC \u09A6\u09BE\u09A8\u09BE\u0964"
       }
     ],
+    "stock": 65,
+    "sku": "ASBI-SPICES-GRE",
+    "barcode": "880640356556",
     "video": "../assets/videos/spices-green-cardamom-31.mp4",
     "videoFallback": "https://assets.mixkit.co/videos/32058/32058-360.mp4"
   },
@@ -1753,12 +1870,30 @@ var EDGE_SEED_PRODUCTS = [
       "\u0995\u09CB\u09A8\u09CB \u0995\u09C3\u09A4\u09CD\u09B0\u09BF\u09AE \u09B0\u0999 \u09AC\u09BE \u09AB\u09CD\u09B2\u09C7\u09AD\u09BE\u09B0 \u099B\u09BE\u09DC\u09BE"
     ],
     "variants": [
-      { "size": "\u09EB\u09E6\u09E6 \u0997\u09CD\u09B0\u09BE\u09AE", "price": 1050, "originalPrice": 1170, "stock": 30 },
-      { "size": "\u09E7 \u0995\u09C7\u099C\u09BF", "price": 2050, "originalPrice": 2280, "stock": 15 }
+      {
+        "size": "\u09EB\u09E6\u09E6 \u0997\u09CD\u09B0\u09BE\u09AE",
+        "price": 1050,
+        "originalPrice": 1170,
+        "stock": 30
+      },
+      {
+        "size": "\u09E7 \u0995\u09C7\u099C\u09BF",
+        "price": 2050,
+        "originalPrice": 2280,
+        "stock": 15
+      }
     ],
     "reviews": [
-      { "name": "\u09B0\u09BE\u09B6\u09C7\u09A6\u09C1\u09B2 \u0987\u09B8\u09B2\u09BE\u09AE", "rating": 5, "date": "\u09E9 \u09A6\u09BF\u09A8 \u0986\u0997\u09C7", "comment": "\u0985\u09B8\u09BE\u09A7\u09BE\u09B0\u09A3 \u0998\u09CD\u09B0\u09BE\u09A3 \u0993 \u09A6\u09BE\u09A8\u09BE\u09A6\u09BE\u09B0 \u0996\u09BE\u0981\u099F\u09BF \u0998\u09BF\u0964" }
-    ]
+      {
+        "name": "\u09B0\u09BE\u09B6\u09C7\u09A6\u09C1\u09B2 \u0987\u09B8\u09B2\u09BE\u09AE",
+        "rating": 5,
+        "date": "\u09E9 \u09A6\u09BF\u09A8 \u0986\u0997\u09C7",
+        "comment": "\u0985\u09B8\u09BE\u09A7\u09BE\u09B0\u09A3 \u0998\u09CD\u09B0\u09BE\u09A3 \u0993 \u09A6\u09BE\u09A8\u09BE\u09A6\u09BE\u09B0 \u0996\u09BE\u0981\u099F\u09BF \u0998\u09BF\u0964"
+      }
+    ],
+    "stock": 45,
+    "sku": "ASBI-GHEE-DESHI",
+    "barcode": "880323573503"
   },
   {
     "id": "ghee-special-shahi-41",
@@ -1781,12 +1916,30 @@ var EDGE_SEED_PRODUCTS = [
       "\u09B2\u09CD\u09AF\u09BE\u09AC \u099F\u09C7\u09B8\u09CD\u099F\u09C7\u09A1 \u0993 \u09AA\u09CD\u09B0\u09BF\u099C\u09BE\u09B0\u09AD\u09C7\u099F\u09BF\u09AD \u09AE\u09C1\u0995\u09CD\u09A4"
     ],
     "variants": [
-      { "size": "\u09EB\u09E6\u09E6 \u0997\u09CD\u09B0\u09BE\u09AE", "price": 990, "originalPrice": 1125, "stock": 28 },
-      { "size": "\u09E7 \u0995\u09C7\u099C\u09BF", "price": 1920, "originalPrice": 2180, "stock": 14 }
+      {
+        "size": "\u09EB\u09E6\u09E6 \u0997\u09CD\u09B0\u09BE\u09AE",
+        "price": 990,
+        "originalPrice": 1125,
+        "stock": 28
+      },
+      {
+        "size": "\u09E7 \u0995\u09C7\u099C\u09BF",
+        "price": 1920,
+        "originalPrice": 2180,
+        "stock": 14
+      }
     ],
     "reviews": [
-      { "name": "\u09A8\u09BE\u09B8\u09BF\u09B0 \u0989\u09A6\u09CD\u09A6\u09BF\u09A8", "rating": 5, "date": "\u09EB \u09A6\u09BF\u09A8 \u0986\u0997\u09C7", "comment": "\u09AC\u09BF\u09B0\u09BF\u09DF\u09BE\u09A8\u09BF\u09A4\u09C7 \u09AC\u09CD\u09AF\u09AC\u09B9\u09BE\u09B0 \u0995\u09B0\u09C7 \u09A6\u09BE\u09B0\u09C1\u09A3 \u09B8\u09CD\u09AC\u09BE\u09A6 \u09AA\u09C7\u09DF\u09C7\u099B\u09BF\u0964" }
-    ]
+      {
+        "name": "\u09A8\u09BE\u09B8\u09BF\u09B0 \u0989\u09A6\u09CD\u09A6\u09BF\u09A8",
+        "rating": 5,
+        "date": "\u09EB \u09A6\u09BF\u09A8 \u0986\u0997\u09C7",
+        "comment": "\u09AC\u09BF\u09B0\u09BF\u09DF\u09BE\u09A8\u09BF\u09A4\u09C7 \u09AC\u09CD\u09AF\u09AC\u09B9\u09BE\u09B0 \u0995\u09B0\u09C7 \u09A6\u09BE\u09B0\u09C1\u09A3 \u09B8\u09CD\u09AC\u09BE\u09A6 \u09AA\u09C7\u09DF\u09C7\u099B\u09BF\u0964"
+      }
+    ],
+    "stock": 42,
+    "sku": "ASBI-GHEE-SPECI",
+    "barcode": "880323759039"
   },
   {
     "id": "oil-olive-extra-virgin-42",
@@ -1809,12 +1962,30 @@ var EDGE_SEED_PRODUCTS = [
       "\u0985\u09CD\u09AF\u09BE\u09A8\u09CD\u099F\u09BF\u0985\u0995\u09CD\u09B8\u09BF\u09A1\u09C7\u09A8\u09CD\u099F \u0993 \u09AD\u09BF\u099F\u09BE\u09AE\u09BF\u09A8-\u0987 \u09B8\u09AE\u09C3\u09A6\u09CD\u09A7"
     ],
     "variants": [
-      { "size": "\u09EB\u09E6\u09E6 \u09AE\u09BF\u09B2\u09BF", "price": 890, "originalPrice": 990, "stock": 35 },
-      { "size": "\u09E7 \u09B2\u09BF\u099F\u09BE\u09B0", "price": 1680, "originalPrice": 1870, "stock": 18 }
+      {
+        "size": "\u09EB\u09E6\u09E6 \u09AE\u09BF\u09B2\u09BF",
+        "price": 890,
+        "originalPrice": 990,
+        "stock": 35
+      },
+      {
+        "size": "\u09E7 \u09B2\u09BF\u099F\u09BE\u09B0",
+        "price": 1680,
+        "originalPrice": 1870,
+        "stock": 18
+      }
     ],
     "reviews": [
-      { "name": "\u09AB\u09BE\u09B0\u099C\u09BE\u09A8\u09BE \u0986\u0995\u09CD\u09A4\u09BE\u09B0", "rating": 5, "date": "\u09EA \u09A6\u09BF\u09A8 \u0986\u0997\u09C7", "comment": "\u09B8\u09BE\u09B2\u09BE\u09A6 \u0993 \u09B6\u09BF\u09B6\u09C1\u09B0 \u09AE\u09CD\u09AF\u09BE\u09B8\u09BE\u099C\u09C7\u09B0 \u099C\u09A8\u09CD\u09AF \u098F\u0995\u09A6\u09AE \u0996\u09BE\u0981\u099F\u09BF\u0964" }
-    ]
+      {
+        "name": "\u09AB\u09BE\u09B0\u099C\u09BE\u09A8\u09BE \u0986\u0995\u09CD\u09A4\u09BE\u09B0",
+        "rating": 5,
+        "date": "\u09EA \u09A6\u09BF\u09A8 \u0986\u0997\u09C7",
+        "comment": "\u09B8\u09BE\u09B2\u09BE\u09A6 \u0993 \u09B6\u09BF\u09B6\u09C1\u09B0 \u09AE\u09CD\u09AF\u09BE\u09B8\u09BE\u099C\u09C7\u09B0 \u099C\u09A8\u09CD\u09AF \u098F\u0995\u09A6\u09AE \u0996\u09BE\u0981\u099F\u09BF\u0964"
+      }
+    ],
+    "stock": 53,
+    "sku": "ASBI-OIL-OLIVE-",
+    "barcode": "880292391978"
   },
   {
     "id": "dress-panjabi-white-43",
@@ -1837,13 +2008,36 @@ var EDGE_SEED_PRODUCTS = [
       "\u0997\u09B0\u09AE\u09C7 \u09AA\u09B0\u09BE\u09B0 \u099C\u09A8\u09CD\u09AF \u0985\u09A4\u09CD\u09AF\u09A8\u09CD\u09A4 \u0986\u09B0\u09BE\u09AE\u09A6\u09BE\u09DF\u0995"
     ],
     "variants": [
-      { "size": "M (38-40)", "price": 1450, "originalPrice": 1700, "stock": 25 },
-      { "size": "L (42)", "price": 1450, "originalPrice": 1700, "stock": 30 },
-      { "size": "XL (44)", "price": 1490, "originalPrice": 1750, "stock": 20 }
+      {
+        "size": "M (38-40)",
+        "price": 1450,
+        "originalPrice": 1700,
+        "stock": 25
+      },
+      {
+        "size": "L (42)",
+        "price": 1450,
+        "originalPrice": 1700,
+        "stock": 30
+      },
+      {
+        "size": "XL (44)",
+        "price": 1490,
+        "originalPrice": 1750,
+        "stock": 20
+      }
     ],
     "reviews": [
-      { "name": "\u09A4\u09BE\u09A8\u09AD\u09C0\u09B0 \u0986\u09B9\u09AE\u09C7\u09A6", "rating": 5, "date": "\u09E8 \u09A6\u09BF\u09A8 \u0986\u0997\u09C7", "comment": "\u0995\u09BE\u09AA\u09DC\u09C7\u09B0 \u09AE\u09BE\u09A8 \u0993 \u09AB\u09BF\u099F\u09BF\u0982 \u0985\u09B8\u09BE\u09A7\u09BE\u09B0\u09A3!" }
-    ]
+      {
+        "name": "\u09A4\u09BE\u09A8\u09AD\u09C0\u09B0 \u0986\u09B9\u09AE\u09C7\u09A6",
+        "rating": 5,
+        "date": "\u09E8 \u09A6\u09BF\u09A8 \u0986\u0997\u09C7",
+        "comment": "\u0995\u09BE\u09AA\u09DC\u09C7\u09B0 \u09AE\u09BE\u09A8 \u0993 \u09AB\u09BF\u099F\u09BF\u0982 \u0985\u09B8\u09BE\u09A7\u09BE\u09B0\u09A3!"
+      }
+    ],
+    "stock": 75,
+    "sku": "ASBI-DRESS-PANJ",
+    "barcode": "880682961572"
   },
   {
     "id": "dress-panjabi-maroon-44",
@@ -1866,13 +2060,36 @@ var EDGE_SEED_PRODUCTS = [
       "\u0986\u09A7\u09C1\u09A8\u09BF\u0995 \u09B8\u09CD\u09B2\u09BF\u09AE-\u0995\u09AE\u09CD\u09AB\u09CB\u09B0\u09CD\u099F \u09AB\u09BF\u099F"
     ],
     "variants": [
-      { "size": "M (38-40)", "price": 1790, "originalPrice": 2050, "stock": 20 },
-      { "size": "L (42)", "price": 1790, "originalPrice": 2050, "stock": 25 },
-      { "size": "XL (44)", "price": 1850, "originalPrice": 2100, "stock": 18 }
+      {
+        "size": "M (38-40)",
+        "price": 1790,
+        "originalPrice": 2050,
+        "stock": 20
+      },
+      {
+        "size": "L (42)",
+        "price": 1790,
+        "originalPrice": 2050,
+        "stock": 25
+      },
+      {
+        "size": "XL (44)",
+        "price": 1850,
+        "originalPrice": 2100,
+        "stock": 18
+      }
     ],
     "reviews": [
-      { "name": "\u09B8\u09BE\u0995\u09BF\u09AC\u09C1\u09B2 \u09B9\u09BE\u09B8\u09BE\u09A8", "rating": 5, "date": "\u09EA \u09A6\u09BF\u09A8 \u0986\u0997\u09C7", "comment": "\u0989\u09CE\u09B8\u09AC\u09C7 \u09AA\u09B0\u09BE\u09B0 \u099C\u09A8\u09CD\u09AF \u09A6\u09BE\u09B0\u09C1\u09A3 \u098F\u0995\u099F\u09BF \u09AA\u09BE\u099E\u09CD\u099C\u09BE\u09AC\u09BF\u0964" }
-    ]
+      {
+        "name": "\u09B8\u09BE\u0995\u09BF\u09AC\u09C1\u09B2 \u09B9\u09BE\u09B8\u09BE\u09A8",
+        "rating": 5,
+        "date": "\u09EA \u09A6\u09BF\u09A8 \u0986\u0997\u09C7",
+        "comment": "\u0989\u09CE\u09B8\u09AC\u09C7 \u09AA\u09B0\u09BE\u09B0 \u099C\u09A8\u09CD\u09AF \u09A6\u09BE\u09B0\u09C1\u09A3 \u098F\u0995\u099F\u09BF \u09AA\u09BE\u099E\u09CD\u099C\u09BE\u09AC\u09BF\u0964"
+      }
+    ],
+    "stock": 63,
+    "sku": "ASBI-DRESS-PANJ",
+    "barcode": "880549426213"
   },
   {
     "id": "dress-panjabi-navy-45",
@@ -1895,13 +2112,36 @@ var EDGE_SEED_PRODUCTS = [
       "\u09AF\u09C7\u0995\u09CB\u09A8\u09CB \u0995\u09CD\u09AF\u09BE\u099C\u09C1\u09DF\u09BE\u09B2 \u09AC\u09BE \u09AB\u09B0\u09AE\u09BE\u09B2 \u0985\u09A8\u09C1\u09B7\u09CD\u09A0\u09BE\u09A8\u09C7 \u09AE\u09BE\u09A8\u09BE\u09A8\u09B8\u0987"
     ],
     "variants": [
-      { "size": "M (38-40)", "price": 1650, "originalPrice": 1940, "stock": 24 },
-      { "size": "L (42)", "price": 1650, "originalPrice": 1940, "stock": 28 },
-      { "size": "XL (44)", "price": 1690, "originalPrice": 1990, "stock": 15 }
+      {
+        "size": "M (38-40)",
+        "price": 1650,
+        "originalPrice": 1940,
+        "stock": 24
+      },
+      {
+        "size": "L (42)",
+        "price": 1650,
+        "originalPrice": 1940,
+        "stock": 28
+      },
+      {
+        "size": "XL (44)",
+        "price": 1690,
+        "originalPrice": 1990,
+        "stock": 15
+      }
     ],
     "reviews": [
-      { "name": "\u09A8\u09BE\u0988\u09AE\u09C1\u09B0 \u09B0\u09B9\u09AE\u09BE\u09A8", "rating": 5, "date": "\u09E7 \u09B8\u09AA\u09CD\u09A4\u09BE\u09B9 \u0986\u0997\u09C7", "comment": "\u0995\u09BE\u09B2\u09BE\u09B0\u099F\u09BE \u098F\u0995\u09A6\u09AE \u099B\u09AC\u09BF\u09B0 \u09AE\u09A4\u09CB\u0987 \u09B8\u09C1\u09A8\u09CD\u09A6\u09B0\u0964" }
-    ]
+      {
+        "name": "\u09A8\u09BE\u0988\u09AE\u09C1\u09B0 \u09B0\u09B9\u09AE\u09BE\u09A8",
+        "rating": 5,
+        "date": "\u09E7 \u09B8\u09AA\u09CD\u09A4\u09BE\u09B9 \u0986\u0997\u09C7",
+        "comment": "\u0995\u09BE\u09B2\u09BE\u09B0\u099F\u09BE \u098F\u0995\u09A6\u09AE \u099B\u09AC\u09BF\u09B0 \u09AE\u09A4\u09CB\u0987 \u09B8\u09C1\u09A8\u09CD\u09A6\u09B0\u0964"
+      }
+    ],
+    "stock": 67,
+    "sku": "ASBI-DRESS-PANJ",
+    "barcode": "880981976642"
   },
   {
     "id": "dress-panjabi-ivory-46",
@@ -1926,13 +2166,36 @@ var EDGE_SEED_PRODUCTS = [
       "\u0985\u09AB\u09BF\u09B8 \u09AC\u09BE \u09A6\u09BE\u0993\u09DF\u09BE\u09A4\u09C7\u09B0 \u099C\u09A8\u09CD\u09AF \u09AA\u09BE\u09B0\u09AB\u09C7\u0995\u09CD\u099F"
     ],
     "variants": [
-      { "size": "M (38-40)", "price": 1850, "originalPrice": 2050, "stock": 18 },
-      { "size": "L (42)", "price": 1850, "originalPrice": 2050, "stock": 22 },
-      { "size": "XL (44)", "price": 1890, "originalPrice": 2100, "stock": 14 }
+      {
+        "size": "M (38-40)",
+        "price": 1850,
+        "originalPrice": 2050,
+        "stock": 18
+      },
+      {
+        "size": "L (42)",
+        "price": 1850,
+        "originalPrice": 2050,
+        "stock": 22
+      },
+      {
+        "size": "XL (44)",
+        "price": 1890,
+        "originalPrice": 2100,
+        "stock": 14
+      }
     ],
     "reviews": [
-      { "name": "\u099C\u09BE\u09B9\u09BF\u09A6\u09C1\u09B2 \u0987\u09B8\u09B2\u09BE\u09AE", "rating": 5, "date": "\u09E9 \u09A6\u09BF\u09A8 \u0986\u0997\u09C7", "comment": "\u09B2\u09BF\u09A8\u09C7\u09A8 \u0995\u09BE\u09AA\u09DC \u09B9\u0993\u09DF\u09BE\u09DF \u09AA\u09B0\u09C7 \u0996\u09C1\u09AC \u0986\u09B0\u09BE\u09AE\u0964" }
-    ]
+      {
+        "name": "\u099C\u09BE\u09B9\u09BF\u09A6\u09C1\u09B2 \u0987\u09B8\u09B2\u09BE\u09AE",
+        "rating": 5,
+        "date": "\u09E9 \u09A6\u09BF\u09A8 \u0986\u0997\u09C7",
+        "comment": "\u09B2\u09BF\u09A8\u09C7\u09A8 \u0995\u09BE\u09AA\u09DC \u09B9\u0993\u09DF\u09BE\u09DF \u09AA\u09B0\u09C7 \u0996\u09C1\u09AC \u0986\u09B0\u09BE\u09AE\u0964"
+      }
+    ],
+    "stock": 54,
+    "sku": "ASBI-DRESS-PANJ",
+    "barcode": "880408686940"
   },
   {
     "id": "dress-panjabi-black-47",
@@ -1957,13 +2220,36 @@ var EDGE_SEED_PRODUCTS = [
       "\u09B0\u0999 \u09AB\u09CD\u09AF\u09BE\u0995\u09BE\u09B8\u09C7 \u09B9\u09DF \u09A8\u09BE"
     ],
     "variants": [
-      { "size": "M (38-40)", "price": 1590, "originalPrice": 1850, "stock": 26 },
-      { "size": "L (42)", "price": 1590, "originalPrice": 1850, "stock": 30 },
-      { "size": "XL (44)", "price": 1650, "originalPrice": 1920, "stock": 18 }
+      {
+        "size": "M (38-40)",
+        "price": 1590,
+        "originalPrice": 1850,
+        "stock": 26
+      },
+      {
+        "size": "L (42)",
+        "price": 1590,
+        "originalPrice": 1850,
+        "stock": 30
+      },
+      {
+        "size": "XL (44)",
+        "price": 1650,
+        "originalPrice": 1920,
+        "stock": 18
+      }
     ],
     "reviews": [
-      { "name": "\u0986\u09B6\u09B0\u09BE\u09AB\u09C1\u09B2 \u0986\u09B2\u09AE", "rating": 5, "date": "\u09E8 \u09A6\u09BF\u09A8 \u0986\u0997\u09C7", "comment": "\u09AB\u09BF\u099F\u09BF\u0982 \u098F\u0995\u09A6\u09AE \u09AA\u09BE\u09B0\u09AB\u09C7\u0995\u09CD\u099F \u09B9\u09DF\u09C7\u099B\u09C7\u0964" }
-    ]
+      {
+        "name": "\u0986\u09B6\u09B0\u09BE\u09AB\u09C1\u09B2 \u0986\u09B2\u09AE",
+        "rating": 5,
+        "date": "\u09E8 \u09A6\u09BF\u09A8 \u0986\u0997\u09C7",
+        "comment": "\u09AB\u09BF\u099F\u09BF\u0982 \u098F\u0995\u09A6\u09AE \u09AA\u09BE\u09B0\u09AB\u09C7\u0995\u09CD\u099F \u09B9\u09DF\u09C7\u099B\u09C7\u0964"
+      }
+    ],
+    "stock": 74,
+    "sku": "ASBI-DRESS-PANJ",
+    "barcode": "880989603791"
   },
   {
     "id": "dress-shirt-white-formal-48",
@@ -1988,13 +2274,36 @@ var EDGE_SEED_PRODUCTS = [
       "\u098F\u0995\u09CD\u09B8\u09AA\u09CB\u09B0\u09CD\u099F \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF \u099F\u09C7\u0987\u09B2\u09B0\u09BF\u0982"
     ],
     "variants": [
-      { "size": "M (39)", "price": 1250, "originalPrice": 1470, "stock": 32 },
-      { "size": "L (41)", "price": 1250, "originalPrice": 1470, "stock": 28 },
-      { "size": "XL (43)", "price": 1290, "originalPrice": 1520, "stock": 20 }
+      {
+        "size": "M (39)",
+        "price": 1250,
+        "originalPrice": 1470,
+        "stock": 32
+      },
+      {
+        "size": "L (41)",
+        "price": 1250,
+        "originalPrice": 1470,
+        "stock": 28
+      },
+      {
+        "size": "XL (43)",
+        "price": 1290,
+        "originalPrice": 1520,
+        "stock": 20
+      }
     ],
     "reviews": [
-      { "name": "\u0987\u09AE\u09B0\u09BE\u09A8 \u09B9\u09CB\u09B8\u09C7\u09A8", "rating": 5, "date": "\u09E9 \u09A6\u09BF\u09A8 \u0986\u0997\u09C7", "comment": "\u0985\u09AB\u09BF\u09B8\u09C7\u09B0 \u099C\u09A8\u09CD\u09AF \u09A6\u09BE\u09B0\u09C1\u09A3 \u09B6\u09BE\u09B0\u09CD\u099F\u0964" }
-    ]
+      {
+        "name": "\u0987\u09AE\u09B0\u09BE\u09A8 \u09B9\u09CB\u09B8\u09C7\u09A8",
+        "rating": 5,
+        "date": "\u09E9 \u09A6\u09BF\u09A8 \u0986\u0997\u09C7",
+        "comment": "\u0985\u09AB\u09BF\u09B8\u09C7\u09B0 \u099C\u09A8\u09CD\u09AF \u09A6\u09BE\u09B0\u09C1\u09A3 \u09B6\u09BE\u09B0\u09CD\u099F\u0964"
+      }
+    ],
+    "stock": 80,
+    "sku": "ASBI-DRESS-SHIR",
+    "barcode": "880579805257"
   },
   {
     "id": "dress-shirt-oxford-blue-49",
@@ -2017,13 +2326,36 @@ var EDGE_SEED_PRODUCTS = [
       "\u099F\u09C7\u0995\u09B8\u0987 \u098F\u09AC\u0982 \u0986\u09B0\u09BE\u09AE\u09A6\u09BE\u09DF\u0995"
     ],
     "variants": [
-      { "size": "M", "price": 1190, "originalPrice": 1350, "stock": 30 },
-      { "size": "L", "price": 1190, "originalPrice": 1350, "stock": 25 },
-      { "size": "XL", "price": 1250, "originalPrice": 1420, "stock": 18 }
+      {
+        "size": "M",
+        "price": 1190,
+        "originalPrice": 1350,
+        "stock": 30
+      },
+      {
+        "size": "L",
+        "price": 1190,
+        "originalPrice": 1350,
+        "stock": 25
+      },
+      {
+        "size": "XL",
+        "price": 1250,
+        "originalPrice": 1420,
+        "stock": 18
+      }
     ],
     "reviews": [
-      { "name": "\u09AB\u09BE\u09B9\u09BE\u09A6 \u0995\u09B0\u09BF\u09AE", "rating": 5, "date": "\u09EC \u09A6\u09BF\u09A8 \u0986\u0997\u09C7", "comment": "\u0995\u09BE\u09AA\u09DC\u099F\u09BE \u09AC\u09C7\u09B6 \u09AE\u09CB\u099F\u09BE \u0993 \u099F\u09C7\u0995\u09B8\u0987\u0964" }
-    ]
+      {
+        "name": "\u09AB\u09BE\u09B9\u09BE\u09A6 \u0995\u09B0\u09BF\u09AE",
+        "rating": 5,
+        "date": "\u09EC \u09A6\u09BF\u09A8 \u0986\u0997\u09C7",
+        "comment": "\u0995\u09BE\u09AA\u09DC\u099F\u09BE \u09AC\u09C7\u09B6 \u09AE\u09CB\u099F\u09BE \u0993 \u099F\u09C7\u0995\u09B8\u0987\u0964"
+      }
+    ],
+    "stock": 73,
+    "sku": "ASBI-DRESS-SHIR",
+    "barcode": "880943471973"
   },
   {
     "id": "dress-shirt-check-casual-50",
@@ -2046,13 +2378,36 @@ var EDGE_SEED_PRODUCTS = [
       "\u09B0\u0999 \u0993 \u09B8\u09BE\u0987\u099C \u0997\u09CD\u09AF\u09BE\u09B0\u09BE\u09A8\u09CD\u099F\u09BF"
     ],
     "variants": [
-      { "size": "M", "price": 1090, "originalPrice": 1280, "stock": 35 },
-      { "size": "L", "price": 1090, "originalPrice": 1280, "stock": 30 },
-      { "size": "XL", "price": 1150, "originalPrice": 1350, "stock": 20 }
+      {
+        "size": "M",
+        "price": 1090,
+        "originalPrice": 1280,
+        "stock": 35
+      },
+      {
+        "size": "L",
+        "price": 1090,
+        "originalPrice": 1280,
+        "stock": 30
+      },
+      {
+        "size": "XL",
+        "price": 1150,
+        "originalPrice": 1350,
+        "stock": 20
+      }
     ],
     "reviews": [
-      { "name": "\u09B8\u09CC\u09B0\u09AD \u09AE\u09BF\u09DF\u09BE", "rating": 5, "date": "\u09EA \u09A6\u09BF\u09A8 \u0986\u0997\u09C7", "comment": "\u09A6\u09BE\u09AE\u09C7\u09B0 \u09A4\u09C1\u09B2\u09A8\u09BE\u09DF \u09A6\u09BE\u09B0\u09C1\u09A3 \u09AE\u09BE\u09A8\u0964" }
-    ]
+      {
+        "name": "\u09B8\u09CC\u09B0\u09AD \u09AE\u09BF\u09DF\u09BE",
+        "rating": 5,
+        "date": "\u09EA \u09A6\u09BF\u09A8 \u0986\u0997\u09C7",
+        "comment": "\u09A6\u09BE\u09AE\u09C7\u09B0 \u09A4\u09C1\u09B2\u09A8\u09BE\u09DF \u09A6\u09BE\u09B0\u09C1\u09A3 \u09AE\u09BE\u09A8\u0964"
+      }
+    ],
+    "stock": 85,
+    "sku": "ASBI-DRESS-SHIR",
+    "barcode": "880951474502"
   },
   {
     "id": "dress-shirt-linen-olive-51",
@@ -2075,13 +2430,36 @@ var EDGE_SEED_PRODUCTS = [
       "\u09B8\u09CD\u09AE\u09BE\u09B0\u09CD\u099F \u0995\u09CD\u09AF\u09BE\u099C\u09C1\u09AF\u09BC\u09BE\u09B2 \u09B8\u09CD\u099F\u09BE\u0987\u09B2"
     ],
     "variants": [
-      { "size": "M", "price": 1350, "originalPrice": 1500, "stock": 22 },
-      { "size": "L", "price": 1350, "originalPrice": 1500, "stock": 26 },
-      { "size": "XL", "price": 1390, "originalPrice": 1550, "stock": 15 }
+      {
+        "size": "M",
+        "price": 1350,
+        "originalPrice": 1500,
+        "stock": 22
+      },
+      {
+        "size": "L",
+        "price": 1350,
+        "originalPrice": 1500,
+        "stock": 26
+      },
+      {
+        "size": "XL",
+        "price": 1390,
+        "originalPrice": 1550,
+        "stock": 15
+      }
     ],
     "reviews": [
-      { "name": "\u0986\u09B0\u09BF\u09AB \u099A\u09CC\u09A7\u09C1\u09B0\u09C0", "rating": 5, "date": "\u09E7 \u09B8\u09AA\u09CD\u09A4\u09BE\u09B9 \u0986\u0997\u09C7", "comment": "\u0997\u09B0\u09AE\u09C7 \u09AA\u09B0\u09BE\u09B0 \u099C\u09A8\u09CD\u09AF \u09B8\u09C7\u09B0\u09BE \u09B6\u09BE\u09B0\u09CD\u099F\u0964" }
-    ]
+      {
+        "name": "\u0986\u09B0\u09BF\u09AB \u099A\u09CC\u09A7\u09C1\u09B0\u09C0",
+        "rating": 5,
+        "date": "\u09E7 \u09B8\u09AA\u09CD\u09A4\u09BE\u09B9 \u0986\u0997\u09C7",
+        "comment": "\u0997\u09B0\u09AE\u09C7 \u09AA\u09B0\u09BE\u09B0 \u099C\u09A8\u09CD\u09AF \u09B8\u09C7\u09B0\u09BE \u09B6\u09BE\u09B0\u09CD\u099F\u0964"
+      }
+    ],
+    "stock": 63,
+    "sku": "ASBI-DRESS-SHIR",
+    "barcode": "880541300349"
   },
   {
     "id": "dress-shirt-denim-52",
@@ -2104,13 +2482,36 @@ var EDGE_SEED_PRODUCTS = [
       "\u09B8\u09AC \u098B\u09A4\u09C1\u09A4\u09C7 \u09AA\u09B0\u09BE\u09B0 \u0989\u09AA\u09AF\u09CB\u0997\u09C0"
     ],
     "variants": [
-      { "size": "M", "price": 1420, "originalPrice": 1620, "stock": 24 },
-      { "size": "L", "price": 1420, "originalPrice": 1620, "stock": 24 },
-      { "size": "XL", "price": 1480, "originalPrice": 1680, "stock": 16 }
+      {
+        "size": "M",
+        "price": 1420,
+        "originalPrice": 1620,
+        "stock": 24
+      },
+      {
+        "size": "L",
+        "price": 1420,
+        "originalPrice": 1620,
+        "stock": 24
+      },
+      {
+        "size": "XL",
+        "price": 1480,
+        "originalPrice": 1680,
+        "stock": 16
+      }
     ],
     "reviews": [
-      { "name": "\u09B0\u09BE\u0995\u09BF\u09AC\u09C1\u09B2 \u0987\u09B8\u09B2\u09BE\u09AE", "rating": 5, "date": "\u09EB \u09A6\u09BF\u09A8 \u0986\u0997\u09C7", "comment": "\u09A1\u09C7\u09A8\u09BF\u09AE\u09C7\u09B0 \u09B8\u09AB\u099F\u09A8\u09C7\u09B8 \u0993 \u09AB\u09BF\u09A8\u09BF\u09B6\u09BF\u0982 \u0996\u09C1\u09AC \u09B8\u09C1\u09A8\u09CD\u09A6\u09B0\u0964" }
-    ]
+      {
+        "name": "\u09B0\u09BE\u0995\u09BF\u09AC\u09C1\u09B2 \u0987\u09B8\u09B2\u09BE\u09AE",
+        "rating": 5,
+        "date": "\u09EB \u09A6\u09BF\u09A8 \u0986\u0997\u09C7",
+        "comment": "\u09A1\u09C7\u09A8\u09BF\u09AE\u09C7\u09B0 \u09B8\u09AB\u099F\u09A8\u09C7\u09B8 \u0993 \u09AB\u09BF\u09A8\u09BF\u09B6\u09BF\u0982 \u0996\u09C1\u09AC \u09B8\u09C1\u09A8\u09CD\u09A6\u09B0\u0964"
+      }
+    ],
+    "stock": 64,
+    "sku": "ASBI-DRESS-SHIR",
+    "barcode": "880772984715"
   },
   {
     "id": "dress-saree-jamdani-53",
@@ -2133,11 +2534,24 @@ var EDGE_SEED_PRODUCTS = [
       "\u09B9\u09BE\u09B2\u0995\u09BE \u0993 \u09B8\u09BE\u09B0\u09BE\u09A6\u09BF\u09A8 \u09AA\u09B0\u09BE\u09B0 \u099C\u09A8\u09CD\u09AF \u0986\u09B0\u09BE\u09AE\u09A6\u09BE\u09DF\u0995"
     ],
     "variants": [
-      { "size": "\u09E7\u09E8 \u09B9\u09BE\u09A4 (\u09AC\u09CD\u09B2\u09BE\u0989\u099C \u09AA\u09BF\u09B8 \u09B8\u09B9)", "price": 3200, "originalPrice": 3760, "stock": 15 }
+      {
+        "size": "\u09E7\u09E8 \u09B9\u09BE\u09A4 (\u09AC\u09CD\u09B2\u09BE\u0989\u099C \u09AA\u09BF\u09B8 \u09B8\u09B9)",
+        "price": 3200,
+        "originalPrice": 3760,
+        "stock": 15
+      }
     ],
     "reviews": [
-      { "name": "\u09A4\u09BE\u09B8\u09A8\u09BF\u09AE \u099C\u09BE\u09A8\u09CD\u09A8\u09BE\u09A4", "rating": 5, "date": "\u09E8 \u09A6\u09BF\u09A8 \u0986\u0997\u09C7", "comment": "\u09B6\u09BE\u09DC\u09BF\u099F\u09BE \u09B9\u09BE\u09A4\u09C7 \u09AA\u09BE\u0993\u09DF\u09BE\u09B0 \u09AA\u09B0 \u09AE\u09A8 \u09AD\u09B0\u09C7 \u0997\u09C7\u099B\u09C7, \u098F\u0995\u09A6\u09AE \u09A8\u09BF\u0996\u09C1\u0981\u09A4 \u0995\u09BE\u099C\u0964" }
-    ]
+      {
+        "name": "\u09A4\u09BE\u09B8\u09A8\u09BF\u09AE \u099C\u09BE\u09A8\u09CD\u09A8\u09BE\u09A4",
+        "rating": 5,
+        "date": "\u09E8 \u09A6\u09BF\u09A8 \u0986\u0997\u09C7",
+        "comment": "\u09B6\u09BE\u09DC\u09BF\u099F\u09BE \u09B9\u09BE\u09A4\u09C7 \u09AA\u09BE\u0993\u09DF\u09BE\u09B0 \u09AA\u09B0 \u09AE\u09A8 \u09AD\u09B0\u09C7 \u0997\u09C7\u099B\u09C7, \u098F\u0995\u09A6\u09AE \u09A8\u09BF\u0996\u09C1\u0981\u09A4 \u0995\u09BE\u099C\u0964"
+      }
+    ],
+    "stock": 15,
+    "sku": "ASBI-DRESS-SARE",
+    "barcode": "880526739747"
   },
   {
     "id": "dress-saree-silk-54",
@@ -2160,11 +2574,24 @@ var EDGE_SEED_PRODUCTS = [
       "\u0989\u09AA\u09B9\u09BE\u09B0 \u09A6\u09C7\u0993\u09DF\u09BE\u09B0 \u099C\u09A8\u09CD\u09AF \u09AA\u09CD\u09B0\u09BF\u09AE\u09BF\u09DF\u09BE\u09AE \u09AC\u0995\u09CD\u09B8 \u09AA\u09CD\u09AF\u09BE\u0995\u09C7\u099C\u09BF\u0982"
     ],
     "variants": [
-      { "size": "\u09E7\u09E8 \u09B9\u09BE\u09A4 (\u09AC\u09CD\u09B2\u09BE\u0989\u099C \u09AA\u09BF\u09B8 \u09B8\u09B9)", "price": 3850, "originalPrice": 4480, "stock": 12 }
+      {
+        "size": "\u09E7\u09E8 \u09B9\u09BE\u09A4 (\u09AC\u09CD\u09B2\u09BE\u0989\u099C \u09AA\u09BF\u09B8 \u09B8\u09B9)",
+        "price": 3850,
+        "originalPrice": 4480,
+        "stock": 12
+      }
     ],
     "reviews": [
-      { "name": "\u09A8\u09C1\u09B8\u09B0\u09BE\u09A4 \u099C\u09BE\u09B9\u09BE\u09A8", "rating": 5, "date": "\u09EA \u09A6\u09BF\u09A8 \u0986\u0997\u09C7", "comment": "\u09AC\u09BF\u09DF\u09C7\u09B0 \u09A6\u09BE\u0993\u09DF\u09BE\u09A4\u09C7 \u09AA\u09B0\u09C7\u099B\u09BF\u09B2\u09BE\u09AE, \u09B8\u09AC\u09BE\u0987 \u0996\u09C1\u09AC \u09AA\u09CD\u09B0\u09B6\u0982\u09B8\u09BE \u0995\u09B0\u09C7\u099B\u09C7\u0964" }
-    ]
+      {
+        "name": "\u09A8\u09C1\u09B8\u09B0\u09BE\u09A4 \u099C\u09BE\u09B9\u09BE\u09A8",
+        "rating": 5,
+        "date": "\u09EA \u09A6\u09BF\u09A8 \u0986\u0997\u09C7",
+        "comment": "\u09AC\u09BF\u09DF\u09C7\u09B0 \u09A6\u09BE\u0993\u09DF\u09BE\u09A4\u09C7 \u09AA\u09B0\u09C7\u099B\u09BF\u09B2\u09BE\u09AE, \u09B8\u09AC\u09BE\u0987 \u0996\u09C1\u09AC \u09AA\u09CD\u09B0\u09B6\u0982\u09B8\u09BE \u0995\u09B0\u09C7\u099B\u09C7\u0964"
+      }
+    ],
+    "stock": 12,
+    "sku": "ASBI-DRESS-SARE",
+    "barcode": "880640046410"
   },
   {
     "id": "dress-kurti-cotton-55",
@@ -2187,13 +2614,36 @@ var EDGE_SEED_PRODUCTS = [
       "\u0997\u09B0\u09AE\u09C7 \u0985\u09A4\u09CD\u09AF\u09A8\u09CD\u09A4 \u0986\u09B0\u09BE\u09AE\u09A6\u09BE\u09DF\u0995"
     ],
     "variants": [
-      { "size": "M (38)", "price": 1290, "originalPrice": 1465, "stock": 25 },
-      { "size": "L (40)", "price": 1290, "originalPrice": 1465, "stock": 28 },
-      { "size": "XL (42)", "price": 1350, "originalPrice": 1530, "stock": 18 }
+      {
+        "size": "M (38)",
+        "price": 1290,
+        "originalPrice": 1465,
+        "stock": 25
+      },
+      {
+        "size": "L (40)",
+        "price": 1290,
+        "originalPrice": 1465,
+        "stock": 28
+      },
+      {
+        "size": "XL (42)",
+        "price": 1350,
+        "originalPrice": 1530,
+        "stock": 18
+      }
     ],
     "reviews": [
-      { "name": "\u09AE\u09C7\u09B9\u099C\u09BE\u09AC\u09BF\u09A8 \u09B0\u09B9\u09AE\u09BE\u09A8", "rating": 5, "date": "\u09E9 \u09A6\u09BF\u09A8 \u0986\u0997\u09C7", "comment": "\u0995\u09BE\u09AA\u09DC \u0993 \u098F\u09AE\u09AC\u09CD\u09B0\u09AF\u09BC\u09A1\u09BE\u09B0\u09BF \u0996\u09C1\u09AC\u0987 \u09B8\u09C1\u09A8\u09CD\u09A6\u09B0\u0964" }
-    ]
+      {
+        "name": "\u09AE\u09C7\u09B9\u099C\u09BE\u09AC\u09BF\u09A8 \u09B0\u09B9\u09AE\u09BE\u09A8",
+        "rating": 5,
+        "date": "\u09E9 \u09A6\u09BF\u09A8 \u0986\u0997\u09C7",
+        "comment": "\u0995\u09BE\u09AA\u09DC \u0993 \u098F\u09AE\u09AC\u09CD\u09B0\u09AF\u09BC\u09A1\u09BE\u09B0\u09BF \u0996\u09C1\u09AC\u0987 \u09B8\u09C1\u09A8\u09CD\u09A6\u09B0\u0964"
+      }
+    ],
+    "stock": 71,
+    "sku": "ASBI-DRESS-KURT",
+    "barcode": "880763285329"
   },
   {
     "id": "dress-salwar-3piece-56",
@@ -2216,12 +2666,30 @@ var EDGE_SEED_PRODUCTS = [
       "\u09B0\u0999 \u0993\u09A0\u09BE \u09AC\u09BE \u09B8\u0999\u09CD\u0995\u09C1\u099A\u09BF\u09A4 \u09B9\u0993\u09DF\u09BE\u09B0 \u09AD\u09DF \u09A8\u09C7\u0987"
     ],
     "variants": [
-      { "size": "Free Size (Unstitched)", "price": 2150, "originalPrice": 2530, "stock": 30 },
-      { "size": "Stitched (L / 40)", "price": 2450, "originalPrice": 2880, "stock": 18 }
+      {
+        "size": "Free Size (Unstitched)",
+        "price": 2150,
+        "originalPrice": 2530,
+        "stock": 30
+      },
+      {
+        "size": "Stitched (L / 40)",
+        "price": 2450,
+        "originalPrice": 2880,
+        "stock": 18
+      }
     ],
     "reviews": [
-      { "name": "\u09B8\u09BE\u09A6\u09BF\u09DF\u09BE \u0987\u09B8\u09B2\u09BE\u09AE", "rating": 5, "date": "\u09E8 \u09A6\u09BF\u09A8 \u0986\u0997\u09C7", "comment": "\u0993\u09DC\u09A8\u09BE \u0986\u09B0 \u0995\u09BE\u09AE\u09BF\u099C\u09C7\u09B0 \u09AA\u09CD\u09B0\u09BF\u09A8\u09CD\u099F \u0985\u09B8\u09BE\u09A7\u09BE\u09B0\u09A3\u0964" }
-    ]
+      {
+        "name": "\u09B8\u09BE\u09A6\u09BF\u09DF\u09BE \u0987\u09B8\u09B2\u09BE\u09AE",
+        "rating": 5,
+        "date": "\u09E8 \u09A6\u09BF\u09A8 \u0986\u0997\u09C7",
+        "comment": "\u0993\u09DC\u09A8\u09BE \u0986\u09B0 \u0995\u09BE\u09AE\u09BF\u099C\u09C7\u09B0 \u09AA\u09CD\u09B0\u09BF\u09A8\u09CD\u099F \u0985\u09B8\u09BE\u09A7\u09BE\u09B0\u09A3\u0964"
+      }
+    ],
+    "stock": 48,
+    "sku": "ASBI-DRESS-SALW",
+    "barcode": "880714410888"
   },
   {
     "id": "dress-abaya-modest-57",
@@ -2244,13 +2712,36 @@ var EDGE_SEED_PRODUCTS = [
       "\u09B8\u09B9\u099C\u09C7 \u09AD\u09BE\u0981\u099C \u09AA\u09DC\u09C7 \u09A8\u09BE \u0993 \u09A7\u09CB\u09DF\u09BE \u09B8\u09B9\u099C"
     ],
     "variants": [
-      { "size": "52 (M)", "price": 2450, "originalPrice": 2850, "stock": 22 },
-      { "size": "54 (L)", "price": 2450, "originalPrice": 2850, "stock": 25 },
-      { "size": "56 (XL)", "price": 2450, "originalPrice": 2850, "stock": 18 }
+      {
+        "size": "52 (M)",
+        "price": 2450,
+        "originalPrice": 2850,
+        "stock": 22
+      },
+      {
+        "size": "54 (L)",
+        "price": 2450,
+        "originalPrice": 2850,
+        "stock": 25
+      },
+      {
+        "size": "56 (XL)",
+        "price": 2450,
+        "originalPrice": 2850,
+        "stock": 18
+      }
     ],
     "reviews": [
-      { "name": "\u0986\u09DF\u09C7\u09B6\u09BE \u09B8\u09BF\u09A6\u09CD\u09A6\u09BF\u0995\u09BE", "rating": 5, "date": "\u09E7 \u09A6\u09BF\u09A8 \u0986\u0997\u09C7", "comment": "\u0995\u09BE\u09AA\u09DC\u099F\u09BE \u0996\u09C1\u09AC\u0987 \u09B8\u09AB\u099F \u098F\u09AC\u0982 \u09AB\u09B2\u09BF\u0982 \u09A6\u09BE\u09B0\u09C1\u09A3\u0964" }
-    ]
+      {
+        "name": "\u0986\u09DF\u09C7\u09B6\u09BE \u09B8\u09BF\u09A6\u09CD\u09A6\u09BF\u0995\u09BE",
+        "rating": 5,
+        "date": "\u09E7 \u09A6\u09BF\u09A8 \u0986\u0997\u09C7",
+        "comment": "\u0995\u09BE\u09AA\u09DC\u099F\u09BE \u0996\u09C1\u09AC\u0987 \u09B8\u09AB\u099F \u098F\u09AC\u0982 \u09AB\u09B2\u09BF\u0982 \u09A6\u09BE\u09B0\u09C1\u09A3\u0964"
+      }
+    ],
+    "stock": 65,
+    "sku": "ASBI-DRESS-ABAY",
+    "barcode": "880933121477"
   },
   {
     "id": "dress-shoes-red-sneaker-58",
@@ -2275,14 +2766,42 @@ var EDGE_SEED_PRODUCTS = [
       "\u09B0\u09BE\u09A8\u09BF\u0982 \u0993 \u0995\u09CD\u09AF\u09BE\u099C\u09C1\u09AF\u09BC\u09BE\u09B2 \u09AC\u09CD\u09AF\u09AC\u09B9\u09BE\u09B0\u09C7\u09B0 \u099C\u09A8\u09CD\u09AF \u0986\u09A6\u09B0\u09CD\u09B6"
     ],
     "variants": [
-      { "size": "40", "price": 2250, "originalPrice": 2750, "stock": 18 },
-      { "size": "41", "price": 2250, "originalPrice": 2750, "stock": 24 },
-      { "size": "42", "price": 2250, "originalPrice": 2750, "stock": 25 },
-      { "size": "43", "price": 2250, "originalPrice": 2750, "stock": 15 }
+      {
+        "size": "40",
+        "price": 2250,
+        "originalPrice": 2750,
+        "stock": 18
+      },
+      {
+        "size": "41",
+        "price": 2250,
+        "originalPrice": 2750,
+        "stock": 24
+      },
+      {
+        "size": "42",
+        "price": 2250,
+        "originalPrice": 2750,
+        "stock": 25
+      },
+      {
+        "size": "43",
+        "price": 2250,
+        "originalPrice": 2750,
+        "stock": 15
+      }
     ],
     "reviews": [
-      { "name": "\u09B8\u09BE\u09AC\u09CD\u09AC\u09BF\u09B0 \u09B9\u09CB\u09B8\u09C7\u09A8", "rating": 5, "date": "\u09E8 \u09A6\u09BF\u09A8 \u0986\u0997\u09C7", "comment": "\u0996\u09C1\u09AC\u0987 \u09B9\u09BE\u09B2\u0995\u09BE \u0986\u09B0 \u09A6\u09CC\u09DC\u09BE\u09A8\u09CB\u09B0 \u099C\u09A8\u09CD\u09AF \u09A6\u09BE\u09B0\u09C1\u09A3\u0964" }
-    ]
+      {
+        "name": "\u09B8\u09BE\u09AC\u09CD\u09AC\u09BF\u09B0 \u09B9\u09CB\u09B8\u09C7\u09A8",
+        "rating": 5,
+        "date": "\u09E8 \u09A6\u09BF\u09A8 \u0986\u0997\u09C7",
+        "comment": "\u0996\u09C1\u09AC\u0987 \u09B9\u09BE\u09B2\u0995\u09BE \u0986\u09B0 \u09A6\u09CC\u09DC\u09BE\u09A8\u09CB\u09B0 \u099C\u09A8\u09CD\u09AF \u09A6\u09BE\u09B0\u09C1\u09A3\u0964"
+      }
+    ],
+    "stock": 82,
+    "sku": "ASBI-DRESS-SHOE",
+    "barcode": "880844807554"
   },
   {
     "id": "dress-shoes-white-sneaker-59",
@@ -2305,14 +2824,42 @@ var EDGE_SEED_PRODUCTS = [
       "\u098F\u09AD\u09BE\u09B0\u0997\u09CD\u09B0\u09BF\u09A8 \u09B9\u09CB\u09AF\u09BC\u09BE\u0987\u099F \u09B8\u09CD\u099F\u09BE\u0987\u09B2"
     ],
     "variants": [
-      { "size": "40", "price": 1950, "originalPrice": 2300, "stock": 20 },
-      { "size": "41", "price": 1950, "originalPrice": 2300, "stock": 25 },
-      { "size": "42", "price": 1950, "originalPrice": 2300, "stock": 25 },
-      { "size": "43", "price": 1950, "originalPrice": 2300, "stock": 18 }
+      {
+        "size": "40",
+        "price": 1950,
+        "originalPrice": 2300,
+        "stock": 20
+      },
+      {
+        "size": "41",
+        "price": 1950,
+        "originalPrice": 2300,
+        "stock": 25
+      },
+      {
+        "size": "42",
+        "price": 1950,
+        "originalPrice": 2300,
+        "stock": 25
+      },
+      {
+        "size": "43",
+        "price": 1950,
+        "originalPrice": 2300,
+        "stock": 18
+      }
     ],
     "reviews": [
-      { "name": "\u09AE\u09BE\u09B6\u09B0\u09BE\u09AB\u09BF \u0986\u09B9\u09AE\u09C7\u09A6", "rating": 5, "date": "\u09E9 \u09A6\u09BF\u09A8 \u0986\u0997\u09C7", "comment": "\u09AF\u09C7\u0995\u09CB\u09A8\u09CB \u09A1\u09CD\u09B0\u09C7\u09B8\u09C7\u09B0 \u09B8\u09BE\u09A5\u09C7 \u0996\u09C1\u09AC \u09B8\u09C1\u09A8\u09CD\u09A6\u09B0 \u09AE\u09BE\u09A8\u09BE\u09DF\u0964" }
-    ]
+      {
+        "name": "\u09AE\u09BE\u09B6\u09B0\u09BE\u09AB\u09BF \u0986\u09B9\u09AE\u09C7\u09A6",
+        "rating": 5,
+        "date": "\u09E9 \u09A6\u09BF\u09A8 \u0986\u0997\u09C7",
+        "comment": "\u09AF\u09C7\u0995\u09CB\u09A8\u09CB \u09A1\u09CD\u09B0\u09C7\u09B8\u09C7\u09B0 \u09B8\u09BE\u09A5\u09C7 \u0996\u09C1\u09AC \u09B8\u09C1\u09A8\u09CD\u09A6\u09B0 \u09AE\u09BE\u09A8\u09BE\u09DF\u0964"
+      }
+    ],
+    "stock": 88,
+    "sku": "ASBI-DRESS-SHOE",
+    "barcode": "880724575603"
   },
   {
     "id": "dress-shoes-running-60",
@@ -2335,13 +2882,36 @@ var EDGE_SEED_PRODUCTS = [
       "\u09A6\u09C0\u09B0\u09CD\u0998\u09B8\u09CD\u09A5\u09BE\u09AF\u09BC\u09C0 \u09B8\u09C7\u09B2\u09BE\u0987"
     ],
     "variants": [
-      { "size": "40", "price": 1850, "originalPrice": 2100, "stock": 22 },
-      { "size": "41", "price": 1850, "originalPrice": 2100, "stock": 25 },
-      { "size": "42", "price": 1850, "originalPrice": 2100, "stock": 20 }
+      {
+        "size": "40",
+        "price": 1850,
+        "originalPrice": 2100,
+        "stock": 22
+      },
+      {
+        "size": "41",
+        "price": 1850,
+        "originalPrice": 2100,
+        "stock": 25
+      },
+      {
+        "size": "42",
+        "price": 1850,
+        "originalPrice": 2100,
+        "stock": 20
+      }
     ],
     "reviews": [
-      { "name": "\u0995\u09BE\u09AE\u09B0\u09C1\u099C\u09CD\u099C\u09BE\u09AE\u09BE\u09A8", "rating": 5, "date": "\u09EB \u09A6\u09BF\u09A8 \u0986\u0997\u09C7", "comment": "\u09AC\u09BE\u09AC\u09BE\u09B0 \u099C\u09A8\u09CD\u09AF \u0995\u09BF\u09A8\u09C7\u099B\u09BF, \u0989\u09A8\u09BF \u0996\u09C1\u09AC \u0986\u09B0\u09BE\u09AE \u09AA\u09C7\u09DF\u09C7\u099B\u09C7\u09A8\u0964" }
-    ]
+      {
+        "name": "\u0995\u09BE\u09AE\u09B0\u09C1\u099C\u09CD\u099C\u09BE\u09AE\u09BE\u09A8",
+        "rating": 5,
+        "date": "\u09EB \u09A6\u09BF\u09A8 \u0986\u0997\u09C7",
+        "comment": "\u09AC\u09BE\u09AC\u09BE\u09B0 \u099C\u09A8\u09CD\u09AF \u0995\u09BF\u09A8\u09C7\u099B\u09BF, \u0989\u09A8\u09BF \u0996\u09C1\u09AC \u0986\u09B0\u09BE\u09AE \u09AA\u09C7\u09DF\u09C7\u099B\u09C7\u09A8\u0964"
+      }
+    ],
+    "stock": 67,
+    "sku": "ASBI-DRESS-SHOE",
+    "barcode": "880574107361"
   },
   {
     "id": "dress-shoes-black-leather-61",
@@ -2364,14 +2934,42 @@ var EDGE_SEED_PRODUCTS = [
       "\u0985\u09AB\u09BF\u09B8 \u0993 \u09AA\u09BE\u09B0\u09CD\u099F\u09BF\u09B0 \u099C\u09A8\u09CD\u09AF \u098F\u09B2\u09BF\u0997\u09CD\u09AF\u09BE\u09A8\u09CD\u099F \u09B2\u09C1\u0995"
     ],
     "variants": [
-      { "size": "40", "price": 2650, "originalPrice": 3120, "stock": 15 },
-      { "size": "41", "price": 2650, "originalPrice": 3120, "stock": 20 },
-      { "size": "42", "price": 2650, "originalPrice": 3120, "stock": 20 },
-      { "size": "43", "price": 2650, "originalPrice": 3120, "stock": 12 }
+      {
+        "size": "40",
+        "price": 2650,
+        "originalPrice": 3120,
+        "stock": 15
+      },
+      {
+        "size": "41",
+        "price": 2650,
+        "originalPrice": 3120,
+        "stock": 20
+      },
+      {
+        "size": "42",
+        "price": 2650,
+        "originalPrice": 3120,
+        "stock": 20
+      },
+      {
+        "size": "43",
+        "price": 2650,
+        "originalPrice": 3120,
+        "stock": 12
+      }
     ],
     "reviews": [
-      { "name": "\u09AE\u09CB\u09B8\u09CD\u09A4\u09AB\u09BE \u0995\u09BE\u09AE\u09BE\u09B2", "rating": 5, "date": "\u09EA \u09A6\u09BF\u09A8 \u0986\u0997\u09C7", "comment": "\u0986\u09B8\u09B2 \u099A\u09BE\u09AE\u09DC\u09BE\u09B0 \u099C\u09C1\u09A4\u09BE, \u09AB\u09BF\u09A8\u09BF\u09B6\u09BF\u0982 \u0996\u09C1\u09AC \u09B8\u09C1\u09A8\u09CD\u09A6\u09B0\u0964" }
-    ]
+      {
+        "name": "\u09AE\u09CB\u09B8\u09CD\u09A4\u09AB\u09BE \u0995\u09BE\u09AE\u09BE\u09B2",
+        "rating": 5,
+        "date": "\u09EA \u09A6\u09BF\u09A8 \u0986\u0997\u09C7",
+        "comment": "\u0986\u09B8\u09B2 \u099A\u09BE\u09AE\u09DC\u09BE\u09B0 \u099C\u09C1\u09A4\u09BE, \u09AB\u09BF\u09A8\u09BF\u09B6\u09BF\u0982 \u0996\u09C1\u09AC \u09B8\u09C1\u09A8\u09CD\u09A6\u09B0\u0964"
+      }
+    ],
+    "stock": 67,
+    "sku": "ASBI-DRESS-SHOE",
+    "barcode": "880340040159"
   },
   {
     "id": "dress-shoes-brown-leather-62",
@@ -2396,13 +2994,36 @@ var EDGE_SEED_PRODUCTS = [
       "\u09A6\u09C0\u09B0\u09CD\u0998\u09A6\u09BF\u09A8 \u099F\u09C7\u0995\u09B8\u0987"
     ],
     "variants": [
-      { "size": "40", "price": 2490, "originalPrice": 2830, "stock": 16 },
-      { "size": "41", "price": 2490, "originalPrice": 2830, "stock": 22 },
-      { "size": "42", "price": 2490, "originalPrice": 2830, "stock": 18 }
+      {
+        "size": "40",
+        "price": 2490,
+        "originalPrice": 2830,
+        "stock": 16
+      },
+      {
+        "size": "41",
+        "price": 2490,
+        "originalPrice": 2830,
+        "stock": 22
+      },
+      {
+        "size": "42",
+        "price": 2490,
+        "originalPrice": 2830,
+        "stock": 18
+      }
     ],
     "reviews": [
-      { "name": "\u0986\u09A6\u09A8\u09BE\u09A8 \u09B6\u09BE\u0995\u09BF\u09B2", "rating": 5, "date": "\u09EC \u09A6\u09BF\u09A8 \u0986\u0997\u09C7", "comment": "\u09AA\u09BE\u099E\u09CD\u099C\u09BE\u09AC\u09BF\u09B0 \u09B8\u09BE\u09A5\u09C7 \u09AA\u09B0\u09BE\u09B0 \u099C\u09A8\u09CD\u09AF \u09A6\u09BE\u09B0\u09C1\u09A3 \u09B9\u09DF\u09C7\u099B\u09C7\u0964" }
-    ]
+      {
+        "name": "\u0986\u09A6\u09A8\u09BE\u09A8 \u09B6\u09BE\u0995\u09BF\u09B2",
+        "rating": 5,
+        "date": "\u09EC \u09A6\u09BF\u09A8 \u0986\u0997\u09C7",
+        "comment": "\u09AA\u09BE\u099E\u09CD\u099C\u09BE\u09AC\u09BF\u09B0 \u09B8\u09BE\u09A5\u09C7 \u09AA\u09B0\u09BE\u09B0 \u099C\u09A8\u09CD\u09AF \u09A6\u09BE\u09B0\u09C1\u09A3 \u09B9\u09DF\u09C7\u099B\u09C7\u0964"
+      }
+    ],
+    "stock": 56,
+    "sku": "ASBI-DRESS-SHOE",
+    "barcode": "880409261444"
   },
   {
     "id": "acc-watch-minimalist-63",
@@ -2427,11 +3048,24 @@ var EDGE_SEED_PRODUCTS = [
       "\u0997\u09BF\u09AB\u099F \u09AC\u0995\u09CD\u09B8 \u09B8\u09B9 \u09A1\u09C7\u09B2\u09BF\u09AD\u09BE\u09B0\u09BF"
     ],
     "variants": [
-      { "size": "40mm Dial", "price": 1490, "originalPrice": 1750, "stock": 30 }
+      {
+        "size": "40mm Dial",
+        "price": 1490,
+        "originalPrice": 1750,
+        "stock": 30
+      }
     ],
     "reviews": [
-      { "name": "\u0986\u09B8\u09BF\u09AB \u09AE\u09BE\u09B9\u09AE\u09C1\u09A6", "rating": 5, "date": "\u09E8 \u09A6\u09BF\u09A8 \u0986\u0997\u09C7", "comment": "\u0996\u09C1\u09AC\u0987 \u09B8\u09CD\u09B2\u09BF\u09AE \u098F\u09AC\u0982 \u098F\u09B2\u09BF\u0997\u09CD\u09AF\u09BE\u09A8\u09CD\u099F \u09B2\u09C1\u0995\u09C7\u09B0 \u0998\u09DC\u09BF\u0964" }
-    ]
+      {
+        "name": "\u0986\u09B8\u09BF\u09AB \u09AE\u09BE\u09B9\u09AE\u09C1\u09A6",
+        "rating": 5,
+        "date": "\u09E8 \u09A6\u09BF\u09A8 \u0986\u0997\u09C7",
+        "comment": "\u0996\u09C1\u09AC\u0987 \u09B8\u09CD\u09B2\u09BF\u09AE \u098F\u09AC\u0982 \u098F\u09B2\u09BF\u0997\u09CD\u09AF\u09BE\u09A8\u09CD\u099F \u09B2\u09C1\u0995\u09C7\u09B0 \u0998\u09DC\u09BF\u0964"
+      }
+    ],
+    "stock": 30,
+    "sku": "ASBI-ACC-WATCH-",
+    "barcode": "880977399161"
   },
   {
     "id": "acc-watch-chronograph-64",
@@ -2456,11 +3090,24 @@ var EDGE_SEED_PRODUCTS = [
       "\u09E9\u09E6 \u09AE\u09BF\u099F\u09BE\u09B0 \u0993\u09DF\u09BE\u099F\u09BE\u09B0 \u09AA\u09CD\u09B0\u09C1\u09AB"
     ],
     "variants": [
-      { "size": "42mm Dial", "price": 2850, "originalPrice": 3350, "stock": 20 }
+      {
+        "size": "42mm Dial",
+        "price": 2850,
+        "originalPrice": 3350,
+        "stock": 20
+      }
     ],
     "reviews": [
-      { "name": "\u09B6\u09B0\u09BF\u09AB\u09C1\u09B2 \u0987\u09B8\u09B2\u09BE\u09AE", "rating": 5, "date": "\u09EB \u09A6\u09BF\u09A8 \u0986\u0997\u09C7", "comment": "\u09B9\u09BE\u09A4\u09C7 \u09A6\u09BF\u09B2\u09C7 \u0985\u09A8\u09C7\u0995 \u09AA\u09CD\u09B0\u09BF\u09AE\u09BF\u09DF\u09BE\u09AE \u09AB\u09BF\u09B2 \u09B9\u09DF\u0964" }
-    ]
+      {
+        "name": "\u09B6\u09B0\u09BF\u09AB\u09C1\u09B2 \u0987\u09B8\u09B2\u09BE\u09AE",
+        "rating": 5,
+        "date": "\u09EB \u09A6\u09BF\u09A8 \u0986\u0997\u09C7",
+        "comment": "\u09B9\u09BE\u09A4\u09C7 \u09A6\u09BF\u09B2\u09C7 \u0985\u09A8\u09C7\u0995 \u09AA\u09CD\u09B0\u09BF\u09AE\u09BF\u09DF\u09BE\u09AE \u09AB\u09BF\u09B2 \u09B9\u09DF\u0964"
+      }
+    ],
+    "stock": 20,
+    "sku": "ASBI-ACC-WATCH-",
+    "barcode": "880360135747"
   },
   {
     "id": "acc-watch-leather-strap-65",
@@ -2483,11 +3130,24 @@ var EDGE_SEED_PRODUCTS = [
       "\u09E7 \u09AC\u099B\u09B0\u09C7\u09B0 \u09AC\u09CD\u09AF\u09BE\u099F\u09BE\u09B0\u09BF \u0993\u09DF\u09BE\u09B0\u09C7\u09A8\u09CD\u099F\u09BF"
     ],
     "variants": [
-      { "size": "40mm Dial", "price": 1650, "originalPrice": 1880, "stock": 25 }
+      {
+        "size": "40mm Dial",
+        "price": 1650,
+        "originalPrice": 1880,
+        "stock": 25
+      }
     ],
     "reviews": [
-      { "name": "\u09B0\u09BE\u09B9\u09BE\u09A4 \u0995\u09AC\u09BF\u09B0", "rating": 5, "date": "\u09EA \u09A6\u09BF\u09A8 \u0986\u0997\u09C7", "comment": "\u09AC\u09C7\u09B2\u09CD\u099F\u099F\u09BE \u0996\u09C1\u09AC \u09A8\u09B0\u09AE, \u09B9\u09BE\u09A4\u09C7 \u09AA\u09B0\u09A4\u09C7 \u0986\u09B0\u09BE\u09AE\u0964" }
-    ]
+      {
+        "name": "\u09B0\u09BE\u09B9\u09BE\u09A4 \u0995\u09AC\u09BF\u09B0",
+        "rating": 5,
+        "date": "\u09EA \u09A6\u09BF\u09A8 \u0986\u0997\u09C7",
+        "comment": "\u09AC\u09C7\u09B2\u09CD\u099F\u099F\u09BE \u0996\u09C1\u09AC \u09A8\u09B0\u09AE, \u09B9\u09BE\u09A4\u09C7 \u09AA\u09B0\u09A4\u09C7 \u0986\u09B0\u09BE\u09AE\u0964"
+      }
+    ],
+    "stock": 25,
+    "sku": "ASBI-ACC-WATCH-",
+    "barcode": "880715617622"
   },
   {
     "id": "acc-watch-black-dial-66",
@@ -2510,11 +3170,24 @@ var EDGE_SEED_PRODUCTS = [
       "\u0989\u09AA\u09B9\u09BE\u09B0\u09C7\u09B0 \u099C\u09A8\u09CD\u09AF \u0986\u09A6\u09B0\u09CD\u09B6"
     ],
     "variants": [
-      { "size": "41mm Dial", "price": 1990, "originalPrice": 2340, "stock": 22 }
+      {
+        "size": "41mm Dial",
+        "price": 1990,
+        "originalPrice": 2340,
+        "stock": 22
+      }
     ],
     "reviews": [
-      { "name": "\u09AE\u09BE\u09B9\u09AC\u09C1\u09AC \u0986\u09B2\u09AE", "rating": 5, "date": "\u09E9 \u09A6\u09BF\u09A8 \u0986\u0997\u09C7", "comment": "\u09AC\u09CD\u09B2\u09CD\u09AF\u09BE\u0995 \u09A1\u09BE\u09DF\u09BE\u09B2\u099F\u09BE \u0985\u09B8\u09BE\u09A7\u09BE\u09B0\u09A3 \u09A6\u09C7\u0996\u09A4\u09C7\u0964" }
-    ]
+      {
+        "name": "\u09AE\u09BE\u09B9\u09AC\u09C1\u09AC \u0986\u09B2\u09AE",
+        "rating": 5,
+        "date": "\u09E9 \u09A6\u09BF\u09A8 \u0986\u0997\u09C7",
+        "comment": "\u09AC\u09CD\u09B2\u09CD\u09AF\u09BE\u0995 \u09A1\u09BE\u09DF\u09BE\u09B2\u099F\u09BE \u0985\u09B8\u09BE\u09A7\u09BE\u09B0\u09A3 \u09A6\u09C7\u0996\u09A4\u09C7\u0964"
+      }
+    ],
+    "stock": 22,
+    "sku": "ASBI-ACC-WATCH-",
+    "barcode": "880316163822"
   },
   {
     "id": "acc-watch-rosegold-67",
@@ -2537,11 +3210,24 @@ var EDGE_SEED_PRODUCTS = [
       "\u09B9\u09BE\u09B2\u0995\u09BE \u0993 \u0986\u09B0\u09BE\u09AE\u09A6\u09BE\u09DF\u0995"
     ],
     "variants": [
-      { "size": "34mm Dial", "price": 1750, "originalPrice": 1990, "stock": 24 }
+      {
+        "size": "34mm Dial",
+        "price": 1750,
+        "originalPrice": 1990,
+        "stock": 24
+      }
     ],
     "reviews": [
-      { "name": "\u09B2\u09BE\u09AE\u09BF\u09DF\u09BE \u09A4\u09BE\u09AC\u09BE\u09B8\u09B8\u09C1\u09AE", "rating": 5, "date": "\u09E8 \u09A6\u09BF\u09A8 \u0986\u0997\u09C7", "comment": "\u0997\u09BF\u09AB\u099F \u09A6\u09C7\u0993\u09DF\u09BE\u09B0 \u099C\u09A8\u09CD\u09AF \u09A8\u09BF\u09DF\u09C7\u099B\u09BF\u09B2\u09BE\u09AE, \u0996\u09C1\u09AC \u09AA\u099B\u09A8\u09CD\u09A6 \u0995\u09B0\u09C7\u099B\u09C7\u0964" }
-    ]
+      {
+        "name": "\u09B2\u09BE\u09AE\u09BF\u09DF\u09BE \u09A4\u09BE\u09AC\u09BE\u09B8\u09B8\u09C1\u09AE",
+        "rating": 5,
+        "date": "\u09E8 \u09A6\u09BF\u09A8 \u0986\u0997\u09C7",
+        "comment": "\u0997\u09BF\u09AB\u099F \u09A6\u09C7\u0993\u09DF\u09BE\u09B0 \u099C\u09A8\u09CD\u09AF \u09A8\u09BF\u09DF\u09C7\u099B\u09BF\u09B2\u09BE\u09AE, \u0996\u09C1\u09AC \u09AA\u099B\u09A8\u09CD\u09A6 \u0995\u09B0\u09C7\u099B\u09C7\u0964"
+      }
+    ],
+    "stock": 24,
+    "sku": "ASBI-ACC-WATCH-",
+    "barcode": "880999329922"
   },
   {
     "id": "acc-bag-laptop-backpack-68",
@@ -2566,11 +3252,24 @@ var EDGE_SEED_PRODUCTS = [
       "\u098F\u0995\u09CD\u09B8\u099F\u09BE\u09B0\u09CD\u09A8\u09BE\u09B2 \u0987\u0989\u098F\u09B8\u09AC\u09BF \u099A\u09BE\u09B0\u09CD\u099C\u09BF\u0982 \u09AA\u09CB\u09B0\u09CD\u099F"
     ],
     "variants": [
-      { "size": '25L (15.6" Laptop)', "price": 1550, "originalPrice": 1850, "stock": 35 }
+      {
+        "size": '25L (15.6" Laptop)',
+        "price": 1550,
+        "originalPrice": 1850,
+        "stock": 35
+      }
     ],
     "reviews": [
-      { "name": "\u09B8\u09BE\u09DF\u09C7\u09AE \u099A\u09CC\u09A7\u09C1\u09B0\u09C0", "rating": 5, "date": "\u09E7 \u09A6\u09BF\u09A8 \u0986\u0997\u09C7", "comment": "\u09B2\u09CD\u09AF\u09BE\u09AA\u099F\u09AA \u0993 \u09AC\u0987\u09AA\u09A4\u09CD\u09B0 \u09A8\u09BF\u09DF\u09C7 \u09AF\u09BE\u09A4\u09BE\u09DF\u09BE\u09A4\u09C7\u09B0 \u099C\u09A8\u09CD\u09AF \u0996\u09C1\u09AC \u09AE\u099C\u09AC\u09C1\u09A4\u0964" }
-    ]
+      {
+        "name": "\u09B8\u09BE\u09DF\u09C7\u09AE \u099A\u09CC\u09A7\u09C1\u09B0\u09C0",
+        "rating": 5,
+        "date": "\u09E7 \u09A6\u09BF\u09A8 \u0986\u0997\u09C7",
+        "comment": "\u09B2\u09CD\u09AF\u09BE\u09AA\u099F\u09AA \u0993 \u09AC\u0987\u09AA\u09A4\u09CD\u09B0 \u09A8\u09BF\u09DF\u09C7 \u09AF\u09BE\u09A4\u09BE\u09DF\u09BE\u09A4\u09C7\u09B0 \u099C\u09A8\u09CD\u09AF \u0996\u09C1\u09AC \u09AE\u099C\u09AC\u09C1\u09A4\u0964"
+      }
+    ],
+    "stock": 35,
+    "sku": "ASBI-ACC-BAG-LA",
+    "barcode": "880537917586"
   },
   {
     "id": "acc-bag-leather-tote-69",
@@ -2593,11 +3292,24 @@ var EDGE_SEED_PRODUCTS = [
       "\u09AE\u099C\u09AC\u09C1\u09A4 \u09B6\u09CB\u09B2\u09CD\u09A1\u09BE\u09B0 \u09B8\u09CD\u099F\u09CD\u09B0\u09CD\u09AF\u09BE\u09AA"
     ],
     "variants": [
-      { "size": "Standard Tote", "price": 1890, "originalPrice": 2200, "stock": 26 }
+      {
+        "size": "Standard Tote",
+        "price": 1890,
+        "originalPrice": 2200,
+        "stock": 26
+      }
     ],
     "reviews": [
-      { "name": "\u09A4\u09BE\u09B9\u09BF\u09DF\u09BE \u09A8\u09C2\u09B0", "rating": 5, "date": "\u09E9 \u09A6\u09BF\u09A8 \u0986\u0997\u09C7", "comment": "\u0996\u09C1\u09AC\u0987 \u09B8\u09C1\u09A8\u09CD\u09A6\u09B0 \u0993 \u09AA\u09CD\u09B0\u09B6\u09B8\u09CD\u09A4 \u09AC\u09CD\u09AF\u09BE\u0997\u0964" }
-    ]
+      {
+        "name": "\u09A4\u09BE\u09B9\u09BF\u09DF\u09BE \u09A8\u09C2\u09B0",
+        "rating": 5,
+        "date": "\u09E9 \u09A6\u09BF\u09A8 \u0986\u0997\u09C7",
+        "comment": "\u0996\u09C1\u09AC\u0987 \u09B8\u09C1\u09A8\u09CD\u09A6\u09B0 \u0993 \u09AA\u09CD\u09B0\u09B6\u09B8\u09CD\u09A4 \u09AC\u09CD\u09AF\u09BE\u0997\u0964"
+      }
+    ],
+    "stock": 26,
+    "sku": "ASBI-ACC-BAG-LE",
+    "barcode": "880102423270"
   },
   {
     "id": "acc-bag-travel-backpack-70",
@@ -2620,11 +3332,24 @@ var EDGE_SEED_PRODUCTS = [
       "\u09AC\u09CD\u09B0\u09BF\u09A6\u09C7\u09AC\u09B2 \u09AE\u09C7\u09B8 \u09B6\u09CB\u09B2\u09CD\u09A1\u09BE\u09B0 \u09B8\u09CD\u099F\u09CD\u09B0\u09CD\u09AF\u09BE\u09AA"
     ],
     "variants": [
-      { "size": "35L Large", "price": 1790, "originalPrice": 2100, "stock": 20 }
+      {
+        "size": "35L Large",
+        "price": 1790,
+        "originalPrice": 2100,
+        "stock": 20
+      }
     ],
     "reviews": [
-      { "name": "\u09B9\u09BE\u09AC\u09BF\u09AC\u09C1\u09B0 \u09B0\u09B9\u09AE\u09BE\u09A8", "rating": 5, "date": "\u09EB \u09A6\u09BF\u09A8 \u0986\u0997\u09C7", "comment": "\u09B8\u09BE\u099C\u09C7\u0995 \u099F\u09CD\u09AF\u09C1\u09B0\u09C7 \u09AC\u09CD\u09AF\u09AC\u09B9\u09BE\u09B0 \u0995\u09B0\u09C7\u099B\u09BF, \u09A6\u09BE\u09B0\u09C1\u09A3 \u09AC\u09CD\u09AF\u09BE\u0997\u0964" }
-    ]
+      {
+        "name": "\u09B9\u09BE\u09AC\u09BF\u09AC\u09C1\u09B0 \u09B0\u09B9\u09AE\u09BE\u09A8",
+        "rating": 5,
+        "date": "\u09EB \u09A6\u09BF\u09A8 \u0986\u0997\u09C7",
+        "comment": "\u09B8\u09BE\u099C\u09C7\u0995 \u099F\u09CD\u09AF\u09C1\u09B0\u09C7 \u09AC\u09CD\u09AF\u09AC\u09B9\u09BE\u09B0 \u0995\u09B0\u09C7\u099B\u09BF, \u09A6\u09BE\u09B0\u09C1\u09A3 \u09AC\u09CD\u09AF\u09BE\u0997\u0964"
+      }
+    ],
+    "stock": 20,
+    "sku": "ASBI-ACC-BAG-TR",
+    "barcode": "880417514554"
   },
   {
     "id": "acc-bag-crossbody-71",
@@ -2638,7 +3363,7 @@ var EDGE_SEED_PRODUCTS = [
     "discountPercent": 12,
     "image": "https://images.unsplash.com/photo-1495091932580-1e3d65691a5d?auto=format&fit=crop&w=1600&q=90",
     "gallery": [
-      "https://images.unsplash.com/photo-1526820463237-60878cb9b484?auto=format&fit=crop&w=1600&q=90"
+      "https://images.unsplash.com/photo-1495091932580-1e3d65691a5d?auto=format&fit=crop&w=1600&q=90"
     ],
     "description": "\u09AB\u09CB\u09A8, \u0993\u09DF\u09BE\u09B2\u09C7\u099F, \u099A\u09BE\u09AC\u09BF \u0993 \u09AA\u09BE\u0993\u09DF\u09BE\u09B0 \u09AC\u09CD\u09AF\u09BE\u0982\u0995 \u09AC\u09B9\u09A8\u09C7\u09B0 \u099C\u09A8\u09CD\u09AF \u0995\u09AE\u09AA\u09CD\u09AF\u09BE\u0995\u09CD\u099F \u0993 \u09B8\u09CD\u099F\u09BE\u0987\u09B2\u09BF\u09B6 \u0995\u09CD\u09B0\u09B8\u09AC\u09A1\u09BF \u09B8\u09CD\u09B2\u09BF\u0982 \u09AC\u09CD\u09AF\u09BE\u0997\u0964",
     "benefits": [
@@ -2647,11 +3372,24 @@ var EDGE_SEED_PRODUCTS = [
       "\u0985\u09CD\u09AF\u09BE\u09A8\u09CD\u099F\u09BF-\u09B8\u09CD\u0995\u09CD\u09B0\u09CD\u09AF\u09BE\u099A \u09B2\u09C7\u09A6\u09BE\u09B0 \u099F\u09C7\u0995\u09CD\u09B8\u099A\u09BE\u09B0"
     ],
     "variants": [
-      { "size": "Compact", "price": 1250, "originalPrice": 1420, "stock": 30 }
+      {
+        "size": "Compact",
+        "price": 1250,
+        "originalPrice": 1420,
+        "stock": 30
+      }
     ],
     "reviews": [
-      { "name": "\u09A8\u09BE\u09AB\u09BF\u09B8\u09BE \u09A4\u09BE\u09B8\u09A8\u09BF\u09AE", "rating": 5, "date": "\u09EA \u09A6\u09BF\u09A8 \u0986\u0997\u09C7", "comment": "\u09A1\u09C7\u0987\u09B2\u09BF \u0987\u0989\u099C\u09C7\u09B0 \u099C\u09A8\u09CD\u09AF \u0996\u09C1\u09AC \u0995\u09BF\u0989\u099F \u0993 \u0995\u09BE\u099C\u09C7\u09B0\u0964" }
-    ]
+      {
+        "name": "\u09A8\u09BE\u09AB\u09BF\u09B8\u09BE \u09A4\u09BE\u09B8\u09A8\u09BF\u09AE",
+        "rating": 5,
+        "date": "\u09EA \u09A6\u09BF\u09A8 \u0986\u0997\u09C7",
+        "comment": "\u09A1\u09C7\u0987\u09B2\u09BF \u0987\u0989\u099C\u09C7\u09B0 \u099C\u09A8\u09CD\u09AF \u0996\u09C1\u09AC \u0995\u09BF\u0989\u099F \u0993 \u0995\u09BE\u099C\u09C7\u09B0\u0964"
+      }
+    ],
+    "stock": 30,
+    "sku": "ASBI-ACC-BAG-CR",
+    "barcode": "880243863332"
   },
   {
     "id": "acc-bag-office-briefcase-72",
@@ -2674,11 +3412,24 @@ var EDGE_SEED_PRODUCTS = [
       "\u09AA\u09CD\u09B0\u09AB\u09C7\u09B6\u09A8\u09BE\u09B2 \u0995\u09CD\u09B2\u09BE\u09B8\u09BF\u0995 \u09AB\u09BF\u09A8\u09BF\u09B6"
     ],
     "variants": [
-      { "size": '15" Briefcase', "price": 2350, "originalPrice": 2760, "stock": 18 }
+      {
+        "size": '15" Briefcase',
+        "price": 2350,
+        "originalPrice": 2760,
+        "stock": 18
+      }
     ],
     "reviews": [
-      { "name": "\u09A4\u09CC\u09B9\u09BF\u09A6\u09C1\u09B2 \u0987\u09B8\u09B2\u09BE\u09AE", "rating": 5, "date": "\u09E7 \u09B8\u09AA\u09CD\u09A4\u09BE\u09B9 \u0986\u0997\u09C7", "comment": "\u0985\u09AB\u09BF\u09B8\u09C7 \u09A8\u09BF\u09DF\u09C7 \u09AF\u09BE\u0993\u09DF\u09BE\u09B0 \u099C\u09A8\u09CD\u09AF \u0996\u09C1\u09AC \u09B8\u09CD\u099F\u09CD\u09AF\u09BE\u09A8\u09CD\u09A1\u09BE\u09B0\u09CD\u09A1\u0964" }
-    ]
+      {
+        "name": "\u09A4\u09CC\u09B9\u09BF\u09A6\u09C1\u09B2 \u0987\u09B8\u09B2\u09BE\u09AE",
+        "rating": 5,
+        "date": "\u09E7 \u09B8\u09AA\u09CD\u09A4\u09BE\u09B9 \u0986\u0997\u09C7",
+        "comment": "\u0985\u09AB\u09BF\u09B8\u09C7 \u09A8\u09BF\u09DF\u09C7 \u09AF\u09BE\u0993\u09DF\u09BE\u09B0 \u099C\u09A8\u09CD\u09AF \u0996\u09C1\u09AC \u09B8\u09CD\u099F\u09CD\u09AF\u09BE\u09A8\u09CD\u09A1\u09BE\u09B0\u09CD\u09A1\u0964"
+      }
+    ],
+    "stock": 18,
+    "sku": "ASBI-ACC-BAG-OF",
+    "barcode": "880977254389"
   },
   {
     "id": "acc-wallet-leather-73",
@@ -2703,11 +3454,24 @@ var EDGE_SEED_PRODUCTS = [
       "\u0997\u09BF\u09AB\u099F \u09AC\u0995\u09CD\u09B8 \u09B8\u09B9 \u09AA\u09CD\u09AF\u09BE\u0995\u09BF\u0982"
     ],
     "variants": [
-      { "size": "Black / Brown", "price": 750, "originalPrice": 880, "stock": 45 }
+      {
+        "size": "Black / Brown",
+        "price": 750,
+        "originalPrice": 880,
+        "stock": 45
+      }
     ],
     "reviews": [
-      { "name": "\u0986\u09B0\u09BF\u09AB\u09C1\u09B0 \u09B0\u09B9\u09AE\u09BE\u09A8", "rating": 5, "date": "\u09E8 \u09A6\u09BF\u09A8 \u0986\u0997\u09C7", "comment": "\u099A\u09BE\u09AE\u09DC\u09BE\u099F\u09BE \u0986\u09B8\u09B2, \u09B9\u09BE\u09A4\u09C7 \u09A8\u09BF\u09B2\u09C7\u0987 \u09AC\u09CB\u099D\u09BE \u09AF\u09BE\u09DF\u0964" }
-    ]
+      {
+        "name": "\u0986\u09B0\u09BF\u09AB\u09C1\u09B0 \u09B0\u09B9\u09AE\u09BE\u09A8",
+        "rating": 5,
+        "date": "\u09E8 \u09A6\u09BF\u09A8 \u0986\u0997\u09C7",
+        "comment": "\u099A\u09BE\u09AE\u09DC\u09BE\u099F\u09BE \u0986\u09B8\u09B2, \u09B9\u09BE\u09A4\u09C7 \u09A8\u09BF\u09B2\u09C7\u0987 \u09AC\u09CB\u099D\u09BE \u09AF\u09BE\u09DF\u0964"
+      }
+    ],
+    "stock": 45,
+    "sku": "ASBI-ACC-WALLET",
+    "barcode": "880373232513"
   },
   {
     "id": "acc-sunglasses-aviator-74",
@@ -2730,11 +3494,24 @@ var EDGE_SEED_PRODUCTS = [
       "\u09B9\u09BE\u09B0\u09CD\u09A1 \u0995\u09C7\u09B8 \u0993 \u0995\u09CD\u09B2\u09BF\u09A8\u09BF\u0982 \u0995\u09CD\u09B2\u09A5 \u09AB\u09CD\u09B0\u09BF"
     ],
     "variants": [
-      { "size": "Standard Fit", "price": 850, "originalPrice": 1e3, "stock": 40 }
+      {
+        "size": "Standard Fit",
+        "price": 850,
+        "originalPrice": 1e3,
+        "stock": 40
+      }
     ],
     "reviews": [
-      { "name": "\u09B8\u09BE\u09B2\u09AE\u09BE\u09A8 \u09B6\u09BE\u09B9", "rating": 5, "date": "\u09E9 \u09A6\u09BF\u09A8 \u0986\u0997\u09C7", "comment": "\u09AC\u09BE\u0987\u0995 \u099A\u09BE\u09B2\u09BE\u09A8\u09CB\u09B0 \u09B8\u09AE\u09DF \u09B0\u09CB\u09A6\u09C7\u09B0 \u099D\u09B2\u0995 \u098F\u0995\u09A6\u09AE \u0986\u099F\u0995\u09BE\u09DF\u0964" }
-    ]
+      {
+        "name": "\u09B8\u09BE\u09B2\u09AE\u09BE\u09A8 \u09B6\u09BE\u09B9",
+        "rating": 5,
+        "date": "\u09E9 \u09A6\u09BF\u09A8 \u0986\u0997\u09C7",
+        "comment": "\u09AC\u09BE\u0987\u0995 \u099A\u09BE\u09B2\u09BE\u09A8\u09CB\u09B0 \u09B8\u09AE\u09DF \u09B0\u09CB\u09A6\u09C7\u09B0 \u099D\u09B2\u0995 \u098F\u0995\u09A6\u09AE \u0986\u099F\u0995\u09BE\u09DF\u0964"
+      }
+    ],
+    "stock": 40,
+    "sku": "ASBI-ACC-SUNGLA",
+    "barcode": "880467465517"
   },
   {
     "id": "acc-sunglasses-classic-75",
@@ -2757,11 +3534,24 @@ var EDGE_SEED_PRODUCTS = [
       "\u09B8\u09CD\u099F\u09BE\u0987\u09B2\u09BF\u09B6 \u09AA\u09CD\u09B0\u09CB\u099F\u09C7\u0995\u09CD\u099F\u09BF\u09AD \u09AA\u09BE\u0989\u099A \u09B8\u09B9"
     ],
     "variants": [
-      { "size": "Unisex Fit", "price": 790, "originalPrice": 900, "stock": 35 }
+      {
+        "size": "Unisex Fit",
+        "price": 790,
+        "originalPrice": 900,
+        "stock": 35
+      }
     ],
     "reviews": [
-      { "name": "\u09A4\u09BE\u09A8\u099C\u09BF\u09AE \u0986\u09B9\u09AE\u09C7\u09A6", "rating": 5, "date": "\u09EB \u09A6\u09BF\u09A8 \u0986\u0997\u09C7", "comment": "\u0996\u09C1\u09AC\u0987 \u09B8\u09CD\u099F\u09BE\u0987\u09B2\u09BF\u09B6 \u09B2\u09C1\u0995 \u09A6\u09C7\u09DF\u0964" }
-    ]
+      {
+        "name": "\u09A4\u09BE\u09A8\u099C\u09BF\u09AE \u0986\u09B9\u09AE\u09C7\u09A6",
+        "rating": 5,
+        "date": "\u09EB \u09A6\u09BF\u09A8 \u0986\u0997\u09C7",
+        "comment": "\u0996\u09C1\u09AC\u0987 \u09B8\u09CD\u099F\u09BE\u0987\u09B2\u09BF\u09B6 \u09B2\u09C1\u0995 \u09A6\u09C7\u09DF\u0964"
+      }
+    ],
+    "stock": 35,
+    "sku": "ASBI-ACC-SUNGLA",
+    "barcode": "880255865100"
   },
   {
     "id": "acc-perfume-oud-76",
@@ -2786,12 +3576,30 @@ var EDGE_SEED_PRODUCTS = [
       "\u09B2\u09BE\u0995\u09CD\u09B8\u09BE\u09B0\u09BF \u0997\u09CD\u09B2\u09BE\u09B8 \u09AC\u09CB\u09A4\u09B2"
     ],
     "variants": [
-      { "size": "\u09EB\u09E6 \u09AE\u09BF\u09B2\u09BF", "price": 1290, "originalPrice": 1520, "stock": 30 },
-      { "size": "\u09E7\u09E6\u09E6 \u09AE\u09BF\u09B2\u09BF", "price": 2250, "originalPrice": 2650, "stock": 18 }
+      {
+        "size": "\u09EB\u09E6 \u09AE\u09BF\u09B2\u09BF",
+        "price": 1290,
+        "originalPrice": 1520,
+        "stock": 30
+      },
+      {
+        "size": "\u09E7\u09E6\u09E6 \u09AE\u09BF\u09B2\u09BF",
+        "price": 2250,
+        "originalPrice": 2650,
+        "stock": 18
+      }
     ],
     "reviews": [
-      { "name": "\u099C\u09C1\u09A8\u09BE\u09DF\u09C7\u09A6 \u0986\u09B2 \u09B9\u09BE\u09AC\u09BF\u09AC", "rating": 5, "date": "\u09E8 \u09A6\u09BF\u09A8 \u0986\u0997\u09C7", "comment": "\u0998\u09CD\u09B0\u09BE\u09A3\u099F\u09BE \u098F\u0995\u09A6\u09AE \u09B0\u09BE\u099C\u0995\u09C0\u09DF \u098F\u09AC\u0982 \u0985\u09A8\u09C7\u0995\u0995\u09CD\u09B7\u09A3 \u09A5\u09BE\u0995\u09C7\u0964" }
-    ]
+      {
+        "name": "\u099C\u09C1\u09A8\u09BE\u09DF\u09C7\u09A6 \u0986\u09B2 \u09B9\u09BE\u09AC\u09BF\u09AC",
+        "rating": 5,
+        "date": "\u09E8 \u09A6\u09BF\u09A8 \u0986\u0997\u09C7",
+        "comment": "\u0998\u09CD\u09B0\u09BE\u09A3\u099F\u09BE \u098F\u0995\u09A6\u09AE \u09B0\u09BE\u099C\u0995\u09C0\u09DF \u098F\u09AC\u0982 \u0985\u09A8\u09C7\u0995\u0995\u09CD\u09B7\u09A3 \u09A5\u09BE\u0995\u09C7\u0964"
+      }
+    ],
+    "stock": 48,
+    "sku": "ASBI-ACC-PERFUM",
+    "barcode": "880379668252"
   },
   {
     "id": "acc-perfume-signature-77",
@@ -2814,12 +3622,30 @@ var EDGE_SEED_PRODUCTS = [
       "\u0995\u09BE\u09AA\u09DC\u09C7 \u09A6\u09BE\u0997 \u09AB\u09C7\u09B2\u09C7 \u09A8\u09BE"
     ],
     "variants": [
-      { "size": "\u09EB\u09E6 \u09AE\u09BF\u09B2\u09BF", "price": 1450, "originalPrice": 1650, "stock": 28 },
-      { "size": "\u09E7\u09E6\u09E6 \u09AE\u09BF\u09B2\u09BF", "price": 2490, "originalPrice": 2850, "stock": 15 }
+      {
+        "size": "\u09EB\u09E6 \u09AE\u09BF\u09B2\u09BF",
+        "price": 1450,
+        "originalPrice": 1650,
+        "stock": 28
+      },
+      {
+        "size": "\u09E7\u09E6\u09E6 \u09AE\u09BF\u09B2\u09BF",
+        "price": 2490,
+        "originalPrice": 2850,
+        "stock": 15
+      }
     ],
     "reviews": [
-      { "name": "\u09AB\u09DF\u09B8\u09BE\u09B2 \u09AE\u09BE\u09B9\u09AE\u09C1\u09A6", "rating": 5, "date": "\u09EA \u09A6\u09BF\u09A8 \u0986\u0997\u09C7", "comment": "\u0985\u09AB\u09BF\u09B8\u09C7 \u09AF\u09BE\u0993\u09DF\u09BE\u09B0 \u0986\u0997\u09C7 \u09AC\u09CD\u09AF\u09AC\u09B9\u09BE\u09B0 \u0995\u09B0\u09BF, \u0996\u09C1\u09AC \u09AB\u09CD\u09B0\u09C7\u09B6 \u09B2\u09BE\u0997\u09C7\u0964" }
-    ]
+      {
+        "name": "\u09AB\u09DF\u09B8\u09BE\u09B2 \u09AE\u09BE\u09B9\u09AE\u09C1\u09A6",
+        "rating": 5,
+        "date": "\u09EA \u09A6\u09BF\u09A8 \u0986\u0997\u09C7",
+        "comment": "\u0985\u09AB\u09BF\u09B8\u09C7 \u09AF\u09BE\u0993\u09DF\u09BE\u09B0 \u0986\u0997\u09C7 \u09AC\u09CD\u09AF\u09AC\u09B9\u09BE\u09B0 \u0995\u09B0\u09BF, \u0996\u09C1\u09AC \u09AB\u09CD\u09B0\u09C7\u09B6 \u09B2\u09BE\u0997\u09C7\u0964"
+      }
+    ],
+    "stock": 43,
+    "sku": "ASBI-ACC-PERFUM",
+    "barcode": "880297582819"
   },
   {
     "id": "care-facewash-charcoal-78",
@@ -2844,12 +3670,30 @@ var EDGE_SEED_PRODUCTS = [
       "\u09B8\u09AC \u09A7\u09B0\u09A8\u09C7\u09B0 \u09A4\u09CD\u09AC\u0995\u09C7\u09B0 \u099C\u09A8\u09CD\u09AF \u0989\u09AA\u09AF\u09CB\u0997\u09C0"
     ],
     "variants": [
-      { "size": "\u09E7\u09E6\u09E6 \u09AE\u09BF\u09B2\u09BF", "price": 320, "originalPrice": 380, "stock": 45 },
-      { "size": "\u09E8\u09E6\u09E6 \u09AE\u09BF\u09B2\u09BF", "price": 580, "originalPrice": 680, "stock": 25 }
+      {
+        "size": "\u09E7\u09E6\u09E6 \u09AE\u09BF\u09B2\u09BF",
+        "price": 320,
+        "originalPrice": 380,
+        "stock": 45
+      },
+      {
+        "size": "\u09E8\u09E6\u09E6 \u09AE\u09BF\u09B2\u09BF",
+        "price": 580,
+        "originalPrice": 680,
+        "stock": 25
+      }
     ],
     "reviews": [
-      { "name": "\u09B8\u09BE\u09AC\u09CD\u09AC\u09BF\u09B0 \u0986\u09B9\u09AE\u09C7\u09A6", "rating": 5, "date": "\u09E8 \u09A6\u09BF\u09A8 \u0986\u0997\u09C7", "comment": "\u09AE\u09C1\u0996 \u098F\u0995\u09A6\u09AE \u09AB\u09CD\u09B0\u09C7\u09B6 \u0993 \u09A4\u09C7\u09B2\u09AE\u09C1\u0995\u09CD\u09A4 \u09B0\u09BE\u0996\u09C7\u0964" }
-    ]
+      {
+        "name": "\u09B8\u09BE\u09AC\u09CD\u09AC\u09BF\u09B0 \u0986\u09B9\u09AE\u09C7\u09A6",
+        "rating": 5,
+        "date": "\u09E8 \u09A6\u09BF\u09A8 \u0986\u0997\u09C7",
+        "comment": "\u09AE\u09C1\u0996 \u098F\u0995\u09A6\u09AE \u09AB\u09CD\u09B0\u09C7\u09B6 \u0993 \u09A4\u09C7\u09B2\u09AE\u09C1\u0995\u09CD\u09A4 \u09B0\u09BE\u0996\u09C7\u0964"
+      }
+    ],
+    "stock": 70,
+    "sku": "ASBI-CARE-FACEW",
+    "barcode": "880296821060"
   },
   {
     "id": "care-facewash-vitaminc-79",
@@ -2874,11 +3718,24 @@ var EDGE_SEED_PRODUCTS = [
       "\u0995\u09C3\u09A4\u09CD\u09B0\u09BF\u09AE \u0995\u09C7\u09AE\u09BF\u0995\u09CD\u09AF\u09BE\u09B2 \u0993 \u09AC\u09CD\u09B2\u09BF\u099A \u09AE\u09C1\u0995\u09CD\u09A4"
     ],
     "variants": [
-      { "size": "\u09E7\u09E6\u09E6 \u09AE\u09BF\u09B2\u09BF", "price": 350, "originalPrice": 400, "stock": 40 }
+      {
+        "size": "\u09E7\u09E6\u09E6 \u09AE\u09BF\u09B2\u09BF",
+        "price": 350,
+        "originalPrice": 400,
+        "stock": 40
+      }
     ],
     "reviews": [
-      { "name": "\u09AE\u09BF\u09AE \u0986\u0995\u09CD\u09A4\u09BE\u09B0", "rating": 5, "date": "\u09E9 \u09A6\u09BF\u09A8 \u0986\u0997\u09C7", "comment": "\u09AC\u09CD\u09AF\u09AC\u09B9\u09BE\u09B0 \u0995\u09B0\u09C7 \u09B8\u09CD\u0995\u09BF\u09A8 \u0985\u09A8\u09C7\u0995 \u0997\u09CD\u09B2\u09CB \u0995\u09B0\u099B\u09C7\u0964" }
-    ]
+      {
+        "name": "\u09AE\u09BF\u09AE \u0986\u0995\u09CD\u09A4\u09BE\u09B0",
+        "rating": 5,
+        "date": "\u09E9 \u09A6\u09BF\u09A8 \u0986\u0997\u09C7",
+        "comment": "\u09AC\u09CD\u09AF\u09AC\u09B9\u09BE\u09B0 \u0995\u09B0\u09C7 \u09B8\u09CD\u0995\u09BF\u09A8 \u0985\u09A8\u09C7\u0995 \u0997\u09CD\u09B2\u09CB \u0995\u09B0\u099B\u09C7\u0964"
+      }
+    ],
+    "stock": 40,
+    "sku": "ASBI-CARE-FACEW",
+    "barcode": "880308554111"
   },
   {
     "id": "care-facewash-teatree-80",
@@ -2901,11 +3758,24 @@ var EDGE_SEED_PRODUCTS = [
       "\u09A6\u09C8\u09A8\u09A8\u09CD\u09A6\u09BF\u09A8 \u09AC\u09CD\u09AF\u09AC\u09B9\u09BE\u09B0\u09C7\u09B0 \u099C\u09A8\u09CD\u09AF \u09AE\u09C3\u09A6\u09C1 \u09AB\u09B0\u09CD\u09AE\u09C1\u09B2\u09BE"
     ],
     "variants": [
-      { "size": "\u09E7\u09E6\u09E6 \u09AE\u09BF\u09B2\u09BF", "price": 340, "originalPrice": 380, "stock": 35 }
+      {
+        "size": "\u09E7\u09E6\u09E6 \u09AE\u09BF\u09B2\u09BF",
+        "price": 340,
+        "originalPrice": 380,
+        "stock": 35
+      }
     ],
     "reviews": [
-      { "name": "\u09A4\u09BE\u09A8\u099C\u09BF\u09B2\u09BE \u09B9\u0995", "rating": 5, "date": "\u09EB \u09A6\u09BF\u09A8 \u0986\u0997\u09C7", "comment": "\u09AC\u09CD\u09B0\u09A3\u09C7\u09B0 \u09B8\u09AE\u09B8\u09CD\u09AF\u09BE \u0985\u09A8\u09C7\u0995\u099F\u09BE\u0987 \u0995\u09AE\u09C7 \u0997\u09C7\u099B\u09C7\u0964" }
-    ]
+      {
+        "name": "\u09A4\u09BE\u09A8\u099C\u09BF\u09B2\u09BE \u09B9\u0995",
+        "rating": 5,
+        "date": "\u09EB \u09A6\u09BF\u09A8 \u0986\u0997\u09C7",
+        "comment": "\u09AC\u09CD\u09B0\u09A3\u09C7\u09B0 \u09B8\u09AE\u09B8\u09CD\u09AF\u09BE \u0985\u09A8\u09C7\u0995\u099F\u09BE\u0987 \u0995\u09AE\u09C7 \u0997\u09C7\u099B\u09C7\u0964"
+      }
+    ],
+    "stock": 35,
+    "sku": "ASBI-CARE-FACEW",
+    "barcode": "880420953167"
   },
   {
     "id": "care-facewash-honey-81",
@@ -2928,11 +3798,24 @@ var EDGE_SEED_PRODUCTS = [
       "\u09B8\u09CB\u09AA-\u09AB\u09CD\u09B0\u09BF \u0993 \u09AA\u09BF\u098F\u0987\u099A \u09AC\u09CD\u09AF\u09BE\u09B2\u09C7\u09A8\u09CD\u09B8\u09A1"
     ],
     "variants": [
-      { "size": "\u09E7\u09E6\u09E6 \u09AE\u09BF\u09B2\u09BF", "price": 310, "originalPrice": 350, "stock": 38 }
+      {
+        "size": "\u09E7\u09E6\u09E6 \u09AE\u09BF\u09B2\u09BF",
+        "price": 310,
+        "originalPrice": 350,
+        "stock": 38
+      }
     ],
     "reviews": [
-      { "name": "\u09AB\u09BE\u09B0\u09B9\u09BE\u09A8\u09BE \u0987\u09DF\u09BE\u09B8\u09AE\u09BF\u09A8", "rating": 5, "date": "\u09EA \u09A6\u09BF\u09A8 \u0986\u0997\u09C7", "comment": "\u09AE\u09C1\u0996 \u09A7\u09CB\u09DF\u09BE\u09B0 \u09AA\u09B0 \u098F\u0995\u09A6\u09AE \u099F\u09BE\u09A8 \u09A7\u09B0\u09C7 \u09A8\u09BE\u0964" }
-    ]
+      {
+        "name": "\u09AB\u09BE\u09B0\u09B9\u09BE\u09A8\u09BE \u0987\u09DF\u09BE\u09B8\u09AE\u09BF\u09A8",
+        "rating": 5,
+        "date": "\u09EA \u09A6\u09BF\u09A8 \u0986\u0997\u09C7",
+        "comment": "\u09AE\u09C1\u0996 \u09A7\u09CB\u09DF\u09BE\u09B0 \u09AA\u09B0 \u098F\u0995\u09A6\u09AE \u099F\u09BE\u09A8 \u09A7\u09B0\u09C7 \u09A8\u09BE\u0964"
+      }
+    ],
+    "stock": 38,
+    "sku": "ASBI-CARE-FACEW",
+    "barcode": "880777075238"
   },
   {
     "id": "care-shampoo-herbal-82",
@@ -2946,7 +3829,7 @@ var EDGE_SEED_PRODUCTS = [
     "discountPercent": 15,
     "image": "https://images.unsplash.com/photo-1713434638446-13b4a15b728e?auto=format&fit=crop&w=1600&q=90",
     "gallery": [
-      "https://plus.unsplash.com/premium_photo-1679106764781-1387196b5945?auto=format&fit=crop&w=1600&q=90"
+      "https://images.unsplash.com/photo-1713434638446-13b4a15b728e?auto=format&fit=crop&w=1600&q=90"
     ],
     "description": "\u0986\u09AE\u09B2\u0995\u09BF, \u09B6\u09BF\u0995\u09BE\u0995\u09BE\u0987, \u09B0\u09BF\u09A0\u09BE \u0993 \u09AD\u09C3\u0999\u09CD\u0997\u09B0\u09BE\u099C\u09C7\u09B0 \u09AA\u09CD\u09B0\u09BE\u0995\u09C3\u09A4\u09BF\u0995 \u09A8\u09BF\u09B0\u09CD\u09AF\u09BE\u09B8\u09C7 \u09A4\u09C8\u09B0\u09BF \u09B8\u09BE\u09B2\u09AB\u09C7\u099F-\u09AE\u09C1\u0995\u09CD\u09A4 \u09B9\u09BE\u09B0\u09CD\u09AC\u09BE\u09B2 \u09B6\u09CD\u09AF\u09BE\u09AE\u09CD\u09AA\u09C1\u0964 \u099A\u09C1\u09B2 \u09AA\u09DC\u09BE \u09B0\u09CB\u09A7 \u0995\u09B0\u09C7 \u099A\u09C1\u09B2\u0995\u09C7 \u0995\u09B0\u09C7 \u0998\u09A8 \u0993 \u09AE\u099C\u09AC\u09C1\u09A4\u0964",
     "benefits": [
@@ -2955,12 +3838,30 @@ var EDGE_SEED_PRODUCTS = [
       "SLS \u098F\u09AC\u0982 \u09AA\u09CD\u09AF\u09BE\u09B0\u09BE\u09AC\u09C7\u09A8 \u09AE\u09C1\u0995\u09CD\u09A4"
     ],
     "variants": [
-      { "size": "\u09E8\u09E6\u09E6 \u09AE\u09BF\u09B2\u09BF", "price": 420, "originalPrice": 495, "stock": 40 },
-      { "size": "\u09EA\u09E6\u09E6 \u09AE\u09BF\u09B2\u09BF", "price": 780, "originalPrice": 920, "stock": 20 }
+      {
+        "size": "\u09E8\u09E6\u09E6 \u09AE\u09BF\u09B2\u09BF",
+        "price": 420,
+        "originalPrice": 495,
+        "stock": 40
+      },
+      {
+        "size": "\u09EA\u09E6\u09E6 \u09AE\u09BF\u09B2\u09BF",
+        "price": 780,
+        "originalPrice": 920,
+        "stock": 20
+      }
     ],
     "reviews": [
-      { "name": "\u09B0\u09BF\u09AA\u09BE \u0986\u0995\u09CD\u09A4\u09BE\u09B0", "rating": 5, "date": "\u09E8 \u09A6\u09BF\u09A8 \u0986\u0997\u09C7", "comment": "\u099A\u09C1\u09B2 \u09AA\u09DC\u09BE \u0985\u09A8\u09C7\u0995 \u0995\u09AE\u09C7\u099B\u09C7 \u098F\u09AC\u0982 \u099A\u09C1\u09B2 \u09AC\u09C7\u09B6 \u099D\u09B0\u099D\u09B0\u09C7 \u09A5\u09BE\u0995\u09C7\u0964" }
-    ]
+      {
+        "name": "\u09B0\u09BF\u09AA\u09BE \u0986\u0995\u09CD\u09A4\u09BE\u09B0",
+        "rating": 5,
+        "date": "\u09E8 \u09A6\u09BF\u09A8 \u0986\u0997\u09C7",
+        "comment": "\u099A\u09C1\u09B2 \u09AA\u09DC\u09BE \u0985\u09A8\u09C7\u0995 \u0995\u09AE\u09C7\u099B\u09C7 \u098F\u09AC\u0982 \u099A\u09C1\u09B2 \u09AC\u09C7\u09B6 \u099D\u09B0\u099D\u09B0\u09C7 \u09A5\u09BE\u0995\u09C7\u0964"
+      }
+    ],
+    "stock": 60,
+    "sku": "ASBI-CARE-SHAMP",
+    "barcode": "880593325517"
   },
   {
     "id": "care-shampoo-onion-83",
@@ -2974,7 +3875,7 @@ var EDGE_SEED_PRODUCTS = [
     "discountPercent": 14,
     "image": "https://plus.unsplash.com/premium_photo-1670537994863-5ad53a3214e0?auto=format&fit=crop&w=1600&q=90",
     "gallery": [
-      "https://plus.unsplash.com/premium_photo-1706800175868-1ef13f9016af?auto=format&fit=crop&w=1600&q=90"
+      "https://plus.unsplash.com/premium_photo-1670537994863-5ad53a3214e0?auto=format&fit=crop&w=1600&q=90"
     ],
     "description": "\u09B2\u09BE\u09B2 \u09AA\u09C7\u0981\u09DF\u09BE\u099C\u09C7\u09B0 \u09B8\u09BE\u09B2\u09AB\u09BE\u09B0 \u0993 \u0995\u09BE\u09B2\u09CB\u099C\u09BF\u09B0\u09BE \u09A4\u09C7\u09B2\u09C7\u09B0 \u09AA\u09C1\u09B7\u09CD\u099F\u09BF\u0997\u09C1\u09A3\u09C7 \u09B8\u09AE\u09C3\u09A6\u09CD\u09A7 \u09B9\u09C7\u09DF\u09BE\u09B0 \u0997\u09CD\u09B0\u09CB\u09A5 \u09B6\u09CD\u09AF\u09BE\u09AE\u09CD\u09AA\u09C1\u0964 \u09A8\u09A4\u09C1\u09A8 \u099A\u09C1\u09B2 \u0997\u099C\u09BE\u09A4\u09C7 \u0993 \u099A\u09C1\u09B2\u09C7\u09B0 \u09B8\u09CD\u09AC\u09BE\u09B8\u09CD\u09A5\u09CD\u09AF \u09AB\u09C7\u09B0\u09BE\u09A4\u09C7 \u09B8\u09B9\u09BE\u09DF\u0995\u0964",
     "benefits": [
@@ -2983,11 +3884,24 @@ var EDGE_SEED_PRODUCTS = [
       "\u0995\u09CB\u09A8\u09CB \u09A4\u09C0\u09AC\u09CD\u09B0 \u0997\u09A8\u09CD\u09A7 \u09A8\u09C7\u0987"
     ],
     "variants": [
-      { "size": "\u09E8\u09EB\u09E6 \u09AE\u09BF\u09B2\u09BF", "price": 450, "originalPrice": 525, "stock": 35 }
+      {
+        "size": "\u09E8\u09EB\u09E6 \u09AE\u09BF\u09B2\u09BF",
+        "price": 450,
+        "originalPrice": 525,
+        "stock": 35
+      }
     ],
     "reviews": [
-      { "name": "\u09A8\u09BE\u0988\u09AE\u09BE \u09B8\u09C1\u09B2\u09A4\u09BE\u09A8\u09BE", "rating": 5, "date": "\u09EC \u09A6\u09BF\u09A8 \u0986\u0997\u09C7", "comment": "\u09A6\u09BE\u09B0\u09C1\u09A3 \u09B6\u09CD\u09AF\u09BE\u09AE\u09CD\u09AA\u09C1, \u099A\u09C1\u09B2 \u09AC\u09C7\u09B6 \u09A8\u09B0\u09AE \u09B9\u09DF\u0964" }
-    ]
+      {
+        "name": "\u09A8\u09BE\u0988\u09AE\u09BE \u09B8\u09C1\u09B2\u09A4\u09BE\u09A8\u09BE",
+        "rating": 5,
+        "date": "\u09EC \u09A6\u09BF\u09A8 \u0986\u0997\u09C7",
+        "comment": "\u09A6\u09BE\u09B0\u09C1\u09A3 \u09B6\u09CD\u09AF\u09BE\u09AE\u09CD\u09AA\u09C1, \u099A\u09C1\u09B2 \u09AC\u09C7\u09B6 \u09A8\u09B0\u09AE \u09B9\u09DF\u0964"
+      }
+    ],
+    "stock": 35,
+    "sku": "ASBI-CARE-SHAMP",
+    "barcode": "880114445549"
   },
   {
     "id": "care-hairoil-rosemary-84",
@@ -3012,12 +3926,30 @@ var EDGE_SEED_PRODUCTS = [
       "\u09B9\u09BE\u09B2\u0995\u09BE \u0993 \u099A\u099F\u099A\u099F\u09C7 \u09AD\u09BE\u09AC\u09B9\u09C0\u09A8"
     ],
     "variants": [
-      { "size": "\u09E7\u09E6\u09E6 \u09AE\u09BF\u09B2\u09BF", "price": 390, "originalPrice": 460, "stock": 40 },
-      { "size": "\u09E8\u09E6\u09E6 \u09AE\u09BF\u09B2\u09BF", "price": 740, "originalPrice": 870, "stock": 22 }
+      {
+        "size": "\u09E7\u09E6\u09E6 \u09AE\u09BF\u09B2\u09BF",
+        "price": 390,
+        "originalPrice": 460,
+        "stock": 40
+      },
+      {
+        "size": "\u09E8\u09E6\u09E6 \u09AE\u09BF\u09B2\u09BF",
+        "price": 740,
+        "originalPrice": 870,
+        "stock": 22
+      }
     ],
     "reviews": [
-      { "name": "\u09B6\u09BE\u09AE\u09C0\u09AE\u09BE \u0986\u0995\u09CD\u09A4\u09BE\u09B0", "rating": 5, "date": "\u09E9 \u09A6\u09BF\u09A8 \u0986\u0997\u09C7", "comment": "\u09AC\u09C7\u09AC\u09BF \u09B9\u09C7\u09DF\u09BE\u09B0 \u0997\u099C\u09BE\u099A\u09CD\u099B\u09C7, \u0985\u09B8\u09BE\u09A7\u09BE\u09B0\u09A3 \u09A4\u09C7\u09B2\u0964" }
-    ]
+      {
+        "name": "\u09B6\u09BE\u09AE\u09C0\u09AE\u09BE \u0986\u0995\u09CD\u09A4\u09BE\u09B0",
+        "rating": 5,
+        "date": "\u09E9 \u09A6\u09BF\u09A8 \u0986\u0997\u09C7",
+        "comment": "\u09AC\u09C7\u09AC\u09BF \u09B9\u09C7\u09DF\u09BE\u09B0 \u0997\u099C\u09BE\u099A\u09CD\u099B\u09C7, \u0985\u09B8\u09BE\u09A7\u09BE\u09B0\u09A3 \u09A4\u09C7\u09B2\u0964"
+      }
+    ],
+    "stock": 62,
+    "sku": "ASBI-CARE-HAIRO",
+    "barcode": "880321555798"
   },
   {
     "id": "care-serum-vitaminc-85",
@@ -3042,11 +3974,24 @@ var EDGE_SEED_PRODUCTS = [
       "\u09A6\u09CD\u09B0\u09C1\u09A4 \u09A4\u09CD\u09AC\u0995\u09C7 \u09AE\u09BF\u09B6\u09C7 \u09AF\u09BE\u09DF"
     ],
     "variants": [
-      { "size": "\u09E9\u09E6 \u09AE\u09BF\u09B2\u09BF", "price": 550, "originalPrice": 650, "stock": 30 }
+      {
+        "size": "\u09E9\u09E6 \u09AE\u09BF\u09B2\u09BF",
+        "price": 550,
+        "originalPrice": 650,
+        "stock": 30
+      }
     ],
     "reviews": [
-      { "name": "\u0985\u09B0\u09CD\u09AA\u09BF\u09A4\u09BE \u09B8\u09C7\u09A8", "rating": 5, "date": "\u09E8 \u09A6\u09BF\u09A8 \u0986\u0997\u09C7", "comment": "\u09A6\u09C1\u0987 \u09B8\u09AA\u09CD\u09A4\u09BE\u09B9 \u09AC\u09CD\u09AF\u09AC\u09B9\u09BE\u09B0\u09C7\u0987 \u09A6\u09BE\u0997 \u0985\u09A8\u09C7\u0995\u099F\u09BE \u09B9\u09BE\u09B2\u0995\u09BE \u09B9\u09DF\u09C7\u099B\u09C7\u0964" }
-    ]
+      {
+        "name": "\u0985\u09B0\u09CD\u09AA\u09BF\u09A4\u09BE \u09B8\u09C7\u09A8",
+        "rating": 5,
+        "date": "\u09E8 \u09A6\u09BF\u09A8 \u0986\u0997\u09C7",
+        "comment": "\u09A6\u09C1\u0987 \u09B8\u09AA\u09CD\u09A4\u09BE\u09B9 \u09AC\u09CD\u09AF\u09AC\u09B9\u09BE\u09B0\u09C7\u0987 \u09A6\u09BE\u0997 \u0985\u09A8\u09C7\u0995\u099F\u09BE \u09B9\u09BE\u09B2\u0995\u09BE \u09B9\u09DF\u09C7\u099B\u09C7\u0964"
+      }
+    ],
+    "stock": 30,
+    "sku": "ASBI-CARE-SERUM",
+    "barcode": "880914852509"
   },
   {
     "id": "care-sunscreen-spf50-86",
@@ -3069,11 +4014,24 @@ var EDGE_SEED_PRODUCTS = [
       "\u0998\u09BE\u09AE \u0993 \u09AA\u09BE\u09A8\u09BF \u09AA\u09CD\u09B0\u09A4\u09BF\u09B0\u09CB\u09A7\u09C0"
     ],
     "variants": [
-      { "size": "\u09EB\u09E6 \u0997\u09CD\u09B0\u09BE\u09AE", "price": 480, "originalPrice": 545, "stock": 40 }
+      {
+        "size": "\u09EB\u09E6 \u0997\u09CD\u09B0\u09BE\u09AE",
+        "price": 480,
+        "originalPrice": 545,
+        "stock": 40
+      }
     ],
     "reviews": [
-      { "name": "\u09B8\u09C1\u09AE\u09BE\u0987\u09DF\u09BE \u09AC\u09BF\u09A8\u09A4\u09C7", "rating": 5, "date": "\u09EA \u09A6\u09BF\u09A8 \u0986\u0997\u09C7", "comment": "\u098F\u0995\u09A6\u09AE \u09B9\u09BE\u09B2\u0995\u09BE \u0993 \u0985\u09DF\u09C7\u09B2\u09BF \u09AB\u09BF\u09B2 \u09B9\u09DF \u09A8\u09BE\u0964" }
-    ]
+      {
+        "name": "\u09B8\u09C1\u09AE\u09BE\u0987\u09DF\u09BE \u09AC\u09BF\u09A8\u09A4\u09C7",
+        "rating": 5,
+        "date": "\u09EA \u09A6\u09BF\u09A8 \u0986\u0997\u09C7",
+        "comment": "\u098F\u0995\u09A6\u09AE \u09B9\u09BE\u09B2\u0995\u09BE \u0993 \u0985\u09DF\u09C7\u09B2\u09BF \u09AB\u09BF\u09B2 \u09B9\u09DF \u09A8\u09BE\u0964"
+      }
+    ],
+    "stock": 40,
+    "sku": "ASBI-CARE-SUNSC",
+    "barcode": "880578757391"
   },
   {
     "id": "care-beard-oil-87",
@@ -3098,11 +4056,24 @@ var EDGE_SEED_PRODUCTS = [
       "\u09AE\u09B8\u09C3\u09A3 \u0993 \u09B8\u09CD\u09AC\u09BE\u09B8\u09CD\u09A5\u09CD\u09AF\u0995\u09B0 \u09A6\u09BE\u09DC\u09BF \u09AC\u09C3\u09A6\u09CD\u09A7\u09BF\u09A4\u09C7 \u09B8\u09B9\u09BE\u09DF\u0995"
     ],
     "variants": [
-      { "size": "\u09E9\u09E6 \u09AE\u09BF\u09B2\u09BF", "price": 360, "originalPrice": 400, "stock": 32 }
+      {
+        "size": "\u09E9\u09E6 \u09AE\u09BF\u09B2\u09BF",
+        "price": 360,
+        "originalPrice": 400,
+        "stock": 32
+      }
     ],
     "reviews": [
-      { "name": "\u099C\u09CB\u09AC\u09BE\u09DF\u09C7\u09B0 \u09B9\u09CB\u09B8\u09C7\u09A8", "rating": 5, "date": "\u09EB \u09A6\u09BF\u09A8 \u0986\u0997\u09C7", "comment": "\u09B8\u09C1\u09A8\u09CD\u09A6\u09B0 \u0989\u09A1\u09BF \u0998\u09CD\u09B0\u09BE\u09A3, \u09A6\u09BE\u09DC\u09BF \u0996\u09C1\u09AC \u09B8\u09AB\u099F \u09A5\u09BE\u0995\u09C7\u0964" }
-    ]
+      {
+        "name": "\u099C\u09CB\u09AC\u09BE\u09DF\u09C7\u09B0 \u09B9\u09CB\u09B8\u09C7\u09A8",
+        "rating": 5,
+        "date": "\u09EB \u09A6\u09BF\u09A8 \u0986\u0997\u09C7",
+        "comment": "\u09B8\u09C1\u09A8\u09CD\u09A6\u09B0 \u0989\u09A1\u09BF \u0998\u09CD\u09B0\u09BE\u09A3, \u09A6\u09BE\u09DC\u09BF \u0996\u09C1\u09AC \u09B8\u09AB\u099F \u09A5\u09BE\u0995\u09C7\u0964"
+      }
+    ],
+    "stock": 32,
+    "sku": "ASBI-CARE-BEARD",
+    "barcode": "880897603082"
   },
   {
     "id": "home-pan-granite-88",
@@ -3127,12 +4098,30 @@ var EDGE_SEED_PRODUCTS = [
       "\u09B9\u09BF\u099F-\u09B0\u09C7\u099C\u09BF\u09B8\u09CD\u099F\u09CD\u09AF\u09BE\u09A8\u09CD\u099F \u09AC\u09BE\u0995\u09C7\u09B2\u09BE\u0987\u099F \u09B9\u09CD\u09AF\u09BE\u09A8\u09CD\u09A1\u09C7\u09B2"
     ],
     "variants": [
-      { "size": "26cm (Lid Free)", "price": 1350, "originalPrice": 1590, "stock": 25 },
-      { "size": "28cm (With Glass Lid)", "price": 1690, "originalPrice": 1990, "stock": 18 }
+      {
+        "size": "26cm (Lid Free)",
+        "price": 1350,
+        "originalPrice": 1590,
+        "stock": 25
+      },
+      {
+        "size": "28cm (With Glass Lid)",
+        "price": 1690,
+        "originalPrice": 1990,
+        "stock": 18
+      }
     ],
     "reviews": [
-      { "name": "\u09B0\u09C7\u09B9\u09BE\u09A8\u09BE \u09AA\u09BE\u09B0\u09AD\u09C0\u09A8", "rating": 5, "date": "\u09E8 \u09A6\u09BF\u09A8 \u0986\u0997\u09C7", "comment": "\u09AE\u09BE\u099B \u09AD\u09BE\u099C\u09BF \u098F\u0995\u09A6\u09AE\u0987 \u09B2\u09C7\u0997\u09C7 \u09AF\u09BE\u09DF \u09A8\u09BE, \u09A6\u09BE\u09B0\u09C1\u09A3 \u09AA\u09CD\u09AF\u09BE\u09A8\u0964" }
-    ]
+      {
+        "name": "\u09B0\u09C7\u09B9\u09BE\u09A8\u09BE \u09AA\u09BE\u09B0\u09AD\u09C0\u09A8",
+        "rating": 5,
+        "date": "\u09E8 \u09A6\u09BF\u09A8 \u0986\u0997\u09C7",
+        "comment": "\u09AE\u09BE\u099B \u09AD\u09BE\u099C\u09BF \u098F\u0995\u09A6\u09AE\u0987 \u09B2\u09C7\u0997\u09C7 \u09AF\u09BE\u09DF \u09A8\u09BE, \u09A6\u09BE\u09B0\u09C1\u09A3 \u09AA\u09CD\u09AF\u09BE\u09A8\u0964"
+      }
+    ],
+    "stock": 43,
+    "sku": "ASBI-HOME-PAN-G",
+    "barcode": "880447368494"
   },
   {
     "id": "home-cookware-set-89",
@@ -3155,11 +4144,24 @@ var EDGE_SEED_PRODUCTS = [
       "\u09B8\u09B9\u099C\u09C7 \u09AA\u09B0\u09BF\u09B7\u09CD\u0995\u09BE\u09B0\u09AF\u09CB\u0997\u09CD\u09AF"
     ],
     "variants": [
-      { "size": "5-Piece Full Set", "price": 4200, "originalPrice": 5e3, "stock": 12 }
+      {
+        "size": "5-Piece Full Set",
+        "price": 4200,
+        "originalPrice": 5e3,
+        "stock": 12
+      }
     ],
     "reviews": [
-      { "name": "\u09B6\u09BF\u09B0\u09BF\u09A8 \u0986\u0995\u09CD\u09A4\u09BE\u09B0", "rating": 5, "date": "\u09EB \u09A6\u09BF\u09A8 \u0986\u0997\u09C7", "comment": "\u09AC\u09BF\u09DF\u09C7\u09A4\u09C7 \u0997\u09BF\u09AB\u099F \u09A6\u09C7\u0993\u09DF\u09BE\u09B0 \u099C\u09A8\u09CD\u09AF \u09A8\u09BF\u09DF\u09C7\u099B\u09BF\u09B2\u09BE\u09AE, \u09B8\u09AC\u09BE\u0987 \u09AA\u099B\u09A8\u09CD\u09A6 \u0995\u09B0\u09C7\u099B\u09C7\u0964" }
-    ]
+      {
+        "name": "\u09B6\u09BF\u09B0\u09BF\u09A8 \u0986\u0995\u09CD\u09A4\u09BE\u09B0",
+        "rating": 5,
+        "date": "\u09EB \u09A6\u09BF\u09A8 \u0986\u0997\u09C7",
+        "comment": "\u09AC\u09BF\u09DF\u09C7\u09A4\u09C7 \u0997\u09BF\u09AB\u099F \u09A6\u09C7\u0993\u09DF\u09BE\u09B0 \u099C\u09A8\u09CD\u09AF \u09A8\u09BF\u09DF\u09C7\u099B\u09BF\u09B2\u09BE\u09AE, \u09B8\u09AC\u09BE\u0987 \u09AA\u099B\u09A8\u09CD\u09A6 \u0995\u09B0\u09C7\u099B\u09C7\u0964"
+      }
+    ],
+    "stock": 12,
+    "sku": "ASBI-HOME-COOKW",
+    "barcode": "880496541636"
   },
   {
     "id": "home-pan-castiron-90",
@@ -3182,11 +4184,24 @@ var EDGE_SEED_PRODUCTS = [
       "\u09AA\u09CD\u09B0\u099C\u09A8\u09CD\u09AE\u09C7\u09B0 \u09AA\u09B0 \u09AA\u09CD\u09B0\u099C\u09A8\u09CD\u09AE \u099F\u09C7\u0995\u09B8\u0987"
     ],
     "variants": [
-      { "size": "10 Inch (25cm)", "price": 1650, "originalPrice": 1880, "stock": 18 }
+      {
+        "size": "10 Inch (25cm)",
+        "price": 1650,
+        "originalPrice": 1880,
+        "stock": 18
+      }
     ],
     "reviews": [
-      { "name": "\u09A4\u09BE\u09A8\u099C\u09BF\u09B2 \u0995\u09B0\u09BF\u09AE", "rating": 5, "date": "\u09E7 \u09B8\u09AA\u09CD\u09A4\u09BE\u09B9 \u0986\u0997\u09C7", "comment": "\u0985\u09A8\u09C7\u0995 \u09AD\u09BE\u09B0\u09BF \u0993 \u09AE\u099C\u09AC\u09C1\u09A4 \u0986\u09B8\u09B2 \u09B2\u09CB\u09B9\u09BE\u09B0 \u09AA\u09CD\u09AF\u09BE\u09A8\u0964" }
-    ]
+      {
+        "name": "\u09A4\u09BE\u09A8\u099C\u09BF\u09B2 \u0995\u09B0\u09BF\u09AE",
+        "rating": 5,
+        "date": "\u09E7 \u09B8\u09AA\u09CD\u09A4\u09BE\u09B9 \u0986\u0997\u09C7",
+        "comment": "\u0985\u09A8\u09C7\u0995 \u09AD\u09BE\u09B0\u09BF \u0993 \u09AE\u099C\u09AC\u09C1\u09A4 \u0986\u09B8\u09B2 \u09B2\u09CB\u09B9\u09BE\u09B0 \u09AA\u09CD\u09AF\u09BE\u09A8\u0964"
+      }
+    ],
+    "stock": 18,
+    "sku": "ASBI-HOME-PAN-C",
+    "barcode": "880949912309"
   },
   {
     "id": "home-dinnerware-ceramic-91",
@@ -3211,11 +4226,24 @@ var EDGE_SEED_PRODUCTS = [
       "\u09EC\u099F\u09BF \u09AA\u09CD\u09B2\u09C7\u099F + \u09EC\u099F\u09BF \u09AC\u09BE\u099F\u09BF\u09B0 \u09B8\u09AE\u09CD\u09AA\u09C2\u09B0\u09CD\u09A3 \u09B8\u09C7\u099F"
     ],
     "variants": [
-      { "size": "12-Piece Set", "price": 2850, "originalPrice": 3350, "stock": 15 }
+      {
+        "size": "12-Piece Set",
+        "price": 2850,
+        "originalPrice": 3350,
+        "stock": 15
+      }
     ],
     "reviews": [
-      { "name": "\u09A8\u09BE\u099C\u09AE\u09C1\u09A8 \u09A8\u09BE\u09B9\u09BE\u09B0", "rating": 5, "date": "\u09E9 \u09A6\u09BF\u09A8 \u0986\u0997\u09C7", "comment": "\u09AA\u09CD\u09AF\u09BE\u0995\u09C7\u099C\u09BF\u0982 \u0996\u09C1\u09AC \u09A8\u09BF\u09B0\u09BE\u09AA\u09A6 \u099B\u09BF\u09B2, \u098F\u0995\u099F\u09BF\u0993 \u09AD\u09BE\u0999\u09C7\u09A8\u09BF\u0964" }
-    ]
+      {
+        "name": "\u09A8\u09BE\u099C\u09AE\u09C1\u09A8 \u09A8\u09BE\u09B9\u09BE\u09B0",
+        "rating": 5,
+        "date": "\u09E9 \u09A6\u09BF\u09A8 \u0986\u0997\u09C7",
+        "comment": "\u09AA\u09CD\u09AF\u09BE\u0995\u09C7\u099C\u09BF\u0982 \u0996\u09C1\u09AC \u09A8\u09BF\u09B0\u09BE\u09AA\u09A6 \u099B\u09BF\u09B2, \u098F\u0995\u099F\u09BF\u0993 \u09AD\u09BE\u0999\u09C7\u09A8\u09BF\u0964"
+      }
+    ],
+    "stock": 15,
+    "sku": "ASBI-HOME-DINNE",
+    "barcode": "880357019222"
   },
   {
     "id": "home-mug-ceramic-92",
@@ -3238,11 +4266,24 @@ var EDGE_SEED_PRODUCTS = [
       "\u0985\u09CD\u09AF\u09BE\u09A8\u09CD\u099F\u09BF-\u09B8\u09CD\u09B2\u09BF\u09AA \u09AE\u09CD\u09AF\u09BE\u099F \u099F\u09C7\u0995\u09CD\u09B8\u099A\u09BE\u09B0"
     ],
     "variants": [
-      { "size": "2-Piece Mug Set", "price": 490, "originalPrice": 550, "stock": 40 }
+      {
+        "size": "2-Piece Mug Set",
+        "price": 490,
+        "originalPrice": 550,
+        "stock": 40
+      }
     ],
     "reviews": [
-      { "name": "\u0986\u09AB\u09B8\u09BE\u09A8\u09BE \u09AE\u09BF\u09AE\u09BF", "rating": 5, "date": "\u09EA \u09A6\u09BF\u09A8 \u0986\u0997\u09C7", "comment": "\u09AE\u0997\u0997\u09C1\u09B2\u09CB \u09B9\u09BE\u09A4\u09C7 \u09A7\u09B0\u09A4\u09C7 \u0996\u09C1\u09AC \u09AD\u09BE\u09B2\u09CB \u09B2\u09BE\u0997\u09C7\u0964" }
-    ]
+      {
+        "name": "\u0986\u09AB\u09B8\u09BE\u09A8\u09BE \u09AE\u09BF\u09AE\u09BF",
+        "rating": 5,
+        "date": "\u09EA \u09A6\u09BF\u09A8 \u0986\u0997\u09C7",
+        "comment": "\u09AE\u0997\u0997\u09C1\u09B2\u09CB \u09B9\u09BE\u09A4\u09C7 \u09A7\u09B0\u09A4\u09C7 \u0996\u09C1\u09AC \u09AD\u09BE\u09B2\u09CB \u09B2\u09BE\u0997\u09C7\u0964"
+      }
+    ],
+    "stock": 40,
+    "sku": "ASBI-HOME-MUG-C",
+    "barcode": "880706995388"
   },
   {
     "id": "home-bottle-insulated-93",
@@ -3267,12 +4308,30 @@ var EDGE_SEED_PRODUCTS = [
       "\u0985\u09AB\u09BF\u09B8, \u099C\u09BF\u09AE \u0993 \u09B8\u09CD\u0995\u09C1\u09B2\u09C7\u09B0 \u099C\u09A8\u09CD\u09AF \u09AA\u09BE\u09B0\u09AB\u09C7\u0995\u09CD\u099F"
     ],
     "variants": [
-      { "size": "750ml", "price": 750, "originalPrice": 880, "stock": 45 },
-      { "size": "1000ml (1L)", "price": 920, "originalPrice": 1080, "stock": 30 }
+      {
+        "size": "750ml",
+        "price": 750,
+        "originalPrice": 880,
+        "stock": 45
+      },
+      {
+        "size": "1000ml (1L)",
+        "price": 920,
+        "originalPrice": 1080,
+        "stock": 30
+      }
     ],
     "reviews": [
-      { "name": "\u09AE\u09BE\u09B9\u09BF\u09B0 \u09AB\u09DF\u09B8\u09BE\u09B2", "rating": 5, "date": "\u09E7 \u09A6\u09BF\u09A8 \u0986\u0997\u09C7", "comment": "\u09B8\u09BE\u09B0\u09BE\u09A6\u09BF\u09A8 \u09A0\u09BE\u09A8\u09CD\u09A1\u09BE \u09AA\u09BE\u09A8\u09BF \u098F\u0995\u09A6\u09AE \u09AC\u09B0\u09AB \u09A0\u09BE\u09A8\u09CD\u09A1\u09BE \u09A5\u09BE\u0995\u09C7\u0964" }
-    ]
+      {
+        "name": "\u09AE\u09BE\u09B9\u09BF\u09B0 \u09AB\u09DF\u09B8\u09BE\u09B2",
+        "rating": 5,
+        "date": "\u09E7 \u09A6\u09BF\u09A8 \u0986\u0997\u09C7",
+        "comment": "\u09B8\u09BE\u09B0\u09BE\u09A6\u09BF\u09A8 \u09A0\u09BE\u09A8\u09CD\u09A1\u09BE \u09AA\u09BE\u09A8\u09BF \u098F\u0995\u09A6\u09AE \u09AC\u09B0\u09AB \u09A0\u09BE\u09A8\u09CD\u09A1\u09BE \u09A5\u09BE\u0995\u09C7\u0964"
+      }
+    ],
+    "stock": 75,
+    "sku": "ASBI-HOME-BOTTL",
+    "barcode": "880461912555"
   },
   {
     "id": "home-bottle-led-flask-94",
@@ -3295,11 +4354,24 @@ var EDGE_SEED_PRODUCTS = [
       "\u09E7\u09E8 \u0998\u09A3\u09CD\u099F\u09BE \u09B9\u099F/\u0995\u09CB\u09B2\u09CD\u09A1 \u0987\u09A8\u09B8\u09C1\u09B2\u09C7\u09B6\u09A8"
     ],
     "variants": [
-      { "size": "500ml", "price": 650, "originalPrice": 790, "stock": 50 }
+      {
+        "size": "500ml",
+        "price": 650,
+        "originalPrice": 790,
+        "stock": 50
+      }
     ],
     "reviews": [
-      { "name": "\u09B8\u09BE\u0995\u09BF\u09AC \u0986\u09B2 \u09B9\u09BE\u09B8\u09BE\u09A8", "rating": 5, "date": "\u09E9 \u09A6\u09BF\u09A8 \u0986\u0997\u09C7", "comment": "\u0985\u09AB\u09BF\u09B8\u09C7\u09B0 \u09A1\u09C7\u09B8\u09CD\u0995\u09C7 \u09B0\u09BE\u0996\u09BE\u09B0 \u099C\u09A8\u09CD\u09AF \u09A6\u09BE\u09B0\u09C1\u09A3 \u09AB\u09CD\u09B2\u09BE\u09B8\u09CD\u0995\u0964" }
-    ]
+      {
+        "name": "\u09B8\u09BE\u0995\u09BF\u09AC \u0986\u09B2 \u09B9\u09BE\u09B8\u09BE\u09A8",
+        "rating": 5,
+        "date": "\u09E9 \u09A6\u09BF\u09A8 \u0986\u0997\u09C7",
+        "comment": "\u0985\u09AB\u09BF\u09B8\u09C7\u09B0 \u09A1\u09C7\u09B8\u09CD\u0995\u09C7 \u09B0\u09BE\u0996\u09BE\u09B0 \u099C\u09A8\u09CD\u09AF \u09A6\u09BE\u09B0\u09C1\u09A3 \u09AB\u09CD\u09B2\u09BE\u09B8\u09CD\u0995\u0964"
+      }
+    ],
+    "stock": 50,
+    "sku": "ASBI-HOME-BOTTL",
+    "barcode": "880291523454"
   },
   {
     "id": "home-bottle-sports-95",
@@ -3322,11 +4394,24 @@ var EDGE_SEED_PRODUCTS = [
       "\u09AB\u09C1\u099F\u09CB \u09AC\u09BE \u09B2\u09BF\u0995 \u09B9\u0993\u09DF\u09BE\u09B0 \u09AD\u09DF \u09A8\u09C7\u0987"
     ],
     "variants": [
-      { "size": "1 Litre", "price": 550, "originalPrice": 625, "stock": 40 }
+      {
+        "size": "1 Litre",
+        "price": 550,
+        "originalPrice": 625,
+        "stock": 40
+      }
     ],
     "reviews": [
-      { "name": "\u0987\u09AB\u09A4\u09C7\u0996\u09BE\u09B0 \u09A8\u09BE\u09AC\u09BF\u09B2", "rating": 5, "date": "\u09EA \u09A6\u09BF\u09A8 \u0986\u0997\u09C7", "comment": "\u099C\u09BF\u09AE\u09C7 \u09AC\u09CD\u09AF\u09AC\u09B9\u09BE\u09B0\u09C7\u09B0 \u099C\u09A8\u09CD\u09AF \u0996\u09C1\u09AC \u09AD\u09BE\u09B2\u09CB\u0964" }
-    ]
+      {
+        "name": "\u0987\u09AB\u09A4\u09C7\u0996\u09BE\u09B0 \u09A8\u09BE\u09AC\u09BF\u09B2",
+        "rating": 5,
+        "date": "\u09EA \u09A6\u09BF\u09A8 \u0986\u0997\u09C7",
+        "comment": "\u099C\u09BF\u09AE\u09C7 \u09AC\u09CD\u09AF\u09AC\u09B9\u09BE\u09B0\u09C7\u09B0 \u099C\u09A8\u09CD\u09AF \u0996\u09C1\u09AC \u09AD\u09BE\u09B2\u09CB\u0964"
+      }
+    ],
+    "stock": 40,
+    "sku": "ASBI-HOME-BOTTL",
+    "barcode": "880960595199"
   },
   {
     "id": "home-mug-travel-96",
@@ -3349,11 +4434,24 @@ var EDGE_SEED_PRODUCTS = [
       "\u09B8\u09B9\u099C\u09C7 \u0996\u09CB\u09B2\u09BE \u0993 \u09A7\u09CB\u09DF\u09BE \u09AF\u09BE\u09DF"
     ],
     "variants": [
-      { "size": "450ml", "price": 620, "originalPrice": 705, "stock": 35 }
+      {
+        "size": "450ml",
+        "price": 620,
+        "originalPrice": 705,
+        "stock": 35
+      }
     ],
     "reviews": [
-      { "name": "\u09B0\u09BE\u09AB\u09BF\u09A6 \u09B9\u09BE\u09B8\u09BE\u09A8", "rating": 5, "date": "\u09EB \u09A6\u09BF\u09A8 \u0986\u0997\u09C7", "comment": "\u09AF\u09BE\u09A4\u09BE\u09DF\u09BE\u09A4\u09C7\u09B0 \u09AA\u09A5\u09C7 \u0995\u09AB\u09BF \u0997\u09B0\u09AE \u09A5\u09BE\u0995\u09C7\u0964" }
-    ]
+      {
+        "name": "\u09B0\u09BE\u09AB\u09BF\u09A6 \u09B9\u09BE\u09B8\u09BE\u09A8",
+        "rating": 5,
+        "date": "\u09EB \u09A6\u09BF\u09A8 \u0986\u0997\u09C7",
+        "comment": "\u09AF\u09BE\u09A4\u09BE\u09DF\u09BE\u09A4\u09C7\u09B0 \u09AA\u09A5\u09C7 \u0995\u09AB\u09BF \u0997\u09B0\u09AE \u09A5\u09BE\u0995\u09C7\u0964"
+      }
+    ],
+    "stock": 35,
+    "sku": "ASBI-HOME-MUG-T",
+    "barcode": "880565165239"
   },
   {
     "id": "home-lunchbox-steel-97",
@@ -3376,11 +4474,24 @@ var EDGE_SEED_PRODUCTS = [
       "\u099A\u09BE\u09AE\u099A \u0993 \u09AB\u09B0\u09CD\u0995 \u0987\u09A8\u09AC\u09BF\u09B2\u09CD\u099F"
     ],
     "variants": [
-      { "size": "1200ml (3-Grid)", "price": 890, "originalPrice": 1050, "stock": 30 }
+      {
+        "size": "1200ml (3-Grid)",
+        "price": 890,
+        "originalPrice": 1050,
+        "stock": 30
+      }
     ],
     "reviews": [
-      { "name": "\u09A4\u09BE\u09A8\u099C\u09BF\u09AE\u09BE \u0986\u0995\u09CD\u09A4\u09BE\u09B0", "rating": 5, "date": "\u09E8 \u09A6\u09BF\u09A8 \u0986\u0997\u09C7", "comment": "\u09AC\u09BE\u099A\u09CD\u099A\u09BE\u09A6\u09C7\u09B0 \u09B8\u09CD\u0995\u09C1\u09B2\u09C7\u09B0 \u099F\u09BF\u09AB\u09BF\u09A8\u09C7\u09B0 \u099C\u09A8\u09CD\u09AF \u09A6\u09BE\u09B0\u09C1\u09A3\u0964" }
-    ]
+      {
+        "name": "\u09A4\u09BE\u09A8\u099C\u09BF\u09AE\u09BE \u0986\u0995\u09CD\u09A4\u09BE\u09B0",
+        "rating": 5,
+        "date": "\u09E8 \u09A6\u09BF\u09A8 \u0986\u0997\u09C7",
+        "comment": "\u09AC\u09BE\u099A\u09CD\u099A\u09BE\u09A6\u09C7\u09B0 \u09B8\u09CD\u0995\u09C1\u09B2\u09C7\u09B0 \u099F\u09BF\u09AB\u09BF\u09A8\u09C7\u09B0 \u099C\u09A8\u09CD\u09AF \u09A6\u09BE\u09B0\u09C1\u09A3\u0964"
+      }
+    ],
+    "stock": 30,
+    "sku": "ASBI-HOME-LUNCH",
+    "barcode": "880185461231"
   },
   {
     "id": "home-bedsheet-cotton-98",
@@ -3403,11 +4514,24 @@ var EDGE_SEED_PRODUCTS = [
       "\u09A7\u09CB\u09DF\u09BE\u09B0 \u09AA\u09B0 \u09B0\u0999 \u0993\u09A0\u09C7 \u09A8\u09BE \u09AC\u09BE \u0997\u09C1\u099F\u09BF \u09AC\u09BE\u0981\u09A7\u09C7 \u09A8\u09BE"
     ],
     "variants": [
-      { "size": "King Size (3-Piece)", "price": 1650, "originalPrice": 1940, "stock": 28 }
+      {
+        "size": "King Size (3-Piece)",
+        "price": 1650,
+        "originalPrice": 1940,
+        "stock": 28
+      }
     ],
     "reviews": [
-      { "name": "\u09B8\u09BE\u09B2\u09AE\u09BE \u09AC\u09C7\u0997\u09AE", "rating": 5, "date": "\u09E9 \u09A6\u09BF\u09A8 \u0986\u0997\u09C7", "comment": "\u099A\u09BE\u09A6\u09B0\u09C7\u09B0 \u0995\u09BE\u09AA\u09DC \u0996\u09C1\u09AC \u09A8\u09B0\u09AE \u098F\u09AC\u0982 \u09B8\u09BE\u0987\u099C \u098F\u0995\u09A6\u09AE \u09A0\u09BF\u0995 \u0986\u099B\u09C7\u0964" }
-    ]
+      {
+        "name": "\u09B8\u09BE\u09B2\u09AE\u09BE \u09AC\u09C7\u0997\u09AE",
+        "rating": 5,
+        "date": "\u09E9 \u09A6\u09BF\u09A8 \u0986\u0997\u09C7",
+        "comment": "\u099A\u09BE\u09A6\u09B0\u09C7\u09B0 \u0995\u09BE\u09AA\u09DC \u0996\u09C1\u09AC \u09A8\u09B0\u09AE \u098F\u09AC\u0982 \u09B8\u09BE\u0987\u099C \u098F\u0995\u09A6\u09AE \u09A0\u09BF\u0995 \u0986\u099B\u09C7\u0964"
+      }
+    ],
+    "stock": 28,
+    "sku": "ASBI-HOME-BEDSH",
+    "barcode": "880624080578"
   },
   {
     "id": "home-pillow-memory-99",
@@ -3430,11 +4554,24 @@ var EDGE_SEED_PRODUCTS = [
       "\u09B8\u09BE\u09B0\u09CD\u09AD\u09BE\u0987\u0995\u09BE\u09B2 \u0993 \u0998\u09BE\u09DC\u09C7\u09B0 \u09AC\u09CD\u09AF\u09A5\u09BE \u0995\u09AE\u09BE\u09A4\u09C7 \u09B8\u09B9\u09BE\u09DF\u0995"
     ],
     "variants": [
-      { "size": "Standard (60x40cm)", "price": 1150, "originalPrice": 1350, "stock": 25 }
+      {
+        "size": "Standard (60x40cm)",
+        "price": 1150,
+        "originalPrice": 1350,
+        "stock": 25
+      }
     ],
     "reviews": [
-      { "name": "\u09A1\u09BE. \u09AB\u09DF\u09B8\u09BE\u09B2 \u0986\u09B9\u09AE\u09C7\u09A6", "rating": 5, "date": "\u09EA \u09A6\u09BF\u09A8 \u0986\u0997\u09C7", "comment": "\u0998\u09BE\u09DC\u09C7\u09B0 \u09AC\u09CD\u09AF\u09A5\u09BE\u09DF \u0985\u09A8\u09C7\u0995 \u0986\u09B0\u09BE\u09AE \u09AA\u09BE\u099A\u09CD\u099B\u09BF\u0964" }
-    ]
+      {
+        "name": "\u09A1\u09BE. \u09AB\u09DF\u09B8\u09BE\u09B2 \u0986\u09B9\u09AE\u09C7\u09A6",
+        "rating": 5,
+        "date": "\u09EA \u09A6\u09BF\u09A8 \u0986\u0997\u09C7",
+        "comment": "\u0998\u09BE\u09DC\u09C7\u09B0 \u09AC\u09CD\u09AF\u09A5\u09BE\u09DF \u0985\u09A8\u09C7\u0995 \u0986\u09B0\u09BE\u09AE \u09AA\u09BE\u099A\u09CD\u099B\u09BF\u0964"
+      }
+    ],
+    "stock": 25,
+    "sku": "ASBI-HOME-PILLO",
+    "barcode": "880193378166"
   },
   {
     "id": "home-pillow-hotel-100",
@@ -3457,11 +4594,24 @@ var EDGE_SEED_PRODUCTS = [
       "\u09AB\u09CD\u09B2\u09BE\u09AB\u09BF \u0993 \u09A6\u09C0\u09B0\u09CD\u0998\u09A6\u09BF\u09A8 \u09B6\u09C7\u09AA \u09A7\u09B0\u09C7 \u09B0\u09BE\u0996\u09C7"
     ],
     "variants": [
-      { "size": "Pair (2 Pillows)", "price": 980, "originalPrice": 1115, "stock": 30 }
+      {
+        "size": "Pair (2 Pillows)",
+        "price": 980,
+        "originalPrice": 1115,
+        "stock": 30
+      }
     ],
     "reviews": [
-      { "name": "\u09B0\u09C1\u09AE\u09BE\u09A8\u09BE \u09B9\u0995", "rating": 5, "date": "\u09EB \u09A6\u09BF\u09A8 \u0986\u0997\u09C7", "comment": "\u0996\u09C1\u09AC\u0987 \u09A4\u09C1\u09B2\u09A4\u09C1\u09B2\u09C7 \u098F\u09AC\u0982 \u0986\u09B0\u09BE\u09AE\u09A6\u09BE\u09DF\u0995\u0964" }
-    ]
+      {
+        "name": "\u09B0\u09C1\u09AE\u09BE\u09A8\u09BE \u09B9\u0995",
+        "rating": 5,
+        "date": "\u09EB \u09A6\u09BF\u09A8 \u0986\u0997\u09C7",
+        "comment": "\u0996\u09C1\u09AC\u0987 \u09A4\u09C1\u09B2\u09A4\u09C1\u09B2\u09C7 \u098F\u09AC\u0982 \u0986\u09B0\u09BE\u09AE\u09A6\u09BE\u09DF\u0995\u0964"
+      }
+    ],
+    "stock": 30,
+    "sku": "ASBI-HOME-PILLO",
+    "barcode": "880715923501"
   },
   {
     "id": "home-lamp-nordic-101",
@@ -3486,11 +4636,24 @@ var EDGE_SEED_PRODUCTS = [
       "E27 \u09AC\u09BE\u09B2\u09CD\u09AC \u0993 \u09AA\u09C1\u09B6-\u09AC\u09BE\u099F\u09A8 \u09B8\u09C1\u0987\u099A \u09B8\u09B9"
     ],
     "variants": [
-      { "size": "Warm White", "price": 1290, "originalPrice": 1500, "stock": 20 }
+      {
+        "size": "Warm White",
+        "price": 1290,
+        "originalPrice": 1500,
+        "stock": 20
+      }
     ],
     "reviews": [
-      { "name": "\u09A4\u09CC\u09B8\u09BF\u09AB \u09AE\u09BE\u09B9\u09AC\u09C1\u09AC", "rating": 5, "date": "\u09E8 \u09A6\u09BF\u09A8 \u0986\u0997\u09C7", "comment": "\u09B0\u09C1\u09AE\u09C7\u09B0 \u09B2\u09C1\u0995\u099F\u09BE\u0987 \u09AC\u09A6\u09B2\u09C7 \u0997\u09C7\u099B\u09C7\u0964" }
-    ]
+      {
+        "name": "\u09A4\u09CC\u09B8\u09BF\u09AB \u09AE\u09BE\u09B9\u09AC\u09C1\u09AC",
+        "rating": 5,
+        "date": "\u09E8 \u09A6\u09BF\u09A8 \u0986\u0997\u09C7",
+        "comment": "\u09B0\u09C1\u09AE\u09C7\u09B0 \u09B2\u09C1\u0995\u099F\u09BE\u0987 \u09AC\u09A6\u09B2\u09C7 \u0997\u09C7\u099B\u09C7\u0964"
+      }
+    ],
+    "stock": 20,
+    "sku": "ASBI-HOME-LAMP-",
+    "barcode": "880145771330"
   },
   {
     "id": "home-jainamaz-velvet-102",
@@ -3515,11 +4678,24 @@ var EDGE_SEED_PRODUCTS = [
       "\u0989\u09AA\u09B9\u09BE\u09B0\u09C7\u09B0 \u099C\u09A8\u09CD\u09AF \u0985\u09A4\u09CD\u09AF\u09A8\u09CD\u09A4 \u099A\u09AE\u09CE\u0995\u09BE\u09B0"
     ],
     "variants": [
-      { "size": "115x70cm Standard", "price": 850, "originalPrice": 1e3, "stock": 40 }
+      {
+        "size": "115x70cm Standard",
+        "price": 850,
+        "originalPrice": 1e3,
+        "stock": 40
+      }
     ],
     "reviews": [
-      { "name": "\u0986\u09AC\u09CD\u09A6\u09C1\u09B2\u09CD\u09B2\u09BE\u09B9 \u0986\u09B2 \u09AE\u09BE\u09AE\u09C1\u09A8", "rating": 5, "date": "\u09E7 \u09A6\u09BF\u09A8 \u0986\u0997\u09C7", "comment": "\u09AE\u09BE-\u09AC\u09BE\u09AC\u09BE\u09B0 \u099C\u09A8\u09CD\u09AF \u09A8\u09BF\u09DF\u09C7\u099B\u09BF, \u09A8\u09BE\u09AE\u09BE\u099C \u09AA\u09DC\u09C7 \u0996\u09C1\u09AC \u0986\u09B0\u09BE\u09AE \u09AA\u09BE\u099A\u09CD\u099B\u09C7\u09A8\u0964" }
-    ]
+      {
+        "name": "\u0986\u09AC\u09CD\u09A6\u09C1\u09B2\u09CD\u09B2\u09BE\u09B9 \u0986\u09B2 \u09AE\u09BE\u09AE\u09C1\u09A8",
+        "rating": 5,
+        "date": "\u09E7 \u09A6\u09BF\u09A8 \u0986\u0997\u09C7",
+        "comment": "\u09AE\u09BE-\u09AC\u09BE\u09AC\u09BE\u09B0 \u099C\u09A8\u09CD\u09AF \u09A8\u09BF\u09DF\u09C7\u099B\u09BF, \u09A8\u09BE\u09AE\u09BE\u099C \u09AA\u09DC\u09C7 \u0996\u09C1\u09AC \u0986\u09B0\u09BE\u09AE \u09AA\u09BE\u099A\u09CD\u099B\u09C7\u09A8\u0964"
+      }
+    ],
+    "stock": 40,
+    "sku": "ASBI-HOME-JAINA",
+    "barcode": "880926681096"
   },
   {
     "id": "tech-earbuds-anc-103",
@@ -3544,11 +4720,24 @@ var EDGE_SEED_PRODUCTS = [
       "IPX5 \u0993\u09DF\u09BE\u099F\u09BE\u09B0 \u0993 \u0998\u09BE\u09AE \u09AA\u09CD\u09B0\u09A4\u09BF\u09B0\u09CB\u09A7\u09C0"
     ],
     "variants": [
-      { "size": "Matte Black / White", "price": 1650, "originalPrice": 2010, "stock": 35 }
+      {
+        "size": "Matte Black / White",
+        "price": 1650,
+        "originalPrice": 2010,
+        "stock": 35
+      }
     ],
     "reviews": [
-      { "name": "\u09B0\u09BE\u09AB\u09BF\u0989\u09B2 \u0987\u09B8\u09B2\u09BE\u09AE", "rating": 5, "date": "\u09E7 \u09A6\u09BF\u09A8 \u0986\u0997\u09C7", "comment": "\u09AC\u09C7\u09B8 \u0993 \u0995\u09B2 \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF \u098F\u0987 \u09A6\u09BE\u09AE\u09C7 \u09B8\u09C7\u09B0\u09BE!" }
-    ]
+      {
+        "name": "\u09B0\u09BE\u09AB\u09BF\u0989\u09B2 \u0987\u09B8\u09B2\u09BE\u09AE",
+        "rating": 5,
+        "date": "\u09E7 \u09A6\u09BF\u09A8 \u0986\u0997\u09C7",
+        "comment": "\u09AC\u09C7\u09B8 \u0993 \u0995\u09B2 \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF \u098F\u0987 \u09A6\u09BE\u09AE\u09C7 \u09B8\u09C7\u09B0\u09BE!"
+      }
+    ],
+    "stock": 35,
+    "sku": "ASBI-TECH-EARBU",
+    "barcode": "880808216925"
   },
   {
     "id": "tech-earbuds-gaming-104",
@@ -3571,11 +4760,24 @@ var EDGE_SEED_PRODUCTS = [
       "\u09E8\u09EA \u0998\u09A3\u09CD\u099F\u09BE \u09AA\u09CD\u09B2\u09C7-\u099F\u09BE\u0987\u09AE"
     ],
     "variants": [
-      { "size": "Black RGB", "price": 1350, "originalPrice": 1590, "stock": 30 }
+      {
+        "size": "Black RGB",
+        "price": 1350,
+        "originalPrice": 1590,
+        "stock": 30
+      }
     ],
     "reviews": [
-      { "name": "\u09B8\u09BE\u099C\u09CD\u099C\u09BE\u09A6 \u09B9\u09CB\u09B8\u09C7\u09A8", "rating": 5, "date": "\u09E9 \u09A6\u09BF\u09A8 \u0986\u0997\u09C7", "comment": "\u09AA\u09BE\u09AC\u099C\u09BF \u0993 \u09AB\u09CD\u09B0\u09BF \u09AB\u09BE\u09DF\u09BE\u09B0\u09C7 \u0995\u09CB\u09A8\u09CB \u09B8\u09BE\u0989\u09A8\u09CD\u09A1 \u09A1\u09BF\u09B2\u09C7 \u09A8\u09C7\u0987\u0964" }
-    ]
+      {
+        "name": "\u09B8\u09BE\u099C\u09CD\u099C\u09BE\u09A6 \u09B9\u09CB\u09B8\u09C7\u09A8",
+        "rating": 5,
+        "date": "\u09E9 \u09A6\u09BF\u09A8 \u0986\u0997\u09C7",
+        "comment": "\u09AA\u09BE\u09AC\u099C\u09BF \u0993 \u09AB\u09CD\u09B0\u09BF \u09AB\u09BE\u09DF\u09BE\u09B0\u09C7 \u0995\u09CB\u09A8\u09CB \u09B8\u09BE\u0989\u09A8\u09CD\u09A1 \u09A1\u09BF\u09B2\u09C7 \u09A8\u09C7\u0987\u0964"
+      }
+    ],
+    "stock": 30,
+    "sku": "ASBI-TECH-EARBU",
+    "barcode": "880317954407"
   },
   {
     "id": "tech-headphones-studio-105",
@@ -3600,11 +4802,24 @@ var EDGE_SEED_PRODUCTS = [
       "\u0995\u09BE\u09A8\u09C7\u09B0 \u099C\u09A8\u09CD\u09AF \u09B8\u09C1\u09AA\u09BE\u09B0 \u09B8\u09AB\u099F \u0995\u09C1\u09B6\u09A8"
     ],
     "variants": [
-      { "size": "Sage Green / Black", "price": 2850, "originalPrice": 3350, "stock": 20 }
+      {
+        "size": "Sage Green / Black",
+        "price": 2850,
+        "originalPrice": 3350,
+        "stock": 20
+      }
     ],
     "reviews": [
-      { "name": "\u09A4\u09BE\u09A8\u09AD\u09C0\u09B0 \u09B9\u09BE\u09B8\u09BE\u09A8", "rating": 5, "date": "\u09EA \u09A6\u09BF\u09A8 \u0986\u0997\u09C7", "comment": "\u0985\u09A8\u09C7\u0995\u0995\u09CD\u09B7\u09A3 \u09AA\u09B0\u09C7 \u09A5\u09BE\u0995\u09B2\u09C7\u0993 \u0995\u09BE\u09A8\u09C7 \u09AC\u09CD\u09AF\u09A5\u09BE \u0995\u09B0\u09C7 \u09A8\u09BE\u0964" }
-    ]
+      {
+        "name": "\u09A4\u09BE\u09A8\u09AD\u09C0\u09B0 \u09B9\u09BE\u09B8\u09BE\u09A8",
+        "rating": 5,
+        "date": "\u09EA \u09A6\u09BF\u09A8 \u0986\u0997\u09C7",
+        "comment": "\u0985\u09A8\u09C7\u0995\u0995\u09CD\u09B7\u09A3 \u09AA\u09B0\u09C7 \u09A5\u09BE\u0995\u09B2\u09C7\u0993 \u0995\u09BE\u09A8\u09C7 \u09AC\u09CD\u09AF\u09A5\u09BE \u0995\u09B0\u09C7 \u09A8\u09BE\u0964"
+      }
+    ],
+    "stock": 20,
+    "sku": "ASBI-TECH-HEADP",
+    "barcode": "880540046912"
   },
   {
     "id": "tech-speaker-bluetooth-106",
@@ -3629,11 +4844,24 @@ var EDGE_SEED_PRODUCTS = [
       "\u099F\u09BF\u09A1\u09AC\u09CD\u09B2\u09BF\u0989\u098F\u09B8 \u09A1\u09C1\u09DF\u09BE\u09B2 \u09B8\u09CD\u09AA\u09BF\u0995\u09BE\u09B0 \u09AA\u09C7\u09DF\u09BE\u09B0\u09BF\u0982"
     ],
     "variants": [
-      { "size": "20W Portable", "price": 1490, "originalPrice": 1775, "stock": 28 }
+      {
+        "size": "20W Portable",
+        "price": 1490,
+        "originalPrice": 1775,
+        "stock": 28
+      }
     ],
     "reviews": [
-      { "name": "\u09AE\u09C7\u09B9\u09C7\u09A6\u09C0 \u09B9\u09BE\u09B8\u09BE\u09A8", "rating": 5, "date": "\u09E8 \u09A6\u09BF\u09A8 \u0986\u0997\u09C7", "comment": "\u099B\u09CB\u099F \u09B9\u09B2\u09C7\u0993 \u09B8\u09BE\u0989\u09A8\u09CD\u09A1 \u0985\u09A8\u09C7\u0995 \u09B2\u09BE\u0989\u09A1 \u0993 \u0995\u09CD\u09B2\u09BF\u09DF\u09BE\u09B0\u0964" }
-    ]
+      {
+        "name": "\u09AE\u09C7\u09B9\u09C7\u09A6\u09C0 \u09B9\u09BE\u09B8\u09BE\u09A8",
+        "rating": 5,
+        "date": "\u09E8 \u09A6\u09BF\u09A8 \u0986\u0997\u09C7",
+        "comment": "\u099B\u09CB\u099F \u09B9\u09B2\u09C7\u0993 \u09B8\u09BE\u0989\u09A8\u09CD\u09A1 \u0985\u09A8\u09C7\u0995 \u09B2\u09BE\u0989\u09A1 \u0993 \u0995\u09CD\u09B2\u09BF\u09DF\u09BE\u09B0\u0964"
+      }
+    ],
+    "stock": 28,
+    "sku": "ASBI-TECH-SPEAK",
+    "barcode": "880740105100"
   },
   {
     "id": "tech-neckband-sport-107",
@@ -3656,11 +4884,24 @@ var EDGE_SEED_PRODUCTS = [
       "\u09B8\u09CD\u09AA\u09CB\u09B0\u09CD\u099F\u09B8 \u0993 \u09AC\u09BE\u0987\u0995\u09BE\u09B0\u09A6\u09C7\u09B0 \u099C\u09A8\u09CD\u09AF \u0986\u09A6\u09B0\u09CD\u09B6"
     ],
     "variants": [
-      { "size": "Black", "price": 990, "originalPrice": 1165, "stock": 40 }
+      {
+        "size": "Black",
+        "price": 990,
+        "originalPrice": 1165,
+        "stock": 40
+      }
     ],
     "reviews": [
-      { "name": "\u09B0\u09BE\u09B8\u09C7\u09A6 \u09AE\u09BF\u09DF\u09BE", "rating": 5, "date": "\u09EB \u09A6\u09BF\u09A8 \u0986\u0997\u09C7", "comment": "\u099A\u09BE\u09B0\u09CD\u099C \u0985\u09A8\u09C7\u0995\u09A6\u09BF\u09A8 \u09A5\u09BE\u0995\u09C7, \u0995\u09B2 \u0995\u09A5\u09BE \u09B8\u09CD\u09AA\u09B7\u09CD\u099F \u09B6\u09CB\u09A8\u09BE \u09AF\u09BE\u09DF\u0964" }
-    ]
+      {
+        "name": "\u09B0\u09BE\u09B8\u09C7\u09A6 \u09AE\u09BF\u09DF\u09BE",
+        "rating": 5,
+        "date": "\u09EB \u09A6\u09BF\u09A8 \u0986\u0997\u09C7",
+        "comment": "\u099A\u09BE\u09B0\u09CD\u099C \u0985\u09A8\u09C7\u0995\u09A6\u09BF\u09A8 \u09A5\u09BE\u0995\u09C7, \u0995\u09B2 \u0995\u09A5\u09BE \u09B8\u09CD\u09AA\u09B7\u09CD\u099F \u09B6\u09CB\u09A8\u09BE \u09AF\u09BE\u09DF\u0964"
+      }
+    ],
+    "stock": 40,
+    "sku": "ASBI-TECH-NECKB",
+    "barcode": "880560648292"
   },
   {
     "id": "tech-powerbank-20k-108",
@@ -3685,11 +4926,24 @@ var EDGE_SEED_PRODUCTS = [
       "\u0993\u09AD\u09BE\u09B0-\u09AD\u09CB\u09B2\u09CD\u099F\u09C7\u099C \u0993 \u09B6\u09B0\u09CD\u099F-\u09B8\u09BE\u09B0\u09CD\u0995\u09BF\u099F \u09AA\u09CD\u09B0\u09CB\u099F\u09C7\u0995\u09B6\u09A8"
     ],
     "variants": [
-      { "size": "20,000mAh (22.5W)", "price": 1850, "originalPrice": 2180, "stock": 35 }
+      {
+        "size": "20,000mAh (22.5W)",
+        "price": 1850,
+        "originalPrice": 2180,
+        "stock": 35
+      }
     ],
     "reviews": [
-      { "name": "\u09A8\u09BE\u0988\u09AE \u09B9\u09BE\u09B8\u09BE\u09A8", "rating": 5, "date": "\u09E8 \u09A6\u09BF\u09A8 \u0986\u0997\u09C7", "comment": "\u0986\u09AE\u09BE\u09B0 \u09AB\u09CB\u09A8 \u09EA \u09AC\u09BE\u09B0\u09C7\u09B0 \u09AC\u09C7\u09B6\u09BF \u09AB\u09C1\u09B2 \u099A\u09BE\u09B0\u09CD\u099C \u09B9\u09DF\u0964" }
-    ]
+      {
+        "name": "\u09A8\u09BE\u0988\u09AE \u09B9\u09BE\u09B8\u09BE\u09A8",
+        "rating": 5,
+        "date": "\u09E8 \u09A6\u09BF\u09A8 \u0986\u0997\u09C7",
+        "comment": "\u0986\u09AE\u09BE\u09B0 \u09AB\u09CB\u09A8 \u09EA \u09AC\u09BE\u09B0\u09C7\u09B0 \u09AC\u09C7\u09B6\u09BF \u09AB\u09C1\u09B2 \u099A\u09BE\u09B0\u09CD\u099C \u09B9\u09DF\u0964"
+      }
+    ],
+    "stock": 35,
+    "sku": "ASBI-TECH-POWER",
+    "barcode": "880931963177"
   },
   {
     "id": "tech-powerbank-slim-109",
@@ -3712,11 +4966,24 @@ var EDGE_SEED_PRODUCTS = [
       "\u0986\u0987\u09AB\u09CB\u09A8 \u0993 \u0985\u09CD\u09AF\u09BE\u09A8\u09CD\u09A1\u09CD\u09B0\u09DF\u09C7\u09A1 \u0989\u09AD\u09DF\u09C7\u09B0 \u0989\u09AA\u09AF\u09CB\u0997\u09C0"
     ],
     "variants": [
-      { "size": "10,000mAh Slim", "price": 1450, "originalPrice": 1690, "stock": 30 }
+      {
+        "size": "10,000mAh Slim",
+        "price": 1450,
+        "originalPrice": 1690,
+        "stock": 30
+      }
     ],
     "reviews": [
-      { "name": "\u09B8\u09BE\u09AC\u09BF\u09A8\u09BE \u0987\u09DF\u09BE\u09B8\u09AE\u09BF\u09A8", "rating": 5, "date": "\u09EA \u09A6\u09BF\u09A8 \u0986\u0997\u09C7", "comment": "\u09AC\u09CD\u09AF\u09BE\u0997\u09C7 \u0995\u09CD\u09AF\u09BE\u09B0\u09BF \u0995\u09B0\u09BE \u0996\u09C1\u09AC \u09B8\u09B9\u099C\u0964" }
-    ]
+      {
+        "name": "\u09B8\u09BE\u09AC\u09BF\u09A8\u09BE \u0987\u09DF\u09BE\u09B8\u09AE\u09BF\u09A8",
+        "rating": 5,
+        "date": "\u09EA \u09A6\u09BF\u09A8 \u0986\u0997\u09C7",
+        "comment": "\u09AC\u09CD\u09AF\u09BE\u0997\u09C7 \u0995\u09CD\u09AF\u09BE\u09B0\u09BF \u0995\u09B0\u09BE \u0996\u09C1\u09AC \u09B8\u09B9\u099C\u0964"
+      }
+    ],
+    "stock": 30,
+    "sku": "ASBI-TECH-POWER",
+    "barcode": "880393899001"
   },
   {
     "id": "tech-charger-gan65w-110",
@@ -3739,11 +5006,24 @@ var EDGE_SEED_PRODUCTS = [
       "\u0995\u09AE\u09AA\u09CD\u09AF\u09BE\u0995\u09CD\u099F \u09B8\u09BE\u0987\u099C \u0993 \u0993\u09AD\u09BE\u09B0-\u09B9\u09BF\u099F \u09AA\u09CD\u09B0\u09CB\u099F\u09C7\u0995\u09B6\u09A8"
     ],
     "variants": [
-      { "size": "65W GaN Adapter", "price": 1290, "originalPrice": 1520, "stock": 25 }
+      {
+        "size": "65W GaN Adapter",
+        "price": 1290,
+        "originalPrice": 1520,
+        "stock": 25
+      }
     ],
     "reviews": [
-      { "name": "\u0986\u09B0\u09BE\u09AB\u09BE\u09A4 \u09B0\u09B9\u09AE\u09BE\u09A8", "rating": 5, "date": "\u09E9 \u09A6\u09BF\u09A8 \u0986\u0997\u09C7", "comment": "\u09B2\u09CD\u09AF\u09BE\u09AA\u099F\u09AA \u0993 \u09AB\u09CB\u09A8 \u09A6\u09C1\u099F\u09CB\u0987 \u099A\u09BE\u09B0\u09CD\u099C \u0995\u09B0\u09A4\u09C7 \u09AA\u09BE\u09B0\u099B\u09BF\u0964" }
-    ]
+      {
+        "name": "\u0986\u09B0\u09BE\u09AB\u09BE\u09A4 \u09B0\u09B9\u09AE\u09BE\u09A8",
+        "rating": 5,
+        "date": "\u09E9 \u09A6\u09BF\u09A8 \u0986\u0997\u09C7",
+        "comment": "\u09B2\u09CD\u09AF\u09BE\u09AA\u099F\u09AA \u0993 \u09AB\u09CB\u09A8 \u09A6\u09C1\u099F\u09CB\u0987 \u099A\u09BE\u09B0\u09CD\u099C \u0995\u09B0\u09A4\u09C7 \u09AA\u09BE\u09B0\u099B\u09BF\u0964"
+      }
+    ],
+    "stock": 25,
+    "sku": "ASBI-TECH-CHARG",
+    "barcode": "880898276188"
   },
   {
     "id": "tech-cable-3in1-111",
@@ -3766,11 +5046,24 @@ var EDGE_SEED_PRODUCTS = [
       "\u09E7.\u09EB \u09AE\u09BF\u099F\u09BE\u09B0 \u0986\u09A6\u09B0\u09CD\u09B6 \u09A6\u09C8\u09B0\u09CD\u0998\u09CD\u09AF"
     ],
     "variants": [
-      { "size": "1.5 Meter", "price": 390, "originalPrice": 445, "stock": 60 }
+      {
+        "size": "1.5 Meter",
+        "price": 390,
+        "originalPrice": 445,
+        "stock": 60
+      }
     ],
     "reviews": [
-      { "name": "\u09B9\u09BE\u09B8\u09BF\u09AC\u09C1\u09B2 \u09B9\u0995", "rating": 5, "date": "\u09E8 \u09A6\u09BF\u09A8 \u0986\u0997\u09C7", "comment": "\u0996\u09C1\u09AC \u09B6\u0995\u09CD\u09A4\u09AA\u09CB\u0995\u09CD\u09A4 \u0995\u09C7\u09AC\u09B2 \u0993 \u09AB\u09BE\u09B8\u09CD\u099F \u099A\u09BE\u09B0\u09CD\u099C \u09B9\u09DF\u0964" }
-    ]
+      {
+        "name": "\u09B9\u09BE\u09B8\u09BF\u09AC\u09C1\u09B2 \u09B9\u0995",
+        "rating": 5,
+        "date": "\u09E8 \u09A6\u09BF\u09A8 \u0986\u0997\u09C7",
+        "comment": "\u0996\u09C1\u09AC \u09B6\u0995\u09CD\u09A4\u09AA\u09CB\u0995\u09CD\u09A4 \u0995\u09C7\u09AC\u09B2 \u0993 \u09AB\u09BE\u09B8\u09CD\u099F \u099A\u09BE\u09B0\u09CD\u099C \u09B9\u09DF\u0964"
+      }
+    ],
+    "stock": 60,
+    "sku": "ASBI-TECH-CABLE",
+    "barcode": "880450099604"
   },
   {
     "id": "tech-powerstrip-usb-112",
@@ -3793,11 +5086,24 @@ var EDGE_SEED_PRODUCTS = [
       "\u09E8 \u09AE\u09BF\u099F\u09BE\u09B0 \u09B9\u09C7\u09AD\u09BF-\u09A1\u09BF\u0989\u099F\u09BF \u0995\u09AA\u09BE\u09B0 \u0995\u09C7\u09AC\u09B2"
     ],
     "variants": [
-      { "size": "4 Socket + 3 USB", "price": 950, "originalPrice": 1120, "stock": 32 }
+      {
+        "size": "4 Socket + 3 USB",
+        "price": 950,
+        "originalPrice": 1120,
+        "stock": 32
+      }
     ],
     "reviews": [
-      { "name": "\u09B6\u09BE\u0995\u09BF\u09B2 \u0986\u09B9\u09AE\u09C7\u09A6", "rating": 5, "date": "\u09EC \u09A6\u09BF\u09A8 \u0986\u0997\u09C7", "comment": "\u09AA\u09BF\u09B8\u09BF \u09B8\u09C7\u099F\u0986\u09AA\u09C7\u09B0 \u099C\u09A8\u09CD\u09AF \u09A6\u09BE\u09B0\u09C1\u09A3 \u09A8\u09BF\u09B0\u09BE\u09AA\u09A6\u0964" }
-    ]
+      {
+        "name": "\u09B6\u09BE\u0995\u09BF\u09B2 \u0986\u09B9\u09AE\u09C7\u09A6",
+        "rating": 5,
+        "date": "\u09EC \u09A6\u09BF\u09A8 \u0986\u0997\u09C7",
+        "comment": "\u09AA\u09BF\u09B8\u09BF \u09B8\u09C7\u099F\u0986\u09AA\u09C7\u09B0 \u099C\u09A8\u09CD\u09AF \u09A6\u09BE\u09B0\u09C1\u09A3 \u09A8\u09BF\u09B0\u09BE\u09AA\u09A6\u0964"
+      }
+    ],
+    "stock": 32,
+    "sku": "ASBI-TECH-POWER",
+    "barcode": "880778841701"
   },
   {
     "id": "tech-hub-usbc-113",
@@ -3820,11 +5126,24 @@ var EDGE_SEED_PRODUCTS = [
       "\u099F\u09C7\u0995\u09B8\u0987 \u0985\u09CD\u09AF\u09BE\u09B2\u09C1\u09AE\u09BF\u09A8\u09BF\u09AF\u09BC\u09BE\u09AE \u0985\u09CD\u09AF\u09BE\u09B2\u09DF \u09AC\u09A1\u09BF"
     ],
     "variants": [
-      { "size": "7-in-1 Space Grey", "price": 1450, "originalPrice": 1770, "stock": 25 }
+      {
+        "size": "7-in-1 Space Grey",
+        "price": 1450,
+        "originalPrice": 1770,
+        "stock": 25
+      }
     ],
     "reviews": [
-      { "name": "\u09A4\u09CC\u09B9\u09BF\u09A6 \u0986\u09B9\u09AE\u09C7\u09A6", "rating": 5, "date": "\u09E7 \u09A6\u09BF\u09A8 \u0986\u0997\u09C7", "comment": "\u09AE\u09CD\u09AF\u09BE\u0995\u09AC\u09C1\u0995\u09C7\u09B0 \u09B8\u09BE\u09A5\u09C7 \u09A6\u09BE\u09B0\u09C1\u09A3 \u0995\u09BE\u099C \u0995\u09B0\u09C7, \u09AC\u09BF\u09B2\u09CD\u09A1 \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF \u099A\u09AE\u09CE\u0995\u09BE\u09B0\u0964" }
-    ]
+      {
+        "name": "\u09A4\u09CC\u09B9\u09BF\u09A6 \u0986\u09B9\u09AE\u09C7\u09A6",
+        "rating": 5,
+        "date": "\u09E7 \u09A6\u09BF\u09A8 \u0986\u0997\u09C7",
+        "comment": "\u09AE\u09CD\u09AF\u09BE\u0995\u09AC\u09C1\u0995\u09C7\u09B0 \u09B8\u09BE\u09A5\u09C7 \u09A6\u09BE\u09B0\u09C1\u09A3 \u0995\u09BE\u099C \u0995\u09B0\u09C7, \u09AC\u09BF\u09B2\u09CD\u09A1 \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF \u099A\u09AE\u09CE\u0995\u09BE\u09B0\u0964"
+      }
+    ],
+    "stock": 25,
+    "sku": "ASBI-TECH-HUB",
+    "barcode": "880593629475"
   },
   {
     "id": "tech-mouse-wireless-114",
@@ -3847,11 +5166,24 @@ var EDGE_SEED_PRODUCTS = [
       "\u09B9\u09BE\u09A4\u09C7\u09B0 \u0986\u09B0\u09BE\u09AE\u09A6\u09BE\u09AF\u09BC\u0995 \u098F\u09B0\u0997\u09CB\u09A8\u09AE\u09BF\u0995 \u09A1\u09BF\u099C\u09BE\u0987\u09A8"
     ],
     "variants": [
-      { "size": "Matte Black", "price": 850, "originalPrice": 1e3, "stock": 35 }
+      {
+        "size": "Matte Black",
+        "price": 850,
+        "originalPrice": 1e3,
+        "stock": 35
+      }
     ],
     "reviews": [
-      { "name": "\u09A8\u09BE\u099C\u09AE\u09C1\u09B2 \u09B9\u09C1\u09A6\u09BE", "rating": 5, "date": "\u09EA \u09A6\u09BF\u09A8 \u0986\u0997\u09C7", "comment": "\u0995\u09CD\u09B2\u09BF\u0995 \u098F\u0995\u09A6\u09AE \u09B8\u09BE\u0989\u09A8\u09CD\u09A1\u09B2\u09C7\u09B8 \u0993 \u09B9\u09BE\u09A4\u09C7 \u09A7\u09B0\u09A4\u09C7 \u0996\u09C1\u09AC \u0986\u09B0\u09BE\u09AE\u0964" }
-    ]
+      {
+        "name": "\u09A8\u09BE\u099C\u09AE\u09C1\u09B2 \u09B9\u09C1\u09A6\u09BE",
+        "rating": 5,
+        "date": "\u09EA \u09A6\u09BF\u09A8 \u0986\u0997\u09C7",
+        "comment": "\u0995\u09CD\u09B2\u09BF\u0995 \u098F\u0995\u09A6\u09AE \u09B8\u09BE\u0989\u09A8\u09CD\u09A1\u09B2\u09C7\u09B8 \u0993 \u09B9\u09BE\u09A4\u09C7 \u09A7\u09B0\u09A4\u09C7 \u0996\u09C1\u09AC \u0986\u09B0\u09BE\u09AE\u0964"
+      }
+    ],
+    "stock": 35,
+    "sku": "ASBI-TECH-MOUSE",
+    "barcode": "880866478947"
   },
   {
     "id": "tech-kettle-steel-115",
@@ -3874,11 +5206,24 @@ var EDGE_SEED_PRODUCTS = [
       "\u099A\u09BE, \u0995\u09AB\u09BF \u0993 \u09AC\u09BE\u099A\u09CD\u099A\u09BE\u09A6\u09C7\u09B0 \u09A6\u09C1\u09A7 \u09A4\u09C8\u09B0\u09BF\u09A4\u09C7 \u09A8\u09BF\u09B0\u09BE\u09AA\u09A6"
     ],
     "variants": [
-      { "size": "1.8 Litre (1500W)", "price": 1190, "originalPrice": 1400, "stock": 40 }
+      {
+        "size": "1.8 Litre (1500W)",
+        "price": 1190,
+        "originalPrice": 1400,
+        "stock": 40
+      }
     ],
     "reviews": [
-      { "name": "\u09B0\u09CB\u0995\u09B8\u09BE\u09A8\u09BE \u0986\u0995\u09CD\u09A4\u09BE\u09B0", "rating": 5, "date": "\u09E8 \u09A6\u09BF\u09A8 \u0986\u0997\u09C7", "comment": "\u0996\u09C1\u09AC \u09A6\u09CD\u09B0\u09C1\u09A4 \u09AA\u09BE\u09A8\u09BF \u0997\u09B0\u09AE \u09B9\u09DF, \u0985\u099F\u09CB \u0985\u09AB \u09AB\u09BE\u0982\u09B6\u09A8 \u09AD\u09BE\u09B2\u09CB \u0995\u09BE\u099C \u0995\u09B0\u09C7\u0964" }
-    ]
+      {
+        "name": "\u09B0\u09CB\u0995\u09B8\u09BE\u09A8\u09BE \u0986\u0995\u09CD\u09A4\u09BE\u09B0",
+        "rating": 5,
+        "date": "\u09E8 \u09A6\u09BF\u09A8 \u0986\u0997\u09C7",
+        "comment": "\u0996\u09C1\u09AC \u09A6\u09CD\u09B0\u09C1\u09A4 \u09AA\u09BE\u09A8\u09BF \u0997\u09B0\u09AE \u09B9\u09DF, \u0985\u099F\u09CB \u0985\u09AB \u09AB\u09BE\u0982\u09B6\u09A8 \u09AD\u09BE\u09B2\u09CB \u0995\u09BE\u099C \u0995\u09B0\u09C7\u0964"
+      }
+    ],
+    "stock": 40,
+    "sku": "ASBI-TECH-KETTL",
+    "barcode": "880204546101"
   },
   {
     "id": "tech-kettle-glass-116",
@@ -3903,11 +5248,24 @@ var EDGE_SEED_PRODUCTS = [
       "\u09E7\u09E6\u09E6% BPA-\u09AB\u09CD\u09B0\u09BF \u0993 \u09B8\u09B9\u099C \u0995\u09CD\u09B2\u09BF\u09A8\u09BF\u0982"
     ],
     "variants": [
-      { "size": "1.7 Litre Glass", "price": 1550, "originalPrice": 1800, "stock": 22 }
+      {
+        "size": "1.7 Litre Glass",
+        "price": 1550,
+        "originalPrice": 1800,
+        "stock": 22
+      }
     ],
     "reviews": [
-      { "name": "\u09A4\u09BE\u09B9\u09AE\u09BF\u09A6 \u099A\u09CC\u09A7\u09C1\u09B0\u09C0", "rating": 5, "date": "\u09EB \u09A6\u09BF\u09A8 \u0986\u0997\u09C7", "comment": "\u09A6\u09C7\u0996\u09A4\u09C7 \u09AF\u09C7\u09AE\u09A8 \u09B8\u09C1\u09A8\u09CD\u09A6\u09B0, \u0995\u09BE\u099C\u0993 \u09A4\u09C7\u09AE\u09A8 \u09AB\u09BE\u09B8\u09CD\u099F\u0964" }
-    ]
+      {
+        "name": "\u09A4\u09BE\u09B9\u09AE\u09BF\u09A6 \u099A\u09CC\u09A7\u09C1\u09B0\u09C0",
+        "rating": 5,
+        "date": "\u09EB \u09A6\u09BF\u09A8 \u0986\u0997\u09C7",
+        "comment": "\u09A6\u09C7\u0996\u09A4\u09C7 \u09AF\u09C7\u09AE\u09A8 \u09B8\u09C1\u09A8\u09CD\u09A6\u09B0, \u0995\u09BE\u099C\u0993 \u09A4\u09C7\u09AE\u09A8 \u09AB\u09BE\u09B8\u09CD\u099F\u0964"
+      }
+    ],
+    "stock": 22,
+    "sku": "ASBI-TECH-KETTL",
+    "barcode": "880448600981"
   },
   {
     "id": "tech-lamp-desk-led-117",
@@ -3930,11 +5288,5041 @@ var EDGE_SEED_PRODUCTS = [
       "\u09AB\u09CB\u09B2\u09CD\u09A1\u09C7\u09AC\u09B2 \u0993 \u09AA\u09C7\u09A8-\u09B9\u09CB\u09B2\u09CD\u09A1\u09BE\u09B0 \u09B8\u09CD\u099F\u09CD\u09AF\u09BE\u09A8\u09CD\u09A1"
     ],
     "variants": [
-      { "size": "Rechargeable White", "price": 790, "originalPrice": 930, "stock": 35 }
+      {
+        "size": "Rechargeable White",
+        "price": 790,
+        "originalPrice": 930,
+        "stock": 35
+      }
     ],
     "reviews": [
-      { "name": "\u09A4\u09BE\u09A8\u099C\u09BF\u09AE\u09C1\u09B2 \u09B9\u0995", "rating": 5, "date": "\u09E9 \u09A6\u09BF\u09A8 \u0986\u0997\u09C7", "comment": "\u09AA\u09DC\u09BE\u09B6\u09CB\u09A8\u09BE\u09B0 \u099F\u09C7\u09AC\u09BF\u09B2\u09C7\u09B0 \u099C\u09A8\u09CD\u09AF \u09A6\u09BE\u09B0\u09C1\u09A3, \u0986\u09B2\u09CB \u099A\u09CB\u0996\u09C7 \u09B2\u09BE\u0997\u09C7 \u09A8\u09BE\u0964" }
-    ]
+      {
+        "name": "\u09A4\u09BE\u09A8\u099C\u09BF\u09AE\u09C1\u09B2 \u09B9\u0995",
+        "rating": 5,
+        "date": "\u09E9 \u09A6\u09BF\u09A8 \u0986\u0997\u09C7",
+        "comment": "\u09AA\u09DC\u09BE\u09B6\u09CB\u09A8\u09BE\u09B0 \u099F\u09C7\u09AC\u09BF\u09B2\u09C7\u09B0 \u099C\u09A8\u09CD\u09AF \u09A6\u09BE\u09B0\u09C1\u09A3, \u0986\u09B2\u09CB \u099A\u09CB\u0996\u09C7 \u09B2\u09BE\u0997\u09C7 \u09A8\u09BE\u0964"
+      }
+    ],
+    "stock": 35,
+    "sku": "ASBI-TECH-LAMP-",
+    "barcode": "880808540027"
+  },
+  {
+    "id": "honey-comb-jar-118",
+    "name": "Pure Honeycomb Raw Honey Jar",
+    "banglaName": "\u099A\u09BE\u0995\u09B8\u09B9 \u0996\u09BE\u0981\u099F\u09BF \u09AE\u09A7\u09C1 (\u09B9\u09BE\u09A8\u09BF\u0995\u09AE\u09CD\u09AC \u099C\u09BE\u09B0)",
+    "category": "honey",
+    "categoryBangla": "\u0996\u09BE\u0981\u099F\u09BF \u09AE\u09A7\u09C1",
+    "isBestSeller": true,
+    "rating": 4.6,
+    "reviewsCount": 14,
+    "discountPercent": 15,
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Small_Honey_Jar_with_Honeycomb.jpg/1280px-Small_Honey_Jar_with_Honeycomb.jpg",
+    "gallery": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Small_Honey_Jar_with_Honeycomb.jpg/1280px-Small_Honey_Jar_with_Honeycomb.jpg"
+    ],
+    "description": "\u09B8\u09B0\u09BE\u09B8\u09B0\u09BF \u09AE\u09CC\u099A\u09BE\u0995\u09C7\u09B0 \u099F\u09C1\u0995\u09B0\u09BE\u09B8\u09B9 \u09AA\u09CD\u09B0\u09BE\u0995\u09C3\u09A4\u09BF\u0995 \u0993 \u0985\u09AA\u09B0\u09BF\u09B6\u09CB\u09A7\u09BF\u09A4 \u0996\u09BE\u0981\u099F\u09BF \u09AE\u09A7\u09C1\u0964",
+    "benefits": [
+      "\u09E7\u09E6\u09E6% \u0996\u09BE\u0981\u099F\u09BF \u09AE\u09CC\u099A\u09BE\u0995\u09B8\u09B9 \u09AE\u09A7\u09C1",
+      "\u0995\u09CB\u09A8\u09CB \u099A\u09BF\u09A8\u09BF \u09AC\u09BE \u09AA\u09CD\u09B0\u09BF\u099C\u09BE\u09B0\u09AD\u09C7\u099F\u09BF\u09AD \u09A8\u09C7\u0987",
+      "\u09B0\u09CB\u0997 \u09AA\u09CD\u09B0\u09A4\u09BF\u09B0\u09CB\u09A7 \u0995\u09CD\u09B7\u09AE\u09A4\u09BE \u09AC\u09BE\u09DC\u09BE\u09DF"
+    ],
+    "variants": [
+      {
+        "label": "\u09EB\u09E6\u09E6 \u0997\u09CD\u09B0\u09BE\u09AE",
+        "price": 950,
+        "originalPrice": 1120,
+        "stock": 25,
+        "sku": "ASBI-HON-231-V1"
+      },
+      {
+        "label": "\u09E7 \u0995\u09C7\u099C\u09BF",
+        "price": 1820,
+        "originalPrice": 2150,
+        "stock": 25,
+        "sku": "ASBI-HON-231-V2"
+      }
+    ],
+    "reviews": [
+      {
+        "id": "rev-honey-comb-jar-118-1",
+        "author": "\u09B0\u09BE\u0995\u09BF\u09AC\u09C1\u09B2 \u0987\u09B8\u09B2\u09BE\u09AE",
+        "rating": 5,
+        "comment": "\u099B\u09AC\u09BF\u09B0 \u09B8\u09BE\u09A5\u09C7 \u09AA\u09CD\u09B0\u09CB\u09A1\u09BE\u0995\u09CD\u099F\u09C7\u09B0 \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF \u09B9\u09C1\u09AC\u09B9\u09C1 \u09AE\u09BF\u09B2\u09C7\u099B\u09C7, \u0985\u09B8\u09BE\u09A7\u09BE\u09B0\u09A3!",
+        "date": "2026-12-10"
+      }
+    ],
+    "stock": 30,
+    "sku": "ASBI-HON-1000",
+    "barcode": "890123451000"
+  },
+  {
+    "id": "honey-wildflower-119",
+    "name": "Wildflower Forest Raw Honey",
+    "banglaName": "\u09AC\u09C1\u09A8\u09CB \u09AB\u09C1\u09B2\u09C7\u09B0 \u09AA\u09CD\u09B0\u09BE\u0995\u09C3\u09A4\u09BF\u0995 \u0995\u09BE\u0981\u099A\u09BE \u09AE\u09A7\u09C1",
+    "category": "honey",
+    "categoryBangla": "\u0996\u09BE\u0981\u099F\u09BF \u09AE\u09A7\u09C1",
+    "isBestSeller": false,
+    "rating": 4.7,
+    "reviewsCount": 15,
+    "discountPercent": 15,
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Raw_Honey_For_Sale_%28223971915%29.jpeg/1280px-Raw_Honey_For_Sale_%28223971915%29.jpeg",
+    "gallery": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Raw_Honey_For_Sale_%28223971915%29.jpeg/1280px-Raw_Honey_For_Sale_%28223971915%29.jpeg"
+    ],
+    "description": "\u09AA\u09CD\u09B0\u09BE\u0995\u09C3\u09A4\u09BF\u0995 \u09AC\u09C1\u09A8\u09CB \u09AB\u09C1\u09B2 \u09A5\u09C7\u0995\u09C7 \u09B8\u0982\u0997\u09C3\u09B9\u09C0\u09A4 \u09B8\u09C1\u0997\u09A8\u09CD\u09A7\u09BF \u0993 \u09AA\u09C1\u09B7\u09CD\u099F\u09BF\u0995\u09B0 \u0995\u09BE\u0981\u099A\u09BE \u09AE\u09A7\u09C1\u0964",
+    "benefits": [
+      "\u09B6\u09A4\u09AD\u09BE\u0997 \u09AA\u09CD\u09B0\u09BE\u0995\u09C3\u09A4\u09BF\u0995 \u09AC\u09C1\u09A8\u09CB \u09AB\u09C1\u09B2\u09C7\u09B0 \u09AE\u09A7\u09C1",
+      "\u09B9\u099C\u09AE\u09B6\u0995\u09CD\u09A4\u09BF \u0993 \u098F\u09A8\u09BE\u09B0\u09CD\u099C\u09BF \u09AC\u09C3\u09A6\u09CD\u09A7\u09BF\u09A4\u09C7 \u09B8\u09B9\u09BE\u09DF\u0995"
+    ],
+    "variants": [
+      {
+        "label": "\u09EB\u09E6\u09E6 \u0997\u09CD\u09B0\u09BE\u09AE",
+        "price": 780,
+        "originalPrice": 920,
+        "stock": 26,
+        "sku": "ASBI-HON-232-V1"
+      },
+      {
+        "label": "\u09E7 \u0995\u09C7\u099C\u09BF",
+        "price": 1490,
+        "originalPrice": 1750,
+        "stock": 26,
+        "sku": "ASBI-HON-232-V2"
+      }
+    ],
+    "reviews": [
+      {
+        "id": "rev-honey-wildflower-119-1",
+        "author": "\u09AE\u09BE\u09B9\u09AE\u09C1\u09A6 \u09B9\u09BE\u09B8\u09BE\u09A8",
+        "rating": 5,
+        "comment": "\u099B\u09AC\u09BF\u09B0 \u09B8\u09BE\u09A5\u09C7 \u09AA\u09CD\u09B0\u09CB\u09A1\u09BE\u0995\u09CD\u099F\u09C7\u09B0 \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF \u09B9\u09C1\u09AC\u09B9\u09C1 \u09AE\u09BF\u09B2\u09C7\u099B\u09C7, \u0985\u09B8\u09BE\u09A7\u09BE\u09B0\u09A3!",
+        "date": "2026-12-10"
+      }
+    ],
+    "stock": 31,
+    "sku": "ASBI-HON-1001",
+    "barcode": "890123451001"
+  },
+  {
+    "id": "honey-manuka-reserve-120",
+    "name": "Manuka Reserve Raw Honey",
+    "banglaName": "\u09AA\u09CD\u09B0\u09BF\u09AE\u09BF\u09DF\u09BE\u09AE \u09AE\u09BE\u09A8\u09C1\u0995\u09BE \u09B0\u09BF\u099C\u09BE\u09B0\u09CD\u09AD \u09AE\u09A7\u09C1",
+    "category": "honey",
+    "categoryBangla": "\u0996\u09BE\u0981\u099F\u09BF \u09AE\u09A7\u09C1",
+    "isBestSeller": false,
+    "rating": 4.8,
+    "reviewsCount": 16,
+    "discountPercent": 15,
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Manuka_Honey_Examples.jpg/1280px-Manuka_Honey_Examples.jpg",
+    "gallery": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Manuka_Honey_Examples.jpg/1280px-Manuka_Honey_Examples.jpg"
+    ],
+    "description": "\u0989\u099A\u09CD\u099A \u0985\u09CD\u09AF\u09BE\u09A8\u09CD\u099F\u09BF-\u0985\u0995\u09CD\u09B8\u09BF\u09A1\u09C7\u09A8\u09CD\u099F \u09B8\u09AE\u09C3\u09A6\u09CD\u09A7 \u09AA\u09CD\u09B0\u09BF\u09AE\u09BF\u09DF\u09BE\u09AE \u0997\u09CD\u09B0\u09C7\u09A1 \u09AE\u09BE\u09A8\u09C1\u0995\u09BE \u09B9\u09BE\u09A8\u09BF\u0964",
+    "benefits": [
+      "\u0989\u099A\u09CD\u099A \u0985\u09CD\u09AF\u09BE\u09A8\u09CD\u099F\u09BF\u09AC\u09CD\u09AF\u09BE\u0995\u099F\u09C7\u09B0\u09BF\u09DF\u09BE\u09B2 \u0997\u09C1\u09A3\u09B8\u09AE\u09CD\u09AA\u09A8\u09CD\u09A8",
+      "\u0997\u09B2\u09BE \u09AC\u09CD\u09AF\u09A5\u09BE \u0993 \u09B8\u09B0\u09CD\u09A6\u09BF-\u0995\u09BE\u09B6\u09BF\u09A4\u09C7 \u0995\u09BE\u09B0\u09CD\u09AF\u0995\u09B0"
+    ],
+    "variants": [
+      {
+        "label": "\u09E8\u09EB\u09E6 \u0997\u09CD\u09B0\u09BE\u09AE",
+        "price": 1650,
+        "originalPrice": 1950,
+        "stock": 27,
+        "sku": "ASBI-HON-233-V1"
+      },
+      {
+        "label": "\u09EB\u09E6\u09E6 \u0997\u09CD\u09B0\u09BE\u09AE",
+        "price": 3150,
+        "originalPrice": 3700,
+        "stock": 27,
+        "sku": "ASBI-HON-233-V2"
+      }
+    ],
+    "reviews": [
+      {
+        "id": "rev-honey-manuka-reserve-120-1",
+        "author": "\u09B0\u09BE\u0995\u09BF\u09AC\u09C1\u09B2 \u0987\u09B8\u09B2\u09BE\u09AE",
+        "rating": 5,
+        "comment": "\u099B\u09AC\u09BF\u09B0 \u09B8\u09BE\u09A5\u09C7 \u09AA\u09CD\u09B0\u09CB\u09A1\u09BE\u0995\u09CD\u099F\u09C7\u09B0 \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF \u09B9\u09C1\u09AC\u09B9\u09C1 \u09AE\u09BF\u09B2\u09C7\u099B\u09C7, \u0985\u09B8\u09BE\u09A7\u09BE\u09B0\u09A3!",
+        "date": "2026-12-10"
+      }
+    ],
+    "stock": 32,
+    "sku": "ASBI-HON-1002",
+    "barcode": "890123451002"
+  },
+  {
+    "id": "honey-golden-harvest-121",
+    "name": "Golden Harvest 1L Family Honey",
+    "banglaName": "\u0997\u09CB\u09B2\u09CD\u09A1\u09C7\u09A8 \u09B9\u09BE\u09B0\u09AD\u09C7\u09B8\u09CD\u099F \u09AB\u09CD\u09AF\u09BE\u09AE\u09BF\u09B2\u09BF \u09AE\u09A7\u09C1 (\u09E7 \u09B2\u09BF\u099F\u09BE\u09B0)",
+    "category": "honey",
+    "categoryBangla": "\u0996\u09BE\u0981\u099F\u09BF \u09AE\u09A7\u09C1",
+    "isBestSeller": false,
+    "rating": 4.9,
+    "reviewsCount": 17,
+    "discountPercent": 15,
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/1LitreHonig.jpg/1280px-1LitreHonig.jpg",
+    "gallery": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/1LitreHonig.jpg/1280px-1LitreHonig.jpg"
+    ],
+    "description": "\u09AA\u09B0\u09BF\u09AC\u09BE\u09B0\u09C7\u09B0 \u09A6\u09C8\u09A8\u09A8\u09CD\u09A6\u09BF\u09A8 \u09AC\u09CD\u09AF\u09AC\u09B9\u09BE\u09B0\u09C7\u09B0 \u099C\u09A8\u09CD\u09AF \u09B8\u09BE\u09B6\u09CD\u09B0\u09DF\u09C0 \u09E7 \u09B2\u09BF\u099F\u09BE\u09B0 \u0996\u09BE\u0981\u099F\u09BF \u09AE\u09A7\u09C1\u09B0 \u099C\u09BE\u09B0\u0964",
+    "benefits": [
+      "\u09B2\u09CD\u09AF\u09BE\u09AC \u099F\u09C7\u09B8\u09CD\u099F\u09C7\u09A1 \u09B6\u09A4\u09AD\u09BE\u0997 \u0996\u09BE\u0981\u099F\u09BF",
+      "\u09AA\u09CD\u09B0\u09A4\u09BF\u09A6\u09BF\u09A8\u09C7\u09B0 \u099A\u09BE \u0993 \u09A8\u09BE\u09B6\u09A4\u09BE\u09B0 \u0986\u09A6\u09B0\u09CD\u09B6"
+    ],
+    "variants": [
+      {
+        "label": "\u09E7 \u0995\u09C7\u099C\u09BF",
+        "price": 1450,
+        "originalPrice": 1700,
+        "stock": 28,
+        "sku": "ASBI-HON-234-V1"
+      },
+      {
+        "label": "\u09E8 \u0995\u09C7\u099C\u09BF",
+        "price": 2790,
+        "originalPrice": 3250,
+        "stock": 28,
+        "sku": "ASBI-HON-234-V2"
+      }
+    ],
+    "reviews": [
+      {
+        "id": "rev-honey-golden-harvest-121-1",
+        "author": "\u09AE\u09BE\u09B9\u09AE\u09C1\u09A6 \u09B9\u09BE\u09B8\u09BE\u09A8",
+        "rating": 5,
+        "comment": "\u099B\u09AC\u09BF\u09B0 \u09B8\u09BE\u09A5\u09C7 \u09AA\u09CD\u09B0\u09CB\u09A1\u09BE\u0995\u09CD\u099F\u09C7\u09B0 \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF \u09B9\u09C1\u09AC\u09B9\u09C1 \u09AE\u09BF\u09B2\u09C7\u099B\u09C7, \u0985\u09B8\u09BE\u09A7\u09BE\u09B0\u09A3!",
+        "date": "2026-12-10"
+      }
+    ],
+    "stock": 33,
+    "sku": "ASBI-HON-1003",
+    "barcode": "890123451003"
+  },
+  {
+    "id": "honey-amber-comb-122",
+    "name": "Amber Comb Artisan Honey",
+    "banglaName": "\u0985\u09CD\u09AF\u09BE\u09AE\u09CD\u09AC\u09BE\u09B0 \u0995\u09AE\u09CD\u09AC \u0986\u09B0\u09CD\u099F\u09BF\u09B8\u09BE\u09A8 \u09AE\u09A7\u09C1",
+    "category": "honey",
+    "categoryBangla": "\u0996\u09BE\u0981\u099F\u09BF \u09AE\u09A7\u09C1",
+    "isBestSeller": true,
+    "rating": 4.6,
+    "reviewsCount": 18,
+    "discountPercent": 15,
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Small_Honey_Jar_with_Honeycomb_-_51329904367.jpg/1280px-Small_Honey_Jar_with_Honeycomb_-_51329904367.jpg",
+    "gallery": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Small_Honey_Jar_with_Honeycomb_-_51329904367.jpg/1280px-Small_Honey_Jar_with_Honeycomb_-_51329904367.jpg"
+    ],
+    "description": "\u09B8\u09CD\u09AC\u099A\u09CD\u099B \u0995\u09BE\u099A\u09C7\u09B0 \u099C\u09BE\u09B0\u09C7 \u09B8\u0982\u09B0\u0995\u09CD\u09B7\u09BF\u09A4 \u0996\u09BE\u0981\u099F\u09BF \u0985\u09CD\u09AF\u09BE\u09AE\u09CD\u09AC\u09BE\u09B0 \u09AE\u09A7\u09C1 \u0993 \u099A\u09BE\u0995\u09C7\u09B0 \u099F\u09C1\u0995\u09B0\u09BE\u0964",
+    "benefits": [
+      "\u0985\u09AA\u09B0\u09BF\u09B6\u09CB\u09A7\u09BF\u09A4 \u0993 \u0996\u09BE\u0981\u099F\u09BF \u09B8\u09CD\u09AC\u09BE\u09A6",
+      "\u0997\u09BF\u09AB\u099F \u09A6\u09C7\u0993\u09DF\u09BE\u09B0 \u099C\u09A8\u09CD\u09AF \u0989\u09AA\u09AF\u09C1\u0995\u09CD\u09A4"
+    ],
+    "variants": [
+      {
+        "label": "\u09EB\u09E6\u09E6 \u0997\u09CD\u09B0\u09BE\u09AE",
+        "price": 890,
+        "originalPrice": 1050,
+        "stock": 29,
+        "sku": "ASBI-HON-235-V1"
+      },
+      {
+        "label": "\u09E7 \u0995\u09C7\u099C\u09BF",
+        "price": 1720,
+        "originalPrice": 2e3,
+        "stock": 29,
+        "sku": "ASBI-HON-235-V2"
+      }
+    ],
+    "reviews": [
+      {
+        "id": "rev-honey-amber-comb-122-1",
+        "author": "\u09B0\u09BE\u0995\u09BF\u09AC\u09C1\u09B2 \u0987\u09B8\u09B2\u09BE\u09AE",
+        "rating": 5,
+        "comment": "\u099B\u09AC\u09BF\u09B0 \u09B8\u09BE\u09A5\u09C7 \u09AA\u09CD\u09B0\u09CB\u09A1\u09BE\u0995\u09CD\u099F\u09C7\u09B0 \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF \u09B9\u09C1\u09AC\u09B9\u09C1 \u09AE\u09BF\u09B2\u09C7\u099B\u09C7, \u0985\u09B8\u09BE\u09A7\u09BE\u09B0\u09A3!",
+        "date": "2026-12-10"
+      }
+    ],
+    "stock": 34,
+    "sku": "ASBI-HON-1004",
+    "barcode": "890123451004"
+  },
+  {
+    "id": "ghee-desi-homemade-123",
+    "name": "Artisan Homemade Desi Cow Ghee",
+    "banglaName": "\u0998\u09B0\u09CB\u09DF\u09BE \u09AA\u09A6\u09CD\u09A7\u09A4\u09BF\u09A4\u09C7 \u09A4\u09C8\u09B0\u09BF \u0996\u09BE\u0981\u099F\u09BF \u09A6\u09C7\u09B6\u09BF \u0998\u09BF",
+    "category": "ghee",
+    "categoryBangla": "\u0996\u09BE\u0981\u099F\u09BF \u0998\u09BF",
+    "isBestSeller": false,
+    "rating": 4.7,
+    "reviewsCount": 19,
+    "discountPercent": 13,
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Desi_ghee.JPG/1280px-Desi_ghee.JPG",
+    "gallery": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Desi_ghee.JPG/1280px-Desi_ghee.JPG"
+    ],
+    "description": "\u0997\u09B0\u09C1\u09B0 \u0996\u09BE\u0981\u099F\u09BF \u09A6\u09C1\u09A7\u09C7\u09B0 \u09B8\u09B0 \u09A5\u09C7\u0995\u09C7 \u0990\u09A4\u09BF\u09B9\u09CD\u09AF\u09AC\u09BE\u09B9\u09C0 \u0998\u09B0\u09CB\u09DF\u09BE \u09AA\u09A6\u09CD\u09A7\u09A4\u09BF\u09A4\u09C7 \u09A4\u09C8\u09B0\u09BF \u09A6\u09BE\u09A8\u09BE\u09A6\u09BE\u09B0 \u0998\u09BF\u0964",
+    "benefits": [
+      "\u09B6\u09A4\u09AD\u09BE\u0997 \u0996\u09BE\u0981\u099F\u09BF \u0997\u09B0\u09C1\u09B0 \u09A6\u09C1\u09A7\u09C7\u09B0 \u0998\u09BF",
+      "\u09A6\u09BE\u09B0\u09C1\u09A3 \u0998\u09CD\u09B0\u09BE\u09A3 \u0993 \u09A6\u09BE\u09A8\u09BE\u09A6\u09BE\u09B0 \u099F\u09C7\u0995\u09CD\u09B8\u099A\u09BE\u09B0"
+    ],
+    "variants": [
+      {
+        "label": "\u09EB\u09E6\u09E6 \u0997\u09CD\u09B0\u09BE\u09AE",
+        "price": 1350,
+        "originalPrice": 1550,
+        "stock": 30,
+        "sku": "ASBI-GHE-236-V1"
+      },
+      {
+        "label": "\u09E7 \u0995\u09C7\u099C\u09BF",
+        "price": 2600,
+        "originalPrice": 2980,
+        "stock": 30,
+        "sku": "ASBI-GHE-236-V2"
+      }
+    ],
+    "reviews": [
+      {
+        "id": "rev-ghee-desi-homemade-123-1",
+        "author": "\u09AE\u09BE\u09B9\u09AE\u09C1\u09A6 \u09B9\u09BE\u09B8\u09BE\u09A8",
+        "rating": 5,
+        "comment": "\u099B\u09AC\u09BF\u09B0 \u09B8\u09BE\u09A5\u09C7 \u09AA\u09CD\u09B0\u09CB\u09A1\u09BE\u0995\u09CD\u099F\u09C7\u09B0 \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF \u09B9\u09C1\u09AC\u09B9\u09C1 \u09AE\u09BF\u09B2\u09C7\u099B\u09C7, \u0985\u09B8\u09BE\u09A7\u09BE\u09B0\u09A3!",
+        "date": "2026-12-10"
+      }
+    ],
+    "stock": 35,
+    "sku": "ASBI-GHE-1005",
+    "barcode": "890123451005"
+  },
+  {
+    "id": "ghee-maharashtra-pure-124",
+    "name": "Bilona Churned Pure Cow Ghee",
+    "banglaName": "\u09AC\u09BF\u09B2\u09CB\u09A8\u09BE \u09AA\u09A6\u09CD\u09A7\u09A4\u09BF\u09A4\u09C7 \u09A4\u09C8\u09B0\u09BF \u0996\u09BE\u0981\u099F\u09BF \u0997\u09BE\u0993\u09DF\u09BE \u0998\u09BF",
+    "category": "ghee",
+    "categoryBangla": "\u0996\u09BE\u0981\u099F\u09BF \u0998\u09BF",
+    "isBestSeller": false,
+    "rating": 4.8,
+    "reviewsCount": 20,
+    "discountPercent": 14,
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Pure_Ghee-Homemade-Maharashtra.jpg/1280px-Pure_Ghee-Homemade-Maharashtra.jpg",
+    "gallery": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Pure_Ghee-Homemade-Maharashtra.jpg/1280px-Pure_Ghee-Homemade-Maharashtra.jpg"
+    ],
+    "description": "\u09A6\u0987 \u09AE\u09A8\u09CD\u09A5\u09A8 \u0995\u09B0\u09C7 \u09AC\u09BF\u09B2\u09CB\u09A8\u09BE \u09AA\u09A6\u09CD\u09A7\u09A4\u09BF\u09A4\u09C7 \u09A4\u09C8\u09B0\u09BF \u09B8\u09CB\u09A8\u09BE\u09B2\u09C0 \u09B0\u0999\u09C7\u09B0 \u0996\u09BE\u0981\u099F\u09BF \u0997\u09BE\u0993\u09DF\u09BE \u0998\u09BF\u0964",
+    "benefits": [
+      "\u0995\u09CB\u09A8\u09CB \u0995\u09C3\u09A4\u09CD\u09B0\u09BF\u09AE \u09B0\u0999 \u09AC\u09BE \u09AB\u09CD\u09B2\u09C7\u09AD\u09BE\u09B0 \u09A8\u09C7\u0987",
+      "\u09AA\u09CB\u09B2\u09BE\u0993, \u09AC\u09BF\u09B0\u09BF\u09DF\u09BE\u09A8\u09BF \u0993 \u09B9\u09BE\u09B2\u09C1\u09DF\u09BE\u09DF \u0985\u09A4\u09C1\u09B2\u09A8\u09C0\u09DF"
+    ],
+    "variants": [
+      {
+        "label": "\u09EB\u09E6\u09E6 \u0997\u09CD\u09B0\u09BE\u09AE",
+        "price": 1420,
+        "originalPrice": 1650,
+        "stock": 31,
+        "sku": "ASBI-GHE-237-V1"
+      },
+      {
+        "label": "\u09E7 \u0995\u09C7\u099C\u09BF",
+        "price": 2750,
+        "originalPrice": 3200,
+        "stock": 31,
+        "sku": "ASBI-GHE-237-V2"
+      }
+    ],
+    "reviews": [
+      {
+        "id": "rev-ghee-maharashtra-pure-124-1",
+        "author": "\u09B0\u09BE\u0995\u09BF\u09AC\u09C1\u09B2 \u0987\u09B8\u09B2\u09BE\u09AE",
+        "rating": 5,
+        "comment": "\u099B\u09AC\u09BF\u09B0 \u09B8\u09BE\u09A5\u09C7 \u09AA\u09CD\u09B0\u09CB\u09A1\u09BE\u0995\u09CD\u099F\u09C7\u09B0 \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF \u09B9\u09C1\u09AC\u09B9\u09C1 \u09AE\u09BF\u09B2\u09C7\u099B\u09C7, \u0985\u09B8\u09BE\u09A7\u09BE\u09B0\u09A3!",
+        "date": "2026-12-10"
+      }
+    ],
+    "stock": 36,
+    "sku": "ASBI-GHE-1006",
+    "barcode": "890123451006"
+  },
+  {
+    "id": "ghee-clarified-gold-125",
+    "name": "Golden Clarified Pure Butter Ghee",
+    "banglaName": "\u0997\u09CB\u09B2\u09CD\u09A1\u09C7\u09A8 \u0995\u09CD\u09B2\u09CD\u09AF\u09BE\u09B0\u09BF\u09AB\u09BE\u09DF\u09C7\u09A1 \u0996\u09BE\u0981\u099F\u09BF \u09AC\u09BE\u099F\u09BE\u09B0 \u0998\u09BF",
+    "category": "ghee",
+    "categoryBangla": "\u0996\u09BE\u0981\u099F\u09BF \u0998\u09BF",
+    "isBestSeller": false,
+    "rating": 4.9,
+    "reviewsCount": 21,
+    "discountPercent": 14,
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Butterschmalz-3.jpg/1280px-Butterschmalz-3.jpg",
+    "gallery": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Butterschmalz-3.jpg/1280px-Butterschmalz-3.jpg"
+    ],
+    "description": "\u0989\u099A\u09CD\u099A \u09B8\u09CD\u09AE\u09CB\u0995 \u09AA\u09DF\u09C7\u09A8\u09CD\u099F\u09AF\u09C1\u0995\u09CD\u09A4 \u09B8\u09CB\u09A8\u09BE\u09B2\u09C0 \u0996\u09BE\u0981\u099F\u09BF \u0995\u09CD\u09B2\u09CD\u09AF\u09BE\u09B0\u09BF\u09AB\u09BE\u09DF\u09C7\u09A1 \u09AC\u09BE\u099F\u09BE\u09B0 \u0998\u09BF\u0964",
+    "benefits": [
+      "\u09B8\u09CD\u09AC\u09BE\u09B8\u09CD\u09A5\u09CD\u09AF\u0995\u09B0 \u09AB\u09CD\u09AF\u09BE\u099F \u0993 \u09AD\u09BF\u099F\u09BE\u09AE\u09BF\u09A8 \u098F \u09B8\u09AE\u09C3\u09A6\u09CD\u09A7",
+      "\u09AD\u09BE\u099C\u09BE \u0993 \u09B0\u09BE\u09A8\u09CD\u09A8\u09BE\u09B0 \u099C\u09A8\u09CD\u09AF \u0989\u09AA\u09AF\u09C1\u0995\u09CD\u09A4"
+    ],
+    "variants": [
+      {
+        "label": "\u09EB\u09E6\u09E6 \u0997\u09CD\u09B0\u09BE\u09AE",
+        "price": 1290,
+        "originalPrice": 1500,
+        "stock": 32,
+        "sku": "ASBI-GHE-238-V1"
+      },
+      {
+        "label": "\u09E7 \u0995\u09C7\u099C\u09BF",
+        "price": 2490,
+        "originalPrice": 2900,
+        "stock": 32,
+        "sku": "ASBI-GHE-238-V2"
+      }
+    ],
+    "reviews": [
+      {
+        "id": "rev-ghee-clarified-gold-125-1",
+        "author": "\u09AE\u09BE\u09B9\u09AE\u09C1\u09A6 \u09B9\u09BE\u09B8\u09BE\u09A8",
+        "rating": 5,
+        "comment": "\u099B\u09AC\u09BF\u09B0 \u09B8\u09BE\u09A5\u09C7 \u09AA\u09CD\u09B0\u09CB\u09A1\u09BE\u0995\u09CD\u099F\u09C7\u09B0 \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF \u09B9\u09C1\u09AC\u09B9\u09C1 \u09AE\u09BF\u09B2\u09C7\u099B\u09C7, \u0985\u09B8\u09BE\u09A7\u09BE\u09B0\u09A3!",
+        "date": "2026-12-10"
+      }
+    ],
+    "stock": 37,
+    "sku": "ASBI-GHE-1007",
+    "barcode": "890123451007"
+  },
+  {
+    "id": "ghee-premium-jar-126",
+    "name": "Royal Heritage Cow Ghee Jar",
+    "banglaName": "\u09B0\u09DF\u09CD\u09AF\u09BE\u09B2 \u09B9\u09C7\u09B0\u09BF\u099F\u09C7\u099C \u0996\u09BE\u0981\u099F\u09BF \u0997\u09BE\u0993\u09DF\u09BE \u0998\u09BF",
+    "category": "ghee",
+    "categoryBangla": "\u0996\u09BE\u0981\u099F\u09BF \u0998\u09BF",
+    "isBestSeller": true,
+    "rating": 4.6,
+    "reviewsCount": 22,
+    "discountPercent": 14,
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Ghee_2.jpg/1280px-Ghee_2.jpg",
+    "gallery": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Ghee_2.jpg/1280px-Ghee_2.jpg"
+    ],
+    "description": "\u0989\u09A8\u09CD\u09A8\u09A4 \u09AE\u09BE\u09A8\u09C7\u09B0 \u0996\u09BE\u0981\u099F\u09BF \u09A6\u09C1\u09A7 \u09A5\u09C7\u0995\u09C7 \u09A4\u09C8\u09B0\u09BF \u0990\u09A4\u09BF\u09B9\u09CD\u09AF\u09AC\u09BE\u09B9\u09C0 \u09B8\u09C1\u0997\u09A8\u09CD\u09A7\u09BF \u0997\u09BE\u0993\u09DF\u09BE \u0998\u09BF\u0964",
+    "benefits": [
+      "\u09B9\u099C\u09AE\u09AC\u09BE\u09A8\u09CD\u09A7\u09AC \u0993 \u09AA\u09C1\u09B7\u09CD\u099F\u09BF\u0995\u09B0",
+      "\u09AC\u09BF\u09B6\u09C1\u09A6\u09CD\u09A7\u09A4\u09BE\u09B0 \u09B6\u09A4\u09AD\u09BE\u0997 \u09A8\u09BF\u09B6\u09CD\u099A\u09DF\u09A4\u09BE"
+    ],
+    "variants": [
+      {
+        "label": "\u09EB\u09E6\u09E6 \u0997\u09CD\u09B0\u09BE\u09AE",
+        "price": 1380,
+        "originalPrice": 1600,
+        "stock": 33,
+        "sku": "ASBI-GHE-239-V1"
+      },
+      {
+        "label": "\u09E7 \u0995\u09C7\u099C\u09BF",
+        "price": 2680,
+        "originalPrice": 3100,
+        "stock": 33,
+        "sku": "ASBI-GHE-239-V2"
+      }
+    ],
+    "reviews": [
+      {
+        "id": "rev-ghee-premium-jar-126-1",
+        "author": "\u09B0\u09BE\u0995\u09BF\u09AC\u09C1\u09B2 \u0987\u09B8\u09B2\u09BE\u09AE",
+        "rating": 5,
+        "comment": "\u099B\u09AC\u09BF\u09B0 \u09B8\u09BE\u09A5\u09C7 \u09AA\u09CD\u09B0\u09CB\u09A1\u09BE\u0995\u09CD\u099F\u09C7\u09B0 \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF \u09B9\u09C1\u09AC\u09B9\u09C1 \u09AE\u09BF\u09B2\u09C7\u099B\u09C7, \u0985\u09B8\u09BE\u09A7\u09BE\u09B0\u09A3!",
+        "date": "2026-12-10"
+      }
+    ],
+    "stock": 38,
+    "sku": "ASBI-GHE-1008",
+    "barcode": "890123451008"
+  },
+  {
+    "id": "oil-coldpress-mustard-127",
+    "name": "Cold-Pressed Desi Mustard Oil",
+    "banglaName": "\u0995\u09BE\u09A0\u09C7\u09B0 \u0998\u09BE\u09A8\u09BF\u09AD\u09BE\u0999\u09BE \u0996\u09BE\u0981\u099F\u09BF \u09B8\u09B0\u09BF\u09B7\u09BE\u09B0 \u09A4\u09C7\u09B2",
+    "category": "oil",
+    "categoryBangla": "\u0996\u09BE\u0981\u099F\u09BF \u09A4\u09C7\u09B2",
+    "isBestSeller": false,
+    "rating": 4.7,
+    "reviewsCount": 23,
+    "discountPercent": 14,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Dune_Aura_Mustard_oil_bottle_picture.jpg",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/e/e1/Dune_Aura_Mustard_oil_bottle_picture.jpg"
+    ],
+    "description": "\u09A6\u09C7\u09B6\u09BF \u09B2\u09BE\u09B2 \u09B8\u09B0\u09BF\u09B7\u09BE \u09A5\u09C7\u0995\u09C7 \u0995\u09BE\u09A0\u09C7\u09B0 \u0998\u09BE\u09A8\u09BF\u09A4\u09C7 \u09AD\u09BE\u0999\u09BE \u099D\u09BE\u0981\u099D\u09BE\u09B2\u09CB \u0993 \u0996\u09BE\u0981\u099F\u09BF \u09B8\u09B0\u09BF\u09B7\u09BE\u09B0 \u09A4\u09C7\u09B2\u0964",
+    "benefits": [
+      "\u09E7\u09E6\u09E6% \u0995\u09CB\u09B2\u09CD\u09A1-\u09AA\u09CD\u09B0\u09C7\u09B8\u09A1 \u0993 \u0995\u09C7\u09AE\u09BF\u0995\u09CD\u09AF\u09BE\u09B2\u09AE\u09C1\u0995\u09CD\u09A4",
+      "\u09AD\u09B0\u09CD\u09A4\u09BE, \u0986\u099A\u09BE\u09B0 \u0993 \u09B0\u09BE\u09A8\u09CD\u09A8\u09BE\u09B0 \u099C\u09A8\u09CD\u09AF \u09B8\u09C7\u09B0\u09BE"
+    ],
+    "variants": [
+      {
+        "label": "\u09E7 \u09B2\u09BF\u099F\u09BE\u09B0",
+        "price": 420,
+        "originalPrice": 490,
+        "stock": 34,
+        "sku": "ASBI-OIL-240-V1"
+      },
+      {
+        "label": "\u09E8 \u09B2\u09BF\u099F\u09BE\u09B0",
+        "price": 810,
+        "originalPrice": 950,
+        "stock": 34,
+        "sku": "ASBI-OIL-240-V2"
+      }
+    ],
+    "reviews": [
+      {
+        "id": "rev-oil-coldpress-mustard-127-1",
+        "author": "\u09AE\u09BE\u09B9\u09AE\u09C1\u09A6 \u09B9\u09BE\u09B8\u09BE\u09A8",
+        "rating": 5,
+        "comment": "\u099B\u09AC\u09BF\u09B0 \u09B8\u09BE\u09A5\u09C7 \u09AA\u09CD\u09B0\u09CB\u09A1\u09BE\u0995\u09CD\u099F\u09C7\u09B0 \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF \u09B9\u09C1\u09AC\u09B9\u09C1 \u09AE\u09BF\u09B2\u09C7\u099B\u09C7, \u0985\u09B8\u09BE\u09A7\u09BE\u09B0\u09A3!",
+        "date": "2026-12-10"
+      }
+    ],
+    "stock": 39,
+    "sku": "ASBI-OIL-1009",
+    "barcode": "890123451009"
+  },
+  {
+    "id": "oil-extra-virgin-olive-128",
+    "name": "Classic Extra-Virgin Olive Oil",
+    "banglaName": "\u0995\u09CD\u09B2\u09BE\u09B8\u09BF\u0995 \u098F\u0995\u09CD\u09B8\u099F\u09CD\u09B0\u09BE-\u09AD\u09BE\u09B0\u09CD\u099C\u09BF\u09A8 \u0985\u09B2\u09BF\u09AD \u0985\u09DF\u09C7\u09B2",
+    "category": "oil",
+    "categoryBangla": "\u0996\u09BE\u0981\u099F\u09BF \u09A4\u09C7\u09B2",
+    "isBestSeller": false,
+    "rating": 4.8,
+    "reviewsCount": 24,
+    "discountPercent": 15,
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Classic_Extra-Virgin_Olive_Oil.jpg/1280px-Classic_Extra-Virgin_Olive_Oil.jpg",
+    "gallery": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Classic_Extra-Virgin_Olive_Oil.jpg/1280px-Classic_Extra-Virgin_Olive_Oil.jpg"
+    ],
+    "description": "\u09AA\u09CD\u09B0\u09A5\u09AE \u0995\u09CB\u09B2\u09CD\u09A1-\u09AA\u09CD\u09B0\u09C7\u09B8 \u09A5\u09C7\u0995\u09C7 \u09B8\u0982\u0997\u09C3\u09B9\u09C0\u09A4 \u0996\u09BE\u0981\u099F\u09BF \u098F\u0995\u09CD\u09B8\u099F\u09CD\u09B0\u09BE-\u09AD\u09BE\u09B0\u09CD\u099C\u09BF\u09A8 \u099C\u09B2\u09AA\u09BE\u0987 \u09A4\u09C7\u09B2\u0964",
+    "benefits": [
+      "\u09B9\u09BE\u09B0\u09CD\u099F\u09C7\u09B0 \u099C\u09A8\u09CD\u09AF \u0985\u09A4\u09CD\u09AF\u09A8\u09CD\u09A4 \u0989\u09AA\u0995\u09BE\u09B0\u09C0",
+      "\u09B8\u09BE\u09B2\u09BE\u09A6, \u09B8\u09CD\u0995\u09BF\u09A8 \u0993 \u09B9\u09C7\u09DF\u09BE\u09B0 \u0995\u09C7\u09DF\u09BE\u09B0\u09C7 \u09AC\u09CD\u09AF\u09AC\u09B9\u09BE\u09B0\u09AF\u09CB\u0997\u09CD\u09AF"
+    ],
+    "variants": [
+      {
+        "label": "\u09EB\u09E6\u09E6 \u09AE\u09BF.\u09B2\u09BF.",
+        "price": 1150,
+        "originalPrice": 1350,
+        "stock": 35,
+        "sku": "ASBI-OIL-241-V1"
+      },
+      {
+        "label": "\u09E7 \u09B2\u09BF\u099F\u09BE\u09B0",
+        "price": 2190,
+        "originalPrice": 2550,
+        "stock": 35,
+        "sku": "ASBI-OIL-241-V2"
+      }
+    ],
+    "reviews": [
+      {
+        "id": "rev-oil-extra-virgin-olive-128-1",
+        "author": "\u09B0\u09BE\u0995\u09BF\u09AC\u09C1\u09B2 \u0987\u09B8\u09B2\u09BE\u09AE",
+        "rating": 5,
+        "comment": "\u099B\u09AC\u09BF\u09B0 \u09B8\u09BE\u09A5\u09C7 \u09AA\u09CD\u09B0\u09CB\u09A1\u09BE\u0995\u09CD\u099F\u09C7\u09B0 \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF \u09B9\u09C1\u09AC\u09B9\u09C1 \u09AE\u09BF\u09B2\u09C7\u099B\u09C7, \u0985\u09B8\u09BE\u09A7\u09BE\u09B0\u09A3!",
+        "date": "2026-12-10"
+      }
+    ],
+    "stock": 40,
+    "sku": "ASBI-OIL-1010",
+    "barcode": "890123451010"
+  },
+  {
+    "id": "oil-organic-olive-129",
+    "name": "Organic Mediterranean Olive Oil",
+    "banglaName": "\u0985\u09B0\u09CD\u0997\u09BE\u09A8\u09BF\u0995 \u09AD\u09C2\u09AE\u09A7\u09CD\u09AF\u09B8\u09BE\u0997\u09B0\u09C0\u09DF \u0985\u09B2\u09BF\u09AD \u0985\u09DF\u09C7\u09B2",
+    "category": "oil",
+    "categoryBangla": "\u0996\u09BE\u0981\u099F\u09BF \u09A4\u09C7\u09B2",
+    "isBestSeller": false,
+    "rating": 4.9,
+    "reviewsCount": 25,
+    "discountPercent": 15,
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Eteo_organic_extra_virgin_olive_oil.jpg/1280px-Eteo_organic_extra_virgin_olive_oil.jpg",
+    "gallery": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Eteo_organic_extra_virgin_olive_oil.jpg/1280px-Eteo_organic_extra_virgin_olive_oil.jpg"
+    ],
+    "description": "\u0985\u09B0\u09CD\u0997\u09BE\u09A8\u09BF\u0995 \u099C\u09B2\u09AA\u09BE\u0987 \u09AC\u09BE\u0997\u09BE\u09A8 \u09A5\u09C7\u0995\u09C7 \u09B8\u0982\u0997\u09C3\u09B9\u09C0\u09A4 \u09AC\u09BF\u09B6\u09C1\u09A6\u09CD\u09A7 \u0985\u09B2\u09BF\u09AD \u0985\u09DF\u09C7\u09B2\u0964",
+    "benefits": [
+      "\u0985\u09CD\u09AF\u09BE\u09A8\u09CD\u099F\u09BF-\u0985\u0995\u09CD\u09B8\u09BF\u09A1\u09C7\u09A8\u09CD\u099F \u0993 \u09AA\u09B2\u09BF\u09AB\u09C7\u09A8\u09B2 \u09B8\u09AE\u09C3\u09A6\u09CD\u09A7",
+      "\u09B6\u09A4\u09AD\u09BE\u0997 \u09B0\u09BF\u09AB\u09BE\u0987\u09A8-\u09AE\u09C1\u0995\u09CD\u09A4"
+    ],
+    "variants": [
+      {
+        "label": "\u09EB\u09E6\u09E6 \u09AE\u09BF.\u09B2\u09BF.",
+        "price": 1280,
+        "originalPrice": 1500,
+        "stock": 36,
+        "sku": "ASBI-OIL-242-V1"
+      },
+      {
+        "label": "\u09E7 \u09B2\u09BF\u099F\u09BE\u09B0",
+        "price": 2450,
+        "originalPrice": 2850,
+        "stock": 36,
+        "sku": "ASBI-OIL-242-V2"
+      }
+    ],
+    "reviews": [
+      {
+        "id": "rev-oil-organic-olive-129-1",
+        "author": "\u09AE\u09BE\u09B9\u09AE\u09C1\u09A6 \u09B9\u09BE\u09B8\u09BE\u09A8",
+        "rating": 5,
+        "comment": "\u099B\u09AC\u09BF\u09B0 \u09B8\u09BE\u09A5\u09C7 \u09AA\u09CD\u09B0\u09CB\u09A1\u09BE\u0995\u09CD\u099F\u09C7\u09B0 \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF \u09B9\u09C1\u09AC\u09B9\u09C1 \u09AE\u09BF\u09B2\u09C7\u099B\u09C7, \u0985\u09B8\u09BE\u09A7\u09BE\u09B0\u09A3!",
+        "date": "2026-12-10"
+      }
+    ],
+    "stock": 41,
+    "sku": "ASBI-OIL-1011",
+    "barcode": "890123451011"
+  },
+  {
+    "id": "oil-sweet-almond-130",
+    "name": "Pure Cold-Pressed Almond Oil",
+    "banglaName": "\u0996\u09BE\u0981\u099F\u09BF \u0995\u09BE\u09A0\u09AC\u09BE\u09A6\u09BE\u09AE\u09C7\u09B0 \u09A4\u09C7\u09B2 (\u0986\u09AE\u09A8\u09CD\u09A1 \u0985\u09DF\u09C7\u09B2)",
+    "category": "oil",
+    "categoryBangla": "\u0996\u09BE\u0981\u099F\u09BF \u09A4\u09C7\u09B2",
+    "isBestSeller": true,
+    "rating": 4.6,
+    "reviewsCount": 26,
+    "discountPercent": 15,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/4/42/Dune_Aura_Almond_Oil_Bottle.jpg",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/4/42/Dune_Aura_Almond_Oil_Bottle.jpg"
+    ],
+    "description": "\u0989\u09A8\u09CD\u09A8\u09A4 \u09AE\u09BE\u09A8\u09C7\u09B0 \u0995\u09BE\u09A0\u09AC\u09BE\u09A6\u09BE\u09AE \u09A5\u09C7\u0995\u09C7 \u0995\u09CB\u09B2\u09CD\u09A1-\u09AA\u09CD\u09B0\u09C7\u09B8 \u09AA\u09A6\u09CD\u09A7\u09A4\u09BF\u09A4\u09C7 \u09A4\u09C8\u09B0\u09BF \u0996\u09BE\u0981\u099F\u09BF \u0986\u09AE\u09A8\u09CD\u09A1 \u0985\u09DF\u09C7\u09B2\u0964",
+    "benefits": [
+      "\u09A4\u09CD\u09AC\u0995 \u0993 \u099A\u09C1\u09B2\u09C7\u09B0 \u09AA\u09C1\u09B7\u09CD\u099F\u09BF\u09A4\u09C7 \u0985\u09A8\u09A8\u09CD\u09AF",
+      "\u09AD\u09BF\u099F\u09BE\u09AE\u09BF\u09A8 \u0987 \u09B8\u09AE\u09C3\u09A6\u09CD\u09A7"
+    ],
+    "variants": [
+      {
+        "label": "\u09E8\u09E6\u09E6 \u09AE\u09BF.\u09B2\u09BF.",
+        "price": 680,
+        "originalPrice": 800,
+        "stock": 37,
+        "sku": "ASBI-OIL-243-V1"
+      },
+      {
+        "label": "\u09EB\u09E6\u09E6 \u09AE\u09BF.\u09B2\u09BF.",
+        "price": 1550,
+        "originalPrice": 1820,
+        "stock": 37,
+        "sku": "ASBI-OIL-243-V2"
+      }
+    ],
+    "reviews": [
+      {
+        "id": "rev-oil-sweet-almond-130-1",
+        "author": "\u09B0\u09BE\u0995\u09BF\u09AC\u09C1\u09B2 \u0987\u09B8\u09B2\u09BE\u09AE",
+        "rating": 5,
+        "comment": "\u099B\u09AC\u09BF\u09B0 \u09B8\u09BE\u09A5\u09C7 \u09AA\u09CD\u09B0\u09CB\u09A1\u09BE\u0995\u09CD\u099F\u09C7\u09B0 \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF \u09B9\u09C1\u09AC\u09B9\u09C1 \u09AE\u09BF\u09B2\u09C7\u099B\u09C7, \u0985\u09B8\u09BE\u09A7\u09BE\u09B0\u09A3!",
+        "date": "2026-12-10"
+      }
+    ],
+    "stock": 42,
+    "sku": "ASBI-OIL-1012",
+    "barcode": "890123451012"
+  },
+  {
+    "id": "oil-peanut-coldpress-131",
+    "name": "Cold-Pressed Roasted Peanut Oil",
+    "banglaName": "\u0996\u09BE\u0981\u099F\u09BF \u099A\u09BF\u09A8\u09BE\u09AC\u09BE\u09A6\u09BE\u09AE\u09C7\u09B0 \u09A4\u09C7\u09B2 (\u09AA\u09BF\u09A8\u09BE\u099F \u0985\u09DF\u09C7\u09B2)",
+    "category": "oil",
+    "categoryBangla": "\u0996\u09BE\u0981\u099F\u09BF \u09A4\u09C7\u09B2",
+    "isBestSeller": false,
+    "rating": 4.7,
+    "reviewsCount": 27,
+    "discountPercent": 14,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/0/03/Dune_Aura_Peanuts_Oil_Bottle.jpg",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/0/03/Dune_Aura_Peanuts_Oil_Bottle.jpg"
+    ],
+    "description": "\u09AC\u09BE\u099B\u09BE\u0987\u0995\u09C3\u09A4 \u099A\u09BF\u09A8\u09BE\u09AC\u09BE\u09A6\u09BE\u09AE \u09A5\u09C7\u0995\u09C7 \u09AA\u09CD\u09B0\u09B8\u09CD\u09A4\u09C1\u09A4 \u09B8\u09CD\u09AC\u09BE\u09B8\u09CD\u09A5\u09CD\u09AF\u0995\u09B0 \u0993 \u09B8\u09C1\u0997\u09A8\u09CD\u09A7\u09BF \u09AA\u09BF\u09A8\u09BE\u099F \u0985\u09DF\u09C7\u09B2\u0964",
+    "benefits": [
+      "\u0989\u099A\u09CD\u099A \u09A4\u09BE\u09AA\u09AE\u09BE\u09A4\u09CD\u09B0\u09BE\u09DF \u09B0\u09BE\u09A8\u09CD\u09A8\u09BE\u09B0 \u0989\u09AA\u09AF\u09CB\u0997\u09C0",
+      "\u099F\u09CD\u09B0\u09BE\u09A8\u09CD\u09B8-\u09AB\u09CD\u09AF\u09BE\u099F \u09AE\u09C1\u0995\u09CD\u09A4 \u09AA\u09CD\u09B0\u09BE\u0995\u09C3\u09A4\u09BF\u0995 \u09A4\u09C7\u09B2"
+    ],
+    "variants": [
+      {
+        "label": "\u09EB\u09E6\u09E6 \u09AE\u09BF.\u09B2\u09BF.",
+        "price": 540,
+        "originalPrice": 630,
+        "stock": 38,
+        "sku": "ASBI-OIL-244-V1"
+      },
+      {
+        "label": "\u09E7 \u09B2\u09BF\u099F\u09BE\u09B0",
+        "price": 1020,
+        "originalPrice": 1200,
+        "stock": 38,
+        "sku": "ASBI-OIL-244-V2"
+      }
+    ],
+    "reviews": [
+      {
+        "id": "rev-oil-peanut-coldpress-131-1",
+        "author": "\u09AE\u09BE\u09B9\u09AE\u09C1\u09A6 \u09B9\u09BE\u09B8\u09BE\u09A8",
+        "rating": 5,
+        "comment": "\u099B\u09AC\u09BF\u09B0 \u09B8\u09BE\u09A5\u09C7 \u09AA\u09CD\u09B0\u09CB\u09A1\u09BE\u0995\u09CD\u099F\u09C7\u09B0 \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF \u09B9\u09C1\u09AC\u09B9\u09C1 \u09AE\u09BF\u09B2\u09C7\u099B\u09C7, \u0985\u09B8\u09BE\u09A7\u09BE\u09B0\u09A3!",
+        "date": "2026-12-10"
+      }
+    ],
+    "stock": 43,
+    "sku": "ASBI-OIL-1013",
+    "barcode": "890123451013"
+  },
+  {
+    "id": "nuts-medjool-dates-132",
+    "name": "Royal Medjool Premium Dates",
+    "banglaName": "\u09B0\u09DF\u09CD\u09AF\u09BE\u09B2 \u09AE\u09C7\u09A1\u099C\u09C1\u09B2 \u09AA\u09CD\u09B0\u09BF\u09AE\u09BF\u09DF\u09BE\u09AE \u0996\u09C7\u099C\u09C1\u09B0",
+    "category": "nuts",
+    "categoryBangla": "\u09AC\u09BE\u09A6\u09BE\u09AE \u0993 \u0996\u09C7\u099C\u09C1\u09B0",
+    "isBestSeller": false,
+    "rating": 4.8,
+    "reviewsCount": 28,
+    "discountPercent": 15,
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/DATES_MEDJOOL.jpg/1280px-DATES_MEDJOOL.jpg",
+    "gallery": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/DATES_MEDJOOL.jpg/1280px-DATES_MEDJOOL.jpg"
+    ],
+    "description": "\u09AC\u09DC \u0986\u0995\u09BE\u09B0\u09C7\u09B0 \u09A8\u09B0\u09AE, \u09B0\u09B8\u09BE\u09B2\u09CB \u0993 \u09AA\u09CD\u09B0\u09BE\u0995\u09C3\u09A4\u09BF\u0995\u09AD\u09BE\u09AC\u09C7 \u09AE\u09BF\u09B7\u09CD\u099F\u09BF \u09B0\u09DF\u09CD\u09AF\u09BE\u09B2 \u09AE\u09C7\u09A1\u099C\u09C1\u09B2 \u0996\u09C7\u099C\u09C1\u09B0\u0964",
+    "benefits": [
+      "\u09A4\u09BE\u09CE\u0995\u09CD\u09B7\u09A3\u09BF\u0995 \u098F\u09A8\u09BE\u09B0\u09CD\u099C\u09BF \u0993 \u0986\u09DF\u09B0\u09A8\u09C7\u09B0 \u0989\u09CE\u09B8",
+      "\u09B0\u09AE\u099C\u09BE\u09A8 \u0993 \u09AA\u09CD\u09B0\u09A4\u09BF\u09A6\u09BF\u09A8\u09C7\u09B0 \u09AA\u09C1\u09B7\u09CD\u099F\u09BF\u09A4\u09C7 \u09B8\u09C7\u09B0\u09BE"
+    ],
+    "variants": [
+      {
+        "label": "\u09EB\u09E6\u09E6 \u0997\u09CD\u09B0\u09BE\u09AE",
+        "price": 980,
+        "originalPrice": 1150,
+        "stock": 39,
+        "sku": "ASBI-NUT-245-V1"
+      },
+      {
+        "label": "\u09E7 \u0995\u09C7\u099C\u09BF",
+        "price": 1880,
+        "originalPrice": 2200,
+        "stock": 39,
+        "sku": "ASBI-NUT-245-V2"
+      }
+    ],
+    "reviews": [
+      {
+        "id": "rev-nuts-medjool-dates-132-1",
+        "author": "\u09B0\u09BE\u0995\u09BF\u09AC\u09C1\u09B2 \u0987\u09B8\u09B2\u09BE\u09AE",
+        "rating": 5,
+        "comment": "\u099B\u09AC\u09BF\u09B0 \u09B8\u09BE\u09A5\u09C7 \u09AA\u09CD\u09B0\u09CB\u09A1\u09BE\u0995\u09CD\u099F\u09C7\u09B0 \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF \u09B9\u09C1\u09AC\u09B9\u09C1 \u09AE\u09BF\u09B2\u09C7\u099B\u09C7, \u0985\u09B8\u09BE\u09A7\u09BE\u09B0\u09A3!",
+        "date": "2026-12-10"
+      }
+    ],
+    "stock": 44,
+    "sku": "ASBI-NUT-1014",
+    "barcode": "890123451014"
+  },
+  {
+    "id": "nuts-luxury-medjool-133",
+    "name": "Gift Box Luxury Medjool Dates",
+    "banglaName": "\u0997\u09BF\u09AB\u099F \u09AC\u0995\u09CD\u09B8 \u09B2\u09BE\u0995\u09CD\u09B8\u09BE\u09B0\u09BF \u09AE\u09C7\u09A1\u099C\u09C1\u09B2 \u0996\u09C7\u099C\u09C1\u09B0",
+    "category": "nuts",
+    "categoryBangla": "\u09AC\u09BE\u09A6\u09BE\u09AE \u0993 \u0996\u09C7\u099C\u09C1\u09B0",
+    "isBestSeller": false,
+    "rating": 4.9,
+    "reviewsCount": 29,
+    "discountPercent": 15,
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Medjool_dates_as_luxury_item.jpg/1280px-Medjool_dates_as_luxury_item.jpg",
+    "gallery": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Medjool_dates_as_luxury_item.jpg/1280px-Medjool_dates_as_luxury_item.jpg"
+    ],
+    "description": "\u09AA\u09CD\u09B0\u09BF\u09AE\u09BF\u09DF\u09BE\u09AE \u09AC\u09BE\u099B\u09BE\u0987\u0995\u09C3\u09A4 \u09AC\u09DC \u09B8\u09BE\u0987\u099C\u09C7\u09B0 \u09B8\u09C1\u09B8\u09CD\u09AC\u09BE\u09A6\u09C1 \u09AE\u09C7\u09A1\u099C\u09C1\u09B2 \u0996\u09C7\u099C\u09C1\u09B0\u0964",
+    "benefits": [
+      "\u09AB\u09BE\u0987\u09AC\u09BE\u09B0 \u0993 \u09AA\u099F\u09BE\u09B6\u09BF\u09DF\u09BE\u09AE \u09B8\u09AE\u09C3\u09A6\u09CD\u09A7",
+      "\u0995\u09CB\u09A8\u09CB \u0997\u09CD\u09B2\u09C1\u0995\u09CB\u099C \u09AC\u09BE \u0995\u09C3\u09A4\u09CD\u09B0\u09BF\u09AE \u09AE\u09BF\u09B7\u09CD\u099F\u09BF \u09A8\u09C7\u0987"
+    ],
+    "variants": [
+      {
+        "label": "\u09EB\u09E6\u09E6 \u0997\u09CD\u09B0\u09BE\u09AE",
+        "price": 1120,
+        "originalPrice": 1320,
+        "stock": 40,
+        "sku": "ASBI-NUT-246-V1"
+      },
+      {
+        "label": "\u09E7 \u0995\u09C7\u099C\u09BF",
+        "price": 2150,
+        "originalPrice": 2500,
+        "stock": 40,
+        "sku": "ASBI-NUT-246-V2"
+      }
+    ],
+    "reviews": [
+      {
+        "id": "rev-nuts-luxury-medjool-133-1",
+        "author": "\u09AE\u09BE\u09B9\u09AE\u09C1\u09A6 \u09B9\u09BE\u09B8\u09BE\u09A8",
+        "rating": 5,
+        "comment": "\u099B\u09AC\u09BF\u09B0 \u09B8\u09BE\u09A5\u09C7 \u09AA\u09CD\u09B0\u09CB\u09A1\u09BE\u0995\u09CD\u099F\u09C7\u09B0 \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF \u09B9\u09C1\u09AC\u09B9\u09C1 \u09AE\u09BF\u09B2\u09C7\u099B\u09C7, \u0985\u09B8\u09BE\u09A7\u09BE\u09B0\u09A3!",
+        "date": "2026-12-10"
+      }
+    ],
+    "stock": 45,
+    "sku": "ASBI-NUT-1015",
+    "barcode": "890123451015"
+  },
+  {
+    "id": "nuts-cashew-roasted-134",
+    "name": "Jumbo W180 Whole Cashew Nuts",
+    "banglaName": "\u099C\u09BE\u09AE\u09CD\u09AC\u09CB W180 \u0986\u09B8\u09CD\u09A4 \u0995\u09BE\u099C\u09C1\u09AC\u09BE\u09A6\u09BE\u09AE",
+    "category": "nuts",
+    "categoryBangla": "\u09AC\u09BE\u09A6\u09BE\u09AE \u0993 \u0996\u09C7\u099C\u09C1\u09B0",
+    "isBestSeller": true,
+    "rating": 4.6,
+    "reviewsCount": 30,
+    "discountPercent": 14,
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/CASHEW_NUTS.jpg/1280px-CASHEW_NUTS.jpg",
+    "gallery": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/CASHEW_NUTS.jpg/1280px-CASHEW_NUTS.jpg"
+    ],
+    "description": "\u09A4\u09BE\u099C\u09BE \u0993 \u09AE\u099A\u09AE\u099A\u09C7 \u09AC\u09DC \u09A6\u09BE\u09A8\u09BE\u09B0 \u09AA\u09CD\u09B0\u09BF\u09AE\u09BF\u09DF\u09BE\u09AE W180 \u0997\u09CD\u09B0\u09C7\u09A1 \u0995\u09BE\u099C\u09C1\u09AC\u09BE\u09A6\u09BE\u09AE\u0964",
+    "benefits": [
+      "\u09AA\u09CD\u09B0\u09CB\u099F\u09BF\u09A8 \u0993 \u09B8\u09CD\u09AC\u09BE\u09B8\u09CD\u09A5\u09CD\u09AF\u0995\u09B0 \u09AB\u09CD\u09AF\u09BE\u099F\u09C7\u09B0 \u099A\u09AE\u09CE\u0995\u09BE\u09B0 \u0989\u09CE\u09B8",
+      "\u09B9\u09BE\u09B2\u0995\u09BE \u09B0\u09CB\u09B8\u09CD\u099F\u09C7\u09A1 \u0993 \u09B8\u09C1\u09B8\u09CD\u09AC\u09BE\u09A6\u09C1"
+    ],
+    "variants": [
+      {
+        "label": "\u09EB\u09E6\u09E6 \u0997\u09CD\u09B0\u09BE\u09AE",
+        "price": 850,
+        "originalPrice": 990,
+        "stock": 41,
+        "sku": "ASBI-NUT-247-V1"
+      },
+      {
+        "label": "\u09E7 \u0995\u09C7\u099C\u09BF",
+        "price": 1620,
+        "originalPrice": 1890,
+        "stock": 41,
+        "sku": "ASBI-NUT-247-V2"
+      }
+    ],
+    "reviews": [
+      {
+        "id": "rev-nuts-cashew-roasted-134-1",
+        "author": "\u09B0\u09BE\u0995\u09BF\u09AC\u09C1\u09B2 \u0987\u09B8\u09B2\u09BE\u09AE",
+        "rating": 5,
+        "comment": "\u099B\u09AC\u09BF\u09B0 \u09B8\u09BE\u09A5\u09C7 \u09AA\u09CD\u09B0\u09CB\u09A1\u09BE\u0995\u09CD\u099F\u09C7\u09B0 \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF \u09B9\u09C1\u09AC\u09B9\u09C1 \u09AE\u09BF\u09B2\u09C7\u099B\u09C7, \u0985\u09B8\u09BE\u09A7\u09BE\u09B0\u09A3!",
+        "date": "2026-12-10"
+      }
+    ],
+    "stock": 46,
+    "sku": "ASBI-NUT-1016",
+    "barcode": "890123451016"
+  },
+  {
+    "id": "nuts-skin-cashew-135",
+    "name": "Natural Skin-On Roasted Cashew",
+    "banglaName": "\u0996\u09CB\u09B8\u09BE\u09B8\u09B9 \u09AD\u09BE\u099C\u09BE \u09AA\u09CD\u09B0\u09BE\u0995\u09C3\u09A4\u09BF\u0995 \u0995\u09BE\u099C\u09C1\u09AC\u09BE\u09A6\u09BE\u09AE",
+    "category": "nuts",
+    "categoryBangla": "\u09AC\u09BE\u09A6\u09BE\u09AE \u0993 \u0996\u09C7\u099C\u09C1\u09B0",
+    "isBestSeller": false,
+    "rating": 4.7,
+    "reviewsCount": 31,
+    "discountPercent": 15,
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Cashew_nuts_with_skin.jpg/1280px-Cashew_nuts_with_skin.jpg",
+    "gallery": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Cashew_nuts_with_skin.jpg/1280px-Cashew_nuts_with_skin.jpg"
+    ],
+    "description": "\u0985\u09A4\u09BF\u09B0\u09BF\u0995\u09CD\u09A4 \u0985\u09CD\u09AF\u09BE\u09A8\u09CD\u099F\u09BF-\u0985\u0995\u09CD\u09B8\u09BF\u09A1\u09C7\u09A8\u09CD\u099F\u09AF\u09C1\u0995\u09CD\u09A4 \u0996\u09CB\u09B8\u09BE\u09B8\u09B9 \u09B0\u09CB\u09B8\u09CD\u099F\u09C7\u09A1 \u09AA\u09CD\u09B0\u09BF\u09AE\u09BF\u09DF\u09BE\u09AE \u0995\u09BE\u099C\u09C1\u09AC\u09BE\u09A6\u09BE\u09AE\u0964",
+    "benefits": [
+      "\u0996\u09CB\u09B8\u09BE\u09B8\u09B9 \u09B9\u0993\u09DF\u09BE\u09DF \u09AC\u09BE\u09DC\u09A4\u09BF \u09AA\u09C1\u09B7\u09CD\u099F\u09BF\u0997\u09C1\u09A3",
+      "\u09B8\u09CD\u09AC\u09BE\u09B8\u09CD\u09A5\u09CD\u09AF\u0995\u09B0 \u09B8\u09CD\u09A8\u09CD\u09AF\u09BE\u0995\u09B8 \u09B9\u09BF\u09B8\u09C7\u09AC\u09C7 \u0986\u09A6\u09B0\u09CD\u09B6"
+    ],
+    "variants": [
+      {
+        "label": "\u09EB\u09E6\u09E6 \u0997\u09CD\u09B0\u09BE\u09AE",
+        "price": 890,
+        "originalPrice": 1050,
+        "stock": 42,
+        "sku": "ASBI-NUT-248-V1"
+      },
+      {
+        "label": "\u09E7 \u0995\u09C7\u099C\u09BF",
+        "price": 1690,
+        "originalPrice": 1980,
+        "stock": 42,
+        "sku": "ASBI-NUT-248-V2"
+      }
+    ],
+    "reviews": [
+      {
+        "id": "rev-nuts-skin-cashew-135-1",
+        "author": "\u09AE\u09BE\u09B9\u09AE\u09C1\u09A6 \u09B9\u09BE\u09B8\u09BE\u09A8",
+        "rating": 5,
+        "comment": "\u099B\u09AC\u09BF\u09B0 \u09B8\u09BE\u09A5\u09C7 \u09AA\u09CD\u09B0\u09CB\u09A1\u09BE\u0995\u09CD\u099F\u09C7\u09B0 \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF \u09B9\u09C1\u09AC\u09B9\u09C1 \u09AE\u09BF\u09B2\u09C7\u099B\u09C7, \u0985\u09B8\u09BE\u09A7\u09BE\u09B0\u09A3!",
+        "date": "2026-12-10"
+      }
+    ],
+    "stock": 47,
+    "sku": "ASBI-NUT-1017",
+    "barcode": "890123451017"
+  },
+  {
+    "id": "nuts-california-walnuts-136",
+    "name": "Whole & Halved Kashmiri Walnuts",
+    "banglaName": "\u09AA\u09CD\u09B0\u09BF\u09AE\u09BF\u09DF\u09BE\u09AE \u0995\u09BE\u09B6\u09CD\u09AE\u09C0\u09B0\u09BF \u0986\u0996\u09B0\u09CB\u099F",
+    "category": "nuts",
+    "categoryBangla": "\u09AC\u09BE\u09A6\u09BE\u09AE \u0993 \u0996\u09C7\u099C\u09C1\u09B0",
+    "isBestSeller": false,
+    "rating": 4.8,
+    "reviewsCount": 32,
+    "discountPercent": 15,
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Walnuts_-_whole_and_open_with_halved_kernel.jpg/1280px-Walnuts_-_whole_and_open_with_halved_kernel.jpg",
+    "gallery": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Walnuts_-_whole_and_open_with_halved_kernel.jpg/1280px-Walnuts_-_whole_and_open_with_halved_kernel.jpg"
+    ],
+    "description": "\u0993\u09AE\u09C7\u0997\u09BE-\u09E9 \u09B8\u09AE\u09C3\u09A6\u09CD\u09A7 \u09A4\u09BE\u099C\u09BE \u0993 \u09AA\u09C1\u09B7\u09CD\u099F\u09BF\u0995\u09B0 \u0995\u09BE\u09B6\u09CD\u09AE\u09C0\u09B0\u09BF \u0986\u0996\u09B0\u09CB\u099F\u0964",
+    "benefits": [
+      "\u09AE\u09B8\u09CD\u09A4\u09BF\u09B7\u09CD\u0995 \u0993 \u09B9\u09BE\u09B0\u09CD\u099F\u09C7\u09B0 \u09B8\u09CD\u09AC\u09BE\u09B8\u09CD\u09A5\u09CD\u09AF\u09C7\u09B0 \u099C\u09A8\u09CD\u09AF \u0989\u09AA\u0995\u09BE\u09B0\u09C0",
+      "\u09E7\u09E6\u09E6% \u09A4\u09BE\u099C\u09BE \u0993 \u09A4\u09BF\u09A4\u09BE-\u09AE\u09C1\u0995\u09CD\u09A4"
+    ],
+    "variants": [
+      {
+        "label": "\u09EB\u09E6\u09E6 \u0997\u09CD\u09B0\u09BE\u09AE",
+        "price": 760,
+        "originalPrice": 890,
+        "stock": 43,
+        "sku": "ASBI-NUT-249-V1"
+      },
+      {
+        "label": "\u09E7 \u0995\u09C7\u099C\u09BF",
+        "price": 1450,
+        "originalPrice": 1700,
+        "stock": 43,
+        "sku": "ASBI-NUT-249-V2"
+      }
+    ],
+    "reviews": [
+      {
+        "id": "rev-nuts-california-walnuts-136-1",
+        "author": "\u09B0\u09BE\u0995\u09BF\u09AC\u09C1\u09B2 \u0987\u09B8\u09B2\u09BE\u09AE",
+        "rating": 5,
+        "comment": "\u099B\u09AC\u09BF\u09B0 \u09B8\u09BE\u09A5\u09C7 \u09AA\u09CD\u09B0\u09CB\u09A1\u09BE\u0995\u09CD\u099F\u09C7\u09B0 \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF \u09B9\u09C1\u09AC\u09B9\u09C1 \u09AE\u09BF\u09B2\u09C7\u099B\u09C7, \u0985\u09B8\u09BE\u09A7\u09BE\u09B0\u09A3!",
+        "date": "2026-12-10"
+      }
+    ],
+    "stock": 48,
+    "sku": "ASBI-NUT-1018",
+    "barcode": "890123451018"
+  },
+  {
+    "id": "nuts-iranian-pistachio-137",
+    "name": "Iranian Roasted Salted Pistachios",
+    "banglaName": "\u0987\u09B0\u09BE\u09A8\u09BF \u09B0\u09CB\u09B8\u09CD\u099F\u09C7\u09A1 \u09AA\u09C7\u09B8\u09CD\u09A4\u09BE\u09AC\u09BE\u09A6\u09BE\u09AE",
+    "category": "nuts",
+    "categoryBangla": "\u09AC\u09BE\u09A6\u09BE\u09AE \u0993 \u0996\u09C7\u099C\u09C1\u09B0",
+    "isBestSeller": false,
+    "rating": 4.9,
+    "reviewsCount": 33,
+    "discountPercent": 15,
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Close_up_of_Pistachio_Nuts_%2816656177641%29.jpg/1280px-Close_up_of_Pistachio_Nuts_%2816656177641%29.jpg",
+    "gallery": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Close_up_of_Pistachio_Nuts_%2816656177641%29.jpg/1280px-Close_up_of_Pistachio_Nuts_%2816656177641%29.jpg"
+    ],
+    "description": "\u09B8\u09AC\u09C1\u099C \u09A6\u09BE\u09A8\u09BE\u09A6\u09BE\u09B0 \u09AA\u09CD\u09B0\u09BE\u0995\u09C3\u09A4\u09BF\u0995\u09AD\u09BE\u09AC\u09C7 \u09AB\u09BE\u099F\u09BE \u09B8\u09C1\u09B8\u09CD\u09AC\u09BE\u09A6\u09C1 \u0987\u09B0\u09BE\u09A8\u09BF \u09AA\u09C7\u09B8\u09CD\u09A4\u09BE\u09AC\u09BE\u09A6\u09BE\u09AE\u0964",
+    "benefits": [
+      "\u0989\u099A\u09CD\u099A \u09AB\u09BE\u0987\u09AC\u09BE\u09B0 \u0993 \u09AD\u09BF\u099F\u09BE\u09AE\u09BF\u09A8 \u09AC\u09BF\u09EC \u09B8\u09AE\u09C3\u09A6\u09CD\u09A7",
+      "\u09AA\u09BE\u09DF\u09C7\u09B8, \u09AE\u09BF\u09B7\u09CD\u099F\u09BF \u0993 \u09B8\u09CD\u09A8\u09CD\u09AF\u09BE\u0995\u09B8\u09C7 \u09B8\u09C7\u09B0\u09BE"
+    ],
+    "variants": [
+      {
+        "label": "\u09EB\u09E6\u09E6 \u0997\u09CD\u09B0\u09BE\u09AE",
+        "price": 1150,
+        "originalPrice": 1350,
+        "stock": 44,
+        "sku": "ASBI-NUT-250-V1"
+      },
+      {
+        "label": "\u09E7 \u0995\u09C7\u099C\u09BF",
+        "price": 2190,
+        "originalPrice": 2550,
+        "stock": 44,
+        "sku": "ASBI-NUT-250-V2"
+      }
+    ],
+    "reviews": [
+      {
+        "id": "rev-nuts-iranian-pistachio-137-1",
+        "author": "\u09AE\u09BE\u09B9\u09AE\u09C1\u09A6 \u09B9\u09BE\u09B8\u09BE\u09A8",
+        "rating": 5,
+        "comment": "\u099B\u09AC\u09BF\u09B0 \u09B8\u09BE\u09A5\u09C7 \u09AA\u09CD\u09B0\u09CB\u09A1\u09BE\u0995\u09CD\u099F\u09C7\u09B0 \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF \u09B9\u09C1\u09AC\u09B9\u09C1 \u09AE\u09BF\u09B2\u09C7\u099B\u09C7, \u0985\u09B8\u09BE\u09A7\u09BE\u09B0\u09A3!",
+        "date": "2026-12-10"
+      }
+    ],
+    "stock": 49,
+    "sku": "ASBI-NUT-1019",
+    "barcode": "890123451019"
+  },
+  {
+    "id": "superfood-mexican-chia-138",
+    "name": "Organic Mexican Black Chia Seeds",
+    "banglaName": "\u0985\u09B0\u09CD\u0997\u09BE\u09A8\u09BF\u0995 \u09AE\u09C7\u0995\u09CD\u09B8\u09BF\u0995\u09BE\u09A8 \u099A\u09BF\u09DF\u09BE \u09B8\u09BF\u09A1",
+    "category": "superfood",
+    "categoryBangla": "\u09B8\u09C1\u09AA\u09BE\u09B0\u09AB\u09C1\u09A1",
+    "isBestSeller": true,
+    "rating": 4.6,
+    "reviewsCount": 34,
+    "discountPercent": 17,
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Chia_seeds_in_a_cup.jpg/1280px-Chia_seeds_in_a_cup.jpg",
+    "gallery": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Chia_seeds_in_a_cup.jpg/1280px-Chia_seeds_in_a_cup.jpg"
+    ],
+    "description": "\u0993\u099C\u09A8 \u09A8\u09BF\u09DF\u09A8\u09CD\u09A4\u09CD\u09B0\u09A3 \u0993 \u09AA\u09CD\u09B0\u09BE\u09A4\u09CD\u09AF\u09B9\u09BF\u0995 \u09AA\u09C1\u09B7\u09CD\u099F\u09BF\u09B0 \u099C\u09A8\u09CD\u09AF \u09AC\u09BE\u099B\u09BE\u0987\u0995\u09C3\u09A4 \u09AA\u09CD\u09B0\u09BF\u09AE\u09BF\u09DF\u09BE\u09AE \u099A\u09BF\u09DF\u09BE \u09B8\u09BF\u09A1\u0964",
+    "benefits": [
+      "\u09AB\u09BE\u0987\u09AC\u09BE\u09B0, \u0995\u09CD\u09AF\u09BE\u09B2\u09B8\u09BF\u09DF\u09BE\u09AE \u0993 \u0993\u09AE\u09C7\u0997\u09BE-\u09E9 \u09B8\u09AE\u09C3\u09A6\u09CD\u09A7",
+      "\u09AA\u09BE\u09A8\u09BF\u09A4\u09C7 \u09A6\u09CD\u09B0\u09C1\u09A4 \u099C\u09C7\u09B2 \u09A4\u09C8\u09B0\u09BF \u0995\u09B0\u09C7"
+    ],
+    "variants": [
+      {
+        "label": "\u09EB\u09E6\u09E6 \u0997\u09CD\u09B0\u09BE\u09AE",
+        "price": 480,
+        "originalPrice": 580,
+        "stock": 25,
+        "sku": "ASBI-SUP-251-V1"
+      },
+      {
+        "label": "\u09E7 \u0995\u09C7\u099C\u09BF",
+        "price": 890,
+        "originalPrice": 1080,
+        "stock": 25,
+        "sku": "ASBI-SUP-251-V2"
+      }
+    ],
+    "reviews": [
+      {
+        "id": "rev-superfood-mexican-chia-138-1",
+        "author": "\u09B0\u09BE\u0995\u09BF\u09AC\u09C1\u09B2 \u0987\u09B8\u09B2\u09BE\u09AE",
+        "rating": 5,
+        "comment": "\u099B\u09AC\u09BF\u09B0 \u09B8\u09BE\u09A5\u09C7 \u09AA\u09CD\u09B0\u09CB\u09A1\u09BE\u0995\u09CD\u099F\u09C7\u09B0 \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF \u09B9\u09C1\u09AC\u09B9\u09C1 \u09AE\u09BF\u09B2\u09C7\u099B\u09C7, \u0985\u09B8\u09BE\u09A7\u09BE\u09B0\u09A3!",
+        "date": "2026-12-10"
+      }
+    ],
+    "stock": 50,
+    "sku": "ASBI-SUP-1020",
+    "barcode": "890123451020"
+  },
+  {
+    "id": "superfood-chia-classic-139",
+    "name": "Raw Superfood Chia Seeds Pack",
+    "banglaName": "\u0996\u09BE\u0981\u099F\u09BF \u09B8\u09C1\u09AA\u09BE\u09B0\u09AB\u09C1\u09A1 \u099A\u09BF\u09DF\u09BE \u09B8\u09BF\u09A1 \u09AA\u09CD\u09AF\u09BE\u0995",
+    "category": "superfood",
+    "categoryBangla": "\u09B8\u09C1\u09AA\u09BE\u09B0\u09AB\u09C1\u09A1",
+    "isBestSeller": false,
+    "rating": 4.7,
+    "reviewsCount": 35,
+    "discountPercent": 17,
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Mexican_chia_seeds_%281%29.jpg/1280px-Mexican_chia_seeds_%281%29.jpg",
+    "gallery": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Mexican_chia_seeds_%281%29.jpg/1280px-Mexican_chia_seeds_%281%29.jpg"
+    ],
+    "description": "\u09A7\u09C1\u09B2\u09CB\u09AC\u09BE\u09B2\u09BF \u09AE\u09C1\u0995\u09CD\u09A4 \u0993 \u09AA\u09B0\u09BF\u09B7\u09CD\u0995\u09BE\u09B0\u0995\u09C3\u09A4 \u09B6\u09A4\u09AD\u09BE\u0997 \u0996\u09BE\u0981\u099F\u09BF \u09AE\u09C7\u0995\u09CD\u09B8\u09BF\u0995\u09BE\u09A8 \u099A\u09BF\u09DF\u09BE \u09B8\u09BF\u09A1\u0964",
+    "benefits": [
+      "\u09A1\u09BE\u09DF\u09C7\u099F \u0993 \u09AB\u09BF\u099F\u09A8\u09C7\u09B8 \u09B8\u099A\u09C7\u09A4\u09A8\u09A6\u09C7\u09B0 \u09AA\u09CD\u09B0\u09A5\u09AE \u09AA\u099B\u09A8\u09CD\u09A6",
+      "\u09A6\u09C0\u09B0\u09CD\u0998\u0995\u09CD\u09B7\u09A3 \u09AA\u09C7\u099F \u09AD\u09B0\u09BE \u09B0\u09BE\u0996\u09C7"
+    ],
+    "variants": [
+      {
+        "label": "\u09EB\u09E6\u09E6 \u0997\u09CD\u09B0\u09BE\u09AE",
+        "price": 450,
+        "originalPrice": 540,
+        "stock": 26,
+        "sku": "ASBI-SUP-252-V1"
+      },
+      {
+        "label": "\u09E7 \u0995\u09C7\u099C\u09BF",
+        "price": 850,
+        "originalPrice": 1020,
+        "stock": 26,
+        "sku": "ASBI-SUP-252-V2"
+      }
+    ],
+    "reviews": [
+      {
+        "id": "rev-superfood-chia-classic-139-1",
+        "author": "\u09AE\u09BE\u09B9\u09AE\u09C1\u09A6 \u09B9\u09BE\u09B8\u09BE\u09A8",
+        "rating": 5,
+        "comment": "\u099B\u09AC\u09BF\u09B0 \u09B8\u09BE\u09A5\u09C7 \u09AA\u09CD\u09B0\u09CB\u09A1\u09BE\u0995\u09CD\u099F\u09C7\u09B0 \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF \u09B9\u09C1\u09AC\u09B9\u09C1 \u09AE\u09BF\u09B2\u09C7\u099B\u09C7, \u0985\u09B8\u09BE\u09A7\u09BE\u09B0\u09A3!",
+        "date": "2026-12-10"
+      }
+    ],
+    "stock": 51,
+    "sku": "ASBI-SUP-1021",
+    "barcode": "890123451021"
+  },
+  {
+    "id": "superfood-brown-flax-140",
+    "name": "Organic Brown Flax Seeds (Tishi)",
+    "banglaName": "\u0985\u09B0\u09CD\u0997\u09BE\u09A8\u09BF\u0995 \u09A4\u09BF\u09B8\u09BF \u09AC\u09C0\u099C (\u09AB\u09CD\u09B2\u09CD\u09AF\u09BE\u0995\u09CD\u09B8 \u09B8\u09BF\u09A1)",
+    "category": "superfood",
+    "categoryBangla": "\u09B8\u09C1\u09AA\u09BE\u09B0\u09AB\u09C1\u09A1",
+    "isBestSeller": false,
+    "rating": 4.8,
+    "reviewsCount": 36,
+    "discountPercent": 18,
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Brown_Flax_Seeds.jpg/1280px-Brown_Flax_Seeds.jpg",
+    "gallery": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Brown_Flax_Seeds.jpg/1280px-Brown_Flax_Seeds.jpg"
+    ],
+    "description": "\u09B9\u09BE\u09B0\u09CD\u099F \u0993 \u0995\u09CB\u09B2\u09C7\u09B8\u09CD\u099F\u09C7\u09B0\u09B2 \u09A8\u09BF\u09DF\u09A8\u09CD\u09A4\u09CD\u09B0\u09A3\u09C7 \u09B8\u09B9\u09BE\u09DF\u0995 \u09AA\u09CD\u09B0\u09BE\u0995\u09C3\u09A4\u09BF\u0995 \u09AC\u09CD\u09B0\u09BE\u0989\u09A8 \u09AB\u09CD\u09B2\u09CD\u09AF\u09BE\u0995\u09CD\u09B8 \u09B8\u09BF\u09A1\u0964",
+    "benefits": [
+      "\u09B2\u09BF\u0997\u09A8\u09BE\u09A8 \u0993 \u0993\u09AE\u09C7\u0997\u09BE-\u09E9 \u09AB\u09CD\u09AF\u09BE\u099F\u09BF \u0985\u09CD\u09AF\u09BE\u09B8\u09BF\u09A1 \u09B8\u09AE\u09C3\u09A6\u09CD\u09A7",
+      "\u099A\u09C1\u09B2 \u0993 \u09A4\u09CD\u09AC\u0995\u09C7\u09B0 \u0989\u099C\u09CD\u099C\u09CD\u09AC\u09B2\u09A4\u09BE \u09AC\u09BE\u09DC\u09BE\u09DF"
+    ],
+    "variants": [
+      {
+        "label": "\u09EB\u09E6\u09E6 \u0997\u09CD\u09B0\u09BE\u09AE",
+        "price": 320,
+        "originalPrice": 390,
+        "stock": 27,
+        "sku": "ASBI-SUP-253-V1"
+      },
+      {
+        "label": "\u09E7 \u0995\u09C7\u099C\u09BF",
+        "price": 590,
+        "originalPrice": 720,
+        "stock": 27,
+        "sku": "ASBI-SUP-253-V2"
+      }
+    ],
+    "reviews": [
+      {
+        "id": "rev-superfood-brown-flax-140-1",
+        "author": "\u09B0\u09BE\u0995\u09BF\u09AC\u09C1\u09B2 \u0987\u09B8\u09B2\u09BE\u09AE",
+        "rating": 5,
+        "comment": "\u099B\u09AC\u09BF\u09B0 \u09B8\u09BE\u09A5\u09C7 \u09AA\u09CD\u09B0\u09CB\u09A1\u09BE\u0995\u09CD\u099F\u09C7\u09B0 \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF \u09B9\u09C1\u09AC\u09B9\u09C1 \u09AE\u09BF\u09B2\u09C7\u099B\u09C7, \u0985\u09B8\u09BE\u09A7\u09BE\u09B0\u09A3!",
+        "date": "2026-12-10"
+      }
+    ],
+    "stock": 52,
+    "sku": "ASBI-SUP-1022",
+    "barcode": "890123451022"
+  },
+  {
+    "id": "superfood-red-quinoa-141",
+    "name": "Organic Andean Red Quinoa",
+    "banglaName": "\u0985\u09B0\u09CD\u0997\u09BE\u09A8\u09BF\u0995 \u09B0\u09C7\u09A1 \u0995\u09BF\u09A8\u09CB\u09DF\u09BE \u0997\u09CD\u09B0\u09C7\u09A8",
+    "category": "superfood",
+    "categoryBangla": "\u09B8\u09C1\u09AA\u09BE\u09B0\u09AB\u09C1\u09A1",
+    "isBestSeller": false,
+    "rating": 4.9,
+    "reviewsCount": 37,
+    "discountPercent": 16,
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Chenopodium_quinoa_-red_faro-_MHNT.BOT.2007.43.66.jpg/1280px-Chenopodium_quinoa_-red_faro-_MHNT.BOT.2007.43.66.jpg",
+    "gallery": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Chenopodium_quinoa_-red_faro-_MHNT.BOT.2007.43.66.jpg/1280px-Chenopodium_quinoa_-red_faro-_MHNT.BOT.2007.43.66.jpg"
+    ],
+    "description": "\u0989\u099A\u09CD\u099A \u09AA\u09CD\u09B0\u09CB\u099F\u09BF\u09A8 \u0993 \u0997\u09CD\u09B2\u09C1\u099F\u09C7\u09A8-\u09AE\u09C1\u0995\u09CD\u09A4 \u0985\u09B0\u09CD\u0997\u09BE\u09A8\u09BF\u0995 \u09B0\u09C7\u09A1 \u0995\u09BF\u09A8\u09CB\u09DF\u09BE\u0964",
+    "benefits": [
+      "\u09B8\u09AE\u09CD\u09AA\u09C2\u09B0\u09CD\u09A3 \u09AA\u09CD\u09B2\u09CD\u09AF\u09BE\u09A8\u09CD\u099F-\u09AC\u09C7\u099C\u09A1 \u09AA\u09CD\u09B0\u09CB\u099F\u09BF\u09A8",
+      "\u09A1\u09BE\u09DF\u09BE\u09AC\u09C7\u099F\u09BF\u09B8 \u0993 \u09A1\u09BE\u09DF\u09C7\u099F \u09B0\u09CB\u0997\u09C0\u09A6\u09C7\u09B0 \u099C\u09A8\u09CD\u09AF \u0989\u09AA\u0995\u09BE\u09B0\u09C0"
+    ],
+    "variants": [
+      {
+        "label": "\u09EB\u09E6\u09E6 \u0997\u09CD\u09B0\u09BE\u09AE",
+        "price": 690,
+        "originalPrice": 820,
+        "stock": 28,
+        "sku": "ASBI-SUP-254-V1"
+      },
+      {
+        "label": "\u09E7 \u0995\u09C7\u099C\u09BF",
+        "price": 1290,
+        "originalPrice": 1550,
+        "stock": 28,
+        "sku": "ASBI-SUP-254-V2"
+      }
+    ],
+    "reviews": [
+      {
+        "id": "rev-superfood-red-quinoa-141-1",
+        "author": "\u09AE\u09BE\u09B9\u09AE\u09C1\u09A6 \u09B9\u09BE\u09B8\u09BE\u09A8",
+        "rating": 5,
+        "comment": "\u099B\u09AC\u09BF\u09B0 \u09B8\u09BE\u09A5\u09C7 \u09AA\u09CD\u09B0\u09CB\u09A1\u09BE\u0995\u09CD\u099F\u09C7\u09B0 \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF \u09B9\u09C1\u09AC\u09B9\u09C1 \u09AE\u09BF\u09B2\u09C7\u099B\u09C7, \u0985\u09B8\u09BE\u09A7\u09BE\u09B0\u09A3!",
+        "date": "2026-12-10"
+      }
+    ],
+    "stock": 53,
+    "sku": "ASBI-SUP-1023",
+    "barcode": "890123451023"
+  },
+  {
+    "id": "superfood-white-quinoa-142",
+    "name": "Natural White Quinoa Supergrain",
+    "banglaName": "\u0996\u09BE\u0981\u099F\u09BF \u09B8\u09BE\u09A6\u09BE \u0995\u09BF\u09A8\u09CB\u09DF\u09BE \u09B8\u09C1\u09AA\u09BE\u09B0\u0997\u09CD\u09B0\u09C7\u09A8",
+    "category": "superfood",
+    "categoryBangla": "\u09B8\u09C1\u09AA\u09BE\u09B0\u09AB\u09C1\u09A1",
+    "isBestSeller": true,
+    "rating": 4.6,
+    "reviewsCount": 38,
+    "discountPercent": 17,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Chenopodium_quinoa0.jpg",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/f/f4/Chenopodium_quinoa0.jpg"
+    ],
+    "description": "\u09B8\u09B9\u099C\u09C7 \u09B0\u09BE\u09A8\u09CD\u09A8\u09BE\u09AF\u09CB\u0997\u09CD\u09AF \u09B9\u09BE\u09B2\u0995\u09BE \u0993 \u09AA\u09C1\u09B7\u09CD\u099F\u09BF\u0995\u09B0 \u09B9\u09CB\u09DF\u09BE\u0987\u099F \u0995\u09BF\u09A8\u09CB\u09DF\u09BE\u0964",
+    "benefits": [
+      "\u09AD\u09BE\u09A4\u09C7\u09B0 \u09B8\u09CD\u09AC\u09BE\u09B8\u09CD\u09A5\u09CD\u09AF\u0995\u09B0 \u09AC\u09BF\u0995\u09B2\u09CD\u09AA",
+      "\u0986\u09DF\u09B0\u09A8 \u0993 \u09AE\u09CD\u09AF\u09BE\u0997\u09A8\u09C7\u09B8\u09BF\u09DF\u09BE\u09AE \u09B8\u09AE\u09C3\u09A6\u09CD\u09A7"
+    ],
+    "variants": [
+      {
+        "label": "\u09EB\u09E6\u09E6 \u0997\u09CD\u09B0\u09BE\u09AE",
+        "price": 650,
+        "originalPrice": 780,
+        "stock": 29,
+        "sku": "ASBI-SUP-255-V1"
+      },
+      {
+        "label": "\u09E7 \u0995\u09C7\u099C\u09BF",
+        "price": 1220,
+        "originalPrice": 1480,
+        "stock": 29,
+        "sku": "ASBI-SUP-255-V2"
+      }
+    ],
+    "reviews": [
+      {
+        "id": "rev-superfood-white-quinoa-142-1",
+        "author": "\u09B0\u09BE\u0995\u09BF\u09AC\u09C1\u09B2 \u0987\u09B8\u09B2\u09BE\u09AE",
+        "rating": 5,
+        "comment": "\u099B\u09AC\u09BF\u09B0 \u09B8\u09BE\u09A5\u09C7 \u09AA\u09CD\u09B0\u09CB\u09A1\u09BE\u0995\u09CD\u099F\u09C7\u09B0 \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF \u09B9\u09C1\u09AC\u09B9\u09C1 \u09AE\u09BF\u09B2\u09C7\u099B\u09C7, \u0985\u09B8\u09BE\u09A7\u09BE\u09B0\u09A3!",
+        "date": "2026-12-10"
+      }
+    ],
+    "stock": 54,
+    "sku": "ASBI-SUP-1024",
+    "barcode": "890123451024"
+  },
+  {
+    "id": "spices-turmeric-pure-143",
+    "name": "Desi Organic Turmeric Powder",
+    "banglaName": "\u09A6\u09C7\u09B6\u09BF \u0996\u09BE\u0981\u099F\u09BF \u09B9\u09B2\u09C1\u09A6\u09C7\u09B0 \u0997\u09C1\u0981\u09DC\u09BE",
+    "category": "spices",
+    "categoryBangla": "\u09AE\u09B8\u09B2\u09BE \u0993 \u099A\u09BE",
+    "isBestSeller": false,
+    "rating": 4.7,
+    "reviewsCount": 39,
+    "discountPercent": 16,
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Kunyit_Bubuk.jpg/1280px-Kunyit_Bubuk.jpg",
+    "gallery": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Kunyit_Bubuk.jpg/1280px-Kunyit_Bubuk.jpg"
+    ],
+    "description": "\u09AC\u09BE\u099B\u09BE\u0987\u0995\u09C3\u09A4 \u09A6\u09C7\u09B6\u09BF \u09B9\u09B2\u09C1\u09A6 \u09B0\u09CB\u09A6\u09C7 \u09B6\u09C1\u0995\u09BF\u09DF\u09C7 \u09AD\u09BE\u0999\u09BE\u09A8\u09CB \u09B0\u0999 \u0993 \u09AD\u09C7\u099C\u09BE\u09B2\u09AE\u09C1\u0995\u09CD\u09A4 \u09B9\u09B2\u09C1\u09A6 \u0997\u09C1\u0981\u09DC\u09BE\u0964",
+    "benefits": [
+      "\u0989\u099A\u09CD\u099A \u0995\u09BE\u09B0\u0995\u09BF\u0989\u09AE\u09BF\u09A8 \u09B8\u09AE\u09C3\u09A6\u09CD\u09A7 \u0996\u09BE\u0981\u099F\u09BF \u09B9\u09B2\u09C1\u09A6",
+      "\u0995\u09CB\u09A8\u09CB \u0995\u09C3\u09A4\u09CD\u09B0\u09BF\u09AE \u09B0\u0999 \u09AC\u09BE \u0986\u099F\u09BE \u09AE\u09C7\u09B6\u09BE\u09A8\u09CB \u09A8\u09C7\u0987"
+    ],
+    "variants": [
+      {
+        "label": "\u09EB\u09E6\u09E6 \u0997\u09CD\u09B0\u09BE\u09AE",
+        "price": 260,
+        "originalPrice": 310,
+        "stock": 30,
+        "sku": "ASBI-SPI-256-V1"
+      },
+      {
+        "label": "\u09E7 \u0995\u09C7\u099C\u09BF",
+        "price": 490,
+        "originalPrice": 590,
+        "stock": 30,
+        "sku": "ASBI-SPI-256-V2"
+      }
+    ],
+    "reviews": [
+      {
+        "id": "rev-spices-turmeric-pure-143-1",
+        "author": "\u09AE\u09BE\u09B9\u09AE\u09C1\u09A6 \u09B9\u09BE\u09B8\u09BE\u09A8",
+        "rating": 5,
+        "comment": "\u099B\u09AC\u09BF\u09B0 \u09B8\u09BE\u09A5\u09C7 \u09AA\u09CD\u09B0\u09CB\u09A1\u09BE\u0995\u09CD\u099F\u09C7\u09B0 \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF \u09B9\u09C1\u09AC\u09B9\u09C1 \u09AE\u09BF\u09B2\u09C7\u099B\u09C7, \u0985\u09B8\u09BE\u09A7\u09BE\u09B0\u09A3!",
+        "date": "2026-12-10"
+      }
+    ],
+    "stock": 30,
+    "sku": "ASBI-SPI-1025",
+    "barcode": "890123451025"
+  },
+  {
+    "id": "spices-turmeric-roots-144",
+    "name": "Whole Sun-Dried Turmeric Roots",
+    "banglaName": "\u0986\u09B8\u09CD\u09A4 \u09B0\u09CB\u09A6\u09C7 \u09B6\u09C1\u0995\u09BE\u09A8\u09CB \u09A6\u09C7\u09B6\u09BF \u09B9\u09B2\u09C1\u09A6",
+    "category": "spices",
+    "categoryBangla": "\u09AE\u09B8\u09B2\u09BE \u0993 \u099A\u09BE",
+    "isBestSeller": false,
+    "rating": 4.8,
+    "reviewsCount": 40,
+    "discountPercent": 17,
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Curcuma_longa_roots.jpg/1280px-Curcuma_longa_roots.jpg",
+    "gallery": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Curcuma_longa_roots.jpg/1280px-Curcuma_longa_roots.jpg"
+    ],
+    "description": "\u09A8\u09BF\u099C\u09C7\u09A6\u09C7\u09B0 \u09B8\u09BE\u09AE\u09A8\u09C7 \u0997\u09C1\u0981\u09DC\u09BE \u0995\u09B0\u09BE\u09B0 \u099C\u09A8\u09CD\u09AF \u09AA\u09B0\u09BF\u09B7\u09CD\u0995\u09BE\u09B0\u0995\u09C3\u09A4 \u0986\u09B8\u09CD\u09A4 \u09A6\u09C7\u09B6\u09BF \u0995\u09BE\u0981\u099A\u09BE/\u09B6\u09C1\u0995\u09A8\u09CB \u09B9\u09B2\u09C1\u09A6\u0964",
+    "benefits": [
+      "\u09B6\u09A4\u09AD\u09BE\u0997 \u0996\u09BE\u0981\u099F\u09BF \u0993 \u09AA\u09CD\u09B0\u09BE\u0995\u09C3\u09A4\u09BF\u0995",
+      "\u09A6\u09C0\u09B0\u09CD\u0998\u09A6\u09BF\u09A8 \u09B8\u0982\u09B0\u0995\u09CD\u09B7\u09A3\u09AF\u09CB\u0997\u09CD\u09AF"
+    ],
+    "variants": [
+      {
+        "label": "\u09EB\u09E6\u09E6 \u0997\u09CD\u09B0\u09BE\u09AE",
+        "price": 290,
+        "originalPrice": 350,
+        "stock": 31,
+        "sku": "ASBI-SPI-257-V1"
+      },
+      {
+        "label": "\u09E7 \u0995\u09C7\u099C\u09BF",
+        "price": 550,
+        "originalPrice": 660,
+        "stock": 31,
+        "sku": "ASBI-SPI-257-V2"
+      }
+    ],
+    "reviews": [
+      {
+        "id": "rev-spices-turmeric-roots-144-1",
+        "author": "\u09B0\u09BE\u0995\u09BF\u09AC\u09C1\u09B2 \u0987\u09B8\u09B2\u09BE\u09AE",
+        "rating": 5,
+        "comment": "\u099B\u09AC\u09BF\u09B0 \u09B8\u09BE\u09A5\u09C7 \u09AA\u09CD\u09B0\u09CB\u09A1\u09BE\u0995\u09CD\u099F\u09C7\u09B0 \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF \u09B9\u09C1\u09AC\u09B9\u09C1 \u09AE\u09BF\u09B2\u09C7\u099B\u09C7, \u0985\u09B8\u09BE\u09A7\u09BE\u09B0\u09A3!",
+        "date": "2026-12-10"
+      }
+    ],
+    "stock": 31,
+    "sku": "ASBI-SPI-1026",
+    "barcode": "890123451026"
+  },
+  {
+    "id": "spices-ceylon-cinnamon-145",
+    "name": "True Ceylon Cinnamon Sticks",
+    "banglaName": "\u0986\u09B8\u09B2 \u09B8\u09BF\u09B2\u09A8 \u09A6\u09BE\u09B0\u09C1\u099A\u09BF\u09A8\u09BF (\u09B6\u09CD\u09B0\u09C0\u09B2\u0999\u09CD\u0995\u09BE\u09A8)",
+    "category": "spices",
+    "categoryBangla": "\u09AE\u09B8\u09B2\u09BE \u0993 \u099A\u09BE",
+    "isBestSeller": false,
+    "rating": 4.9,
+    "reviewsCount": 41,
+    "discountPercent": 16,
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Cinnamomum_verum_spices.jpg/1280px-Cinnamomum_verum_spices.jpg",
+    "gallery": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Cinnamomum_verum_spices.jpg/1280px-Cinnamomum_verum_spices.jpg"
+    ],
+    "description": "\u09AE\u09BF\u09B7\u09CD\u099F\u09BF \u09B8\u09C1\u0997\u09A8\u09CD\u09A7\u09AF\u09C1\u0995\u09CD\u09A4 \u09AA\u09BE\u09A4\u09B2\u09BE \u09B8\u09CD\u09A4\u09B0\u09C7\u09B0 \u0986\u09B8\u09B2 \u09B6\u09CD\u09B0\u09C0\u09B2\u0999\u09CD\u0995\u09BE\u09A8 \u09B8\u09BF\u09B2\u09A8 \u09A6\u09BE\u09B0\u09C1\u099A\u09BF\u09A8\u09BF\u0964",
+    "benefits": [
+      "\u09B0\u0995\u09CD\u09A4\u09C7 \u09B6\u09B0\u09CD\u0995\u09B0\u09BE \u09A8\u09BF\u09DF\u09A8\u09CD\u09A4\u09CD\u09B0\u09A3\u09C7 \u09B8\u09B9\u09BE\u09DF\u0995",
+      "\u09AC\u09BF\u09B0\u09BF\u09DF\u09BE\u09A8\u09BF, \u099A\u09BE \u0993 \u09AE\u09BE\u0982\u09B8\u09C7 \u099A\u09AE\u09CE\u0995\u09BE\u09B0 \u0998\u09CD\u09B0\u09BE\u09A3"
+    ],
+    "variants": [
+      {
+        "label": "\u09E8\u09EB\u09E6 \u0997\u09CD\u09B0\u09BE\u09AE",
+        "price": 520,
+        "originalPrice": 620,
+        "stock": 32,
+        "sku": "ASBI-SPI-258-V1"
+      },
+      {
+        "label": "\u09EB\u09E6\u09E6 \u0997\u09CD\u09B0\u09BE\u09AE",
+        "price": 980,
+        "originalPrice": 1180,
+        "stock": 32,
+        "sku": "ASBI-SPI-258-V2"
+      }
+    ],
+    "reviews": [
+      {
+        "id": "rev-spices-ceylon-cinnamon-145-1",
+        "author": "\u09AE\u09BE\u09B9\u09AE\u09C1\u09A6 \u09B9\u09BE\u09B8\u09BE\u09A8",
+        "rating": 5,
+        "comment": "\u099B\u09AC\u09BF\u09B0 \u09B8\u09BE\u09A5\u09C7 \u09AA\u09CD\u09B0\u09CB\u09A1\u09BE\u0995\u09CD\u099F\u09C7\u09B0 \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF \u09B9\u09C1\u09AC\u09B9\u09C1 \u09AE\u09BF\u09B2\u09C7\u099B\u09C7, \u0985\u09B8\u09BE\u09A7\u09BE\u09B0\u09A3!",
+        "date": "2026-12-10"
+      }
+    ],
+    "stock": 32,
+    "sku": "ASBI-SPI-1027",
+    "barcode": "890123451027"
+  },
+  {
+    "id": "spices-green-cardamom-146",
+    "name": "Bold Green Cardamom Pods",
+    "banglaName": "\u09AC\u09DC \u09A6\u09BE\u09A8\u09BE\u09B0 \u09B8\u09AC\u09C1\u099C \u098F\u09B2\u09BE\u099A (\u09EE \u09AE\u09BF.\u09AE\u09BF.)",
+    "category": "spices",
+    "categoryBangla": "\u09AE\u09B8\u09B2\u09BE \u0993 \u099A\u09BE",
+    "isBestSeller": true,
+    "rating": 4.6,
+    "reviewsCount": 42,
+    "discountPercent": 15,
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Cardamom_pods_-_Green_BNC.jpg/1280px-Cardamom_pods_-_Green_BNC.jpg",
+    "gallery": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Cardamom_pods_-_Green_BNC.jpg/1280px-Cardamom_pods_-_Green_BNC.jpg"
+    ],
+    "description": "\u09A4\u09BE\u099C\u09BE \u09B8\u09C1\u0997\u09A8\u09CD\u09A7\u09BF \u0993 \u09AC\u09DC \u09A6\u09BE\u09A8\u09BE\u09B0 \u09AA\u09CD\u09B0\u09BF\u09AE\u09BF\u09DF\u09BE\u09AE \u09B8\u09AC\u09C1\u099C \u098F\u09B2\u09BE\u099A\u0964",
+    "benefits": [
+      "\u09A4\u09C0\u09AC\u09CD\u09B0 \u09AA\u09CD\u09B0\u09BE\u0995\u09C3\u09A4\u09BF\u0995 \u0985\u09CD\u09AF\u09BE\u09B0\u09CB\u09AE\u09BE",
+      "\u099A\u09BE, \u09AA\u09BE\u09DF\u09C7\u09B8 \u0993 \u09AE\u09BF\u09B7\u09CD\u099F\u09BF\u09A4\u09C7 \u0985\u09A8\u09A8\u09CD\u09AF \u09B8\u09CD\u09AC\u09BE\u09A6"
+    ],
+    "variants": [
+      {
+        "label": "\u09E7\u09E6\u09E6 \u0997\u09CD\u09B0\u09BE\u09AE",
+        "price": 780,
+        "originalPrice": 920,
+        "stock": 33,
+        "sku": "ASBI-SPI-259-V1"
+      },
+      {
+        "label": "\u09E8\u09EB\u09E6 \u0997\u09CD\u09B0\u09BE\u09AE",
+        "price": 1850,
+        "originalPrice": 2180,
+        "stock": 33,
+        "sku": "ASBI-SPI-259-V2"
+      }
+    ],
+    "reviews": [
+      {
+        "id": "rev-spices-green-cardamom-146-1",
+        "author": "\u09B0\u09BE\u0995\u09BF\u09AC\u09C1\u09B2 \u0987\u09B8\u09B2\u09BE\u09AE",
+        "rating": 5,
+        "comment": "\u099B\u09AC\u09BF\u09B0 \u09B8\u09BE\u09A5\u09C7 \u09AA\u09CD\u09B0\u09CB\u09A1\u09BE\u0995\u09CD\u099F\u09C7\u09B0 \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF \u09B9\u09C1\u09AC\u09B9\u09C1 \u09AE\u09BF\u09B2\u09C7\u099B\u09C7, \u0985\u09B8\u09BE\u09A7\u09BE\u09B0\u09A3!",
+        "date": "2026-12-10"
+      }
+    ],
+    "stock": 33,
+    "sku": "ASBI-SPI-1028",
+    "barcode": "890123451028"
+  },
+  {
+    "id": "spices-whole-cloves-147",
+    "name": "Aromatic Whole Cloves (Lobongo)",
+    "banglaName": "\u09B8\u09C1\u0997\u09A8\u09CD\u09A7\u09BF \u0986\u09B8\u09CD\u09A4 \u09B2\u09AC\u0999\u09CD\u0997 (\u09AA\u09CD\u09B0\u09BF\u09AE\u09BF\u09DF\u09BE\u09AE)",
+    "category": "spices",
+    "categoryBangla": "\u09AE\u09B8\u09B2\u09BE \u0993 \u099A\u09BE",
+    "isBestSeller": false,
+    "rating": 4.7,
+    "reviewsCount": 43,
+    "discountPercent": 14,
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/2023_Go%C5%BAdziki.jpg/1280px-2023_Go%C5%BAdziki.jpg",
+    "gallery": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/2023_Go%C5%BAdziki.jpg/1280px-2023_Go%C5%BAdziki.jpg"
+    ],
+    "description": "\u09A4\u09C7\u09B2\u09B8\u09AE\u09C3\u09A6\u09CD\u09A7 \u0993 \u09A4\u09BE\u099C\u09BE \u09B8\u09C1\u0997\u09A8\u09CD\u09A7\u09BF \u09AC\u09BE\u099B\u09BE\u0987\u0995\u09C3\u09A4 \u0986\u09B8\u09CD\u09A4 \u09B2\u09AC\u0999\u09CD\u0997\u0964",
+    "benefits": [
+      "\u09A6\u09BE\u0981\u09A4\u09C7\u09B0 \u09AC\u09CD\u09AF\u09A5\u09BE \u0993 \u09A0\u09BE\u09A8\u09CD\u09A1\u09BE-\u0995\u09BE\u09B6\u09BF\u09A4\u09C7 \u0989\u09AA\u0995\u09BE\u09B0\u09C0",
+      "\u09AE\u09B8\u09B2\u09BE \u099A\u09BE \u0993 \u09AC\u09BF\u09B0\u09BF\u09DF\u09BE\u09A8\u09BF\u09B0 \u0985\u09AA\u09B0\u09BF\u09B9\u09BE\u09B0\u09CD\u09AF"
+    ],
+    "variants": [
+      {
+        "label": "\u09E7\u09E6\u09E6 \u0997\u09CD\u09B0\u09BE\u09AE",
+        "price": 420,
+        "originalPrice": 490,
+        "stock": 34,
+        "sku": "ASBI-SPI-260-V1"
+      },
+      {
+        "label": "\u09E8\u09EB\u09E6 \u0997\u09CD\u09B0\u09BE\u09AE",
+        "price": 980,
+        "originalPrice": 1150,
+        "stock": 34,
+        "sku": "ASBI-SPI-260-V2"
+      }
+    ],
+    "reviews": [
+      {
+        "id": "rev-spices-whole-cloves-147-1",
+        "author": "\u09AE\u09BE\u09B9\u09AE\u09C1\u09A6 \u09B9\u09BE\u09B8\u09BE\u09A8",
+        "rating": 5,
+        "comment": "\u099B\u09AC\u09BF\u09B0 \u09B8\u09BE\u09A5\u09C7 \u09AA\u09CD\u09B0\u09CB\u09A1\u09BE\u0995\u09CD\u099F\u09C7\u09B0 \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF \u09B9\u09C1\u09AC\u09B9\u09C1 \u09AE\u09BF\u09B2\u09C7\u099B\u09C7, \u0985\u09B8\u09BE\u09A7\u09BE\u09B0\u09A3!",
+        "date": "2026-12-10"
+      }
+    ],
+    "stock": 34,
+    "sku": "ASBI-SPI-1029",
+    "barcode": "890123451029"
+  },
+  {
+    "id": "dress-black-polo-148",
+    "name": "Classic Pique Black Polo Shirt",
+    "banglaName": "\u0995\u09CD\u09B2\u09BE\u09B8\u09BF\u0995 \u09AA\u09BF\u0995\u09C7 \u0995\u099F\u09A8 \u0995\u09BE\u09B2\u09CB \u09AA\u09B2\u09CB \u09B6\u09BE\u09B0\u09CD\u099F",
+    "category": "dress",
+    "categoryBangla": "\u09A1\u09CD\u09B0\u09C7\u09B8 \u0993 \u09AB\u09CD\u09AF\u09BE\u09B6\u09A8",
+    "isBestSeller": false,
+    "rating": 4.8,
+    "reviewsCount": 44,
+    "discountPercent": 17,
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/EEPISAT_Black_Polo_Shirt.png/1280px-EEPISAT_Black_Polo_Shirt.png",
+    "gallery": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/EEPISAT_Black_Polo_Shirt.png/1280px-EEPISAT_Black_Polo_Shirt.png"
+    ],
+    "description": "\u09E8\u09E8\u09E6 \u099C\u09BF\u098F\u09B8\u098F\u09AE \u09AC\u09CD\u09B0\u09BF\u09A6\u09C7\u09AC\u09B2 \u09AA\u09BF\u0995\u09C7 \u0995\u099F\u09A8 \u09AB\u09CD\u09AF\u09BE\u09AC\u09CD\u09B0\u09BF\u0995\u09C7\u09B0 \u0986\u09B0\u09BE\u09AE\u09A6\u09BE\u09DF\u0995 \u0995\u09BE\u09B2\u09CB \u09AA\u09B2\u09CB \u09B6\u09BE\u09B0\u09CD\u099F\u0964",
+    "benefits": [
+      "\u09E7\u09E6\u09E6% \u0995\u09AE\u09CD\u09AC\u09A1 \u0995\u099F\u09A8 \u09AB\u09CD\u09AF\u09BE\u09AC\u09CD\u09B0\u09BF\u0995",
+      "\u09B8\u09BE\u09B0\u09BE \u09AC\u099B\u09B0 \u09AA\u09B0\u09BE\u09B0 \u0989\u09AA\u09AF\u09CB\u0997\u09C0"
+    ],
+    "variants": [
+      {
+        "label": "M",
+        "price": 790,
+        "originalPrice": 950,
+        "stock": 35,
+        "sku": "ASBI-DRE-261-V1"
+      },
+      {
+        "label": "L",
+        "price": 790,
+        "originalPrice": 950,
+        "stock": 35,
+        "sku": "ASBI-DRE-261-V2"
+      },
+      {
+        "label": "XL",
+        "price": 790,
+        "originalPrice": 950,
+        "stock": 35,
+        "sku": "ASBI-DRE-261-V3"
+      }
+    ],
+    "reviews": [
+      {
+        "id": "rev-dress-black-polo-148-1",
+        "author": "\u09B0\u09BE\u0995\u09BF\u09AC\u09C1\u09B2 \u0987\u09B8\u09B2\u09BE\u09AE",
+        "rating": 5,
+        "comment": "\u099B\u09AC\u09BF\u09B0 \u09B8\u09BE\u09A5\u09C7 \u09AA\u09CD\u09B0\u09CB\u09A1\u09BE\u0995\u09CD\u099F\u09C7\u09B0 \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF \u09B9\u09C1\u09AC\u09B9\u09C1 \u09AE\u09BF\u09B2\u09C7\u099B\u09C7, \u0985\u09B8\u09BE\u09A7\u09BE\u09B0\u09A3!",
+        "date": "2026-12-10"
+      }
+    ],
+    "stock": 35,
+    "sku": "ASBI-DRE-1030",
+    "barcode": "890123451030"
+  },
+  {
+    "id": "dress-denim-jacket-149",
+    "name": "Classic Indigo Denim Jacket",
+    "banglaName": "\u0995\u09CD\u09B2\u09BE\u09B8\u09BF\u0995 \u0987\u09A8\u09CD\u09A1\u09BF\u0997\u09CB \u09A1\u09C7\u09A8\u09BF\u09AE \u099C\u09CD\u09AF\u09BE\u0995\u09C7\u099F",
+    "category": "dress",
+    "categoryBangla": "\u09A1\u09CD\u09B0\u09C7\u09B8 \u0993 \u09AB\u09CD\u09AF\u09BE\u09B6\u09A8",
+    "isBestSeller": false,
+    "rating": 4.9,
+    "reviewsCount": 45,
+    "discountPercent": 18,
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Jean_jacket.jpg/1280px-Jean_jacket.jpg",
+    "gallery": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Jean_jacket.jpg/1280px-Jean_jacket.jpg"
+    ],
+    "description": "\u099F\u09C7\u0995\u09B8\u0987 \u09B9\u09C7\u09AD\u09BF-\u09A1\u09BF\u0989\u099F\u09BF \u09A1\u09C7\u09A8\u09BF\u09AE \u0995\u09BE\u09AA\u09DC\u09C7 \u09A4\u09C8\u09B0\u09BF \u09B8\u09CD\u09AE\u09BE\u09B0\u09CD\u099F \u0995\u09CD\u09AF\u09BE\u099C\u09C1\u09DF\u09BE\u09B2 \u099C\u09CD\u09AF\u09BE\u0995\u09C7\u099F\u0964",
+    "benefits": [
+      "\u09AA\u09CD\u09B0\u09BF\u09AE\u09BF\u09DF\u09BE\u09AE \u0993\u09DF\u09BE\u09B6 \u0993 \u09AE\u09C7\u099F\u09BE\u09B2 \u09AC\u09BE\u099F\u09A8",
+      "\u09B6\u09C0\u09A4 \u0993 \u0995\u09CD\u09AF\u09BE\u099C\u09C1\u09DF\u09BE\u09B2 \u0986\u0989\u099F\u09AB\u09BF\u099F\u09C7 \u09AE\u09BE\u09A8\u09BE\u09A8\u09B8\u0987"
+    ],
+    "variants": [
+      {
+        "label": "M",
+        "price": 1850,
+        "originalPrice": 2250,
+        "stock": 36,
+        "sku": "ASBI-DRE-262-V1"
+      },
+      {
+        "label": "L",
+        "price": 1850,
+        "originalPrice": 2250,
+        "stock": 36,
+        "sku": "ASBI-DRE-262-V2"
+      },
+      {
+        "label": "XL",
+        "price": 1850,
+        "originalPrice": 2250,
+        "stock": 36,
+        "sku": "ASBI-DRE-262-V3"
+      }
+    ],
+    "reviews": [
+      {
+        "id": "rev-dress-denim-jacket-149-1",
+        "author": "\u09AE\u09BE\u09B9\u09AE\u09C1\u09A6 \u09B9\u09BE\u09B8\u09BE\u09A8",
+        "rating": 5,
+        "comment": "\u099B\u09AC\u09BF\u09B0 \u09B8\u09BE\u09A5\u09C7 \u09AA\u09CD\u09B0\u09CB\u09A1\u09BE\u0995\u09CD\u099F\u09C7\u09B0 \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF \u09B9\u09C1\u09AC\u09B9\u09C1 \u09AE\u09BF\u09B2\u09C7\u099B\u09C7, \u0985\u09B8\u09BE\u09A7\u09BE\u09B0\u09A3!",
+        "date": "2026-12-10"
+      }
+    ],
+    "stock": 36,
+    "sku": "ASBI-DRE-1031",
+    "barcode": "890123451031"
+  },
+  {
+    "id": "acc-aarong-leather-wallet-151",
+    "name": "Handcrafted Genuine Leather Wallet",
+    "banglaName": "\u09B9\u09BE\u09A4\u09C7 \u09A4\u09C8\u09B0\u09BF \u0986\u09B8\u09B2 \u099A\u09BE\u09AE\u09DC\u09BE\u09B0 \u0993\u09DF\u09BE\u09B2\u09C7\u099F",
+    "category": "accessories",
+    "categoryBangla": "\u0998\u09DC\u09BF \u0993 \u09AC\u09CD\u09AF\u09BE\u0997",
+    "isBestSeller": false,
+    "rating": 4.7,
+    "reviewsCount": 47,
+    "discountPercent": 17,
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Aarong_leather_wallet.jpg/1280px-Aarong_leather_wallet.jpg",
+    "gallery": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Aarong_leather_wallet.jpg/1280px-Aarong_leather_wallet.jpg"
+    ],
+    "description": "\u09E7\u09E6\u09E6% \u0986\u09B8\u09B2 \u0997\u09B0\u09C1\u09B0 \u099A\u09BE\u09AE\u09DC\u09BE\u09DF \u09A4\u09C8\u09B0\u09BF \u099F\u09C7\u0995\u09B8\u0987 \u0993 \u09B8\u09CD\u09B2\u09BF\u09AE \u09AC\u09BE\u0987-\u09AB\u09CB\u09B2\u09CD\u09A1 \u09AE\u09BE\u09A8\u09BF\u09AC\u09CD\u09AF\u09BE\u0997\u0964",
+    "benefits": [
+      "\u098F\u0995\u09BE\u09A7\u09BF\u0995 \u0995\u09BE\u09B0\u09CD\u09A1 \u0993 \u0995\u09CD\u09AF\u09BE\u09B6 \u09B8\u09CD\u09B2\u099F",
+      "\u09A6\u09C0\u09B0\u09CD\u0998\u09B8\u09CD\u09A5\u09BE\u09DF\u09C0 \u09B8\u09C7\u09B2\u09BE\u0987 \u0993 \u09AB\u09BF\u09A8\u09BF\u09B6\u09BF\u0982"
+    ],
+    "variants": [
+      {
+        "label": "\u09A1\u09CD\u09B0\u09BE\u09AE \u09AC\u09CD\u09B0\u09BE\u0989\u09A8",
+        "price": 950,
+        "originalPrice": 1150,
+        "stock": 38,
+        "sku": "ASBI-ACC-264-V1"
+      },
+      {
+        "label": "\u09AC\u09CD\u09B2\u09CD\u09AF\u09BE\u0995",
+        "price": 950,
+        "originalPrice": 1150,
+        "stock": 38,
+        "sku": "ASBI-ACC-264-V2"
+      }
+    ],
+    "reviews": [
+      {
+        "id": "rev-acc-aarong-leather-wallet-151-1",
+        "author": "\u09AE\u09BE\u09B9\u09AE\u09C1\u09A6 \u09B9\u09BE\u09B8\u09BE\u09A8",
+        "rating": 5,
+        "comment": "\u099B\u09AC\u09BF\u09B0 \u09B8\u09BE\u09A5\u09C7 \u09AA\u09CD\u09B0\u09CB\u09A1\u09BE\u0995\u09CD\u099F\u09C7\u09B0 \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF \u09B9\u09C1\u09AC\u09B9\u09C1 \u09AE\u09BF\u09B2\u09C7\u099B\u09C7, \u0985\u09B8\u09BE\u09A7\u09BE\u09B0\u09A3!",
+        "date": "2026-12-10"
+      }
+    ],
+    "stock": 38,
+    "sku": "ASBI-ACC-1033",
+    "barcode": "890123451033"
+  },
+  {
+    "id": "acc-bifold-artisan-wallet-152",
+    "name": "Minimalist Stitched Bifold Wallet",
+    "banglaName": "\u09AE\u09BF\u09A8\u09BF\u09AE\u09BE\u09B2\u09BF\u09B8\u09CD\u099F \u09B8\u09CD\u099F\u09BF\u099A\u09A1 \u099A\u09BE\u09AE\u09DC\u09BE\u09B0 \u09AE\u09BE\u09A8\u09BF\u09AC\u09CD\u09AF\u09BE\u0997",
+    "category": "accessories",
+    "categoryBangla": "\u0998\u09DC\u09BF \u0993 \u09AC\u09CD\u09AF\u09BE\u0997",
+    "isBestSeller": false,
+    "rating": 4.8,
+    "reviewsCount": 48,
+    "discountPercent": 16,
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Leather_bi-fold_wallet_by_Eugene_Pik_%282021%29_04.jpg/1280px-Leather_bi-fold_wallet_by_Eugene_Pik_%282021%29_04.jpg",
+    "gallery": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Leather_bi-fold_wallet_by_Eugene_Pik_%282021%29_04.jpg/1280px-Leather_bi-fold_wallet_by_Eugene_Pik_%282021%29_04.jpg"
+    ],
+    "description": "\u09AA\u09CD\u09B0\u09BF\u09AE\u09BF\u09DF\u09BE\u09AE \u09AB\u09C1\u09B2-\u0997\u09CD\u09B0\u09C7\u0987\u09A8 \u09B2\u09C7\u09A6\u09BE\u09B0\u09C7 \u09A4\u09C8\u09B0\u09BF \u09B9\u09CD\u09AF\u09BE\u09A8\u09CD\u09A1-\u09B8\u09CD\u099F\u09BF\u099A\u09A1 \u09B8\u09CD\u09B2\u09BF\u09AE \u0993\u09DF\u09BE\u09B2\u09C7\u099F\u0964",
+    "benefits": [
+      "\u09AA\u0995\u09C7\u099F\u09C7 \u09B8\u09B9\u099C\u09C7 \u09AE\u09BE\u09A8\u09BE\u09A8\u09B8\u0987",
+      "\u0997\u09BF\u09AB\u099F \u09AC\u0995\u09CD\u09B8\u09B8\u09B9 \u09A1\u09C7\u09B2\u09BF\u09AD\u09BE\u09B0\u09BF"
+    ],
+    "variants": [
+      {
+        "label": "\u099F\u09CD\u09AF\u09BE\u09A8 \u09AC\u09CD\u09B0\u09BE\u0989\u09A8",
+        "price": 1090,
+        "originalPrice": 1300,
+        "stock": 39,
+        "sku": "ASBI-ACC-265-V1"
+      }
+    ],
+    "reviews": [
+      {
+        "id": "rev-acc-bifold-artisan-wallet-152-1",
+        "author": "\u09B0\u09BE\u0995\u09BF\u09AC\u09C1\u09B2 \u0987\u09B8\u09B2\u09BE\u09AE",
+        "rating": 5,
+        "comment": "\u099B\u09AC\u09BF\u09B0 \u09B8\u09BE\u09A5\u09C7 \u09AA\u09CD\u09B0\u09CB\u09A1\u09BE\u0995\u09CD\u099F\u09C7\u09B0 \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF \u09B9\u09C1\u09AC\u09B9\u09C1 \u09AE\u09BF\u09B2\u09C7\u099B\u09C7, \u0985\u09B8\u09BE\u09A7\u09BE\u09B0\u09A3!",
+        "date": "2026-12-10"
+      }
+    ],
+    "stock": 39,
+    "sku": "ASBI-ACC-1034",
+    "barcode": "890123451034"
+  },
+  {
+    "id": "acc-urban-backpack-153",
+    "name": "Urban Everyday Travel Backpack",
+    "banglaName": "\u0986\u09B0\u09AC\u09BE\u09A8 \u098F\u09AD\u09B0\u09BF\u09A1\u09C7 \u099F\u09CD\u09B0\u09BE\u09AD\u09C7\u09B2 \u09AC\u09CD\u09AF\u09BE\u0995\u09AA\u09CD\u09AF\u09BE\u0995",
+    "category": "accessories",
+    "categoryBangla": "\u0998\u09DC\u09BF \u0993 \u09AC\u09CD\u09AF\u09BE\u0997",
+    "isBestSeller": false,
+    "rating": 4.9,
+    "reviewsCount": 14,
+    "discountPercent": 17,
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Trendy_Backpack_%28Unsplash%29.jpg/1280px-Trendy_Backpack_%28Unsplash%29.jpg",
+    "gallery": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Trendy_Backpack_%28Unsplash%29.jpg/1280px-Trendy_Backpack_%28Unsplash%29.jpg"
+    ],
+    "description": "\u0985\u09AB\u09BF\u09B8, \u09AD\u09BE\u09B0\u09CD\u09B8\u09BF\u099F\u09BF \u0993 \u09AD\u09CD\u09B0\u09AE\u09A3\u09C7\u09B0 \u099C\u09A8\u09CD\u09AF \u09AE\u099C\u09AC\u09C1\u09A4 \u0993\u09DF\u09BE\u099F\u09BE\u09B0-\u09B0\u09C7\u099C\u09BF\u09B8\u09CD\u099F\u09CD\u09AF\u09BE\u09A8\u09CD\u099F \u09AC\u09CD\u09AF\u09BE\u0995\u09AA\u09CD\u09AF\u09BE\u0995\u0964",
+    "benefits": [
+      "\u09E7\u09EB.\u09EC \u0987\u099E\u09CD\u099A\u09BF \u09B2\u09CD\u09AF\u09BE\u09AA\u099F\u09AA \u0995\u09AE\u09CD\u09AA\u09BE\u09B0\u09CD\u099F\u09AE\u09C7\u09A8\u09CD\u099F",
+      "\u0986\u09B0\u09BE\u09AE\u09A6\u09BE\u09DF\u0995 \u09AA\u09CD\u09AF\u09BE\u09A1\u09C7\u09A1 \u09B6\u09CB\u09B2\u09CD\u09A1\u09BE\u09B0 \u09B8\u09CD\u099F\u09CD\u09B0\u09CD\u09AF\u09BE\u09AA"
+    ],
+    "variants": [
+      {
+        "label": "\u09B8\u09CD\u099F\u09CD\u09AF\u09BE\u09A8\u09CD\u09A1\u09BE\u09B0\u09CD\u09A1",
+        "price": 1650,
+        "originalPrice": 1980,
+        "stock": 40,
+        "sku": "ASBI-ACC-266-V1"
+      }
+    ],
+    "reviews": [
+      {
+        "id": "rev-acc-urban-backpack-153-1",
+        "author": "\u09AE\u09BE\u09B9\u09AE\u09C1\u09A6 \u09B9\u09BE\u09B8\u09BE\u09A8",
+        "rating": 5,
+        "comment": "\u099B\u09AC\u09BF\u09B0 \u09B8\u09BE\u09A5\u09C7 \u09AA\u09CD\u09B0\u09CB\u09A1\u09BE\u0995\u09CD\u099F\u09C7\u09B0 \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF \u09B9\u09C1\u09AC\u09B9\u09C1 \u09AE\u09BF\u09B2\u09C7\u099B\u09C7, \u0985\u09B8\u09BE\u09A7\u09BE\u09B0\u09A3!",
+        "date": "2026-12-10"
+      }
+    ],
+    "stock": 40,
+    "sku": "ASBI-ACC-1035",
+    "barcode": "890123451035"
+  },
+  {
+    "id": "acc-classic-leather-belt-154",
+    "name": "Genuine Leather Formal Buckle Belt",
+    "banglaName": "\u0986\u09B8\u09B2 \u099A\u09BE\u09AE\u09DC\u09BE\u09B0 \u09AB\u09B0\u09CD\u09AE\u09BE\u09B2 \u09AC\u09C7\u09B2\u09CD\u099F",
+    "category": "accessories",
+    "categoryBangla": "\u0998\u09DC\u09BF \u0993 \u09AC\u09CD\u09AF\u09BE\u0997",
+    "isBestSeller": true,
+    "rating": 4.6,
+    "reviewsCount": 15,
+    "discountPercent": 17,
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Belt-clothing.jpg/1280px-Belt-clothing.jpg",
+    "gallery": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Belt-clothing.jpg/1280px-Belt-clothing.jpg"
+    ],
+    "description": "\u0985\u09AB\u09BF\u09B8 \u0993 \u09AB\u09B0\u09CD\u09AE\u09BE\u09B2 \u09AA\u09CB\u09B6\u09BE\u0995\u09C7\u09B0 \u09B8\u09BE\u09A5\u09C7 \u09AE\u09BE\u09A8\u09BE\u09A8\u09B8\u0987 \u0986\u09B8\u09B2 \u099A\u09BE\u09AE\u09DC\u09BE\u09B0 \u09AE\u099C\u09AC\u09C1\u09A4 \u09AC\u09C7\u09B2\u09CD\u099F\u0964",
+    "benefits": [
+      "\u09AE\u09B0\u09BF\u099A\u09BE-\u09AA\u09CD\u09B0\u09A4\u09BF\u09B0\u09CB\u09A7\u09C0 \u09AE\u09C7\u099F\u09BE\u09B2 \u09AC\u09BE\u0995\u09B2",
+      "\u09A6\u09C0\u09B0\u09CD\u0998\u09A6\u09BF\u09A8 \u09AB\u09BE\u099F\u09BE \u09AC\u09BE \u0995\u09CD\u09B7\u09DF \u09B9\u09DF \u09A8\u09BE"
+    ],
+    "variants": [
+      {
+        "label": "\u09E9\u09EA-\u09E9\u09EE \u0987\u099E\u09CD\u099A\u09BF",
+        "price": 790,
+        "originalPrice": 950,
+        "stock": 41,
+        "sku": "ASBI-ACC-267-V1"
+      },
+      {
+        "label": "\u09EA\u09E6-\u09EA\u09EA \u0987\u099E\u09CD\u099A\u09BF",
+        "price": 790,
+        "originalPrice": 950,
+        "stock": 41,
+        "sku": "ASBI-ACC-267-V2"
+      }
+    ],
+    "reviews": [
+      {
+        "id": "rev-acc-classic-leather-belt-154-1",
+        "author": "\u09B0\u09BE\u0995\u09BF\u09AC\u09C1\u09B2 \u0987\u09B8\u09B2\u09BE\u09AE",
+        "rating": 5,
+        "comment": "\u099B\u09AC\u09BF\u09B0 \u09B8\u09BE\u09A5\u09C7 \u09AA\u09CD\u09B0\u09CB\u09A1\u09BE\u0995\u09CD\u099F\u09C7\u09B0 \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF \u09B9\u09C1\u09AC\u09B9\u09C1 \u09AE\u09BF\u09B2\u09C7\u099B\u09C7, \u0985\u09B8\u09BE\u09A7\u09BE\u09B0\u09A3!",
+        "date": "2026-12-10"
+      }
+    ],
+    "stock": 41,
+    "sku": "ASBI-ACC-1036",
+    "barcode": "890123451036"
+  },
+  {
+    "id": "care-beard-oil-kit-155",
+    "name": "Organic Beard Oil & Grooming Brush",
+    "banglaName": "\u0985\u09B0\u09CD\u0997\u09BE\u09A8\u09BF\u0995 \u09AC\u09BF\u09DF\u09BE\u09B0\u09CD\u09A1 \u0985\u09DF\u09C7\u09B2 \u0993 \u09AC\u09CD\u09B0\u09BE\u09B6 \u09B8\u09C7\u099F",
+    "category": "personalcare",
+    "categoryBangla": "\u09AA\u09BE\u09B0\u09CD\u09B8\u09CB\u09A8\u09BE\u09B2 \u0995\u09C7\u09DF\u09BE\u09B0",
+    "isBestSeller": false,
+    "rating": 4.7,
+    "reviewsCount": 16,
+    "discountPercent": 16,
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Beard_Oil_and_Brush.jpg/1280px-Beard_Oil_and_Brush.jpg",
+    "gallery": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Beard_Oil_and_Brush.jpg/1280px-Beard_Oil_and_Brush.jpg"
+    ],
+    "description": "\u09A6\u09BE\u09DC\u09BF \u09A8\u09B0\u09AE, \u09AE\u09B8\u09C3\u09A3 \u0993 \u09B8\u09CD\u09AC\u09BE\u09B8\u09CD\u09A5\u09CD\u09AF\u0995\u09B0 \u09B0\u09BE\u0996\u09A4\u09C7 \u0986\u09B0\u0997\u09BE\u09A8 \u0993 \u099C\u09CB\u099C\u09CB\u09AC\u09BE \u0985\u09DF\u09C7\u09B2\u09B8\u09B9 \u09AC\u09CD\u09B0\u09BE\u09B6 \u09B8\u09C7\u099F\u0964",
+    "benefits": [
+      "\u0996\u09C1\u09B6\u0995\u09BF \u0993 \u099A\u09C1\u09B2\u0995\u09BE\u09A8\u09BF \u09A6\u09C2\u09B0 \u0995\u09B0\u09C7",
+      "\u09AA\u09CD\u09B0\u09BE\u0995\u09C3\u09A4\u09BF\u0995 \u09AE\u09C3\u09A6\u09C1 \u09B8\u09C1\u0997\u09A8\u09CD\u09A7\u09BF"
+    ],
+    "variants": [
+      {
+        "label": "\u09E9\u09E6 \u09AE\u09BF.\u09B2\u09BF. + \u09AC\u09CD\u09B0\u09BE\u09B6",
+        "price": 690,
+        "originalPrice": 820,
+        "stock": 42,
+        "sku": "ASBI-PER-268-V1"
+      }
+    ],
+    "reviews": [
+      {
+        "id": "rev-care-beard-oil-kit-155-1",
+        "author": "\u09AE\u09BE\u09B9\u09AE\u09C1\u09A6 \u09B9\u09BE\u09B8\u09BE\u09A8",
+        "rating": 5,
+        "comment": "\u099B\u09AC\u09BF\u09B0 \u09B8\u09BE\u09A5\u09C7 \u09AA\u09CD\u09B0\u09CB\u09A1\u09BE\u0995\u09CD\u099F\u09C7\u09B0 \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF \u09B9\u09C1\u09AC\u09B9\u09C1 \u09AE\u09BF\u09B2\u09C7\u099B\u09C7, \u0985\u09B8\u09BE\u09A7\u09BE\u09B0\u09A3!",
+        "date": "2026-12-10"
+      }
+    ],
+    "stock": 42,
+    "sku": "ASBI-PER-1037",
+    "barcode": "890123451037"
+  },
+  {
+    "id": "care-sunscreen-spf30-157",
+    "name": "Daily Matte Sunscreen SPF 30+",
+    "banglaName": "\u09A1\u09C7\u0987\u09B2\u09BF \u09AE\u09CD\u09AF\u09BE\u099F \u09B8\u09BE\u09A8\u09B8\u09CD\u0995\u09CD\u09B0\u09BF\u09A8 SPF 30+",
+    "category": "personalcare",
+    "categoryBangla": "\u09AA\u09BE\u09B0\u09CD\u09B8\u09CB\u09A8\u09BE\u09B2 \u0995\u09C7\u09DF\u09BE\u09B0",
+    "isBestSeller": false,
+    "rating": 4.9,
+    "reviewsCount": 18,
+    "discountPercent": 16,
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Sunbum_sunscreen_spf_30.jpg/1280px-Sunbum_sunscreen_spf_30.jpg",
+    "gallery": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Sunbum_sunscreen_spf_30.jpg/1280px-Sunbum_sunscreen_spf_30.jpg"
+    ],
+    "description": "\u09B0\u09CB\u09A6\u09C7\u09B0 \u0995\u09CD\u09B7\u09A4\u09BF\u0995\u09B0 UV \u09B0\u09B6\u09CD\u09AE\u09BF \u09A5\u09C7\u0995\u09C7 \u09A4\u09CD\u09AC\u0995 \u09B8\u09C1\u09B0\u0995\u09CD\u09B7\u09BE\u09DF \u09B9\u09BE\u09B2\u0995\u09BE \u0993 \u09A8\u09A8-\u0997\u09CD\u09B0\u09BF\u09B8\u09BF \u09B8\u09BE\u09A8\u09B8\u09CD\u0995\u09CD\u09B0\u09BF\u09A8\u0964",
+    "benefits": [
+      "\u09B9\u09CB\u09DF\u09BE\u0987\u099F \u0995\u09BE\u09B8\u09CD\u099F \u099B\u09BE\u09DC\u09BE \u09A6\u09CD\u09B0\u09C1\u09A4 \u09AE\u09BF\u09B6\u09C7 \u09AF\u09BE\u09DF",
+      "UVA/UVB \u09AC\u09CD\u09B0\u09A1-\u09B8\u09CD\u09AA\u09C7\u0995\u099F\u09CD\u09B0\u09BE\u09AE \u09B8\u09C1\u09B0\u0995\u09CD\u09B7\u09BE"
+    ],
+    "variants": [
+      {
+        "label": "\u09EE\u09EE \u09AE\u09BF.\u09B2\u09BF.",
+        "price": 750,
+        "originalPrice": 890,
+        "stock": 44,
+        "sku": "ASBI-PER-270-V1"
+      }
+    ],
+    "reviews": [
+      {
+        "id": "rev-care-sunscreen-spf30-157-1",
+        "author": "\u09AE\u09BE\u09B9\u09AE\u09C1\u09A6 \u09B9\u09BE\u09B8\u09BE\u09A8",
+        "rating": 5,
+        "comment": "\u099B\u09AC\u09BF\u09B0 \u09B8\u09BE\u09A5\u09C7 \u09AA\u09CD\u09B0\u09CB\u09A1\u09BE\u0995\u09CD\u099F\u09C7\u09B0 \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF \u09B9\u09C1\u09AC\u09B9\u09C1 \u09AE\u09BF\u09B2\u09C7\u099B\u09C7, \u0985\u09B8\u09BE\u09A7\u09BE\u09B0\u09A3!",
+        "date": "2026-12-10"
+      }
+    ],
+    "stock": 44,
+    "sku": "ASBI-PER-1039",
+    "barcode": "890123451039"
+  },
+  {
+    "id": "personalcare-calvin-klein-ck-one-158",
+    "name": "Calvin Klein CK One",
+    "banglaName": "Calvin Klein CK One",
+    "category": "personalcare",
+    "categoryBangla": "\u09AA\u09BE\u09B0\u09CD\u09B8\u09CB\u09A8\u09BE\u09B2 \u0995\u09C7\u09DF\u09BE\u09B0",
+    "isBestSeller": true,
+    "rating": 4.6,
+    "reviewsCount": 19,
+    "discountPercent": 15,
+    "image": "https://cdn.dummyjson.com/product-images/fragrances/calvin-klein-ck-one/1.webp",
+    "gallery": [
+      "https://cdn.dummyjson.com/product-images/fragrances/calvin-klein-ck-one/1.webp"
+    ],
+    "description": "CK One by Calvin Klein is a classic unisex fragrance, known for its fresh and clean scent. It's a versatile fragrance suitable for everyday wear.",
+    "benefits": [
+      "\u09E7\u09E6\u09E6% \u0985\u09B0\u09BF\u099C\u09BF\u09A8\u09BE\u09B2 \u0993 \u09AA\u09CD\u09B0\u09BF\u09AE\u09BF\u09DF\u09BE\u09AE \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF",
+      "\u09B8\u09BE\u09B0\u09BE \u09A6\u09C7\u09B6\u09C7 \u09A6\u09CD\u09B0\u09C1\u09A4 \u09B9\u09CB\u09AE \u09A1\u09C7\u09B2\u09BF\u09AD\u09BE\u09B0\u09BF",
+      "\u09ED \u09A6\u09BF\u09A8\u09C7\u09B0 \u09B0\u09BF\u099F\u09BE\u09B0\u09CD\u09A8 \u09B8\u09C1\u09AC\u09BF\u09A7\u09BE"
+    ],
+    "variants": [
+      {
+        "label": "\u09E7\u09E6\u09E6 \u09AE\u09BF.\u09B2\u09BF.",
+        "price": 2250,
+        "originalPrice": 2660,
+        "stock": 25,
+        "sku": "ASBI-PER-271-V1"
+      }
+    ],
+    "reviews": [
+      {
+        "id": "rev-personalcare-calvin-klein-ck-one-158-1",
+        "author": "\u09B0\u09BE\u0995\u09BF\u09AC\u09C1\u09B2 \u0987\u09B8\u09B2\u09BE\u09AE",
+        "rating": 5,
+        "comment": "\u099B\u09AC\u09BF\u09B0 \u09B8\u09BE\u09A5\u09C7 \u09AA\u09CD\u09B0\u09CB\u09A1\u09BE\u0995\u09CD\u099F\u09C7\u09B0 \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF \u09B9\u09C1\u09AC\u09B9\u09C1 \u09AE\u09BF\u09B2\u09C7\u099B\u09C7, \u0985\u09B8\u09BE\u09A7\u09BE\u09B0\u09A3!",
+        "date": "2026-12-10"
+      }
+    ],
+    "stock": 45,
+    "sku": "ASBI-PER-1040",
+    "barcode": "890123451040"
+  },
+  {
+    "id": "home_living-family-tree-photo-frame-159",
+    "name": "Family Tree Photo Frame",
+    "banglaName": "Family Tree Photo Frame",
+    "category": "home_living",
+    "categoryBangla": "\u09B9\u09CB\u09AE \u0993 \u0995\u09BF\u099A\u09C7\u09A8",
+    "isBestSeller": false,
+    "rating": 4.7,
+    "reviewsCount": 20,
+    "discountPercent": 15,
+    "image": "https://cdn.dummyjson.com/product-images/home-decoration/family-tree-photo-frame/1.webp",
+    "gallery": [
+      "https://cdn.dummyjson.com/product-images/home-decoration/family-tree-photo-frame/1.webp"
+    ],
+    "description": "The Family Tree Photo Frame is a sentimental and stylish way to display your cherished family memories. With multiple photo slots, it tells the story of your loved ones.",
+    "benefits": [
+      "\u09E7\u09E6\u09E6% \u0985\u09B0\u09BF\u099C\u09BF\u09A8\u09BE\u09B2 \u0993 \u09AA\u09CD\u09B0\u09BF\u09AE\u09BF\u09DF\u09BE\u09AE \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF",
+      "\u09B8\u09BE\u09B0\u09BE \u09A6\u09C7\u09B6\u09C7 \u09A6\u09CD\u09B0\u09C1\u09A4 \u09B9\u09CB\u09AE \u09A1\u09C7\u09B2\u09BF\u09AD\u09BE\u09B0\u09BF",
+      "\u09ED \u09A6\u09BF\u09A8\u09C7\u09B0 \u09B0\u09BF\u099F\u09BE\u09B0\u09CD\u09A8 \u09B8\u09C1\u09AC\u09BF\u09A7\u09BE"
+    ],
+    "variants": [
+      {
+        "label": "\u09B8\u09CD\u099F\u09CD\u09AF\u09BE\u09A8\u09CD\u09A1\u09BE\u09B0\u09CD\u09A1",
+        "price": 1350,
+        "originalPrice": 1590,
+        "stock": 26,
+        "sku": "ASBI-HOM-272-V1"
+      }
+    ],
+    "reviews": [
+      {
+        "id": "rev-home_living-family-tree-photo-frame-159-1",
+        "author": "\u09AE\u09BE\u09B9\u09AE\u09C1\u09A6 \u09B9\u09BE\u09B8\u09BE\u09A8",
+        "rating": 5,
+        "comment": "\u099B\u09AC\u09BF\u09B0 \u09B8\u09BE\u09A5\u09C7 \u09AA\u09CD\u09B0\u09CB\u09A1\u09BE\u0995\u09CD\u099F\u09C7\u09B0 \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF \u09B9\u09C1\u09AC\u09B9\u09C1 \u09AE\u09BF\u09B2\u09C7\u099B\u09C7, \u0985\u09B8\u09BE\u09A7\u09BE\u09B0\u09A3!",
+        "date": "2026-12-10"
+      }
+    ],
+    "stock": 46,
+    "sku": "ASBI-HOM-1041",
+    "barcode": "890123451041"
+  },
+  {
+    "id": "home_living-house-showpiece-plant-160",
+    "name": "House Showpiece Plant",
+    "banglaName": "House Showpiece Plant",
+    "category": "home_living",
+    "categoryBangla": "\u09B9\u09CB\u09AE \u0993 \u0995\u09BF\u099A\u09C7\u09A8",
+    "isBestSeller": false,
+    "rating": 4.8,
+    "reviewsCount": 21,
+    "discountPercent": 15,
+    "image": "https://cdn.dummyjson.com/product-images/home-decoration/house-showpiece-plant/1.webp",
+    "gallery": [
+      "https://cdn.dummyjson.com/product-images/home-decoration/house-showpiece-plant/1.webp"
+    ],
+    "description": "The House Showpiece Plant is an artificial plant that brings a touch of nature to your home without the need for maintenance. It adds greenery and style to any space.",
+    "benefits": [
+      "\u09E7\u09E6\u09E6% \u0985\u09B0\u09BF\u099C\u09BF\u09A8\u09BE\u09B2 \u0993 \u09AA\u09CD\u09B0\u09BF\u09AE\u09BF\u09DF\u09BE\u09AE \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF",
+      "\u09B8\u09BE\u09B0\u09BE \u09A6\u09C7\u09B6\u09C7 \u09A6\u09CD\u09B0\u09C1\u09A4 \u09B9\u09CB\u09AE \u09A1\u09C7\u09B2\u09BF\u09AD\u09BE\u09B0\u09BF",
+      "\u09ED \u09A6\u09BF\u09A8\u09C7\u09B0 \u09B0\u09BF\u099F\u09BE\u09B0\u09CD\u09A8 \u09B8\u09C1\u09AC\u09BF\u09A7\u09BE"
+    ],
+    "variants": [
+      {
+        "label": "\u09B8\u09CD\u099F\u09CD\u09AF\u09BE\u09A8\u09CD\u09A1\u09BE\u09B0\u09CD\u09A1",
+        "price": 1800,
+        "originalPrice": 2120,
+        "stock": 27,
+        "sku": "ASBI-HOM-273-V1"
+      }
+    ],
+    "reviews": [
+      {
+        "id": "rev-home_living-house-showpiece-plant-160-1",
+        "author": "\u09B0\u09BE\u0995\u09BF\u09AC\u09C1\u09B2 \u0987\u09B8\u09B2\u09BE\u09AE",
+        "rating": 5,
+        "comment": "\u099B\u09AC\u09BF\u09B0 \u09B8\u09BE\u09A5\u09C7 \u09AA\u09CD\u09B0\u09CB\u09A1\u09BE\u0995\u09CD\u099F\u09C7\u09B0 \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF \u09B9\u09C1\u09AC\u09B9\u09C1 \u09AE\u09BF\u09B2\u09C7\u099B\u09C7, \u0985\u09B8\u09BE\u09A7\u09BE\u09B0\u09A3!",
+        "date": "2026-12-10"
+      }
+    ],
+    "stock": 47,
+    "sku": "ASBI-HOM-1042",
+    "barcode": "890123451042"
+  },
+  {
+    "id": "home_living-plant-pot-161",
+    "name": "Plant Pot",
+    "banglaName": "Plant Pot",
+    "category": "home_living",
+    "categoryBangla": "\u09B9\u09CB\u09AE \u0993 \u0995\u09BF\u099A\u09C7\u09A8",
+    "isBestSeller": false,
+    "rating": 4.9,
+    "reviewsCount": 22,
+    "discountPercent": 15,
+    "image": "https://cdn.dummyjson.com/product-images/home-decoration/plant-pot/1.webp",
+    "gallery": [
+      "https://cdn.dummyjson.com/product-images/home-decoration/plant-pot/1.webp"
+    ],
+    "description": "The Plant Pot is a stylish container for your favorite plants. With a sleek design, it complements your indoor or outdoor garden, adding a modern touch to your plant display.",
+    "benefits": [
+      "\u09E7\u09E6\u09E6% \u0985\u09B0\u09BF\u099C\u09BF\u09A8\u09BE\u09B2 \u0993 \u09AA\u09CD\u09B0\u09BF\u09AE\u09BF\u09DF\u09BE\u09AE \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF",
+      "\u09B8\u09BE\u09B0\u09BE \u09A6\u09C7\u09B6\u09C7 \u09A6\u09CD\u09B0\u09C1\u09A4 \u09B9\u09CB\u09AE \u09A1\u09C7\u09B2\u09BF\u09AD\u09BE\u09B0\u09BF",
+      "\u09ED \u09A6\u09BF\u09A8\u09C7\u09B0 \u09B0\u09BF\u099F\u09BE\u09B0\u09CD\u09A8 \u09B8\u09C1\u09AC\u09BF\u09A7\u09BE"
+    ],
+    "variants": [
+      {
+        "label": "\u09B8\u09CD\u099F\u09CD\u09AF\u09BE\u09A8\u09CD\u09A1\u09BE\u09B0\u09CD\u09A1",
+        "price": 670,
+        "originalPrice": 790,
+        "stock": 28,
+        "sku": "ASBI-HOM-274-V1"
+      }
+    ],
+    "reviews": [
+      {
+        "id": "rev-home_living-plant-pot-161-1",
+        "author": "\u09AE\u09BE\u09B9\u09AE\u09C1\u09A6 \u09B9\u09BE\u09B8\u09BE\u09A8",
+        "rating": 5,
+        "comment": "\u099B\u09AC\u09BF\u09B0 \u09B8\u09BE\u09A5\u09C7 \u09AA\u09CD\u09B0\u09CB\u09A1\u09BE\u0995\u09CD\u099F\u09C7\u09B0 \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF \u09B9\u09C1\u09AC\u09B9\u09C1 \u09AE\u09BF\u09B2\u09C7\u099B\u09C7, \u0985\u09B8\u09BE\u09A7\u09BE\u09B0\u09A3!",
+        "date": "2026-12-10"
+      }
+    ],
+    "stock": 48,
+    "sku": "ASBI-HOM-1043",
+    "barcode": "890123451043"
+  },
+  {
+    "id": "home_living-table-lamp-162",
+    "name": "Table Lamp",
+    "banglaName": "Table Lamp",
+    "category": "home_living",
+    "categoryBangla": "\u09B9\u09CB\u09AE \u0993 \u0995\u09BF\u099A\u09C7\u09A8",
+    "isBestSeller": true,
+    "rating": 4.6,
+    "reviewsCount": 23,
+    "discountPercent": 15,
+    "image": "https://cdn.dummyjson.com/product-images/home-decoration/table-lamp/1.webp",
+    "gallery": [
+      "https://cdn.dummyjson.com/product-images/home-decoration/table-lamp/1.webp"
+    ],
+    "description": "The Table Lamp is a functional and decorative lighting solution for your living space. With a modern design, it provides both ambient and task lighting, enhancing the atmosphere.",
+    "benefits": [
+      "\u09E7\u09E6\u09E6% \u0985\u09B0\u09BF\u099C\u09BF\u09A8\u09BE\u09B2 \u0993 \u09AA\u09CD\u09B0\u09BF\u09AE\u09BF\u09DF\u09BE\u09AE \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF",
+      "\u09B8\u09BE\u09B0\u09BE \u09A6\u09C7\u09B6\u09C7 \u09A6\u09CD\u09B0\u09C1\u09A4 \u09B9\u09CB\u09AE \u09A1\u09C7\u09B2\u09BF\u09AD\u09BE\u09B0\u09BF",
+      "\u09ED \u09A6\u09BF\u09A8\u09C7\u09B0 \u09B0\u09BF\u099F\u09BE\u09B0\u09CD\u09A8 \u09B8\u09C1\u09AC\u09BF\u09A7\u09BE"
+    ],
+    "variants": [
+      {
+        "label": "\u09B8\u09CD\u099F\u09CD\u09AF\u09BE\u09A8\u09CD\u09A1\u09BE\u09B0\u09CD\u09A1",
+        "price": 2250,
+        "originalPrice": 2660,
+        "stock": 29,
+        "sku": "ASBI-HOM-275-V1"
+      }
+    ],
+    "reviews": [
+      {
+        "id": "rev-home_living-table-lamp-162-1",
+        "author": "\u09B0\u09BE\u0995\u09BF\u09AC\u09C1\u09B2 \u0987\u09B8\u09B2\u09BE\u09AE",
+        "rating": 5,
+        "comment": "\u099B\u09AC\u09BF\u09B0 \u09B8\u09BE\u09A5\u09C7 \u09AA\u09CD\u09B0\u09CB\u09A1\u09BE\u0995\u09CD\u099F\u09C7\u09B0 \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF \u09B9\u09C1\u09AC\u09B9\u09C1 \u09AE\u09BF\u09B2\u09C7\u099B\u09C7, \u0985\u09B8\u09BE\u09A7\u09BE\u09B0\u09A3!",
+        "date": "2026-12-10"
+      }
+    ],
+    "stock": 49,
+    "sku": "ASBI-HOM-1044",
+    "barcode": "890123451044"
+  },
+  {
+    "id": "home_living-bamboo-spatula-163",
+    "name": "Bamboo Spatula",
+    "banglaName": "Bamboo Spatula",
+    "category": "home_living",
+    "categoryBangla": "\u09B9\u09CB\u09AE \u0993 \u0995\u09BF\u099A\u09C7\u09A8",
+    "isBestSeller": false,
+    "rating": 4.7,
+    "reviewsCount": 24,
+    "discountPercent": 14,
+    "image": "https://cdn.dummyjson.com/product-images/kitchen-accessories/bamboo-spatula/1.webp",
+    "gallery": [
+      "https://cdn.dummyjson.com/product-images/kitchen-accessories/bamboo-spatula/1.webp"
+    ],
+    "description": "The Bamboo Spatula is a versatile kitchen tool made from eco-friendly bamboo. Ideal for flipping, stirring, and serving various dishes.",
+    "benefits": [
+      "\u09E7\u09E6\u09E6% \u0985\u09B0\u09BF\u099C\u09BF\u09A8\u09BE\u09B2 \u0993 \u09AA\u09CD\u09B0\u09BF\u09AE\u09BF\u09DF\u09BE\u09AE \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF",
+      "\u09B8\u09BE\u09B0\u09BE \u09A6\u09C7\u09B6\u09C7 \u09A6\u09CD\u09B0\u09C1\u09A4 \u09B9\u09CB\u09AE \u09A1\u09C7\u09B2\u09BF\u09AD\u09BE\u09B0\u09BF",
+      "\u09ED \u09A6\u09BF\u09A8\u09C7\u09B0 \u09B0\u09BF\u099F\u09BE\u09B0\u09CD\u09A8 \u09B8\u09C1\u09AC\u09BF\u09A7\u09BE"
+    ],
+    "variants": [
+      {
+        "label": "\u09B8\u09CD\u099F\u09CD\u09AF\u09BE\u09A8\u09CD\u09A1\u09BE\u09B0\u09CD\u09A1",
+        "price": 360,
+        "originalPrice": 420,
+        "stock": 30,
+        "sku": "ASBI-HOM-276-V1"
+      }
+    ],
+    "reviews": [
+      {
+        "id": "rev-home_living-bamboo-spatula-163-1",
+        "author": "\u09AE\u09BE\u09B9\u09AE\u09C1\u09A6 \u09B9\u09BE\u09B8\u09BE\u09A8",
+        "rating": 5,
+        "comment": "\u099B\u09AC\u09BF\u09B0 \u09B8\u09BE\u09A5\u09C7 \u09AA\u09CD\u09B0\u09CB\u09A1\u09BE\u0995\u09CD\u099F\u09C7\u09B0 \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF \u09B9\u09C1\u09AC\u09B9\u09C1 \u09AE\u09BF\u09B2\u09C7\u099B\u09C7, \u0985\u09B8\u09BE\u09A7\u09BE\u09B0\u09A3!",
+        "date": "2026-12-10"
+      }
+    ],
+    "stock": 50,
+    "sku": "ASBI-HOM-1045",
+    "barcode": "890123451045"
+  },
+  {
+    "id": "home_living-black-aluminium-cup-164",
+    "name": "Black Aluminium Cup",
+    "banglaName": "Black Aluminium Cup",
+    "category": "home_living",
+    "categoryBangla": "\u09B9\u09CB\u09AE \u0993 \u0995\u09BF\u099A\u09C7\u09A8",
+    "isBestSeller": false,
+    "rating": 4.8,
+    "reviewsCount": 25,
+    "discountPercent": 15,
+    "image": "https://cdn.dummyjson.com/product-images/kitchen-accessories/black-aluminium-cup/1.webp",
+    "gallery": [
+      "https://cdn.dummyjson.com/product-images/kitchen-accessories/black-aluminium-cup/1.webp"
+    ],
+    "description": "The Black Aluminium Cup is a stylish and durable cup suitable for both hot and cold beverages. Its sleek black design adds a modern touch to your drinkware collection.",
+    "benefits": [
+      "\u09E7\u09E6\u09E6% \u0985\u09B0\u09BF\u099C\u09BF\u09A8\u09BE\u09B2 \u0993 \u09AA\u09CD\u09B0\u09BF\u09AE\u09BF\u09DF\u09BE\u09AE \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF",
+      "\u09B8\u09BE\u09B0\u09BE \u09A6\u09C7\u09B6\u09C7 \u09A6\u09CD\u09B0\u09C1\u09A4 \u09B9\u09CB\u09AE \u09A1\u09C7\u09B2\u09BF\u09AD\u09BE\u09B0\u09BF",
+      "\u09ED \u09A6\u09BF\u09A8\u09C7\u09B0 \u09B0\u09BF\u099F\u09BE\u09B0\u09CD\u09A8 \u09B8\u09C1\u09AC\u09BF\u09A7\u09BE"
+    ],
+    "variants": [
+      {
+        "label": "\u09B8\u09CD\u099F\u09CD\u09AF\u09BE\u09A8\u09CD\u09A1\u09BE\u09B0\u09CD\u09A1",
+        "price": 290,
+        "originalPrice": 340,
+        "stock": 31,
+        "sku": "ASBI-HOM-277-V1"
+      }
+    ],
+    "reviews": [
+      {
+        "id": "rev-home_living-black-aluminium-cup-164-1",
+        "author": "\u09B0\u09BE\u0995\u09BF\u09AC\u09C1\u09B2 \u0987\u09B8\u09B2\u09BE\u09AE",
+        "rating": 5,
+        "comment": "\u099B\u09AC\u09BF\u09B0 \u09B8\u09BE\u09A5\u09C7 \u09AA\u09CD\u09B0\u09CB\u09A1\u09BE\u0995\u09CD\u099F\u09C7\u09B0 \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF \u09B9\u09C1\u09AC\u09B9\u09C1 \u09AE\u09BF\u09B2\u09C7\u099B\u09C7, \u0985\u09B8\u09BE\u09A7\u09BE\u09B0\u09A3!",
+        "date": "2026-12-10"
+      }
+    ],
+    "stock": 51,
+    "sku": "ASBI-HOM-1046",
+    "barcode": "890123451046"
+  },
+  {
+    "id": "home_living-black-whisk-165",
+    "name": "Black Whisk",
+    "banglaName": "Black Whisk",
+    "category": "home_living",
+    "categoryBangla": "\u09B9\u09CB\u09AE \u0993 \u0995\u09BF\u099A\u09C7\u09A8",
+    "isBestSeller": false,
+    "rating": 4.9,
+    "reviewsCount": 26,
+    "discountPercent": 15,
+    "image": "https://cdn.dummyjson.com/product-images/kitchen-accessories/black-whisk/1.webp",
+    "gallery": [
+      "https://cdn.dummyjson.com/product-images/kitchen-accessories/black-whisk/1.webp"
+    ],
+    "description": "The Black Whisk is a kitchen essential for whisking and beating ingredients. Its ergonomic handle and sleek design make it a practical and stylish tool.",
+    "benefits": [
+      "\u09E7\u09E6\u09E6% \u0985\u09B0\u09BF\u099C\u09BF\u09A8\u09BE\u09B2 \u0993 \u09AA\u09CD\u09B0\u09BF\u09AE\u09BF\u09DF\u09BE\u09AE \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF",
+      "\u09B8\u09BE\u09B0\u09BE \u09A6\u09C7\u09B6\u09C7 \u09A6\u09CD\u09B0\u09C1\u09A4 \u09B9\u09CB\u09AE \u09A1\u09C7\u09B2\u09BF\u09AD\u09BE\u09B0\u09BF",
+      "\u09ED \u09A6\u09BF\u09A8\u09C7\u09B0 \u09B0\u09BF\u099F\u09BE\u09B0\u09CD\u09A8 \u09B8\u09C1\u09AC\u09BF\u09A7\u09BE"
+    ],
+    "variants": [
+      {
+        "label": "\u09B8\u09CD\u099F\u09CD\u09AF\u09BE\u09A8\u09CD\u09A1\u09BE\u09B0\u09CD\u09A1",
+        "price": 450,
+        "originalPrice": 530,
+        "stock": 32,
+        "sku": "ASBI-HOM-278-V1"
+      }
+    ],
+    "reviews": [
+      {
+        "id": "rev-home_living-black-whisk-165-1",
+        "author": "\u09AE\u09BE\u09B9\u09AE\u09C1\u09A6 \u09B9\u09BE\u09B8\u09BE\u09A8",
+        "rating": 5,
+        "comment": "\u099B\u09AC\u09BF\u09B0 \u09B8\u09BE\u09A5\u09C7 \u09AA\u09CD\u09B0\u09CB\u09A1\u09BE\u0995\u09CD\u099F\u09C7\u09B0 \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF \u09B9\u09C1\u09AC\u09B9\u09C1 \u09AE\u09BF\u09B2\u09C7\u099B\u09C7, \u0985\u09B8\u09BE\u09A7\u09BE\u09B0\u09A3!",
+        "date": "2026-12-10"
+      }
+    ],
+    "stock": 52,
+    "sku": "ASBI-HOM-1047",
+    "barcode": "890123451047"
+  },
+  {
+    "id": "home_living-boxed-blender-166",
+    "name": "Boxed Blender",
+    "banglaName": "Boxed Blender",
+    "category": "home_living",
+    "categoryBangla": "\u09B9\u09CB\u09AE \u0993 \u0995\u09BF\u099A\u09C7\u09A8",
+    "isBestSeller": true,
+    "rating": 4.6,
+    "reviewsCount": 27,
+    "discountPercent": 15,
+    "image": "https://cdn.dummyjson.com/product-images/kitchen-accessories/boxed-blender/1.webp",
+    "gallery": [
+      "https://cdn.dummyjson.com/product-images/kitchen-accessories/boxed-blender/1.webp"
+    ],
+    "description": "The Boxed Blender is a powerful and compact blender perfect for smoothies, shakes, and more. Its convenient design and multiple functions make it a versatile kitchen appliance.",
+    "benefits": [
+      "\u09E7\u09E6\u09E6% \u0985\u09B0\u09BF\u099C\u09BF\u09A8\u09BE\u09B2 \u0993 \u09AA\u09CD\u09B0\u09BF\u09AE\u09BF\u09DF\u09BE\u09AE \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF",
+      "\u09B8\u09BE\u09B0\u09BE \u09A6\u09C7\u09B6\u09C7 \u09A6\u09CD\u09B0\u09C1\u09A4 \u09B9\u09CB\u09AE \u09A1\u09C7\u09B2\u09BF\u09AD\u09BE\u09B0\u09BF",
+      "\u09ED \u09A6\u09BF\u09A8\u09C7\u09B0 \u09B0\u09BF\u099F\u09BE\u09B0\u09CD\u09A8 \u09B8\u09C1\u09AC\u09BF\u09A7\u09BE"
+    ],
+    "variants": [
+      {
+        "label": "\u09B8\u09CD\u099F\u09CD\u09AF\u09BE\u09A8\u09CD\u09A1\u09BE\u09B0\u09CD\u09A1",
+        "price": 1800,
+        "originalPrice": 2120,
+        "stock": 33,
+        "sku": "ASBI-HOM-279-V1"
+      }
+    ],
+    "reviews": [
+      {
+        "id": "rev-home_living-boxed-blender-166-1",
+        "author": "\u09B0\u09BE\u0995\u09BF\u09AC\u09C1\u09B2 \u0987\u09B8\u09B2\u09BE\u09AE",
+        "rating": 5,
+        "comment": "\u099B\u09AC\u09BF\u09B0 \u09B8\u09BE\u09A5\u09C7 \u09AA\u09CD\u09B0\u09CB\u09A1\u09BE\u0995\u09CD\u099F\u09C7\u09B0 \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF \u09B9\u09C1\u09AC\u09B9\u09C1 \u09AE\u09BF\u09B2\u09C7\u099B\u09C7, \u0985\u09B8\u09BE\u09A7\u09BE\u09B0\u09A3!",
+        "date": "2026-12-10"
+      }
+    ],
+    "stock": 53,
+    "sku": "ASBI-HOM-1048",
+    "barcode": "890123451048"
+  },
+  {
+    "id": "home_living-carbon-steel-wok-167",
+    "name": "Carbon Steel Wok",
+    "banglaName": "Carbon Steel Wok",
+    "category": "home_living",
+    "categoryBangla": "\u09B9\u09CB\u09AE \u0993 \u0995\u09BF\u099A\u09C7\u09A8",
+    "isBestSeller": false,
+    "rating": 4.7,
+    "reviewsCount": 28,
+    "discountPercent": 15,
+    "image": "https://cdn.dummyjson.com/product-images/kitchen-accessories/carbon-steel-wok/1.webp",
+    "gallery": [
+      "https://cdn.dummyjson.com/product-images/kitchen-accessories/carbon-steel-wok/1.webp"
+    ],
+    "description": "The Carbon Steel Wok is a versatile cooking pan suitable for stir-frying, saut\xE9ing, and deep frying. Its sturdy construction ensures even heat distribution for delicious meals.",
+    "benefits": [
+      "\u09E7\u09E6\u09E6% \u0985\u09B0\u09BF\u099C\u09BF\u09A8\u09BE\u09B2 \u0993 \u09AA\u09CD\u09B0\u09BF\u09AE\u09BF\u09DF\u09BE\u09AE \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF",
+      "\u09B8\u09BE\u09B0\u09BE \u09A6\u09C7\u09B6\u09C7 \u09A6\u09CD\u09B0\u09C1\u09A4 \u09B9\u09CB\u09AE \u09A1\u09C7\u09B2\u09BF\u09AD\u09BE\u09B0\u09BF",
+      "\u09ED \u09A6\u09BF\u09A8\u09C7\u09B0 \u09B0\u09BF\u099F\u09BE\u09B0\u09CD\u09A8 \u09B8\u09C1\u09AC\u09BF\u09A7\u09BE"
+    ],
+    "variants": [
+      {
+        "label": "\u09B8\u09CD\u099F\u09CD\u09AF\u09BE\u09A8\u09CD\u09A1\u09BE\u09B0\u09CD\u09A1",
+        "price": 1350,
+        "originalPrice": 1590,
+        "stock": 34,
+        "sku": "ASBI-HOM-280-V1"
+      }
+    ],
+    "reviews": [
+      {
+        "id": "rev-home_living-carbon-steel-wok-167-1",
+        "author": "\u09AE\u09BE\u09B9\u09AE\u09C1\u09A6 \u09B9\u09BE\u09B8\u09BE\u09A8",
+        "rating": 5,
+        "comment": "\u099B\u09AC\u09BF\u09B0 \u09B8\u09BE\u09A5\u09C7 \u09AA\u09CD\u09B0\u09CB\u09A1\u09BE\u0995\u09CD\u099F\u09C7\u09B0 \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF \u09B9\u09C1\u09AC\u09B9\u09C1 \u09AE\u09BF\u09B2\u09C7\u099B\u09C7, \u0985\u09B8\u09BE\u09A7\u09BE\u09B0\u09A3!",
+        "date": "2026-12-10"
+      }
+    ],
+    "stock": 54,
+    "sku": "ASBI-HOM-1049",
+    "barcode": "890123451049"
+  },
+  {
+    "id": "home_living-chopping-board-168",
+    "name": "Chopping Board",
+    "banglaName": "Chopping Board",
+    "category": "home_living",
+    "categoryBangla": "\u09B9\u09CB\u09AE \u0993 \u0995\u09BF\u099A\u09C7\u09A8",
+    "isBestSeller": false,
+    "rating": 4.8,
+    "reviewsCount": 29,
+    "discountPercent": 15,
+    "image": "https://cdn.dummyjson.com/product-images/kitchen-accessories/chopping-board/1.webp",
+    "gallery": [
+      "https://cdn.dummyjson.com/product-images/kitchen-accessories/chopping-board/1.webp"
+    ],
+    "description": "The Chopping Board is an essential kitchen accessory for food preparation. Made from durable material, it provides a safe and hygienic surface for cutting and chopping.",
+    "benefits": [
+      "\u09E7\u09E6\u09E6% \u0985\u09B0\u09BF\u099C\u09BF\u09A8\u09BE\u09B2 \u0993 \u09AA\u09CD\u09B0\u09BF\u09AE\u09BF\u09DF\u09BE\u09AE \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF",
+      "\u09B8\u09BE\u09B0\u09BE \u09A6\u09C7\u09B6\u09C7 \u09A6\u09CD\u09B0\u09C1\u09A4 \u09B9\u09CB\u09AE \u09A1\u09C7\u09B2\u09BF\u09AD\u09BE\u09B0\u09BF",
+      "\u09ED \u09A6\u09BF\u09A8\u09C7\u09B0 \u09B0\u09BF\u099F\u09BE\u09B0\u09CD\u09A8 \u09B8\u09C1\u09AC\u09BF\u09A7\u09BE"
+    ],
+    "variants": [
+      {
+        "label": "\u09B8\u09CD\u099F\u09CD\u09AF\u09BE\u09A8\u09CD\u09A1\u09BE\u09B0\u09CD\u09A1",
+        "price": 580,
+        "originalPrice": 680,
+        "stock": 35,
+        "sku": "ASBI-HOM-281-V1"
+      }
+    ],
+    "reviews": [
+      {
+        "id": "rev-home_living-chopping-board-168-1",
+        "author": "\u09B0\u09BE\u0995\u09BF\u09AC\u09C1\u09B2 \u0987\u09B8\u09B2\u09BE\u09AE",
+        "rating": 5,
+        "comment": "\u099B\u09AC\u09BF\u09B0 \u09B8\u09BE\u09A5\u09C7 \u09AA\u09CD\u09B0\u09CB\u09A1\u09BE\u0995\u09CD\u099F\u09C7\u09B0 \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF \u09B9\u09C1\u09AC\u09B9\u09C1 \u09AE\u09BF\u09B2\u09C7\u099B\u09C7, \u0985\u09B8\u09BE\u09A7\u09BE\u09B0\u09A3!",
+        "date": "2026-12-10"
+      }
+    ],
+    "stock": 30,
+    "sku": "ASBI-HOM-1050",
+    "barcode": "890123451050"
+  },
+  {
+    "id": "home_living-citrus-squeezer-yellow-169",
+    "name": "Citrus Squeezer Yellow",
+    "banglaName": "Citrus Squeezer Yellow",
+    "category": "home_living",
+    "categoryBangla": "\u09B9\u09CB\u09AE \u0993 \u0995\u09BF\u099A\u09C7\u09A8",
+    "isBestSeller": false,
+    "rating": 4.9,
+    "reviewsCount": 30,
+    "discountPercent": 15,
+    "image": "https://cdn.dummyjson.com/product-images/kitchen-accessories/citrus-squeezer-yellow/1.webp",
+    "gallery": [
+      "https://cdn.dummyjson.com/product-images/kitchen-accessories/citrus-squeezer-yellow/1.webp"
+    ],
+    "description": "The Citrus Squeezer in Yellow is a handy tool for extracting juice from citrus fruits. Its vibrant color adds a cheerful touch to your kitchen gadgets.",
+    "benefits": [
+      "\u09E7\u09E6\u09E6% \u0985\u09B0\u09BF\u099C\u09BF\u09A8\u09BE\u09B2 \u0993 \u09AA\u09CD\u09B0\u09BF\u09AE\u09BF\u09DF\u09BE\u09AE \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF",
+      "\u09B8\u09BE\u09B0\u09BE \u09A6\u09C7\u09B6\u09C7 \u09A6\u09CD\u09B0\u09C1\u09A4 \u09B9\u09CB\u09AE \u09A1\u09C7\u09B2\u09BF\u09AD\u09BE\u09B0\u09BF",
+      "\u09ED \u09A6\u09BF\u09A8\u09C7\u09B0 \u09B0\u09BF\u099F\u09BE\u09B0\u09CD\u09A8 \u09B8\u09C1\u09AC\u09BF\u09A7\u09BE"
+    ],
+    "variants": [
+      {
+        "label": "\u09B8\u09CD\u099F\u09CD\u09AF\u09BE\u09A8\u09CD\u09A1\u09BE\u09B0\u09CD\u09A1",
+        "price": 400,
+        "originalPrice": 470,
+        "stock": 36,
+        "sku": "ASBI-HOM-282-V1"
+      }
+    ],
+    "reviews": [
+      {
+        "id": "rev-home_living-citrus-squeezer-yellow-169-1",
+        "author": "\u09AE\u09BE\u09B9\u09AE\u09C1\u09A6 \u09B9\u09BE\u09B8\u09BE\u09A8",
+        "rating": 5,
+        "comment": "\u099B\u09AC\u09BF\u09B0 \u09B8\u09BE\u09A5\u09C7 \u09AA\u09CD\u09B0\u09CB\u09A1\u09BE\u0995\u09CD\u099F\u09C7\u09B0 \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF \u09B9\u09C1\u09AC\u09B9\u09C1 \u09AE\u09BF\u09B2\u09C7\u099B\u09C7, \u0985\u09B8\u09BE\u09A7\u09BE\u09B0\u09A3!",
+        "date": "2026-12-10"
+      }
+    ],
+    "stock": 31,
+    "sku": "ASBI-HOM-1051",
+    "barcode": "890123451051"
+  },
+  {
+    "id": "home_living-egg-slicer-170",
+    "name": "Egg Slicer",
+    "banglaName": "Egg Slicer",
+    "category": "home_living",
+    "categoryBangla": "\u09B9\u09CB\u09AE \u0993 \u0995\u09BF\u099A\u09C7\u09A8",
+    "isBestSeller": true,
+    "rating": 4.6,
+    "reviewsCount": 31,
+    "discountPercent": 16,
+    "image": "https://cdn.dummyjson.com/product-images/kitchen-accessories/egg-slicer/1.webp",
+    "gallery": [
+      "https://cdn.dummyjson.com/product-images/kitchen-accessories/egg-slicer/1.webp"
+    ],
+    "description": "The Egg Slicer is a convenient tool for slicing boiled eggs evenly. It's perfect for salads, sandwiches, and other dishes where sliced eggs are desired.",
+    "benefits": [
+      "\u09E7\u09E6\u09E6% \u0985\u09B0\u09BF\u099C\u09BF\u09A8\u09BE\u09B2 \u0993 \u09AA\u09CD\u09B0\u09BF\u09AE\u09BF\u09DF\u09BE\u09AE \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF",
+      "\u09B8\u09BE\u09B0\u09BE \u09A6\u09C7\u09B6\u09C7 \u09A6\u09CD\u09B0\u09C1\u09A4 \u09B9\u09CB\u09AE \u09A1\u09C7\u09B2\u09BF\u09AD\u09BE\u09B0\u09BF",
+      "\u09ED \u09A6\u09BF\u09A8\u09C7\u09B0 \u09B0\u09BF\u099F\u09BE\u09B0\u09CD\u09A8 \u09B8\u09C1\u09AC\u09BF\u09A7\u09BE"
+    ],
+    "variants": [
+      {
+        "label": "\u09B8\u09CD\u099F\u09CD\u09AF\u09BE\u09A8\u09CD\u09A1\u09BE\u09B0\u09CD\u09A1",
+        "price": 310,
+        "originalPrice": 370,
+        "stock": 37,
+        "sku": "ASBI-HOM-283-V1"
+      }
+    ],
+    "reviews": [
+      {
+        "id": "rev-home_living-egg-slicer-170-1",
+        "author": "\u09B0\u09BE\u0995\u09BF\u09AC\u09C1\u09B2 \u0987\u09B8\u09B2\u09BE\u09AE",
+        "rating": 5,
+        "comment": "\u099B\u09AC\u09BF\u09B0 \u09B8\u09BE\u09A5\u09C7 \u09AA\u09CD\u09B0\u09CB\u09A1\u09BE\u0995\u09CD\u099F\u09C7\u09B0 \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF \u09B9\u09C1\u09AC\u09B9\u09C1 \u09AE\u09BF\u09B2\u09C7\u099B\u09C7, \u0985\u09B8\u09BE\u09A7\u09BE\u09B0\u09A3!",
+        "date": "2026-12-10"
+      }
+    ],
+    "stock": 32,
+    "sku": "ASBI-HOM-1052",
+    "barcode": "890123451052"
+  },
+  {
+    "id": "home_living-electric-stove-171",
+    "name": "Electric Stove",
+    "banglaName": "Electric Stove",
+    "category": "home_living",
+    "categoryBangla": "\u09B9\u09CB\u09AE \u0993 \u0995\u09BF\u099A\u09C7\u09A8",
+    "isBestSeller": false,
+    "rating": 4.7,
+    "reviewsCount": 32,
+    "discountPercent": 15,
+    "image": "https://cdn.dummyjson.com/product-images/kitchen-accessories/electric-stove/1.webp",
+    "gallery": [
+      "https://cdn.dummyjson.com/product-images/kitchen-accessories/electric-stove/1.webp"
+    ],
+    "description": "The Electric Stove provides a portable and efficient cooking solution. Ideal for small kitchens or as an additional cooking surface for various culinary needs.",
+    "benefits": [
+      "\u09E7\u09E6\u09E6% \u0985\u09B0\u09BF\u099C\u09BF\u09A8\u09BE\u09B2 \u0993 \u09AA\u09CD\u09B0\u09BF\u09AE\u09BF\u09DF\u09BE\u09AE \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF",
+      "\u09B8\u09BE\u09B0\u09BE \u09A6\u09C7\u09B6\u09C7 \u09A6\u09CD\u09B0\u09C1\u09A4 \u09B9\u09CB\u09AE \u09A1\u09C7\u09B2\u09BF\u09AD\u09BE\u09B0\u09BF",
+      "\u09ED \u09A6\u09BF\u09A8\u09C7\u09B0 \u09B0\u09BF\u099F\u09BE\u09B0\u09CD\u09A8 \u09B8\u09C1\u09AC\u09BF\u09A7\u09BE"
+    ],
+    "variants": [
+      {
+        "label": "\u09B8\u09CD\u099F\u09CD\u09AF\u09BE\u09A8\u09CD\u09A1\u09BE\u09B0\u09CD\u09A1",
+        "price": 2250,
+        "originalPrice": 2660,
+        "stock": 38,
+        "sku": "ASBI-HOM-284-V1"
+      }
+    ],
+    "reviews": [
+      {
+        "id": "rev-home_living-electric-stove-171-1",
+        "author": "\u09AE\u09BE\u09B9\u09AE\u09C1\u09A6 \u09B9\u09BE\u09B8\u09BE\u09A8",
+        "rating": 5,
+        "comment": "\u099B\u09AC\u09BF\u09B0 \u09B8\u09BE\u09A5\u09C7 \u09AA\u09CD\u09B0\u09CB\u09A1\u09BE\u0995\u09CD\u099F\u09C7\u09B0 \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF \u09B9\u09C1\u09AC\u09B9\u09C1 \u09AE\u09BF\u09B2\u09C7\u099B\u09C7, \u0985\u09B8\u09BE\u09A7\u09BE\u09B0\u09A3!",
+        "date": "2026-12-10"
+      }
+    ],
+    "stock": 33,
+    "sku": "ASBI-HOM-1053",
+    "barcode": "890123451053"
+  },
+  {
+    "id": "home_living-fine-mesh-strainer-172",
+    "name": "Fine Mesh Strainer",
+    "banglaName": "Fine Mesh Strainer",
+    "category": "home_living",
+    "categoryBangla": "\u09B9\u09CB\u09AE \u0993 \u0995\u09BF\u099A\u09C7\u09A8",
+    "isBestSeller": false,
+    "rating": 4.8,
+    "reviewsCount": 33,
+    "discountPercent": 15,
+    "image": "https://cdn.dummyjson.com/product-images/kitchen-accessories/fine-mesh-strainer/1.webp",
+    "gallery": [
+      "https://cdn.dummyjson.com/product-images/kitchen-accessories/fine-mesh-strainer/1.webp"
+    ],
+    "description": "The Fine Mesh Strainer is a versatile tool for straining liquids and sifting dry ingredients. Its fine mesh ensures efficient filtering for smooth cooking and baking.",
+    "benefits": [
+      "\u09E7\u09E6\u09E6% \u0985\u09B0\u09BF\u099C\u09BF\u09A8\u09BE\u09B2 \u0993 \u09AA\u09CD\u09B0\u09BF\u09AE\u09BF\u09DF\u09BE\u09AE \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF",
+      "\u09B8\u09BE\u09B0\u09BE \u09A6\u09C7\u09B6\u09C7 \u09A6\u09CD\u09B0\u09C1\u09A4 \u09B9\u09CB\u09AE \u09A1\u09C7\u09B2\u09BF\u09AD\u09BE\u09B0\u09BF",
+      "\u09ED \u09A6\u09BF\u09A8\u09C7\u09B0 \u09B0\u09BF\u099F\u09BE\u09B0\u09CD\u09A8 \u09B8\u09C1\u09AC\u09BF\u09A7\u09BE"
+    ],
+    "variants": [
+      {
+        "label": "\u09B8\u09CD\u099F\u09CD\u09AF\u09BE\u09A8\u09CD\u09A1\u09BE\u09B0\u09CD\u09A1",
+        "price": 450,
+        "originalPrice": 530,
+        "stock": 39,
+        "sku": "ASBI-HOM-285-V1"
+      }
+    ],
+    "reviews": [
+      {
+        "id": "rev-home_living-fine-mesh-strainer-172-1",
+        "author": "\u09B0\u09BE\u0995\u09BF\u09AC\u09C1\u09B2 \u0987\u09B8\u09B2\u09BE\u09AE",
+        "rating": 5,
+        "comment": "\u099B\u09AC\u09BF\u09B0 \u09B8\u09BE\u09A5\u09C7 \u09AA\u09CD\u09B0\u09CB\u09A1\u09BE\u0995\u09CD\u099F\u09C7\u09B0 \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF \u09B9\u09C1\u09AC\u09B9\u09C1 \u09AE\u09BF\u09B2\u09C7\u099B\u09C7, \u0985\u09B8\u09BE\u09A7\u09BE\u09B0\u09A3!",
+        "date": "2026-12-10"
+      }
+    ],
+    "stock": 34,
+    "sku": "ASBI-HOM-1054",
+    "barcode": "890123451054"
+  },
+  {
+    "id": "home_living-fork-173",
+    "name": "Fork",
+    "banglaName": "Fork",
+    "category": "home_living",
+    "categoryBangla": "\u09B9\u09CB\u09AE \u0993 \u0995\u09BF\u099A\u09C7\u09A8",
+    "isBestSeller": false,
+    "rating": 4.9,
+    "reviewsCount": 34,
+    "discountPercent": 15,
+    "image": "https://cdn.dummyjson.com/product-images/kitchen-accessories/fork/1.webp",
+    "gallery": [
+      "https://cdn.dummyjson.com/product-images/kitchen-accessories/fork/1.webp"
+    ],
+    "description": "The Fork is a classic utensil for various dining and serving purposes. Its durable and ergonomic design makes it a reliable choice for everyday use.",
+    "benefits": [
+      "\u09E7\u09E6\u09E6% \u0985\u09B0\u09BF\u099C\u09BF\u09A8\u09BE\u09B2 \u0993 \u09AA\u09CD\u09B0\u09BF\u09AE\u09BF\u09DF\u09BE\u09AE \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF",
+      "\u09B8\u09BE\u09B0\u09BE \u09A6\u09C7\u09B6\u09C7 \u09A6\u09CD\u09B0\u09C1\u09A4 \u09B9\u09CB\u09AE \u09A1\u09C7\u09B2\u09BF\u09AD\u09BE\u09B0\u09BF",
+      "\u09ED \u09A6\u09BF\u09A8\u09C7\u09B0 \u09B0\u09BF\u099F\u09BE\u09B0\u09CD\u09A8 \u09B8\u09C1\u09AC\u09BF\u09A7\u09BE"
+    ],
+    "variants": [
+      {
+        "label": "\u09B8\u09CD\u099F\u09CD\u09AF\u09BE\u09A8\u09CD\u09A1\u09BE\u09B0\u09CD\u09A1",
+        "price": 290,
+        "originalPrice": 340,
+        "stock": 40,
+        "sku": "ASBI-HOM-286-V1"
+      }
+    ],
+    "reviews": [
+      {
+        "id": "rev-home_living-fork-173-1",
+        "author": "\u09AE\u09BE\u09B9\u09AE\u09C1\u09A6 \u09B9\u09BE\u09B8\u09BE\u09A8",
+        "rating": 5,
+        "comment": "\u099B\u09AC\u09BF\u09B0 \u09B8\u09BE\u09A5\u09C7 \u09AA\u09CD\u09B0\u09CB\u09A1\u09BE\u0995\u09CD\u099F\u09C7\u09B0 \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF \u09B9\u09C1\u09AC\u09B9\u09C1 \u09AE\u09BF\u09B2\u09C7\u099B\u09C7, \u0985\u09B8\u09BE\u09A7\u09BE\u09B0\u09A3!",
+        "date": "2026-12-10"
+      }
+    ],
+    "stock": 35,
+    "sku": "ASBI-HOM-1055",
+    "barcode": "890123451055"
+  },
+  {
+    "id": "home_living-glass-174",
+    "name": "Glass",
+    "banglaName": "Glass",
+    "category": "home_living",
+    "categoryBangla": "\u09B9\u09CB\u09AE \u0993 \u0995\u09BF\u099A\u09C7\u09A8",
+    "isBestSeller": true,
+    "rating": 4.6,
+    "reviewsCount": 35,
+    "discountPercent": 15,
+    "image": "https://cdn.dummyjson.com/product-images/kitchen-accessories/glass/1.webp",
+    "gallery": [
+      "https://cdn.dummyjson.com/product-images/kitchen-accessories/glass/1.webp"
+    ],
+    "description": "The Glass is a versatile and elegant drinking vessel suitable for a variety of beverages. Its clear design allows you to enjoy the colors and textures of your drinks.",
+    "benefits": [
+      "\u09E7\u09E6\u09E6% \u0985\u09B0\u09BF\u099C\u09BF\u09A8\u09BE\u09B2 \u0993 \u09AA\u09CD\u09B0\u09BF\u09AE\u09BF\u09DF\u09BE\u09AE \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF",
+      "\u09B8\u09BE\u09B0\u09BE \u09A6\u09C7\u09B6\u09C7 \u09A6\u09CD\u09B0\u09C1\u09A4 \u09B9\u09CB\u09AE \u09A1\u09C7\u09B2\u09BF\u09AD\u09BE\u09B0\u09BF",
+      "\u09ED \u09A6\u09BF\u09A8\u09C7\u09B0 \u09B0\u09BF\u099F\u09BE\u09B0\u09CD\u09A8 \u09B8\u09C1\u09AC\u09BF\u09A7\u09BE"
+    ],
+    "variants": [
+      {
+        "label": "\u09B8\u09CD\u099F\u09CD\u09AF\u09BE\u09A8\u09CD\u09A1\u09BE\u09B0\u09CD\u09A1",
+        "price": 290,
+        "originalPrice": 340,
+        "stock": 41,
+        "sku": "ASBI-HOM-287-V1"
+      }
+    ],
+    "reviews": [
+      {
+        "id": "rev-home_living-glass-174-1",
+        "author": "\u09B0\u09BE\u0995\u09BF\u09AC\u09C1\u09B2 \u0987\u09B8\u09B2\u09BE\u09AE",
+        "rating": 5,
+        "comment": "\u099B\u09AC\u09BF\u09B0 \u09B8\u09BE\u09A5\u09C7 \u09AA\u09CD\u09B0\u09CB\u09A1\u09BE\u0995\u09CD\u099F\u09C7\u09B0 \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF \u09B9\u09C1\u09AC\u09B9\u09C1 \u09AE\u09BF\u09B2\u09C7\u099B\u09C7, \u0985\u09B8\u09BE\u09A7\u09BE\u09B0\u09A3!",
+        "date": "2026-12-10"
+      }
+    ],
+    "stock": 36,
+    "sku": "ASBI-HOM-1056",
+    "barcode": "890123451056"
+  },
+  {
+    "id": "home_living-grater-black-175",
+    "name": "Grater Black",
+    "banglaName": "Grater Black",
+    "category": "home_living",
+    "categoryBangla": "\u09B9\u09CB\u09AE \u0993 \u0995\u09BF\u099A\u09C7\u09A8",
+    "isBestSeller": false,
+    "rating": 4.7,
+    "reviewsCount": 36,
+    "discountPercent": 16,
+    "image": "https://cdn.dummyjson.com/product-images/kitchen-accessories/grater-black/1.webp",
+    "gallery": [
+      "https://cdn.dummyjson.com/product-images/kitchen-accessories/grater-black/1.webp"
+    ],
+    "description": "The Grater in Black is a handy kitchen tool for grating cheese, vegetables, and more. Its sleek design and sharp blades make food preparation efficient and easy.",
+    "benefits": [
+      "\u09E7\u09E6\u09E6% \u0985\u09B0\u09BF\u099C\u09BF\u09A8\u09BE\u09B2 \u0993 \u09AA\u09CD\u09B0\u09BF\u09AE\u09BF\u09DF\u09BE\u09AE \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF",
+      "\u09B8\u09BE\u09B0\u09BE \u09A6\u09C7\u09B6\u09C7 \u09A6\u09CD\u09B0\u09C1\u09A4 \u09B9\u09CB\u09AE \u09A1\u09C7\u09B2\u09BF\u09AD\u09BE\u09B0\u09BF",
+      "\u09ED \u09A6\u09BF\u09A8\u09C7\u09B0 \u09B0\u09BF\u099F\u09BE\u09B0\u09CD\u09A8 \u09B8\u09C1\u09AC\u09BF\u09A7\u09BE"
+    ],
+    "variants": [
+      {
+        "label": "\u09B8\u09CD\u099F\u09CD\u09AF\u09BE\u09A8\u09CD\u09A1\u09BE\u09B0\u09CD\u09A1",
+        "price": 490,
+        "originalPrice": 580,
+        "stock": 42,
+        "sku": "ASBI-HOM-288-V1"
+      }
+    ],
+    "reviews": [
+      {
+        "id": "rev-home_living-grater-black-175-1",
+        "author": "\u09AE\u09BE\u09B9\u09AE\u09C1\u09A6 \u09B9\u09BE\u09B8\u09BE\u09A8",
+        "rating": 5,
+        "comment": "\u099B\u09AC\u09BF\u09B0 \u09B8\u09BE\u09A5\u09C7 \u09AA\u09CD\u09B0\u09CB\u09A1\u09BE\u0995\u09CD\u099F\u09C7\u09B0 \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF \u09B9\u09C1\u09AC\u09B9\u09C1 \u09AE\u09BF\u09B2\u09C7\u099B\u09C7, \u0985\u09B8\u09BE\u09A7\u09BE\u09B0\u09A3!",
+        "date": "2026-12-10"
+      }
+    ],
+    "stock": 37,
+    "sku": "ASBI-HOM-1057",
+    "barcode": "890123451057"
+  },
+  {
+    "id": "home_living-hand-blender-176",
+    "name": "Hand Blender",
+    "banglaName": "Hand Blender",
+    "category": "home_living",
+    "categoryBangla": "\u09B9\u09CB\u09AE \u0993 \u0995\u09BF\u099A\u09C7\u09A8",
+    "isBestSeller": false,
+    "rating": 4.8,
+    "reviewsCount": 37,
+    "discountPercent": 15,
+    "image": "https://cdn.dummyjson.com/product-images/kitchen-accessories/hand-blender/1.webp",
+    "gallery": [
+      "https://cdn.dummyjson.com/product-images/kitchen-accessories/hand-blender/1.webp"
+    ],
+    "description": "The Hand Blender is a versatile kitchen appliance for blending, pureeing, and mixing. Its compact design and powerful motor make it a convenient tool for various recipes.",
+    "benefits": [
+      "\u09E7\u09E6\u09E6% \u0985\u09B0\u09BF\u099C\u09BF\u09A8\u09BE\u09B2 \u0993 \u09AA\u09CD\u09B0\u09BF\u09AE\u09BF\u09DF\u09BE\u09AE \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF",
+      "\u09B8\u09BE\u09B0\u09BE \u09A6\u09C7\u09B6\u09C7 \u09A6\u09CD\u09B0\u09C1\u09A4 \u09B9\u09CB\u09AE \u09A1\u09C7\u09B2\u09BF\u09AD\u09BE\u09B0\u09BF",
+      "\u09ED \u09A6\u09BF\u09A8\u09C7\u09B0 \u09B0\u09BF\u099F\u09BE\u09B0\u09CD\u09A8 \u09B8\u09C1\u09AC\u09BF\u09A7\u09BE"
+    ],
+    "variants": [
+      {
+        "label": "\u09B8\u09CD\u099F\u09CD\u09AF\u09BE\u09A8\u09CD\u09A1\u09BE\u09B0\u09CD\u09A1",
+        "price": 1570,
+        "originalPrice": 1850,
+        "stock": 43,
+        "sku": "ASBI-HOM-289-V1"
+      }
+    ],
+    "reviews": [
+      {
+        "id": "rev-home_living-hand-blender-176-1",
+        "author": "\u09B0\u09BE\u0995\u09BF\u09AC\u09C1\u09B2 \u0987\u09B8\u09B2\u09BE\u09AE",
+        "rating": 5,
+        "comment": "\u099B\u09AC\u09BF\u09B0 \u09B8\u09BE\u09A5\u09C7 \u09AA\u09CD\u09B0\u09CB\u09A1\u09BE\u0995\u09CD\u099F\u09C7\u09B0 \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF \u09B9\u09C1\u09AC\u09B9\u09C1 \u09AE\u09BF\u09B2\u09C7\u099B\u09C7, \u0985\u09B8\u09BE\u09A7\u09BE\u09B0\u09A3!",
+        "date": "2026-12-10"
+      }
+    ],
+    "stock": 38,
+    "sku": "ASBI-HOM-1058",
+    "barcode": "890123451058"
+  },
+  {
+    "id": "home_living-ice-cube-tray-177",
+    "name": "Ice Cube Tray",
+    "banglaName": "Ice Cube Tray",
+    "category": "home_living",
+    "categoryBangla": "\u09B9\u09CB\u09AE \u0993 \u0995\u09BF\u099A\u09C7\u09A8",
+    "isBestSeller": false,
+    "rating": 4.9,
+    "reviewsCount": 38,
+    "discountPercent": 15,
+    "image": "https://cdn.dummyjson.com/product-images/kitchen-accessories/ice-cube-tray/1.webp",
+    "gallery": [
+      "https://cdn.dummyjson.com/product-images/kitchen-accessories/ice-cube-tray/1.webp"
+    ],
+    "description": "The Ice Cube Tray is a practical accessory for making ice cubes in various shapes. Perfect for keeping your drinks cool and adding a fun element to your beverages.",
+    "benefits": [
+      "\u09E7\u09E6\u09E6% \u0985\u09B0\u09BF\u099C\u09BF\u09A8\u09BE\u09B2 \u0993 \u09AA\u09CD\u09B0\u09BF\u09AE\u09BF\u09DF\u09BE\u09AE \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF",
+      "\u09B8\u09BE\u09B0\u09BE \u09A6\u09C7\u09B6\u09C7 \u09A6\u09CD\u09B0\u09C1\u09A4 \u09B9\u09CB\u09AE \u09A1\u09C7\u09B2\u09BF\u09AD\u09BE\u09B0\u09BF",
+      "\u09ED \u09A6\u09BF\u09A8\u09C7\u09B0 \u09B0\u09BF\u099F\u09BE\u09B0\u09CD\u09A8 \u09B8\u09C1\u09AC\u09BF\u09A7\u09BE"
+    ],
+    "variants": [
+      {
+        "label": "\u09B8\u09CD\u099F\u09CD\u09AF\u09BE\u09A8\u09CD\u09A1\u09BE\u09B0\u09CD\u09A1",
+        "price": 290,
+        "originalPrice": 340,
+        "stock": 44,
+        "sku": "ASBI-HOM-290-V1"
+      }
+    ],
+    "reviews": [
+      {
+        "id": "rev-home_living-ice-cube-tray-177-1",
+        "author": "\u09AE\u09BE\u09B9\u09AE\u09C1\u09A6 \u09B9\u09BE\u09B8\u09BE\u09A8",
+        "rating": 5,
+        "comment": "\u099B\u09AC\u09BF\u09B0 \u09B8\u09BE\u09A5\u09C7 \u09AA\u09CD\u09B0\u09CB\u09A1\u09BE\u0995\u09CD\u099F\u09C7\u09B0 \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF \u09B9\u09C1\u09AC\u09B9\u09C1 \u09AE\u09BF\u09B2\u09C7\u099B\u09C7, \u0985\u09B8\u09BE\u09A7\u09BE\u09B0\u09A3!",
+        "date": "2026-12-10"
+      }
+    ],
+    "stock": 39,
+    "sku": "ASBI-HOM-1059",
+    "barcode": "890123451059"
+  },
+  {
+    "id": "home_living-kitchen-sieve-178",
+    "name": "Kitchen Sieve",
+    "banglaName": "Kitchen Sieve",
+    "category": "home_living",
+    "categoryBangla": "\u09B9\u09CB\u09AE \u0993 \u0995\u09BF\u099A\u09C7\u09A8",
+    "isBestSeller": true,
+    "rating": 4.6,
+    "reviewsCount": 39,
+    "discountPercent": 14,
+    "image": "https://cdn.dummyjson.com/product-images/kitchen-accessories/kitchen-sieve/1.webp",
+    "gallery": [
+      "https://cdn.dummyjson.com/product-images/kitchen-accessories/kitchen-sieve/1.webp"
+    ],
+    "description": "The Kitchen Sieve is a versatile tool for sifting and straining dry and wet ingredients. Its fine mesh design ensures smooth results in your cooking and baking.",
+    "benefits": [
+      "\u09E7\u09E6\u09E6% \u0985\u09B0\u09BF\u099C\u09BF\u09A8\u09BE\u09B2 \u0993 \u09AA\u09CD\u09B0\u09BF\u09AE\u09BF\u09DF\u09BE\u09AE \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF",
+      "\u09B8\u09BE\u09B0\u09BE \u09A6\u09C7\u09B6\u09C7 \u09A6\u09CD\u09B0\u09C1\u09A4 \u09B9\u09CB\u09AE \u09A1\u09C7\u09B2\u09BF\u09AD\u09BE\u09B0\u09BF",
+      "\u09ED \u09A6\u09BF\u09A8\u09C7\u09B0 \u09B0\u09BF\u099F\u09BE\u09B0\u09CD\u09A8 \u09B8\u09C1\u09AC\u09BF\u09A7\u09BE"
+    ],
+    "variants": [
+      {
+        "label": "\u09B8\u09CD\u099F\u09CD\u09AF\u09BE\u09A8\u09CD\u09A1\u09BE\u09B0\u09CD\u09A1",
+        "price": 360,
+        "originalPrice": 420,
+        "stock": 25,
+        "sku": "ASBI-HOM-291-V1"
+      }
+    ],
+    "reviews": [
+      {
+        "id": "rev-home_living-kitchen-sieve-178-1",
+        "author": "\u09B0\u09BE\u0995\u09BF\u09AC\u09C1\u09B2 \u0987\u09B8\u09B2\u09BE\u09AE",
+        "rating": 5,
+        "comment": "\u099B\u09AC\u09BF\u09B0 \u09B8\u09BE\u09A5\u09C7 \u09AA\u09CD\u09B0\u09CB\u09A1\u09BE\u0995\u09CD\u099F\u09C7\u09B0 \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF \u09B9\u09C1\u09AC\u09B9\u09C1 \u09AE\u09BF\u09B2\u09C7\u099B\u09C7, \u0985\u09B8\u09BE\u09A7\u09BE\u09B0\u09A3!",
+        "date": "2026-12-10"
+      }
+    ],
+    "stock": 40,
+    "sku": "ASBI-HOM-1060",
+    "barcode": "890123451060"
+  },
+  {
+    "id": "home_living-knife-179",
+    "name": "Knife",
+    "banglaName": "Knife",
+    "category": "home_living",
+    "categoryBangla": "\u09B9\u09CB\u09AE \u0993 \u0995\u09BF\u099A\u09C7\u09A8",
+    "isBestSeller": false,
+    "rating": 4.7,
+    "reviewsCount": 40,
+    "discountPercent": 15,
+    "image": "https://cdn.dummyjson.com/product-images/kitchen-accessories/knife/1.webp",
+    "gallery": [
+      "https://cdn.dummyjson.com/product-images/kitchen-accessories/knife/1.webp"
+    ],
+    "description": "The Knife is an essential kitchen tool for chopping, slicing, and dicing. Its sharp blade and ergonomic handle make it a reliable choice for food preparation.",
+    "benefits": [
+      "\u09E7\u09E6\u09E6% \u0985\u09B0\u09BF\u099C\u09BF\u09A8\u09BE\u09B2 \u0993 \u09AA\u09CD\u09B0\u09BF\u09AE\u09BF\u09DF\u09BE\u09AE \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF",
+      "\u09B8\u09BE\u09B0\u09BE \u09A6\u09C7\u09B6\u09C7 \u09A6\u09CD\u09B0\u09C1\u09A4 \u09B9\u09CB\u09AE \u09A1\u09C7\u09B2\u09BF\u09AD\u09BE\u09B0\u09BF",
+      "\u09ED \u09A6\u09BF\u09A8\u09C7\u09B0 \u09B0\u09BF\u099F\u09BE\u09B0\u09CD\u09A8 \u09B8\u09C1\u09AC\u09BF\u09A7\u09BE"
+    ],
+    "variants": [
+      {
+        "label": "\u09B8\u09CD\u099F\u09CD\u09AF\u09BE\u09A8\u09CD\u09A1\u09BE\u09B0\u09CD\u09A1",
+        "price": 670,
+        "originalPrice": 790,
+        "stock": 26,
+        "sku": "ASBI-HOM-292-V1"
+      }
+    ],
+    "reviews": [
+      {
+        "id": "rev-home_living-knife-179-1",
+        "author": "\u09AE\u09BE\u09B9\u09AE\u09C1\u09A6 \u09B9\u09BE\u09B8\u09BE\u09A8",
+        "rating": 5,
+        "comment": "\u099B\u09AC\u09BF\u09B0 \u09B8\u09BE\u09A5\u09C7 \u09AA\u09CD\u09B0\u09CB\u09A1\u09BE\u0995\u09CD\u099F\u09C7\u09B0 \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF \u09B9\u09C1\u09AC\u09B9\u09C1 \u09AE\u09BF\u09B2\u09C7\u099B\u09C7, \u0985\u09B8\u09BE\u09A7\u09BE\u09B0\u09A3!",
+        "date": "2026-12-10"
+      }
+    ],
+    "stock": 41,
+    "sku": "ASBI-HOM-1061",
+    "barcode": "890123451061"
+  },
+  {
+    "id": "home_living-lunch-box-180",
+    "name": "Lunch Box",
+    "banglaName": "Lunch Box",
+    "category": "home_living",
+    "categoryBangla": "\u09B9\u09CB\u09AE \u0993 \u0995\u09BF\u099A\u09C7\u09A8",
+    "isBestSeller": false,
+    "rating": 4.8,
+    "reviewsCount": 41,
+    "discountPercent": 15,
+    "image": "https://cdn.dummyjson.com/product-images/kitchen-accessories/lunch-box/1.webp",
+    "gallery": [
+      "https://cdn.dummyjson.com/product-images/kitchen-accessories/lunch-box/1.webp"
+    ],
+    "description": "The Lunch Box is a convenient and portable container for packing and carrying your meals. With compartments for different foods, it's perfect for on-the-go dining.",
+    "benefits": [
+      "\u09E7\u09E6\u09E6% \u0985\u09B0\u09BF\u099C\u09BF\u09A8\u09BE\u09B2 \u0993 \u09AA\u09CD\u09B0\u09BF\u09AE\u09BF\u09DF\u09BE\u09AE \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF",
+      "\u09B8\u09BE\u09B0\u09BE \u09A6\u09C7\u09B6\u09C7 \u09A6\u09CD\u09B0\u09C1\u09A4 \u09B9\u09CB\u09AE \u09A1\u09C7\u09B2\u09BF\u09AD\u09BE\u09B0\u09BF",
+      "\u09ED \u09A6\u09BF\u09A8\u09C7\u09B0 \u09B0\u09BF\u099F\u09BE\u09B0\u09CD\u09A8 \u09B8\u09C1\u09AC\u09BF\u09A7\u09BE"
+    ],
+    "variants": [
+      {
+        "label": "\u09B8\u09CD\u099F\u09CD\u09AF\u09BE\u09A8\u09CD\u09A1\u09BE\u09B0\u09CD\u09A1",
+        "price": 580,
+        "originalPrice": 680,
+        "stock": 27,
+        "sku": "ASBI-HOM-293-V1"
+      }
+    ],
+    "reviews": [
+      {
+        "id": "rev-home_living-lunch-box-180-1",
+        "author": "\u09B0\u09BE\u0995\u09BF\u09AC\u09C1\u09B2 \u0987\u09B8\u09B2\u09BE\u09AE",
+        "rating": 5,
+        "comment": "\u099B\u09AC\u09BF\u09B0 \u09B8\u09BE\u09A5\u09C7 \u09AA\u09CD\u09B0\u09CB\u09A1\u09BE\u0995\u09CD\u099F\u09C7\u09B0 \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF \u09B9\u09C1\u09AC\u09B9\u09C1 \u09AE\u09BF\u09B2\u09C7\u099B\u09C7, \u0985\u09B8\u09BE\u09A7\u09BE\u09B0\u09A3!",
+        "date": "2026-12-10"
+      }
+    ],
+    "stock": 42,
+    "sku": "ASBI-HOM-1062",
+    "barcode": "890123451062"
+  },
+  {
+    "id": "home_living-microwave-oven-181",
+    "name": "Microwave Oven",
+    "banglaName": "Microwave Oven",
+    "category": "home_living",
+    "categoryBangla": "\u09B9\u09CB\u09AE \u0993 \u0995\u09BF\u099A\u09C7\u09A8",
+    "isBestSeller": false,
+    "rating": 4.9,
+    "reviewsCount": 42,
+    "discountPercent": 15,
+    "image": "https://cdn.dummyjson.com/product-images/kitchen-accessories/microwave-oven/1.webp",
+    "gallery": [
+      "https://cdn.dummyjson.com/product-images/kitchen-accessories/microwave-oven/1.webp"
+    ],
+    "description": "The Microwave Oven is a versatile kitchen appliance for quick and efficient cooking, reheating, and defrosting. Its compact size makes it suitable for various kitchen setups.",
+    "benefits": [
+      "\u09E7\u09E6\u09E6% \u0985\u09B0\u09BF\u099C\u09BF\u09A8\u09BE\u09B2 \u0993 \u09AA\u09CD\u09B0\u09BF\u09AE\u09BF\u09DF\u09BE\u09AE \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF",
+      "\u09B8\u09BE\u09B0\u09BE \u09A6\u09C7\u09B6\u09C7 \u09A6\u09CD\u09B0\u09C1\u09A4 \u09B9\u09CB\u09AE \u09A1\u09C7\u09B2\u09BF\u09AD\u09BE\u09B0\u09BF",
+      "\u09ED \u09A6\u09BF\u09A8\u09C7\u09B0 \u09B0\u09BF\u099F\u09BE\u09B0\u09CD\u09A8 \u09B8\u09C1\u09AC\u09BF\u09A7\u09BE"
+    ],
+    "variants": [
+      {
+        "label": "\u09B8\u09CD\u099F\u09CD\u09AF\u09BE\u09A8\u09CD\u09A1\u09BE\u09B0\u09CD\u09A1",
+        "price": 4050,
+        "originalPrice": 4780,
+        "stock": 28,
+        "sku": "ASBI-HOM-294-V1"
+      }
+    ],
+    "reviews": [
+      {
+        "id": "rev-home_living-microwave-oven-181-1",
+        "author": "\u09AE\u09BE\u09B9\u09AE\u09C1\u09A6 \u09B9\u09BE\u09B8\u09BE\u09A8",
+        "rating": 5,
+        "comment": "\u099B\u09AC\u09BF\u09B0 \u09B8\u09BE\u09A5\u09C7 \u09AA\u09CD\u09B0\u09CB\u09A1\u09BE\u0995\u09CD\u099F\u09C7\u09B0 \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF \u09B9\u09C1\u09AC\u09B9\u09C1 \u09AE\u09BF\u09B2\u09C7\u099B\u09C7, \u0985\u09B8\u09BE\u09A7\u09BE\u09B0\u09A3!",
+        "date": "2026-12-10"
+      }
+    ],
+    "stock": 43,
+    "sku": "ASBI-HOM-1063",
+    "barcode": "890123451063"
+  },
+  {
+    "id": "home_living-mug-tree-stand-182",
+    "name": "Mug Tree Stand",
+    "banglaName": "Mug Tree Stand",
+    "category": "home_living",
+    "categoryBangla": "\u09B9\u09CB\u09AE \u0993 \u0995\u09BF\u099A\u09C7\u09A8",
+    "isBestSeller": true,
+    "rating": 4.6,
+    "reviewsCount": 43,
+    "discountPercent": 15,
+    "image": "https://cdn.dummyjson.com/product-images/kitchen-accessories/mug-tree-stand/1.webp",
+    "gallery": [
+      "https://cdn.dummyjson.com/product-images/kitchen-accessories/mug-tree-stand/1.webp"
+    ],
+    "description": "The Mug Tree Stand is a stylish and space-saving solution for organizing your mugs. Keep your favorite mugs easily accessible and neatly displayed in your kitchen.",
+    "benefits": [
+      "\u09E7\u09E6\u09E6% \u0985\u09B0\u09BF\u099C\u09BF\u09A8\u09BE\u09B2 \u0993 \u09AA\u09CD\u09B0\u09BF\u09AE\u09BF\u09DF\u09BE\u09AE \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF",
+      "\u09B8\u09BE\u09B0\u09BE \u09A6\u09C7\u09B6\u09C7 \u09A6\u09CD\u09B0\u09C1\u09A4 \u09B9\u09CB\u09AE \u09A1\u09C7\u09B2\u09BF\u09AD\u09BE\u09B0\u09BF",
+      "\u09ED \u09A6\u09BF\u09A8\u09C7\u09B0 \u09B0\u09BF\u099F\u09BE\u09B0\u09CD\u09A8 \u09B8\u09C1\u09AC\u09BF\u09A7\u09BE"
+    ],
+    "variants": [
+      {
+        "label": "\u09B8\u09CD\u099F\u09CD\u09AF\u09BE\u09A8\u09CD\u09A1\u09BE\u09B0\u09CD\u09A1",
+        "price": 720,
+        "originalPrice": 850,
+        "stock": 29,
+        "sku": "ASBI-HOM-295-V1"
+      }
+    ],
+    "reviews": [
+      {
+        "id": "rev-home_living-mug-tree-stand-182-1",
+        "author": "\u09B0\u09BE\u0995\u09BF\u09AC\u09C1\u09B2 \u0987\u09B8\u09B2\u09BE\u09AE",
+        "rating": 5,
+        "comment": "\u099B\u09AC\u09BF\u09B0 \u09B8\u09BE\u09A5\u09C7 \u09AA\u09CD\u09B0\u09CB\u09A1\u09BE\u0995\u09CD\u099F\u09C7\u09B0 \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF \u09B9\u09C1\u09AC\u09B9\u09C1 \u09AE\u09BF\u09B2\u09C7\u099B\u09C7, \u0985\u09B8\u09BE\u09A7\u09BE\u09B0\u09A3!",
+        "date": "2026-12-10"
+      }
+    ],
+    "stock": 44,
+    "sku": "ASBI-HOM-1064",
+    "barcode": "890123451064"
+  },
+  {
+    "id": "home_living-pan-183",
+    "name": "Pan",
+    "banglaName": "Pan",
+    "category": "home_living",
+    "categoryBangla": "\u09B9\u09CB\u09AE \u0993 \u0995\u09BF\u099A\u09C7\u09A8",
+    "isBestSeller": false,
+    "rating": 4.7,
+    "reviewsCount": 44,
+    "discountPercent": 15,
+    "image": "https://cdn.dummyjson.com/product-images/kitchen-accessories/pan/1.webp",
+    "gallery": [
+      "https://cdn.dummyjson.com/product-images/kitchen-accessories/pan/1.webp"
+    ],
+    "description": "The Pan is a versatile and essential cookware item for frying, saut\xE9ing, and cooking various dishes. Its non-stick coating ensures easy food release and cleanup.",
+    "benefits": [
+      "\u09E7\u09E6\u09E6% \u0985\u09B0\u09BF\u099C\u09BF\u09A8\u09BE\u09B2 \u0993 \u09AA\u09CD\u09B0\u09BF\u09AE\u09BF\u09DF\u09BE\u09AE \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF",
+      "\u09B8\u09BE\u09B0\u09BE \u09A6\u09C7\u09B6\u09C7 \u09A6\u09CD\u09B0\u09C1\u09A4 \u09B9\u09CB\u09AE \u09A1\u09C7\u09B2\u09BF\u09AD\u09BE\u09B0\u09BF",
+      "\u09ED \u09A6\u09BF\u09A8\u09C7\u09B0 \u09B0\u09BF\u099F\u09BE\u09B0\u09CD\u09A8 \u09B8\u09C1\u09AC\u09BF\u09A7\u09BE"
+    ],
+    "variants": [
+      {
+        "label": "\u09B8\u09CD\u099F\u09CD\u09AF\u09BE\u09A8\u09CD\u09A1\u09BE\u09B0\u09CD\u09A1",
+        "price": 1120,
+        "originalPrice": 1320,
+        "stock": 30,
+        "sku": "ASBI-HOM-296-V1"
+      }
+    ],
+    "reviews": [
+      {
+        "id": "rev-home_living-pan-183-1",
+        "author": "\u09AE\u09BE\u09B9\u09AE\u09C1\u09A6 \u09B9\u09BE\u09B8\u09BE\u09A8",
+        "rating": 5,
+        "comment": "\u099B\u09AC\u09BF\u09B0 \u09B8\u09BE\u09A5\u09C7 \u09AA\u09CD\u09B0\u09CB\u09A1\u09BE\u0995\u09CD\u099F\u09C7\u09B0 \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF \u09B9\u09C1\u09AC\u09B9\u09C1 \u09AE\u09BF\u09B2\u09C7\u099B\u09C7, \u0985\u09B8\u09BE\u09A7\u09BE\u09B0\u09A3!",
+        "date": "2026-12-10"
+      }
+    ],
+    "stock": 45,
+    "sku": "ASBI-HOM-1065",
+    "barcode": "890123451065"
+  },
+  {
+    "id": "home_living-plate-184",
+    "name": "Plate",
+    "banglaName": "Plate",
+    "category": "home_living",
+    "categoryBangla": "\u09B9\u09CB\u09AE \u0993 \u0995\u09BF\u099A\u09C7\u09A8",
+    "isBestSeller": false,
+    "rating": 4.8,
+    "reviewsCount": 45,
+    "discountPercent": 15,
+    "image": "https://cdn.dummyjson.com/product-images/kitchen-accessories/plate/1.webp",
+    "gallery": [
+      "https://cdn.dummyjson.com/product-images/kitchen-accessories/plate/1.webp"
+    ],
+    "description": "The Plate is a classic and essential dishware item for serving meals. Its durable and stylish design makes it suitable for everyday use or special occasions.",
+    "benefits": [
+      "\u09E7\u09E6\u09E6% \u0985\u09B0\u09BF\u099C\u09BF\u09A8\u09BE\u09B2 \u0993 \u09AA\u09CD\u09B0\u09BF\u09AE\u09BF\u09DF\u09BE\u09AE \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF",
+      "\u09B8\u09BE\u09B0\u09BE \u09A6\u09C7\u09B6\u09C7 \u09A6\u09CD\u09B0\u09C1\u09A4 \u09B9\u09CB\u09AE \u09A1\u09C7\u09B2\u09BF\u09AD\u09BE\u09B0\u09BF",
+      "\u09ED \u09A6\u09BF\u09A8\u09C7\u09B0 \u09B0\u09BF\u099F\u09BE\u09B0\u09CD\u09A8 \u09B8\u09C1\u09AC\u09BF\u09A7\u09BE"
+    ],
+    "variants": [
+      {
+        "label": "\u09B8\u09CD\u099F\u09CD\u09AF\u09BE\u09A8\u09CD\u09A1\u09BE\u09B0\u09CD\u09A1",
+        "price": 290,
+        "originalPrice": 340,
+        "stock": 31,
+        "sku": "ASBI-HOM-297-V1"
+      }
+    ],
+    "reviews": [
+      {
+        "id": "rev-home_living-plate-184-1",
+        "author": "\u09B0\u09BE\u0995\u09BF\u09AC\u09C1\u09B2 \u0987\u09B8\u09B2\u09BE\u09AE",
+        "rating": 5,
+        "comment": "\u099B\u09AC\u09BF\u09B0 \u09B8\u09BE\u09A5\u09C7 \u09AA\u09CD\u09B0\u09CB\u09A1\u09BE\u0995\u09CD\u099F\u09C7\u09B0 \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF \u09B9\u09C1\u09AC\u09B9\u09C1 \u09AE\u09BF\u09B2\u09C7\u099B\u09C7, \u0985\u09B8\u09BE\u09A7\u09BE\u09B0\u09A3!",
+        "date": "2026-12-10"
+      }
+    ],
+    "stock": 46,
+    "sku": "ASBI-HOM-1066",
+    "barcode": "890123451066"
+  },
+  {
+    "id": "home_living-red-tongs-185",
+    "name": "Red Tongs",
+    "banglaName": "Red Tongs",
+    "category": "home_living",
+    "categoryBangla": "\u09B9\u09CB\u09AE \u0993 \u0995\u09BF\u099A\u09C7\u09A8",
+    "isBestSeller": false,
+    "rating": 4.9,
+    "reviewsCount": 46,
+    "discountPercent": 16,
+    "image": "https://cdn.dummyjson.com/product-images/kitchen-accessories/red-tongs/1.webp",
+    "gallery": [
+      "https://cdn.dummyjson.com/product-images/kitchen-accessories/red-tongs/1.webp"
+    ],
+    "description": "The Red Tongs are versatile kitchen tongs suitable for various cooking and serving tasks. Their vibrant color adds a pop of excitement to your kitchen utensils.",
+    "benefits": [
+      "\u09E7\u09E6\u09E6% \u0985\u09B0\u09BF\u099C\u09BF\u09A8\u09BE\u09B2 \u0993 \u09AA\u09CD\u09B0\u09BF\u09AE\u09BF\u09DF\u09BE\u09AE \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF",
+      "\u09B8\u09BE\u09B0\u09BE \u09A6\u09C7\u09B6\u09C7 \u09A6\u09CD\u09B0\u09C1\u09A4 \u09B9\u09CB\u09AE \u09A1\u09C7\u09B2\u09BF\u09AD\u09BE\u09B0\u09BF",
+      "\u09ED \u09A6\u09BF\u09A8\u09C7\u09B0 \u09B0\u09BF\u099F\u09BE\u09B0\u09CD\u09A8 \u09B8\u09C1\u09AC\u09BF\u09A7\u09BE"
+    ],
+    "variants": [
+      {
+        "label": "\u09B8\u09CD\u099F\u09CD\u09AF\u09BE\u09A8\u09CD\u09A1\u09BE\u09B0\u09CD\u09A1",
+        "price": 310,
+        "originalPrice": 370,
+        "stock": 32,
+        "sku": "ASBI-HOM-298-V1"
+      }
+    ],
+    "reviews": [
+      {
+        "id": "rev-home_living-red-tongs-185-1",
+        "author": "\u09AE\u09BE\u09B9\u09AE\u09C1\u09A6 \u09B9\u09BE\u09B8\u09BE\u09A8",
+        "rating": 5,
+        "comment": "\u099B\u09AC\u09BF\u09B0 \u09B8\u09BE\u09A5\u09C7 \u09AA\u09CD\u09B0\u09CB\u09A1\u09BE\u0995\u09CD\u099F\u09C7\u09B0 \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF \u09B9\u09C1\u09AC\u09B9\u09C1 \u09AE\u09BF\u09B2\u09C7\u099B\u09C7, \u0985\u09B8\u09BE\u09A7\u09BE\u09B0\u09A3!",
+        "date": "2026-12-10"
+      }
+    ],
+    "stock": 47,
+    "sku": "ASBI-HOM-1067",
+    "barcode": "890123451067"
+  },
+  {
+    "id": "home_living-silver-pot-with-glass-ca-186",
+    "name": "Silver Pot With Glass Cap",
+    "banglaName": "Silver Pot With Glass Cap",
+    "category": "home_living",
+    "categoryBangla": "\u09B9\u09CB\u09AE \u0993 \u0995\u09BF\u099A\u09C7\u09A8",
+    "isBestSeller": true,
+    "rating": 4.6,
+    "reviewsCount": 47,
+    "discountPercent": 15,
+    "image": "https://cdn.dummyjson.com/product-images/kitchen-accessories/silver-pot-with-glass-cap/1.webp",
+    "gallery": [
+      "https://cdn.dummyjson.com/product-images/kitchen-accessories/silver-pot-with-glass-cap/1.webp"
+    ],
+    "description": "The Silver Pot with Glass Cap is a stylish and functional cookware item for boiling, simmering, and preparing delicious meals. Its glass cap allows you to monitor cooking progress.",
+    "benefits": [
+      "\u09E7\u09E6\u09E6% \u0985\u09B0\u09BF\u099C\u09BF\u09A8\u09BE\u09B2 \u0993 \u09AA\u09CD\u09B0\u09BF\u09AE\u09BF\u09DF\u09BE\u09AE \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF",
+      "\u09B8\u09BE\u09B0\u09BE \u09A6\u09C7\u09B6\u09C7 \u09A6\u09CD\u09B0\u09C1\u09A4 \u09B9\u09CB\u09AE \u09A1\u09C7\u09B2\u09BF\u09AD\u09BE\u09B0\u09BF",
+      "\u09ED \u09A6\u09BF\u09A8\u09C7\u09B0 \u09B0\u09BF\u099F\u09BE\u09B0\u09CD\u09A8 \u09B8\u09C1\u09AC\u09BF\u09A7\u09BE"
+    ],
+    "variants": [
+      {
+        "label": "\u09B8\u09CD\u099F\u09CD\u09AF\u09BE\u09A8\u09CD\u09A1\u09BE\u09B0\u09CD\u09A1",
+        "price": 1800,
+        "originalPrice": 2120,
+        "stock": 33,
+        "sku": "ASBI-HOM-299-V1"
+      }
+    ],
+    "reviews": [
+      {
+        "id": "rev-home_living-silver-pot-with-glass-ca-186-1",
+        "author": "\u09B0\u09BE\u0995\u09BF\u09AC\u09C1\u09B2 \u0987\u09B8\u09B2\u09BE\u09AE",
+        "rating": 5,
+        "comment": "\u099B\u09AC\u09BF\u09B0 \u09B8\u09BE\u09A5\u09C7 \u09AA\u09CD\u09B0\u09CB\u09A1\u09BE\u0995\u09CD\u099F\u09C7\u09B0 \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF \u09B9\u09C1\u09AC\u09B9\u09C1 \u09AE\u09BF\u09B2\u09C7\u099B\u09C7, \u0985\u09B8\u09BE\u09A7\u09BE\u09B0\u09A3!",
+        "date": "2026-12-10"
+      }
+    ],
+    "stock": 48,
+    "sku": "ASBI-HOM-1068",
+    "barcode": "890123451068"
+  },
+  {
+    "id": "home_living-slotted-turner-187",
+    "name": "Slotted Turner",
+    "banglaName": "Slotted Turner",
+    "category": "home_living",
+    "categoryBangla": "\u09B9\u09CB\u09AE \u0993 \u0995\u09BF\u099A\u09C7\u09A8",
+    "isBestSeller": false,
+    "rating": 4.7,
+    "reviewsCount": 48,
+    "discountPercent": 15,
+    "image": "https://cdn.dummyjson.com/product-images/kitchen-accessories/slotted-turner/1.webp",
+    "gallery": [
+      "https://cdn.dummyjson.com/product-images/kitchen-accessories/slotted-turner/1.webp"
+    ],
+    "description": "The Slotted Turner is a kitchen utensil designed for flipping and turning food items. Its slotted design allows excess liquid to drain, making it ideal for frying and saut\xE9ing.",
+    "benefits": [
+      "\u09E7\u09E6\u09E6% \u0985\u09B0\u09BF\u099C\u09BF\u09A8\u09BE\u09B2 \u0993 \u09AA\u09CD\u09B0\u09BF\u09AE\u09BF\u09DF\u09BE\u09AE \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF",
+      "\u09B8\u09BE\u09B0\u09BE \u09A6\u09C7\u09B6\u09C7 \u09A6\u09CD\u09B0\u09C1\u09A4 \u09B9\u09CB\u09AE \u09A1\u09C7\u09B2\u09BF\u09AD\u09BE\u09B0\u09BF",
+      "\u09ED \u09A6\u09BF\u09A8\u09C7\u09B0 \u09B0\u09BF\u099F\u09BE\u09B0\u09CD\u09A8 \u09B8\u09C1\u09AC\u09BF\u09A7\u09BE"
+    ],
+    "variants": [
+      {
+        "label": "\u09B8\u09CD\u099F\u09CD\u09AF\u09BE\u09A8\u09CD\u09A1\u09BE\u09B0\u09CD\u09A1",
+        "price": 400,
+        "originalPrice": 470,
+        "stock": 34,
+        "sku": "ASBI-HOM-300-V1"
+      }
+    ],
+    "reviews": [
+      {
+        "id": "rev-home_living-slotted-turner-187-1",
+        "author": "\u09AE\u09BE\u09B9\u09AE\u09C1\u09A6 \u09B9\u09BE\u09B8\u09BE\u09A8",
+        "rating": 5,
+        "comment": "\u099B\u09AC\u09BF\u09B0 \u09B8\u09BE\u09A5\u09C7 \u09AA\u09CD\u09B0\u09CB\u09A1\u09BE\u0995\u09CD\u099F\u09C7\u09B0 \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF \u09B9\u09C1\u09AC\u09B9\u09C1 \u09AE\u09BF\u09B2\u09C7\u099B\u09C7, \u0985\u09B8\u09BE\u09A7\u09BE\u09B0\u09A3!",
+        "date": "2026-12-10"
+      }
+    ],
+    "stock": 49,
+    "sku": "ASBI-HOM-1069",
+    "barcode": "890123451069"
+  },
+  {
+    "id": "home_living-spice-rack-188",
+    "name": "Spice Rack",
+    "banglaName": "Spice Rack",
+    "category": "home_living",
+    "categoryBangla": "\u09B9\u09CB\u09AE \u0993 \u0995\u09BF\u099A\u09C7\u09A8",
+    "isBestSeller": false,
+    "rating": 4.8,
+    "reviewsCount": 14,
+    "discountPercent": 15,
+    "image": "https://cdn.dummyjson.com/product-images/kitchen-accessories/spice-rack/1.webp",
+    "gallery": [
+      "https://cdn.dummyjson.com/product-images/kitchen-accessories/spice-rack/1.webp"
+    ],
+    "description": "The Spice Rack is a convenient organizer for your spices and seasonings. Keep your kitchen essentials within reach and neatly arranged with this stylish spice rack.",
+    "benefits": [
+      "\u09E7\u09E6\u09E6% \u0985\u09B0\u09BF\u099C\u09BF\u09A8\u09BE\u09B2 \u0993 \u09AA\u09CD\u09B0\u09BF\u09AE\u09BF\u09DF\u09BE\u09AE \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF",
+      "\u09B8\u09BE\u09B0\u09BE \u09A6\u09C7\u09B6\u09C7 \u09A6\u09CD\u09B0\u09C1\u09A4 \u09B9\u09CB\u09AE \u09A1\u09C7\u09B2\u09BF\u09AD\u09BE\u09B0\u09BF",
+      "\u09ED \u09A6\u09BF\u09A8\u09C7\u09B0 \u09B0\u09BF\u099F\u09BE\u09B0\u09CD\u09A8 \u09B8\u09C1\u09AC\u09BF\u09A7\u09BE"
+    ],
+    "variants": [
+      {
+        "label": "\u09B8\u09CD\u099F\u09CD\u09AF\u09BE\u09A8\u09CD\u09A1\u09BE\u09B0\u09CD\u09A1",
+        "price": 900,
+        "originalPrice": 1060,
+        "stock": 35,
+        "sku": "ASBI-HOM-301-V1"
+      }
+    ],
+    "reviews": [
+      {
+        "id": "rev-home_living-spice-rack-188-1",
+        "author": "\u09B0\u09BE\u0995\u09BF\u09AC\u09C1\u09B2 \u0987\u09B8\u09B2\u09BE\u09AE",
+        "rating": 5,
+        "comment": "\u099B\u09AC\u09BF\u09B0 \u09B8\u09BE\u09A5\u09C7 \u09AA\u09CD\u09B0\u09CB\u09A1\u09BE\u0995\u09CD\u099F\u09C7\u09B0 \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF \u09B9\u09C1\u09AC\u09B9\u09C1 \u09AE\u09BF\u09B2\u09C7\u099B\u09C7, \u0985\u09B8\u09BE\u09A7\u09BE\u09B0\u09A3!",
+        "date": "2026-12-10"
+      }
+    ],
+    "stock": 50,
+    "sku": "ASBI-HOM-1070",
+    "barcode": "890123451070"
+  },
+  {
+    "id": "home_living-spoon-189",
+    "name": "Spoon",
+    "banglaName": "Spoon",
+    "category": "home_living",
+    "categoryBangla": "\u09B9\u09CB\u09AE \u0993 \u0995\u09BF\u099A\u09C7\u09A8",
+    "isBestSeller": false,
+    "rating": 4.9,
+    "reviewsCount": 15,
+    "discountPercent": 15,
+    "image": "https://cdn.dummyjson.com/product-images/kitchen-accessories/spoon/1.webp",
+    "gallery": [
+      "https://cdn.dummyjson.com/product-images/kitchen-accessories/spoon/1.webp"
+    ],
+    "description": "The Spoon is a versatile kitchen utensil for stirring, serving, and tasting. Its ergonomic design and durable construction make it an essential tool for every kitchen.",
+    "benefits": [
+      "\u09E7\u09E6\u09E6% \u0985\u09B0\u09BF\u099C\u09BF\u09A8\u09BE\u09B2 \u0993 \u09AA\u09CD\u09B0\u09BF\u09AE\u09BF\u09DF\u09BE\u09AE \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF",
+      "\u09B8\u09BE\u09B0\u09BE \u09A6\u09C7\u09B6\u09C7 \u09A6\u09CD\u09B0\u09C1\u09A4 \u09B9\u09CB\u09AE \u09A1\u09C7\u09B2\u09BF\u09AD\u09BE\u09B0\u09BF",
+      "\u09ED \u09A6\u09BF\u09A8\u09C7\u09B0 \u09B0\u09BF\u099F\u09BE\u09B0\u09CD\u09A8 \u09B8\u09C1\u09AC\u09BF\u09A7\u09BE"
+    ],
+    "variants": [
+      {
+        "label": "\u09B8\u09CD\u099F\u09CD\u09AF\u09BE\u09A8\u09CD\u09A1\u09BE\u09B0\u09CD\u09A1",
+        "price": 290,
+        "originalPrice": 340,
+        "stock": 36,
+        "sku": "ASBI-HOM-302-V1"
+      }
+    ],
+    "reviews": [
+      {
+        "id": "rev-home_living-spoon-189-1",
+        "author": "\u09AE\u09BE\u09B9\u09AE\u09C1\u09A6 \u09B9\u09BE\u09B8\u09BE\u09A8",
+        "rating": 5,
+        "comment": "\u099B\u09AC\u09BF\u09B0 \u09B8\u09BE\u09A5\u09C7 \u09AA\u09CD\u09B0\u09CB\u09A1\u09BE\u0995\u09CD\u099F\u09C7\u09B0 \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF \u09B9\u09C1\u09AC\u09B9\u09C1 \u09AE\u09BF\u09B2\u09C7\u099B\u09C7, \u0985\u09B8\u09BE\u09A7\u09BE\u09B0\u09A3!",
+        "date": "2026-12-10"
+      }
+    ],
+    "stock": 51,
+    "sku": "ASBI-HOM-1071",
+    "barcode": "890123451071"
+  },
+  {
+    "id": "home_living-tray-190",
+    "name": "Tray",
+    "banglaName": "Tray",
+    "category": "home_living",
+    "categoryBangla": "\u09B9\u09CB\u09AE \u0993 \u0995\u09BF\u099A\u09C7\u09A8",
+    "isBestSeller": true,
+    "rating": 4.6,
+    "reviewsCount": 16,
+    "discountPercent": 16,
+    "image": "https://cdn.dummyjson.com/product-images/kitchen-accessories/tray/1.webp",
+    "gallery": [
+      "https://cdn.dummyjson.com/product-images/kitchen-accessories/tray/1.webp"
+    ],
+    "description": "The Tray is a functional and decorative item for serving snacks, appetizers, or drinks. Its stylish design makes it a versatile accessory for entertaining guests.",
+    "benefits": [
+      "\u09E7\u09E6\u09E6% \u0985\u09B0\u09BF\u099C\u09BF\u09A8\u09BE\u09B2 \u0993 \u09AA\u09CD\u09B0\u09BF\u09AE\u09BF\u09DF\u09BE\u09AE \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF",
+      "\u09B8\u09BE\u09B0\u09BE \u09A6\u09C7\u09B6\u09C7 \u09A6\u09CD\u09B0\u09C1\u09A4 \u09B9\u09CB\u09AE \u09A1\u09C7\u09B2\u09BF\u09AD\u09BE\u09B0\u09BF",
+      "\u09ED \u09A6\u09BF\u09A8\u09C7\u09B0 \u09B0\u09BF\u099F\u09BE\u09B0\u09CD\u09A8 \u09B8\u09C1\u09AC\u09BF\u09A7\u09BE"
+    ],
+    "variants": [
+      {
+        "label": "\u09B8\u09CD\u099F\u09CD\u09AF\u09BE\u09A8\u09CD\u09A1\u09BE\u09B0\u09CD\u09A1",
+        "price": 760,
+        "originalPrice": 900,
+        "stock": 37,
+        "sku": "ASBI-HOM-303-V1"
+      }
+    ],
+    "reviews": [
+      {
+        "id": "rev-home_living-tray-190-1",
+        "author": "\u09B0\u09BE\u0995\u09BF\u09AC\u09C1\u09B2 \u0987\u09B8\u09B2\u09BE\u09AE",
+        "rating": 5,
+        "comment": "\u099B\u09AC\u09BF\u09B0 \u09B8\u09BE\u09A5\u09C7 \u09AA\u09CD\u09B0\u09CB\u09A1\u09BE\u0995\u09CD\u099F\u09C7\u09B0 \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF \u09B9\u09C1\u09AC\u09B9\u09C1 \u09AE\u09BF\u09B2\u09C7\u099B\u09C7, \u0985\u09B8\u09BE\u09A7\u09BE\u09B0\u09A3!",
+        "date": "2026-12-10"
+      }
+    ],
+    "stock": 52,
+    "sku": "ASBI-HOM-1072",
+    "barcode": "890123451072"
+  },
+  {
+    "id": "home_living-wooden-rolling-pin-191",
+    "name": "Wooden Rolling Pin",
+    "banglaName": "Wooden Rolling Pin",
+    "category": "home_living",
+    "categoryBangla": "\u09B9\u09CB\u09AE \u0993 \u0995\u09BF\u099A\u09C7\u09A8",
+    "isBestSeller": false,
+    "rating": 4.7,
+    "reviewsCount": 17,
+    "discountPercent": 16,
+    "image": "https://cdn.dummyjson.com/product-images/kitchen-accessories/wooden-rolling-pin/1.webp",
+    "gallery": [
+      "https://cdn.dummyjson.com/product-images/kitchen-accessories/wooden-rolling-pin/1.webp"
+    ],
+    "description": "The Wooden Rolling Pin is a classic kitchen tool for rolling out dough for baking. Its smooth surface and sturdy handles make it easy to achieve uniform thickness.",
+    "benefits": [
+      "\u09E7\u09E6\u09E6% \u0985\u09B0\u09BF\u099C\u09BF\u09A8\u09BE\u09B2 \u0993 \u09AA\u09CD\u09B0\u09BF\u09AE\u09BF\u09DF\u09BE\u09AE \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF",
+      "\u09B8\u09BE\u09B0\u09BE \u09A6\u09C7\u09B6\u09C7 \u09A6\u09CD\u09B0\u09C1\u09A4 \u09B9\u09CB\u09AE \u09A1\u09C7\u09B2\u09BF\u09AD\u09BE\u09B0\u09BF",
+      "\u09ED \u09A6\u09BF\u09A8\u09C7\u09B0 \u09B0\u09BF\u099F\u09BE\u09B0\u09CD\u09A8 \u09B8\u09C1\u09AC\u09BF\u09A7\u09BE"
+    ],
+    "variants": [
+      {
+        "label": "\u09B8\u09CD\u099F\u09CD\u09AF\u09BE\u09A8\u09CD\u09A1\u09BE\u09B0\u09CD\u09A1",
+        "price": 540,
+        "originalPrice": 640,
+        "stock": 38,
+        "sku": "ASBI-HOM-304-V1"
+      }
+    ],
+    "reviews": [
+      {
+        "id": "rev-home_living-wooden-rolling-pin-191-1",
+        "author": "\u09AE\u09BE\u09B9\u09AE\u09C1\u09A6 \u09B9\u09BE\u09B8\u09BE\u09A8",
+        "rating": 5,
+        "comment": "\u099B\u09AC\u09BF\u09B0 \u09B8\u09BE\u09A5\u09C7 \u09AA\u09CD\u09B0\u09CB\u09A1\u09BE\u0995\u09CD\u099F\u09C7\u09B0 \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF \u09B9\u09C1\u09AC\u09B9\u09C1 \u09AE\u09BF\u09B2\u09C7\u099B\u09C7, \u0985\u09B8\u09BE\u09A7\u09BE\u09B0\u09A3!",
+        "date": "2026-12-10"
+      }
+    ],
+    "stock": 53,
+    "sku": "ASBI-HOM-1073",
+    "barcode": "890123451073"
+  },
+  {
+    "id": "home_living-yellow-peeler-192",
+    "name": "Yellow Peeler",
+    "banglaName": "Yellow Peeler",
+    "category": "home_living",
+    "categoryBangla": "\u09B9\u09CB\u09AE \u0993 \u0995\u09BF\u099A\u09C7\u09A8",
+    "isBestSeller": false,
+    "rating": 4.8,
+    "reviewsCount": 18,
+    "discountPercent": 15,
+    "image": "https://cdn.dummyjson.com/product-images/kitchen-accessories/yellow-peeler/1.webp",
+    "gallery": [
+      "https://cdn.dummyjson.com/product-images/kitchen-accessories/yellow-peeler/1.webp"
+    ],
+    "description": "The Yellow Peeler is a handy tool for peeling fruits and vegetables with ease. Its bright yellow color adds a cheerful touch to your kitchen gadgets.",
+    "benefits": [
+      "\u09E7\u09E6\u09E6% \u0985\u09B0\u09BF\u099C\u09BF\u09A8\u09BE\u09B2 \u0993 \u09AA\u09CD\u09B0\u09BF\u09AE\u09BF\u09DF\u09BE\u09AE \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF",
+      "\u09B8\u09BE\u09B0\u09BE \u09A6\u09C7\u09B6\u09C7 \u09A6\u09CD\u09B0\u09C1\u09A4 \u09B9\u09CB\u09AE \u09A1\u09C7\u09B2\u09BF\u09AD\u09BE\u09B0\u09BF",
+      "\u09ED \u09A6\u09BF\u09A8\u09C7\u09B0 \u09B0\u09BF\u099F\u09BE\u09B0\u09CD\u09A8 \u09B8\u09C1\u09AC\u09BF\u09A7\u09BE"
+    ],
+    "variants": [
+      {
+        "label": "\u09B8\u09CD\u099F\u09CD\u09AF\u09BE\u09A8\u09CD\u09A1\u09BE\u09B0\u09CD\u09A1",
+        "price": 290,
+        "originalPrice": 340,
+        "stock": 39,
+        "sku": "ASBI-HOM-305-V1"
+      }
+    ],
+    "reviews": [
+      {
+        "id": "rev-home_living-yellow-peeler-192-1",
+        "author": "\u09B0\u09BE\u0995\u09BF\u09AC\u09C1\u09B2 \u0987\u09B8\u09B2\u09BE\u09AE",
+        "rating": 5,
+        "comment": "\u099B\u09AC\u09BF\u09B0 \u09B8\u09BE\u09A5\u09C7 \u09AA\u09CD\u09B0\u09CB\u09A1\u09BE\u0995\u09CD\u099F\u09C7\u09B0 \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF \u09B9\u09C1\u09AC\u09B9\u09C1 \u09AE\u09BF\u09B2\u09C7\u099B\u09C7, \u0985\u09B8\u09BE\u09A7\u09BE\u09B0\u09A3!",
+        "date": "2026-12-10"
+      }
+    ],
+    "stock": 54,
+    "sku": "ASBI-HOM-1074",
+    "barcode": "890123451074"
+  },
+  {
+    "id": "dress-blue-black-check-shirt-193",
+    "name": "Blue & Black Check Shirt",
+    "banglaName": "Blue & Black Check Shirt",
+    "category": "dress",
+    "categoryBangla": "\u09A1\u09CD\u09B0\u09C7\u09B8 \u0993 \u09AB\u09CD\u09AF\u09BE\u09B6\u09A8",
+    "isBestSeller": false,
+    "rating": 4.9,
+    "reviewsCount": 19,
+    "discountPercent": 15,
+    "image": "https://cdn.dummyjson.com/product-images/mens-shirts/blue-&-black-check-shirt/1.webp",
+    "gallery": [
+      "https://cdn.dummyjson.com/product-images/mens-shirts/blue-&-black-check-shirt/1.webp"
+    ],
+    "description": "The Blue & Black Check Shirt is a stylish and comfortable men's shirt featuring a classic check pattern. Made from high-quality fabric, it's suitable for both casual and semi-formal occasions.",
+    "benefits": [
+      "\u09E7\u09E6\u09E6% \u0985\u09B0\u09BF\u099C\u09BF\u09A8\u09BE\u09B2 \u0993 \u09AA\u09CD\u09B0\u09BF\u09AE\u09BF\u09DF\u09BE\u09AE \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF",
+      "\u09B8\u09BE\u09B0\u09BE \u09A6\u09C7\u09B6\u09C7 \u09A6\u09CD\u09B0\u09C1\u09A4 \u09B9\u09CB\u09AE \u09A1\u09C7\u09B2\u09BF\u09AD\u09BE\u09B0\u09BF",
+      "\u09ED \u09A6\u09BF\u09A8\u09C7\u09B0 \u09B0\u09BF\u099F\u09BE\u09B0\u09CD\u09A8 \u09B8\u09C1\u09AC\u09BF\u09A7\u09BE"
+    ],
+    "variants": [
+      {
+        "label": "M",
+        "price": 1350,
+        "originalPrice": 1590,
+        "stock": 40,
+        "sku": "ASBI-DRE-306-V1"
+      },
+      {
+        "label": "L",
+        "price": 1350,
+        "originalPrice": 1590,
+        "stock": 40,
+        "sku": "ASBI-DRE-306-V2"
+      },
+      {
+        "label": "XL",
+        "price": 1350,
+        "originalPrice": 1590,
+        "stock": 40,
+        "sku": "ASBI-DRE-306-V3"
+      }
+    ],
+    "reviews": [
+      {
+        "id": "rev-dress-blue-black-check-shirt-193-1",
+        "author": "\u09AE\u09BE\u09B9\u09AE\u09C1\u09A6 \u09B9\u09BE\u09B8\u09BE\u09A8",
+        "rating": 5,
+        "comment": "\u099B\u09AC\u09BF\u09B0 \u09B8\u09BE\u09A5\u09C7 \u09AA\u09CD\u09B0\u09CB\u09A1\u09BE\u0995\u09CD\u099F\u09C7\u09B0 \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF \u09B9\u09C1\u09AC\u09B9\u09C1 \u09AE\u09BF\u09B2\u09C7\u099B\u09C7, \u0985\u09B8\u09BE\u09A7\u09BE\u09B0\u09A3!",
+        "date": "2026-12-10"
+      }
+    ],
+    "stock": 30,
+    "sku": "ASBI-DRE-1075",
+    "barcode": "890123451075"
+  },
+  {
+    "id": "dress-gigabyte-aorus-men-tshir-194",
+    "name": "Gigabyte Aorus Men Tshirt",
+    "banglaName": "Gigabyte Aorus Men Tshirt",
+    "category": "dress",
+    "categoryBangla": "\u09A1\u09CD\u09B0\u09C7\u09B8 \u0993 \u09AB\u09CD\u09AF\u09BE\u09B6\u09A8",
+    "isBestSeller": true,
+    "rating": 4.6,
+    "reviewsCount": 20,
+    "discountPercent": 15,
+    "image": "https://cdn.dummyjson.com/product-images/mens-shirts/gigabyte-aorus-men-tshirt/1.webp",
+    "gallery": [
+      "https://cdn.dummyjson.com/product-images/mens-shirts/gigabyte-aorus-men-tshirt/1.webp"
+    ],
+    "description": "The Gigabyte Aorus Men Tshirt is a cool and casual shirt for gaming enthusiasts. With the Aorus logo and sleek design, it's perfect for expressing your gaming style.",
+    "benefits": [
+      "\u09E7\u09E6\u09E6% \u0985\u09B0\u09BF\u099C\u09BF\u09A8\u09BE\u09B2 \u0993 \u09AA\u09CD\u09B0\u09BF\u09AE\u09BF\u09DF\u09BE\u09AE \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF",
+      "\u09B8\u09BE\u09B0\u09BE \u09A6\u09C7\u09B6\u09C7 \u09A6\u09CD\u09B0\u09C1\u09A4 \u09B9\u09CB\u09AE \u09A1\u09C7\u09B2\u09BF\u09AD\u09BE\u09B0\u09BF",
+      "\u09ED \u09A6\u09BF\u09A8\u09C7\u09B0 \u09B0\u09BF\u099F\u09BE\u09B0\u09CD\u09A8 \u09B8\u09C1\u09AC\u09BF\u09A7\u09BE"
+    ],
+    "variants": [
+      {
+        "label": "M",
+        "price": 1120,
+        "originalPrice": 1320,
+        "stock": 41,
+        "sku": "ASBI-DRE-307-V1"
+      },
+      {
+        "label": "L",
+        "price": 1120,
+        "originalPrice": 1320,
+        "stock": 41,
+        "sku": "ASBI-DRE-307-V2"
+      },
+      {
+        "label": "XL",
+        "price": 1120,
+        "originalPrice": 1320,
+        "stock": 41,
+        "sku": "ASBI-DRE-307-V3"
+      }
+    ],
+    "reviews": [
+      {
+        "id": "rev-dress-gigabyte-aorus-men-tshir-194-1",
+        "author": "\u09B0\u09BE\u0995\u09BF\u09AC\u09C1\u09B2 \u0987\u09B8\u09B2\u09BE\u09AE",
+        "rating": 5,
+        "comment": "\u099B\u09AC\u09BF\u09B0 \u09B8\u09BE\u09A5\u09C7 \u09AA\u09CD\u09B0\u09CB\u09A1\u09BE\u0995\u09CD\u099F\u09C7\u09B0 \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF \u09B9\u09C1\u09AC\u09B9\u09C1 \u09AE\u09BF\u09B2\u09C7\u099B\u09C7, \u0985\u09B8\u09BE\u09A7\u09BE\u09B0\u09A3!",
+        "date": "2026-12-10"
+      }
+    ],
+    "stock": 31,
+    "sku": "ASBI-DRE-1076",
+    "barcode": "890123451076"
+  },
+  {
+    "id": "dress-man-plaid-shirt-195",
+    "name": "Man Plaid Shirt",
+    "banglaName": "Man Plaid Shirt",
+    "category": "dress",
+    "categoryBangla": "\u09A1\u09CD\u09B0\u09C7\u09B8 \u0993 \u09AB\u09CD\u09AF\u09BE\u09B6\u09A8",
+    "isBestSeller": false,
+    "rating": 4.7,
+    "reviewsCount": 21,
+    "discountPercent": 15,
+    "image": "https://cdn.dummyjson.com/product-images/mens-shirts/man-plaid-shirt/1.webp",
+    "gallery": [
+      "https://cdn.dummyjson.com/product-images/mens-shirts/man-plaid-shirt/1.webp"
+    ],
+    "description": "The Man Plaid Shirt is a timeless and versatile men's shirt with a classic plaid pattern. Its comfortable fit and casual style make it a wardrobe essential for various occasions.",
+    "benefits": [
+      "\u09E7\u09E6\u09E6% \u0985\u09B0\u09BF\u099C\u09BF\u09A8\u09BE\u09B2 \u0993 \u09AA\u09CD\u09B0\u09BF\u09AE\u09BF\u09DF\u09BE\u09AE \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF",
+      "\u09B8\u09BE\u09B0\u09BE \u09A6\u09C7\u09B6\u09C7 \u09A6\u09CD\u09B0\u09C1\u09A4 \u09B9\u09CB\u09AE \u09A1\u09C7\u09B2\u09BF\u09AD\u09BE\u09B0\u09BF",
+      "\u09ED \u09A6\u09BF\u09A8\u09C7\u09B0 \u09B0\u09BF\u099F\u09BE\u09B0\u09CD\u09A8 \u09B8\u09C1\u09AC\u09BF\u09A7\u09BE"
+    ],
+    "variants": [
+      {
+        "label": "M",
+        "price": 1570,
+        "originalPrice": 1850,
+        "stock": 42,
+        "sku": "ASBI-DRE-308-V1"
+      },
+      {
+        "label": "L",
+        "price": 1570,
+        "originalPrice": 1850,
+        "stock": 42,
+        "sku": "ASBI-DRE-308-V2"
+      },
+      {
+        "label": "XL",
+        "price": 1570,
+        "originalPrice": 1850,
+        "stock": 42,
+        "sku": "ASBI-DRE-308-V3"
+      }
+    ],
+    "reviews": [
+      {
+        "id": "rev-dress-man-plaid-shirt-195-1",
+        "author": "\u09AE\u09BE\u09B9\u09AE\u09C1\u09A6 \u09B9\u09BE\u09B8\u09BE\u09A8",
+        "rating": 5,
+        "comment": "\u099B\u09AC\u09BF\u09B0 \u09B8\u09BE\u09A5\u09C7 \u09AA\u09CD\u09B0\u09CB\u09A1\u09BE\u0995\u09CD\u099F\u09C7\u09B0 \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF \u09B9\u09C1\u09AC\u09B9\u09C1 \u09AE\u09BF\u09B2\u09C7\u099B\u09C7, \u0985\u09B8\u09BE\u09A7\u09BE\u09B0\u09A3!",
+        "date": "2026-12-10"
+      }
+    ],
+    "stock": 32,
+    "sku": "ASBI-DRE-1077",
+    "barcode": "890123451077"
+  },
+  {
+    "id": "dress-man-short-sleeve-shirt-196",
+    "name": "Man Short Sleeve Shirt",
+    "banglaName": "Man Short Sleeve Shirt",
+    "category": "dress",
+    "categoryBangla": "\u09A1\u09CD\u09B0\u09C7\u09B8 \u0993 \u09AB\u09CD\u09AF\u09BE\u09B6\u09A8",
+    "isBestSeller": false,
+    "rating": 4.8,
+    "reviewsCount": 22,
+    "discountPercent": 15,
+    "image": "https://cdn.dummyjson.com/product-images/mens-shirts/man-short-sleeve-shirt/1.webp",
+    "gallery": [
+      "https://cdn.dummyjson.com/product-images/mens-shirts/man-short-sleeve-shirt/1.webp"
+    ],
+    "description": "The Man Short Sleeve Shirt is a breezy and stylish option for warm days. With a comfortable fit and short sleeves, it's perfect for a laid-back yet polished look.",
+    "benefits": [
+      "\u09E7\u09E6\u09E6% \u0985\u09B0\u09BF\u099C\u09BF\u09A8\u09BE\u09B2 \u0993 \u09AA\u09CD\u09B0\u09BF\u09AE\u09BF\u09DF\u09BE\u09AE \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF",
+      "\u09B8\u09BE\u09B0\u09BE \u09A6\u09C7\u09B6\u09C7 \u09A6\u09CD\u09B0\u09C1\u09A4 \u09B9\u09CB\u09AE \u09A1\u09C7\u09B2\u09BF\u09AD\u09BE\u09B0\u09BF",
+      "\u09ED \u09A6\u09BF\u09A8\u09C7\u09B0 \u09B0\u09BF\u099F\u09BE\u09B0\u09CD\u09A8 \u09B8\u09C1\u09AC\u09BF\u09A7\u09BE"
+    ],
+    "variants": [
+      {
+        "label": "M",
+        "price": 900,
+        "originalPrice": 1060,
+        "stock": 43,
+        "sku": "ASBI-DRE-309-V1"
+      },
+      {
+        "label": "L",
+        "price": 900,
+        "originalPrice": 1060,
+        "stock": 43,
+        "sku": "ASBI-DRE-309-V2"
+      },
+      {
+        "label": "XL",
+        "price": 900,
+        "originalPrice": 1060,
+        "stock": 43,
+        "sku": "ASBI-DRE-309-V3"
+      }
+    ],
+    "reviews": [
+      {
+        "id": "rev-dress-man-short-sleeve-shirt-196-1",
+        "author": "\u09B0\u09BE\u0995\u09BF\u09AC\u09C1\u09B2 \u0987\u09B8\u09B2\u09BE\u09AE",
+        "rating": 5,
+        "comment": "\u099B\u09AC\u09BF\u09B0 \u09B8\u09BE\u09A5\u09C7 \u09AA\u09CD\u09B0\u09CB\u09A1\u09BE\u0995\u09CD\u099F\u09C7\u09B0 \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF \u09B9\u09C1\u09AC\u09B9\u09C1 \u09AE\u09BF\u09B2\u09C7\u099B\u09C7, \u0985\u09B8\u09BE\u09A7\u09BE\u09B0\u09A3!",
+        "date": "2026-12-10"
+      }
+    ],
+    "stock": 33,
+    "sku": "ASBI-DRE-1078",
+    "barcode": "890123451078"
+  },
+  {
+    "id": "dress-men-check-shirt-197",
+    "name": "Men Check Shirt",
+    "banglaName": "Men Check Shirt",
+    "category": "dress",
+    "categoryBangla": "\u09A1\u09CD\u09B0\u09C7\u09B8 \u0993 \u09AB\u09CD\u09AF\u09BE\u09B6\u09A8",
+    "isBestSeller": false,
+    "rating": 4.9,
+    "reviewsCount": 23,
+    "discountPercent": 15,
+    "image": "https://cdn.dummyjson.com/product-images/mens-shirts/men-check-shirt/1.webp",
+    "gallery": [
+      "https://cdn.dummyjson.com/product-images/mens-shirts/men-check-shirt/1.webp"
+    ],
+    "description": "The Men Check Shirt is a classic and versatile shirt featuring a stylish check pattern. Suitable for various occasions, it adds a smart and polished touch to your wardrobe.",
+    "benefits": [
+      "\u09E7\u09E6\u09E6% \u0985\u09B0\u09BF\u099C\u09BF\u09A8\u09BE\u09B2 \u0993 \u09AA\u09CD\u09B0\u09BF\u09AE\u09BF\u09DF\u09BE\u09AE \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF",
+      "\u09B8\u09BE\u09B0\u09BE \u09A6\u09C7\u09B6\u09C7 \u09A6\u09CD\u09B0\u09C1\u09A4 \u09B9\u09CB\u09AE \u09A1\u09C7\u09B2\u09BF\u09AD\u09BE\u09B0\u09BF",
+      "\u09ED \u09A6\u09BF\u09A8\u09C7\u09B0 \u09B0\u09BF\u099F\u09BE\u09B0\u09CD\u09A8 \u09B8\u09C1\u09AC\u09BF\u09A7\u09BE"
+    ],
+    "variants": [
+      {
+        "label": "M",
+        "price": 1260,
+        "originalPrice": 1490,
+        "stock": 44,
+        "sku": "ASBI-DRE-310-V1"
+      },
+      {
+        "label": "L",
+        "price": 1260,
+        "originalPrice": 1490,
+        "stock": 44,
+        "sku": "ASBI-DRE-310-V2"
+      },
+      {
+        "label": "XL",
+        "price": 1260,
+        "originalPrice": 1490,
+        "stock": 44,
+        "sku": "ASBI-DRE-310-V3"
+      }
+    ],
+    "reviews": [
+      {
+        "id": "rev-dress-men-check-shirt-197-1",
+        "author": "\u09AE\u09BE\u09B9\u09AE\u09C1\u09A6 \u09B9\u09BE\u09B8\u09BE\u09A8",
+        "rating": 5,
+        "comment": "\u099B\u09AC\u09BF\u09B0 \u09B8\u09BE\u09A5\u09C7 \u09AA\u09CD\u09B0\u09CB\u09A1\u09BE\u0995\u09CD\u099F\u09C7\u09B0 \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF \u09B9\u09C1\u09AC\u09B9\u09C1 \u09AE\u09BF\u09B2\u09C7\u099B\u09C7, \u0985\u09B8\u09BE\u09A7\u09BE\u09B0\u09A3!",
+        "date": "2026-12-10"
+      }
+    ],
+    "stock": 34,
+    "sku": "ASBI-DRE-1079",
+    "barcode": "890123451079"
+  },
+  {
+    "id": "dress-nike-air-jordan-1-red-an-198",
+    "name": "Nike Air Jordan 1 Red And Black",
+    "banglaName": "Nike Air Jordan 1 Red And Black",
+    "category": "dress",
+    "categoryBangla": "\u09A1\u09CD\u09B0\u09C7\u09B8 \u0993 \u09AB\u09CD\u09AF\u09BE\u09B6\u09A8",
+    "isBestSeller": true,
+    "rating": 4.6,
+    "reviewsCount": 24,
+    "discountPercent": 15,
+    "image": "https://cdn.dummyjson.com/product-images/mens-shoes/nike-air-jordan-1-red-and-black/1.webp",
+    "gallery": [
+      "https://cdn.dummyjson.com/product-images/mens-shoes/nike-air-jordan-1-red-and-black/1.webp"
+    ],
+    "description": "The Nike Air Jordan 1 in Red and Black is an iconic basketball sneaker known for its stylish design and high-performance features, making it a favorite among sneaker enthusiasts and athletes.",
+    "benefits": [
+      "\u09E7\u09E6\u09E6% \u0985\u09B0\u09BF\u099C\u09BF\u09A8\u09BE\u09B2 \u0993 \u09AA\u09CD\u09B0\u09BF\u09AE\u09BF\u09DF\u09BE\u09AE \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF",
+      "\u09B8\u09BE\u09B0\u09BE \u09A6\u09C7\u09B6\u09C7 \u09A6\u09CD\u09B0\u09C1\u09A4 \u09B9\u09CB\u09AE \u09A1\u09C7\u09B2\u09BF\u09AD\u09BE\u09B0\u09BF",
+      "\u09ED \u09A6\u09BF\u09A8\u09C7\u09B0 \u09B0\u09BF\u099F\u09BE\u09B0\u09CD\u09A8 \u09B8\u09C1\u09AC\u09BF\u09A7\u09BE"
+    ],
+    "variants": [
+      {
+        "label": "41",
+        "price": 6750,
+        "originalPrice": 7960,
+        "stock": 25,
+        "sku": "ASBI-DRE-311-V1"
+      },
+      {
+        "label": "42",
+        "price": 6750,
+        "originalPrice": 7960,
+        "stock": 25,
+        "sku": "ASBI-DRE-311-V2"
+      },
+      {
+        "label": "43",
+        "price": 6750,
+        "originalPrice": 7960,
+        "stock": 25,
+        "sku": "ASBI-DRE-311-V3"
+      }
+    ],
+    "reviews": [
+      {
+        "id": "rev-dress-nike-air-jordan-1-red-an-198-1",
+        "author": "\u09B0\u09BE\u0995\u09BF\u09AC\u09C1\u09B2 \u0987\u09B8\u09B2\u09BE\u09AE",
+        "rating": 5,
+        "comment": "\u099B\u09AC\u09BF\u09B0 \u09B8\u09BE\u09A5\u09C7 \u09AA\u09CD\u09B0\u09CB\u09A1\u09BE\u0995\u09CD\u099F\u09C7\u09B0 \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF \u09B9\u09C1\u09AC\u09B9\u09C1 \u09AE\u09BF\u09B2\u09C7\u099B\u09C7, \u0985\u09B8\u09BE\u09A7\u09BE\u09B0\u09A3!",
+        "date": "2026-12-10"
+      }
+    ],
+    "stock": 35,
+    "sku": "ASBI-DRE-1080",
+    "barcode": "890123451080"
+  },
+  {
+    "id": "dress-nike-baseball-cleats-199",
+    "name": "Nike Baseball Cleats",
+    "banglaName": "Nike Baseball Cleats",
+    "category": "dress",
+    "categoryBangla": "\u09A1\u09CD\u09B0\u09C7\u09B8 \u0993 \u09AB\u09CD\u09AF\u09BE\u09B6\u09A8",
+    "isBestSeller": false,
+    "rating": 4.7,
+    "reviewsCount": 25,
+    "discountPercent": 15,
+    "image": "https://cdn.dummyjson.com/product-images/mens-shoes/nike-baseball-cleats/1.webp",
+    "gallery": [
+      "https://cdn.dummyjson.com/product-images/mens-shoes/nike-baseball-cleats/1.webp"
+    ],
+    "description": "Nike Baseball Cleats are designed for maximum traction and performance on the baseball field. They provide stability and support for players during games and practices.",
+    "benefits": [
+      "\u09E7\u09E6\u09E6% \u0985\u09B0\u09BF\u099C\u09BF\u09A8\u09BE\u09B2 \u0993 \u09AA\u09CD\u09B0\u09BF\u09AE\u09BF\u09DF\u09BE\u09AE \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF",
+      "\u09B8\u09BE\u09B0\u09BE \u09A6\u09C7\u09B6\u09C7 \u09A6\u09CD\u09B0\u09C1\u09A4 \u09B9\u09CB\u09AE \u09A1\u09C7\u09B2\u09BF\u09AD\u09BE\u09B0\u09BF",
+      "\u09ED \u09A6\u09BF\u09A8\u09C7\u09B0 \u09B0\u09BF\u099F\u09BE\u09B0\u09CD\u09A8 \u09B8\u09C1\u09AC\u09BF\u09A7\u09BE"
+    ],
+    "variants": [
+      {
+        "label": "41",
+        "price": 3600,
+        "originalPrice": 4250,
+        "stock": 26,
+        "sku": "ASBI-DRE-312-V1"
+      },
+      {
+        "label": "42",
+        "price": 3600,
+        "originalPrice": 4250,
+        "stock": 26,
+        "sku": "ASBI-DRE-312-V2"
+      },
+      {
+        "label": "43",
+        "price": 3600,
+        "originalPrice": 4250,
+        "stock": 26,
+        "sku": "ASBI-DRE-312-V3"
+      }
+    ],
+    "reviews": [
+      {
+        "id": "rev-dress-nike-baseball-cleats-199-1",
+        "author": "\u09AE\u09BE\u09B9\u09AE\u09C1\u09A6 \u09B9\u09BE\u09B8\u09BE\u09A8",
+        "rating": 5,
+        "comment": "\u099B\u09AC\u09BF\u09B0 \u09B8\u09BE\u09A5\u09C7 \u09AA\u09CD\u09B0\u09CB\u09A1\u09BE\u0995\u09CD\u099F\u09C7\u09B0 \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF \u09B9\u09C1\u09AC\u09B9\u09C1 \u09AE\u09BF\u09B2\u09C7\u099B\u09C7, \u0985\u09B8\u09BE\u09A7\u09BE\u09B0\u09A3!",
+        "date": "2026-12-10"
+      }
+    ],
+    "stock": 36,
+    "sku": "ASBI-DRE-1081",
+    "barcode": "890123451081"
+  },
+  {
+    "id": "dress-puma-future-rider-traine-200",
+    "name": "Puma Future Rider Trainers",
+    "banglaName": "Puma Future Rider Trainers",
+    "category": "dress",
+    "categoryBangla": "\u09A1\u09CD\u09B0\u09C7\u09B8 \u0993 \u09AB\u09CD\u09AF\u09BE\u09B6\u09A8",
+    "isBestSeller": false,
+    "rating": 4.8,
+    "reviewsCount": 26,
+    "discountPercent": 15,
+    "image": "https://cdn.dummyjson.com/product-images/mens-shoes/puma-future-rider-trainers/1.webp",
+    "gallery": [
+      "https://cdn.dummyjson.com/product-images/mens-shoes/puma-future-rider-trainers/1.webp"
+    ],
+    "description": "The Puma Future Rider Trainers offer a blend of retro style and modern comfort. Perfect for casual wear, these trainers provide a fashionable and comfortable option for everyday use.",
+    "benefits": [
+      "\u09E7\u09E6\u09E6% \u0985\u09B0\u09BF\u099C\u09BF\u09A8\u09BE\u09B2 \u0993 \u09AA\u09CD\u09B0\u09BF\u09AE\u09BF\u09DF\u09BE\u09AE \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF",
+      "\u09B8\u09BE\u09B0\u09BE \u09A6\u09C7\u09B6\u09C7 \u09A6\u09CD\u09B0\u09C1\u09A4 \u09B9\u09CB\u09AE \u09A1\u09C7\u09B2\u09BF\u09AD\u09BE\u09B0\u09BF",
+      "\u09ED \u09A6\u09BF\u09A8\u09C7\u09B0 \u09B0\u09BF\u099F\u09BE\u09B0\u09CD\u09A8 \u09B8\u09C1\u09AC\u09BF\u09A7\u09BE"
+    ],
+    "variants": [
+      {
+        "label": "41",
+        "price": 4050,
+        "originalPrice": 4780,
+        "stock": 27,
+        "sku": "ASBI-DRE-313-V1"
+      },
+      {
+        "label": "42",
+        "price": 4050,
+        "originalPrice": 4780,
+        "stock": 27,
+        "sku": "ASBI-DRE-313-V2"
+      },
+      {
+        "label": "43",
+        "price": 4050,
+        "originalPrice": 4780,
+        "stock": 27,
+        "sku": "ASBI-DRE-313-V3"
+      }
+    ],
+    "reviews": [
+      {
+        "id": "rev-dress-puma-future-rider-traine-200-1",
+        "author": "\u09B0\u09BE\u0995\u09BF\u09AC\u09C1\u09B2 \u0987\u09B8\u09B2\u09BE\u09AE",
+        "rating": 5,
+        "comment": "\u099B\u09AC\u09BF\u09B0 \u09B8\u09BE\u09A5\u09C7 \u09AA\u09CD\u09B0\u09CB\u09A1\u09BE\u0995\u09CD\u099F\u09C7\u09B0 \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF \u09B9\u09C1\u09AC\u09B9\u09C1 \u09AE\u09BF\u09B2\u09C7\u099B\u09C7, \u0985\u09B8\u09BE\u09A7\u09BE\u09B0\u09A3!",
+        "date": "2026-12-10"
+      }
+    ],
+    "stock": 37,
+    "sku": "ASBI-DRE-1082",
+    "barcode": "890123451082"
+  },
+  {
+    "id": "dress-sports-sneakers-off-whit-201",
+    "name": "Sports Sneakers Off White & Red",
+    "banglaName": "Sports Sneakers Off White & Red",
+    "category": "dress",
+    "categoryBangla": "\u09A1\u09CD\u09B0\u09C7\u09B8 \u0993 \u09AB\u09CD\u09AF\u09BE\u09B6\u09A8",
+    "isBestSeller": false,
+    "rating": 4.9,
+    "reviewsCount": 27,
+    "discountPercent": 15,
+    "image": "https://cdn.dummyjson.com/product-images/mens-shoes/sports-sneakers-off-white-&-red/1.webp",
+    "gallery": [
+      "https://cdn.dummyjson.com/product-images/mens-shoes/sports-sneakers-off-white-&-red/1.webp"
+    ],
+    "description": "The Sports Sneakers in Off White and Red combine style and functionality, making them a fashionable choice for sports enthusiasts. The red and off-white color combination adds a bold and energetic touch.",
+    "benefits": [
+      "\u09E7\u09E6\u09E6% \u0985\u09B0\u09BF\u099C\u09BF\u09A8\u09BE\u09B2 \u0993 \u09AA\u09CD\u09B0\u09BF\u09AE\u09BF\u09DF\u09BE\u09AE \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF",
+      "\u09B8\u09BE\u09B0\u09BE \u09A6\u09C7\u09B6\u09C7 \u09A6\u09CD\u09B0\u09C1\u09A4 \u09B9\u09CB\u09AE \u09A1\u09C7\u09B2\u09BF\u09AD\u09BE\u09B0\u09BF",
+      "\u09ED \u09A6\u09BF\u09A8\u09C7\u09B0 \u09B0\u09BF\u099F\u09BE\u09B0\u09CD\u09A8 \u09B8\u09C1\u09AC\u09BF\u09A7\u09BE"
+    ],
+    "variants": [
+      {
+        "label": "41",
+        "price": 5400,
+        "originalPrice": 6370,
+        "stock": 28,
+        "sku": "ASBI-DRE-314-V1"
+      },
+      {
+        "label": "42",
+        "price": 5400,
+        "originalPrice": 6370,
+        "stock": 28,
+        "sku": "ASBI-DRE-314-V2"
+      },
+      {
+        "label": "43",
+        "price": 5400,
+        "originalPrice": 6370,
+        "stock": 28,
+        "sku": "ASBI-DRE-314-V3"
+      }
+    ],
+    "reviews": [
+      {
+        "id": "rev-dress-sports-sneakers-off-whit-201-1",
+        "author": "\u09AE\u09BE\u09B9\u09AE\u09C1\u09A6 \u09B9\u09BE\u09B8\u09BE\u09A8",
+        "rating": 5,
+        "comment": "\u099B\u09AC\u09BF\u09B0 \u09B8\u09BE\u09A5\u09C7 \u09AA\u09CD\u09B0\u09CB\u09A1\u09BE\u0995\u09CD\u099F\u09C7\u09B0 \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF \u09B9\u09C1\u09AC\u09B9\u09C1 \u09AE\u09BF\u09B2\u09C7\u099B\u09C7, \u0985\u09B8\u09BE\u09A7\u09BE\u09B0\u09A3!",
+        "date": "2026-12-10"
+      }
+    ],
+    "stock": 38,
+    "sku": "ASBI-DRE-1083",
+    "barcode": "890123451083"
+  },
+  {
+    "id": "dress-sports-sneakers-off-whit-202",
+    "name": "Sports Sneakers Off White Red",
+    "banglaName": "Sports Sneakers Off White Red",
+    "category": "dress",
+    "categoryBangla": "\u09A1\u09CD\u09B0\u09C7\u09B8 \u0993 \u09AB\u09CD\u09AF\u09BE\u09B6\u09A8",
+    "isBestSeller": true,
+    "rating": 4.6,
+    "reviewsCount": 28,
+    "discountPercent": 15,
+    "image": "https://cdn.dummyjson.com/product-images/mens-shoes/sports-sneakers-off-white-red/1.webp",
+    "gallery": [
+      "https://cdn.dummyjson.com/product-images/mens-shoes/sports-sneakers-off-white-red/1.webp"
+    ],
+    "description": "Another variant of the Sports Sneakers in Off White Red, featuring a unique design. These sneakers offer style and comfort for casual occasions.",
+    "benefits": [
+      "\u09E7\u09E6\u09E6% \u0985\u09B0\u09BF\u099C\u09BF\u09A8\u09BE\u09B2 \u0993 \u09AA\u09CD\u09B0\u09BF\u09AE\u09BF\u09DF\u09BE\u09AE \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF",
+      "\u09B8\u09BE\u09B0\u09BE \u09A6\u09C7\u09B6\u09C7 \u09A6\u09CD\u09B0\u09C1\u09A4 \u09B9\u09CB\u09AE \u09A1\u09C7\u09B2\u09BF\u09AD\u09BE\u09B0\u09BF",
+      "\u09ED \u09A6\u09BF\u09A8\u09C7\u09B0 \u09B0\u09BF\u099F\u09BE\u09B0\u09CD\u09A8 \u09B8\u09C1\u09AC\u09BF\u09A7\u09BE"
+    ],
+    "variants": [
+      {
+        "label": "41",
+        "price": 4950,
+        "originalPrice": 5840,
+        "stock": 29,
+        "sku": "ASBI-DRE-315-V1"
+      },
+      {
+        "label": "42",
+        "price": 4950,
+        "originalPrice": 5840,
+        "stock": 29,
+        "sku": "ASBI-DRE-315-V2"
+      },
+      {
+        "label": "43",
+        "price": 4950,
+        "originalPrice": 5840,
+        "stock": 29,
+        "sku": "ASBI-DRE-315-V3"
+      }
+    ],
+    "reviews": [
+      {
+        "id": "rev-dress-sports-sneakers-off-whit-202-1",
+        "author": "\u09B0\u09BE\u0995\u09BF\u09AC\u09C1\u09B2 \u0987\u09B8\u09B2\u09BE\u09AE",
+        "rating": 5,
+        "comment": "\u099B\u09AC\u09BF\u09B0 \u09B8\u09BE\u09A5\u09C7 \u09AA\u09CD\u09B0\u09CB\u09A1\u09BE\u0995\u09CD\u099F\u09C7\u09B0 \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF \u09B9\u09C1\u09AC\u09B9\u09C1 \u09AE\u09BF\u09B2\u09C7\u099B\u09C7, \u0985\u09B8\u09BE\u09A7\u09BE\u09B0\u09A3!",
+        "date": "2026-12-10"
+      }
+    ],
+    "stock": 39,
+    "sku": "ASBI-DRE-1084",
+    "barcode": "890123451084"
+  },
+  {
+    "id": "accessories-brown-leather-belt-watch-203",
+    "name": "Brown Leather Belt Watch",
+    "banglaName": "Brown Leather Belt Watch",
+    "category": "accessories",
+    "categoryBangla": "\u0998\u09DC\u09BF \u0993 \u09AC\u09CD\u09AF\u09BE\u0997",
+    "isBestSeller": false,
+    "rating": 4.7,
+    "reviewsCount": 29,
+    "discountPercent": 15,
+    "image": "https://cdn.dummyjson.com/product-images/mens-watches/brown-leather-belt-watch/1.webp",
+    "gallery": [
+      "https://cdn.dummyjson.com/product-images/mens-watches/brown-leather-belt-watch/1.webp"
+    ],
+    "description": "The Brown Leather Belt Watch is a stylish timepiece with a classic design. Featuring a genuine leather strap and a sleek dial, it adds a touch of sophistication to your look.",
+    "benefits": [
+      "\u09E7\u09E6\u09E6% \u0985\u09B0\u09BF\u099C\u09BF\u09A8\u09BE\u09B2 \u0993 \u09AA\u09CD\u09B0\u09BF\u09AE\u09BF\u09DF\u09BE\u09AE \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF",
+      "\u09B8\u09BE\u09B0\u09BE \u09A6\u09C7\u09B6\u09C7 \u09A6\u09CD\u09B0\u09C1\u09A4 \u09B9\u09CB\u09AE \u09A1\u09C7\u09B2\u09BF\u09AD\u09BE\u09B0\u09BF",
+      "\u09ED \u09A6\u09BF\u09A8\u09C7\u09B0 \u09B0\u09BF\u099F\u09BE\u09B0\u09CD\u09A8 \u09B8\u09C1\u09AC\u09BF\u09A7\u09BE"
+    ],
+    "variants": [
+      {
+        "label": "\u09B8\u09CD\u099F\u09CD\u09AF\u09BE\u09A8\u09CD\u09A1\u09BE\u09B0\u09CD\u09A1",
+        "price": 4050,
+        "originalPrice": 4780,
+        "stock": 30,
+        "sku": "ASBI-ACC-316-V1"
+      }
+    ],
+    "reviews": [
+      {
+        "id": "rev-accessories-brown-leather-belt-watch-203-1",
+        "author": "\u09AE\u09BE\u09B9\u09AE\u09C1\u09A6 \u09B9\u09BE\u09B8\u09BE\u09A8",
+        "rating": 5,
+        "comment": "\u099B\u09AC\u09BF\u09B0 \u09B8\u09BE\u09A5\u09C7 \u09AA\u09CD\u09B0\u09CB\u09A1\u09BE\u0995\u09CD\u099F\u09C7\u09B0 \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF \u09B9\u09C1\u09AC\u09B9\u09C1 \u09AE\u09BF\u09B2\u09C7\u099B\u09C7, \u0985\u09B8\u09BE\u09A7\u09BE\u09B0\u09A3!",
+        "date": "2026-12-10"
+      }
+    ],
+    "stock": 40,
+    "sku": "ASBI-ACC-1085",
+    "barcode": "890123451085"
+  },
+  {
+    "id": "accessories-longines-master-collecti-204",
+    "name": "Longines Master Collection",
+    "banglaName": "Longines Master Collection",
+    "category": "accessories",
+    "categoryBangla": "\u0998\u09DC\u09BF \u0993 \u09AC\u09CD\u09AF\u09BE\u0997",
+    "isBestSeller": false,
+    "rating": 4.8,
+    "reviewsCount": 30,
+    "discountPercent": 15,
+    "image": "https://cdn.dummyjson.com/product-images/mens-watches/longines-master-collection/1.webp",
+    "gallery": [
+      "https://cdn.dummyjson.com/product-images/mens-watches/longines-master-collection/1.webp"
+    ],
+    "description": "The Longines Master Collection is an elegant and refined watch known for its precision and craftsmanship. With a timeless design, it's a symbol of luxury and sophistication.",
+    "benefits": [
+      "\u09E7\u09E6\u09E6% \u0985\u09B0\u09BF\u099C\u09BF\u09A8\u09BE\u09B2 \u0993 \u09AA\u09CD\u09B0\u09BF\u09AE\u09BF\u09DF\u09BE\u09AE \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF",
+      "\u09B8\u09BE\u09B0\u09BE \u09A6\u09C7\u09B6\u09C7 \u09A6\u09CD\u09B0\u09C1\u09A4 \u09B9\u09CB\u09AE \u09A1\u09C7\u09B2\u09BF\u09AD\u09BE\u09B0\u09BF",
+      "\u09ED \u09A6\u09BF\u09A8\u09C7\u09B0 \u09B0\u09BF\u099F\u09BE\u09B0\u09CD\u09A8 \u09B8\u09C1\u09AC\u09BF\u09A7\u09BE"
+    ],
+    "variants": [
+      {
+        "label": "\u09B8\u09CD\u099F\u09CD\u09AF\u09BE\u09A8\u09CD\u09A1\u09BE\u09B0\u09CD\u09A1",
+        "price": 3350,
+        "originalPrice": 3950,
+        "stock": 31,
+        "sku": "ASBI-ACC-317-V1"
+      }
+    ],
+    "reviews": [
+      {
+        "id": "rev-accessories-longines-master-collecti-204-1",
+        "author": "\u09B0\u09BE\u0995\u09BF\u09AC\u09C1\u09B2 \u0987\u09B8\u09B2\u09BE\u09AE",
+        "rating": 5,
+        "comment": "\u099B\u09AC\u09BF\u09B0 \u09B8\u09BE\u09A5\u09C7 \u09AA\u09CD\u09B0\u09CB\u09A1\u09BE\u0995\u09CD\u099F\u09C7\u09B0 \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF \u09B9\u09C1\u09AC\u09B9\u09C1 \u09AE\u09BF\u09B2\u09C7\u099B\u09C7, \u0985\u09B8\u09BE\u09A7\u09BE\u09B0\u09A3!",
+        "date": "2026-12-10"
+      }
+    ],
+    "stock": 41,
+    "sku": "ASBI-ACC-1086",
+    "barcode": "890123451086"
+  },
+  {
+    "id": "accessories-rolex-cellini-date-black-205",
+    "name": "Rolex Cellini Date Black Dial",
+    "banglaName": "Rolex Cellini Date Black Dial",
+    "category": "accessories",
+    "categoryBangla": "\u0998\u09DC\u09BF \u0993 \u09AC\u09CD\u09AF\u09BE\u0997",
+    "isBestSeller": false,
+    "rating": 4.9,
+    "reviewsCount": 31,
+    "discountPercent": 15,
+    "image": "https://cdn.dummyjson.com/product-images/mens-watches/rolex-cellini-date-black-dial/1.webp",
+    "gallery": [
+      "https://cdn.dummyjson.com/product-images/mens-watches/rolex-cellini-date-black-dial/1.webp"
+    ],
+    "description": "The Rolex Cellini Date with Black Dial is a classic and prestigious watch. With a black dial and date complication, it exudes sophistication and is a symbol of Rolex's heritage.",
+    "benefits": [
+      "\u09E7\u09E6\u09E6% \u0985\u09B0\u09BF\u099C\u09BF\u09A8\u09BE\u09B2 \u0993 \u09AA\u09CD\u09B0\u09BF\u09AE\u09BF\u09DF\u09BE\u09AE \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF",
+      "\u09B8\u09BE\u09B0\u09BE \u09A6\u09C7\u09B6\u09C7 \u09A6\u09CD\u09B0\u09C1\u09A4 \u09B9\u09CB\u09AE \u09A1\u09C7\u09B2\u09BF\u09AD\u09BE\u09B0\u09BF",
+      "\u09ED \u09A6\u09BF\u09A8\u09C7\u09B0 \u09B0\u09BF\u099F\u09BE\u09B0\u09CD\u09A8 \u09B8\u09C1\u09AC\u09BF\u09A7\u09BE"
+    ],
+    "variants": [
+      {
+        "label": "\u09B8\u09CD\u099F\u09CD\u09AF\u09BE\u09A8\u09CD\u09A1\u09BE\u09B0\u09CD\u09A1",
+        "price": 3350,
+        "originalPrice": 3950,
+        "stock": 32,
+        "sku": "ASBI-ACC-318-V1"
+      }
+    ],
+    "reviews": [
+      {
+        "id": "rev-accessories-rolex-cellini-date-black-205-1",
+        "author": "\u09AE\u09BE\u09B9\u09AE\u09C1\u09A6 \u09B9\u09BE\u09B8\u09BE\u09A8",
+        "rating": 5,
+        "comment": "\u099B\u09AC\u09BF\u09B0 \u09B8\u09BE\u09A5\u09C7 \u09AA\u09CD\u09B0\u09CB\u09A1\u09BE\u0995\u09CD\u099F\u09C7\u09B0 \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF \u09B9\u09C1\u09AC\u09B9\u09C1 \u09AE\u09BF\u09B2\u09C7\u099B\u09C7, \u0985\u09B8\u09BE\u09A7\u09BE\u09B0\u09A3!",
+        "date": "2026-12-10"
+      }
+    ],
+    "stock": 42,
+    "sku": "ASBI-ACC-1087",
+    "barcode": "890123451087"
+  },
+  {
+    "id": "accessories-rolex-cellini-moonphase-206",
+    "name": "Rolex Cellini Moonphase",
+    "banglaName": "Rolex Cellini Moonphase",
+    "category": "accessories",
+    "categoryBangla": "\u0998\u09DC\u09BF \u0993 \u09AC\u09CD\u09AF\u09BE\u0997",
+    "isBestSeller": true,
+    "rating": 4.6,
+    "reviewsCount": 32,
+    "discountPercent": 15,
+    "image": "https://cdn.dummyjson.com/product-images/mens-watches/rolex-cellini-moonphase/1.webp",
+    "gallery": [
+      "https://cdn.dummyjson.com/product-images/mens-watches/rolex-cellini-moonphase/1.webp"
+    ],
+    "description": "The Rolex Cellini Moonphase is a masterpiece of horology, featuring a moon phase complication and exquisite design. It reflects Rolex's commitment to precision and elegance.",
+    "benefits": [
+      "\u09E7\u09E6\u09E6% \u0985\u09B0\u09BF\u099C\u09BF\u09A8\u09BE\u09B2 \u0993 \u09AA\u09CD\u09B0\u09BF\u09AE\u09BF\u09DF\u09BE\u09AE \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF",
+      "\u09B8\u09BE\u09B0\u09BE \u09A6\u09C7\u09B6\u09C7 \u09A6\u09CD\u09B0\u09C1\u09A4 \u09B9\u09CB\u09AE \u09A1\u09C7\u09B2\u09BF\u09AD\u09BE\u09B0\u09BF",
+      "\u09ED \u09A6\u09BF\u09A8\u09C7\u09B0 \u09B0\u09BF\u099F\u09BE\u09B0\u09CD\u09A8 \u09B8\u09C1\u09AC\u09BF\u09A7\u09BE"
+    ],
+    "variants": [
+      {
+        "label": "\u09B8\u09CD\u099F\u09CD\u09AF\u09BE\u09A8\u09CD\u09A1\u09BE\u09B0\u09CD\u09A1",
+        "price": 3350,
+        "originalPrice": 3950,
+        "stock": 33,
+        "sku": "ASBI-ACC-319-V1"
+      }
+    ],
+    "reviews": [
+      {
+        "id": "rev-accessories-rolex-cellini-moonphase-206-1",
+        "author": "\u09B0\u09BE\u0995\u09BF\u09AC\u09C1\u09B2 \u0987\u09B8\u09B2\u09BE\u09AE",
+        "rating": 5,
+        "comment": "\u099B\u09AC\u09BF\u09B0 \u09B8\u09BE\u09A5\u09C7 \u09AA\u09CD\u09B0\u09CB\u09A1\u09BE\u0995\u09CD\u099F\u09C7\u09B0 \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF \u09B9\u09C1\u09AC\u09B9\u09C1 \u09AE\u09BF\u09B2\u09C7\u099B\u09C7, \u0985\u09B8\u09BE\u09A7\u09BE\u09B0\u09A3!",
+        "date": "2026-12-10"
+      }
+    ],
+    "stock": 43,
+    "sku": "ASBI-ACC-1088",
+    "barcode": "890123451088"
+  },
+  {
+    "id": "accessories-rolex-datejust-207",
+    "name": "Rolex Datejust",
+    "banglaName": "Rolex Datejust",
+    "category": "accessories",
+    "categoryBangla": "\u0998\u09DC\u09BF \u0993 \u09AC\u09CD\u09AF\u09BE\u0997",
+    "isBestSeller": false,
+    "rating": 4.7,
+    "reviewsCount": 33,
+    "discountPercent": 15,
+    "image": "https://cdn.dummyjson.com/product-images/mens-watches/rolex-datejust/1.webp",
+    "gallery": [
+      "https://cdn.dummyjson.com/product-images/mens-watches/rolex-datejust/1.webp"
+    ],
+    "description": "The Rolex Datejust is an iconic and versatile timepiece with a date window. Known for its timeless design and reliability, it's a symbol of Rolex's watchmaking excellence.",
+    "benefits": [
+      "\u09E7\u09E6\u09E6% \u0985\u09B0\u09BF\u099C\u09BF\u09A8\u09BE\u09B2 \u0993 \u09AA\u09CD\u09B0\u09BF\u09AE\u09BF\u09DF\u09BE\u09AE \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF",
+      "\u09B8\u09BE\u09B0\u09BE \u09A6\u09C7\u09B6\u09C7 \u09A6\u09CD\u09B0\u09C1\u09A4 \u09B9\u09CB\u09AE \u09A1\u09C7\u09B2\u09BF\u09AD\u09BE\u09B0\u09BF",
+      "\u09ED \u09A6\u09BF\u09A8\u09C7\u09B0 \u09B0\u09BF\u099F\u09BE\u09B0\u09CD\u09A8 \u09B8\u09C1\u09AC\u09BF\u09A7\u09BE"
+    ],
+    "variants": [
+      {
+        "label": "\u09B8\u09CD\u099F\u09CD\u09AF\u09BE\u09A8\u09CD\u09A1\u09BE\u09B0\u09CD\u09A1",
+        "price": 3350,
+        "originalPrice": 3950,
+        "stock": 34,
+        "sku": "ASBI-ACC-320-V1"
+      }
+    ],
+    "reviews": [
+      {
+        "id": "rev-accessories-rolex-datejust-207-1",
+        "author": "\u09AE\u09BE\u09B9\u09AE\u09C1\u09A6 \u09B9\u09BE\u09B8\u09BE\u09A8",
+        "rating": 5,
+        "comment": "\u099B\u09AC\u09BF\u09B0 \u09B8\u09BE\u09A5\u09C7 \u09AA\u09CD\u09B0\u09CB\u09A1\u09BE\u0995\u09CD\u099F\u09C7\u09B0 \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF \u09B9\u09C1\u09AC\u09B9\u09C1 \u09AE\u09BF\u09B2\u09C7\u099B\u09C7, \u0985\u09B8\u09BE\u09A7\u09BE\u09B0\u09A3!",
+        "date": "2026-12-10"
+      }
+    ],
+    "stock": 44,
+    "sku": "ASBI-ACC-1089",
+    "barcode": "890123451089"
+  },
+  {
+    "id": "accessories-rolex-submariner-watch-208",
+    "name": "Rolex Submariner Watch",
+    "banglaName": "Rolex Submariner Watch",
+    "category": "accessories",
+    "categoryBangla": "\u0998\u09DC\u09BF \u0993 \u09AC\u09CD\u09AF\u09BE\u0997",
+    "isBestSeller": false,
+    "rating": 4.8,
+    "reviewsCount": 34,
+    "discountPercent": 15,
+    "image": "https://cdn.dummyjson.com/product-images/mens-watches/rolex-submariner-watch/1.webp",
+    "gallery": [
+      "https://cdn.dummyjson.com/product-images/mens-watches/rolex-submariner-watch/1.webp"
+    ],
+    "description": "The Rolex Submariner is a legendary dive watch with a rich history. Known for its durability and water resistance, it's a symbol of adventure and exploration.",
+    "benefits": [
+      "\u09E7\u09E6\u09E6% \u0985\u09B0\u09BF\u099C\u09BF\u09A8\u09BE\u09B2 \u0993 \u09AA\u09CD\u09B0\u09BF\u09AE\u09BF\u09DF\u09BE\u09AE \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF",
+      "\u09B8\u09BE\u09B0\u09BE \u09A6\u09C7\u09B6\u09C7 \u09A6\u09CD\u09B0\u09C1\u09A4 \u09B9\u09CB\u09AE \u09A1\u09C7\u09B2\u09BF\u09AD\u09BE\u09B0\u09BF",
+      "\u09ED \u09A6\u09BF\u09A8\u09C7\u09B0 \u09B0\u09BF\u099F\u09BE\u09B0\u09CD\u09A8 \u09B8\u09C1\u09AC\u09BF\u09A7\u09BE"
+    ],
+    "variants": [
+      {
+        "label": "\u09B8\u09CD\u099F\u09CD\u09AF\u09BE\u09A8\u09CD\u09A1\u09BE\u09B0\u09CD\u09A1",
+        "price": 3350,
+        "originalPrice": 3950,
+        "stock": 35,
+        "sku": "ASBI-ACC-321-V1"
+      }
+    ],
+    "reviews": [
+      {
+        "id": "rev-accessories-rolex-submariner-watch-208-1",
+        "author": "\u09B0\u09BE\u0995\u09BF\u09AC\u09C1\u09B2 \u0987\u09B8\u09B2\u09BE\u09AE",
+        "rating": 5,
+        "comment": "\u099B\u09AC\u09BF\u09B0 \u09B8\u09BE\u09A5\u09C7 \u09AA\u09CD\u09B0\u09CB\u09A1\u09BE\u0995\u09CD\u099F\u09C7\u09B0 \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF \u09B9\u09C1\u09AC\u09B9\u09C1 \u09AE\u09BF\u09B2\u09C7\u099B\u09C7, \u0985\u09B8\u09BE\u09A7\u09BE\u09B0\u09A3!",
+        "date": "2026-12-10"
+      }
+    ],
+    "stock": 45,
+    "sku": "ASBI-ACC-1090",
+    "barcode": "890123451090"
+  },
+  {
+    "id": "gadgets_essentials-amazon-echo-plus-209",
+    "name": "Amazon Echo Plus",
+    "banglaName": "Amazon Echo Plus",
+    "category": "gadgets_essentials",
+    "categoryBangla": "\u0997\u09CD\u09AF\u09BE\u099C\u09C7\u099F\u09B8 \u0993 \u099F\u09C7\u0995",
+    "isBestSeller": false,
+    "rating": 4.9,
+    "reviewsCount": 35,
+    "discountPercent": 15,
+    "image": "https://cdn.dummyjson.com/product-images/mobile-accessories/amazon-echo-plus/1.webp",
+    "gallery": [
+      "https://cdn.dummyjson.com/product-images/mobile-accessories/amazon-echo-plus/1.webp"
+    ],
+    "description": "The Amazon Echo Plus is a smart speaker with built-in Alexa voice control. It features premium sound quality and serves as a hub for controlling smart home devices.",
+    "benefits": [
+      "\u09E7\u09E6\u09E6% \u0985\u09B0\u09BF\u099C\u09BF\u09A8\u09BE\u09B2 \u0993 \u09AA\u09CD\u09B0\u09BF\u09AE\u09BF\u09DF\u09BE\u09AE \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF",
+      "\u09B8\u09BE\u09B0\u09BE \u09A6\u09C7\u09B6\u09C7 \u09A6\u09CD\u09B0\u09C1\u09A4 \u09B9\u09CB\u09AE \u09A1\u09C7\u09B2\u09BF\u09AD\u09BE\u09B0\u09BF",
+      "\u09ED \u09A6\u09BF\u09A8\u09C7\u09B0 \u09B0\u09BF\u099F\u09BE\u09B0\u09CD\u09A8 \u09B8\u09C1\u09AC\u09BF\u09A7\u09BE"
+    ],
+    "variants": [
+      {
+        "label": "\u09B8\u09CD\u099F\u09CD\u09AF\u09BE\u09A8\u09CD\u09A1\u09BE\u09B0\u09CD\u09A1",
+        "price": 4500,
+        "originalPrice": 5310,
+        "stock": 36,
+        "sku": "ASBI-GAD-322-V1"
+      }
+    ],
+    "reviews": [
+      {
+        "id": "rev-gadgets_essentials-amazon-echo-plus-209-1",
+        "author": "\u09AE\u09BE\u09B9\u09AE\u09C1\u09A6 \u09B9\u09BE\u09B8\u09BE\u09A8",
+        "rating": 5,
+        "comment": "\u099B\u09AC\u09BF\u09B0 \u09B8\u09BE\u09A5\u09C7 \u09AA\u09CD\u09B0\u09CB\u09A1\u09BE\u0995\u09CD\u099F\u09C7\u09B0 \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF \u09B9\u09C1\u09AC\u09B9\u09C1 \u09AE\u09BF\u09B2\u09C7\u099B\u09C7, \u0985\u09B8\u09BE\u09A7\u09BE\u09B0\u09A3!",
+        "date": "2026-12-10"
+      }
+    ],
+    "stock": 46,
+    "sku": "ASBI-GAD-1091",
+    "barcode": "890123451091"
+  },
+  {
+    "id": "gadgets_essentials-apple-airpods-210",
+    "name": "Apple Airpods",
+    "banglaName": "Apple Airpods",
+    "category": "gadgets_essentials",
+    "categoryBangla": "\u0997\u09CD\u09AF\u09BE\u099C\u09C7\u099F\u09B8 \u0993 \u099F\u09C7\u0995",
+    "isBestSeller": true,
+    "rating": 4.6,
+    "reviewsCount": 36,
+    "discountPercent": 15,
+    "image": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-airpods/1.webp",
+    "gallery": [
+      "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-airpods/1.webp"
+    ],
+    "description": "The Apple Airpods offer a seamless wireless audio experience. With easy pairing, high-quality sound, and Siri integration, they are perfect for on-the-go listening.",
+    "benefits": [
+      "\u09E7\u09E6\u09E6% \u0985\u09B0\u09BF\u099C\u09BF\u09A8\u09BE\u09B2 \u0993 \u09AA\u09CD\u09B0\u09BF\u09AE\u09BF\u09DF\u09BE\u09AE \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF",
+      "\u09B8\u09BE\u09B0\u09BE \u09A6\u09C7\u09B6\u09C7 \u09A6\u09CD\u09B0\u09C1\u09A4 \u09B9\u09CB\u09AE \u09A1\u09C7\u09B2\u09BF\u09AD\u09BE\u09B0\u09BF",
+      "\u09ED \u09A6\u09BF\u09A8\u09C7\u09B0 \u09B0\u09BF\u099F\u09BE\u09B0\u09CD\u09A8 \u09B8\u09C1\u09AC\u09BF\u09A7\u09BE"
+    ],
+    "variants": [
+      {
+        "label": "\u09B8\u09CD\u099F\u09CD\u09AF\u09BE\u09A8\u09CD\u09A1\u09BE\u09B0\u09CD\u09A1",
+        "price": 5850,
+        "originalPrice": 6900,
+        "stock": 37,
+        "sku": "ASBI-GAD-323-V1"
+      }
+    ],
+    "reviews": [
+      {
+        "id": "rev-gadgets_essentials-apple-airpods-210-1",
+        "author": "\u09B0\u09BE\u0995\u09BF\u09AC\u09C1\u09B2 \u0987\u09B8\u09B2\u09BE\u09AE",
+        "rating": 5,
+        "comment": "\u099B\u09AC\u09BF\u09B0 \u09B8\u09BE\u09A5\u09C7 \u09AA\u09CD\u09B0\u09CB\u09A1\u09BE\u0995\u09CD\u099F\u09C7\u09B0 \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF \u09B9\u09C1\u09AC\u09B9\u09C1 \u09AE\u09BF\u09B2\u09C7\u099B\u09C7, \u0985\u09B8\u09BE\u09A7\u09BE\u09B0\u09A3!",
+        "date": "2026-12-10"
+      }
+    ],
+    "stock": 47,
+    "sku": "ASBI-GAD-1092",
+    "barcode": "890123451092"
+  },
+  {
+    "id": "gadgets_essentials-apple-airpods-max-silver-211",
+    "name": "Apple AirPods Max Silver",
+    "banglaName": "Apple AirPods Max Silver",
+    "category": "gadgets_essentials",
+    "categoryBangla": "\u0997\u09CD\u09AF\u09BE\u099C\u09C7\u099F\u09B8 \u0993 \u099F\u09C7\u0995",
+    "isBestSeller": false,
+    "rating": 4.7,
+    "reviewsCount": 37,
+    "discountPercent": 15,
+    "image": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-airpods-max-silver/1.webp",
+    "gallery": [
+      "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-airpods-max-silver/1.webp"
+    ],
+    "description": "The Apple AirPods Max in Silver are premium over-ear headphones with high-fidelity audio, adaptive EQ, and active noise cancellation. Experience immersive sound in style.",
+    "benefits": [
+      "\u09E7\u09E6\u09E6% \u0985\u09B0\u09BF\u099C\u09BF\u09A8\u09BE\u09B2 \u0993 \u09AA\u09CD\u09B0\u09BF\u09AE\u09BF\u09DF\u09BE\u09AE \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF",
+      "\u09B8\u09BE\u09B0\u09BE \u09A6\u09C7\u09B6\u09C7 \u09A6\u09CD\u09B0\u09C1\u09A4 \u09B9\u09CB\u09AE \u09A1\u09C7\u09B2\u09BF\u09AD\u09BE\u09B0\u09BF",
+      "\u09ED \u09A6\u09BF\u09A8\u09C7\u09B0 \u09B0\u09BF\u099F\u09BE\u09B0\u09CD\u09A8 \u09B8\u09C1\u09AC\u09BF\u09A7\u09BE"
+    ],
+    "variants": [
+      {
+        "label": "\u09B8\u09CD\u099F\u09CD\u09AF\u09BE\u09A8\u09CD\u09A1\u09BE\u09B0\u09CD\u09A1",
+        "price": 1300,
+        "originalPrice": 1530,
+        "stock": 38,
+        "sku": "ASBI-GAD-324-V1"
+      }
+    ],
+    "reviews": [
+      {
+        "id": "rev-gadgets_essentials-apple-airpods-max-silver-211-1",
+        "author": "\u09AE\u09BE\u09B9\u09AE\u09C1\u09A6 \u09B9\u09BE\u09B8\u09BE\u09A8",
+        "rating": 5,
+        "comment": "\u099B\u09AC\u09BF\u09B0 \u09B8\u09BE\u09A5\u09C7 \u09AA\u09CD\u09B0\u09CB\u09A1\u09BE\u0995\u09CD\u099F\u09C7\u09B0 \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF \u09B9\u09C1\u09AC\u09B9\u09C1 \u09AE\u09BF\u09B2\u09C7\u099B\u09C7, \u0985\u09B8\u09BE\u09A7\u09BE\u09B0\u09A3!",
+        "date": "2026-12-10"
+      }
+    ],
+    "stock": 48,
+    "sku": "ASBI-GAD-1093",
+    "barcode": "890123451093"
+  },
+  {
+    "id": "gadgets_essentials-apple-airpower-wireless--212",
+    "name": "Apple Airpower Wireless Charger",
+    "banglaName": "Apple Airpower Wireless Charger",
+    "category": "gadgets_essentials",
+    "categoryBangla": "\u0997\u09CD\u09AF\u09BE\u099C\u09C7\u099F\u09B8 \u0993 \u099F\u09C7\u0995",
+    "isBestSeller": false,
+    "rating": 4.8,
+    "reviewsCount": 38,
+    "discountPercent": 15,
+    "image": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-airpower-wireless-charger/1.webp",
+    "gallery": [
+      "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-airpower-wireless-charger/1.webp"
+    ],
+    "description": "The Apple AirPower Wireless Charger provides a convenient way to charge your compatible Apple devices wirelessly. Simply place your devices on the charging mat for effortless charging.",
+    "benefits": [
+      "\u09E7\u09E6\u09E6% \u0985\u09B0\u09BF\u099C\u09BF\u09A8\u09BE\u09B2 \u0993 \u09AA\u09CD\u09B0\u09BF\u09AE\u09BF\u09DF\u09BE\u09AE \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF",
+      "\u09B8\u09BE\u09B0\u09BE \u09A6\u09C7\u09B6\u09C7 \u09A6\u09CD\u09B0\u09C1\u09A4 \u09B9\u09CB\u09AE \u09A1\u09C7\u09B2\u09BF\u09AD\u09BE\u09B0\u09BF",
+      "\u09ED \u09A6\u09BF\u09A8\u09C7\u09B0 \u09B0\u09BF\u099F\u09BE\u09B0\u09CD\u09A8 \u09B8\u09C1\u09AC\u09BF\u09A7\u09BE"
+    ],
+    "variants": [
+      {
+        "label": "\u09B8\u09CD\u099F\u09CD\u09AF\u09BE\u09A8\u09CD\u09A1\u09BE\u09B0\u09CD\u09A1",
+        "price": 3600,
+        "originalPrice": 4250,
+        "stock": 39,
+        "sku": "ASBI-GAD-325-V1"
+      }
+    ],
+    "reviews": [
+      {
+        "id": "rev-gadgets_essentials-apple-airpower-wireless--212-1",
+        "author": "\u09B0\u09BE\u0995\u09BF\u09AC\u09C1\u09B2 \u0987\u09B8\u09B2\u09BE\u09AE",
+        "rating": 5,
+        "comment": "\u099B\u09AC\u09BF\u09B0 \u09B8\u09BE\u09A5\u09C7 \u09AA\u09CD\u09B0\u09CB\u09A1\u09BE\u0995\u09CD\u099F\u09C7\u09B0 \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF \u09B9\u09C1\u09AC\u09B9\u09C1 \u09AE\u09BF\u09B2\u09C7\u099B\u09C7, \u0985\u09B8\u09BE\u09A7\u09BE\u09B0\u09A3!",
+        "date": "2026-12-10"
+      }
+    ],
+    "stock": 49,
+    "sku": "ASBI-GAD-1094",
+    "barcode": "890123451094"
+  },
+  {
+    "id": "gadgets_essentials-apple-homepod-mini-cosmi-213",
+    "name": "Apple HomePod Mini Cosmic Grey",
+    "banglaName": "Apple HomePod Mini Cosmic Grey",
+    "category": "gadgets_essentials",
+    "categoryBangla": "\u0997\u09CD\u09AF\u09BE\u099C\u09C7\u099F\u09B8 \u0993 \u099F\u09C7\u0995",
+    "isBestSeller": false,
+    "rating": 4.9,
+    "reviewsCount": 39,
+    "discountPercent": 15,
+    "image": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-homepod-mini-cosmic-grey/1.webp",
+    "gallery": [
+      "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-homepod-mini-cosmic-grey/1.webp"
+    ],
+    "description": "The Apple HomePod Mini in Cosmic Grey is a compact smart speaker that delivers impressive audio and integrates seamlessly with the Apple ecosystem for a smart home experience.",
+    "benefits": [
+      "\u09E7\u09E6\u09E6% \u0985\u09B0\u09BF\u099C\u09BF\u09A8\u09BE\u09B2 \u0993 \u09AA\u09CD\u09B0\u09BF\u09AE\u09BF\u09DF\u09BE\u09AE \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF",
+      "\u09B8\u09BE\u09B0\u09BE \u09A6\u09C7\u09B6\u09C7 \u09A6\u09CD\u09B0\u09C1\u09A4 \u09B9\u09CB\u09AE \u09A1\u09C7\u09B2\u09BF\u09AD\u09BE\u09B0\u09BF",
+      "\u09ED \u09A6\u09BF\u09A8\u09C7\u09B0 \u09B0\u09BF\u099F\u09BE\u09B0\u09CD\u09A8 \u09B8\u09C1\u09AC\u09BF\u09A7\u09BE"
+    ],
+    "variants": [
+      {
+        "label": "\u09B8\u09CD\u099F\u09CD\u09AF\u09BE\u09A8\u09CD\u09A1\u09BE\u09B0\u09CD\u09A1",
+        "price": 4500,
+        "originalPrice": 5310,
+        "stock": 40,
+        "sku": "ASBI-GAD-326-V1"
+      }
+    ],
+    "reviews": [
+      {
+        "id": "rev-gadgets_essentials-apple-homepod-mini-cosmi-213-1",
+        "author": "\u09AE\u09BE\u09B9\u09AE\u09C1\u09A6 \u09B9\u09BE\u09B8\u09BE\u09A8",
+        "rating": 5,
+        "comment": "\u099B\u09AC\u09BF\u09B0 \u09B8\u09BE\u09A5\u09C7 \u09AA\u09CD\u09B0\u09CB\u09A1\u09BE\u0995\u09CD\u099F\u09C7\u09B0 \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF \u09B9\u09C1\u09AC\u09B9\u09C1 \u09AE\u09BF\u09B2\u09C7\u099B\u09C7, \u0985\u09B8\u09BE\u09A7\u09BE\u09B0\u09A3!",
+        "date": "2026-12-10"
+      }
+    ],
+    "stock": 50,
+    "sku": "ASBI-GAD-1095",
+    "barcode": "890123451095"
+  },
+  {
+    "id": "gadgets_essentials-apple-iphone-charger-214",
+    "name": "Apple iPhone Charger",
+    "banglaName": "Apple iPhone Charger",
+    "category": "gadgets_essentials",
+    "categoryBangla": "\u0997\u09CD\u09AF\u09BE\u099C\u09C7\u099F\u09B8 \u0993 \u099F\u09C7\u0995",
+    "isBestSeller": true,
+    "rating": 4.6,
+    "reviewsCount": 40,
+    "discountPercent": 15,
+    "image": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-iphone-charger/1.webp",
+    "gallery": [
+      "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-iphone-charger/1.webp"
+    ],
+    "description": "The Apple iPhone Charger is a high-quality charger designed for fast and efficient charging of your iPhone. Ensure your device stays powered up and ready to go.",
+    "benefits": [
+      "\u09E7\u09E6\u09E6% \u0985\u09B0\u09BF\u099C\u09BF\u09A8\u09BE\u09B2 \u0993 \u09AA\u09CD\u09B0\u09BF\u09AE\u09BF\u09DF\u09BE\u09AE \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF",
+      "\u09B8\u09BE\u09B0\u09BE \u09A6\u09C7\u09B6\u09C7 \u09A6\u09CD\u09B0\u09C1\u09A4 \u09B9\u09CB\u09AE \u09A1\u09C7\u09B2\u09BF\u09AD\u09BE\u09B0\u09BF",
+      "\u09ED \u09A6\u09BF\u09A8\u09C7\u09B0 \u09B0\u09BF\u099F\u09BE\u09B0\u09CD\u09A8 \u09B8\u09C1\u09AC\u09BF\u09A7\u09BE"
+    ],
+    "variants": [
+      {
+        "label": "\u09B8\u09CD\u099F\u09CD\u09AF\u09BE\u09A8\u09CD\u09A1\u09BE\u09B0\u09CD\u09A1",
+        "price": 900,
+        "originalPrice": 1060,
+        "stock": 41,
+        "sku": "ASBI-GAD-327-V1"
+      }
+    ],
+    "reviews": [
+      {
+        "id": "rev-gadgets_essentials-apple-iphone-charger-214-1",
+        "author": "\u09B0\u09BE\u0995\u09BF\u09AC\u09C1\u09B2 \u0987\u09B8\u09B2\u09BE\u09AE",
+        "rating": 5,
+        "comment": "\u099B\u09AC\u09BF\u09B0 \u09B8\u09BE\u09A5\u09C7 \u09AA\u09CD\u09B0\u09CB\u09A1\u09BE\u0995\u09CD\u099F\u09C7\u09B0 \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF \u09B9\u09C1\u09AC\u09B9\u09C1 \u09AE\u09BF\u09B2\u09C7\u099B\u09C7, \u0985\u09B8\u09BE\u09A7\u09BE\u09B0\u09A3!",
+        "date": "2026-12-10"
+      }
+    ],
+    "stock": 51,
+    "sku": "ASBI-GAD-1096",
+    "barcode": "890123451096"
+  },
+  {
+    "id": "gadgets_essentials-apple-magsafe-battery-pa-215",
+    "name": "Apple MagSafe Battery Pack",
+    "banglaName": "Apple MagSafe Battery Pack",
+    "category": "gadgets_essentials",
+    "categoryBangla": "\u0997\u09CD\u09AF\u09BE\u099C\u09C7\u099F\u09B8 \u0993 \u099F\u09C7\u0995",
+    "isBestSeller": false,
+    "rating": 4.7,
+    "reviewsCount": 41,
+    "discountPercent": 15,
+    "image": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-magsafe-battery-pack/1.webp",
+    "gallery": [
+      "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-magsafe-battery-pack/1.webp"
+    ],
+    "description": "The Apple MagSafe Battery Pack is a portable and convenient way to add extra battery life to your MagSafe-compatible iPhone. Attach it magnetically for a secure connection.",
+    "benefits": [
+      "\u09E7\u09E6\u09E6% \u0985\u09B0\u09BF\u099C\u09BF\u09A8\u09BE\u09B2 \u0993 \u09AA\u09CD\u09B0\u09BF\u09AE\u09BF\u09DF\u09BE\u09AE \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF",
+      "\u09B8\u09BE\u09B0\u09BE \u09A6\u09C7\u09B6\u09C7 \u09A6\u09CD\u09B0\u09C1\u09A4 \u09B9\u09CB\u09AE \u09A1\u09C7\u09B2\u09BF\u09AD\u09BE\u09B0\u09BF",
+      "\u09ED \u09A6\u09BF\u09A8\u09C7\u09B0 \u09B0\u09BF\u099F\u09BE\u09B0\u09CD\u09A8 \u09B8\u09C1\u09AC\u09BF\u09A7\u09BE"
+    ],
+    "variants": [
+      {
+        "label": "\u09B8\u09CD\u099F\u09CD\u09AF\u09BE\u09A8\u09CD\u09A1\u09BE\u09B0\u09CD\u09A1",
+        "price": 4500,
+        "originalPrice": 5310,
+        "stock": 42,
+        "sku": "ASBI-GAD-328-V1"
+      }
+    ],
+    "reviews": [
+      {
+        "id": "rev-gadgets_essentials-apple-magsafe-battery-pa-215-1",
+        "author": "\u09AE\u09BE\u09B9\u09AE\u09C1\u09A6 \u09B9\u09BE\u09B8\u09BE\u09A8",
+        "rating": 5,
+        "comment": "\u099B\u09AC\u09BF\u09B0 \u09B8\u09BE\u09A5\u09C7 \u09AA\u09CD\u09B0\u09CB\u09A1\u09BE\u0995\u09CD\u099F\u09C7\u09B0 \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF \u09B9\u09C1\u09AC\u09B9\u09C1 \u09AE\u09BF\u09B2\u09C7\u099B\u09C7, \u0985\u09B8\u09BE\u09A7\u09BE\u09B0\u09A3!",
+        "date": "2026-12-10"
+      }
+    ],
+    "stock": 52,
+    "sku": "ASBI-GAD-1097",
+    "barcode": "890123451097"
+  },
+  {
+    "id": "gadgets_essentials-apple-watch-series-4-gol-216",
+    "name": "Apple Watch Series 4 Gold",
+    "banglaName": "Apple Watch Series 4 Gold",
+    "category": "gadgets_essentials",
+    "categoryBangla": "\u0997\u09CD\u09AF\u09BE\u099C\u09C7\u099F\u09B8 \u0993 \u099F\u09C7\u0995",
+    "isBestSeller": false,
+    "rating": 4.8,
+    "reviewsCount": 42,
+    "discountPercent": 15,
+    "image": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-watch-series-4-gold/1.webp",
+    "gallery": [
+      "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-watch-series-4-gold/1.webp"
+    ],
+    "description": "The Apple Watch Series 4 in Gold is a stylish and advanced smartwatch with features like heart rate monitoring, fitness tracking, and a beautiful Retina display.",
+    "benefits": [
+      "\u09E7\u09E6\u09E6% \u0985\u09B0\u09BF\u099C\u09BF\u09A8\u09BE\u09B2 \u0993 \u09AA\u09CD\u09B0\u09BF\u09AE\u09BF\u09DF\u09BE\u09AE \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF",
+      "\u09B8\u09BE\u09B0\u09BE \u09A6\u09C7\u09B6\u09C7 \u09A6\u09CD\u09B0\u09C1\u09A4 \u09B9\u09CB\u09AE \u09A1\u09C7\u09B2\u09BF\u09AD\u09BE\u09B0\u09BF",
+      "\u09ED \u09A6\u09BF\u09A8\u09C7\u09B0 \u09B0\u09BF\u099F\u09BE\u09B0\u09CD\u09A8 \u09B8\u09C1\u09AC\u09BF\u09A7\u09BE"
+    ],
+    "variants": [
+      {
+        "label": "\u09B8\u09CD\u099F\u09CD\u09AF\u09BE\u09A8\u09CD\u09A1\u09BE\u09B0\u09CD\u09A1",
+        "price": 1600,
+        "originalPrice": 1890,
+        "stock": 43,
+        "sku": "ASBI-GAD-329-V1"
+      }
+    ],
+    "reviews": [
+      {
+        "id": "rev-gadgets_essentials-apple-watch-series-4-gol-216-1",
+        "author": "\u09B0\u09BE\u0995\u09BF\u09AC\u09C1\u09B2 \u0987\u09B8\u09B2\u09BE\u09AE",
+        "rating": 5,
+        "comment": "\u099B\u09AC\u09BF\u09B0 \u09B8\u09BE\u09A5\u09C7 \u09AA\u09CD\u09B0\u09CB\u09A1\u09BE\u0995\u09CD\u099F\u09C7\u09B0 \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF \u09B9\u09C1\u09AC\u09B9\u09C1 \u09AE\u09BF\u09B2\u09C7\u099B\u09C7, \u0985\u09B8\u09BE\u09A7\u09BE\u09B0\u09A3!",
+        "date": "2026-12-10"
+      }
+    ],
+    "stock": 53,
+    "sku": "ASBI-GAD-1098",
+    "barcode": "890123451098"
+  },
+  {
+    "id": "gadgets_essentials-beats-flex-wireless-earp-217",
+    "name": "Beats Flex Wireless Earphones",
+    "banglaName": "Beats Flex Wireless Earphones",
+    "category": "gadgets_essentials",
+    "categoryBangla": "\u0997\u09CD\u09AF\u09BE\u099C\u09C7\u099F\u09B8 \u0993 \u099F\u09C7\u0995",
+    "isBestSeller": false,
+    "rating": 4.9,
+    "reviewsCount": 43,
+    "discountPercent": 15,
+    "image": "https://cdn.dummyjson.com/product-images/mobile-accessories/beats-flex-wireless-earphones/1.webp",
+    "gallery": [
+      "https://cdn.dummyjson.com/product-images/mobile-accessories/beats-flex-wireless-earphones/1.webp"
+    ],
+    "description": "The Beats Flex Wireless Earphones offer a comfortable and versatile audio experience. With magnetic earbuds and up to 12 hours of battery life, they are ideal for everyday use.",
+    "benefits": [
+      "\u09E7\u09E6\u09E6% \u0985\u09B0\u09BF\u099C\u09BF\u09A8\u09BE\u09B2 \u0993 \u09AA\u09CD\u09B0\u09BF\u09AE\u09BF\u09DF\u09BE\u09AE \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF",
+      "\u09B8\u09BE\u09B0\u09BE \u09A6\u09C7\u09B6\u09C7 \u09A6\u09CD\u09B0\u09C1\u09A4 \u09B9\u09CB\u09AE \u09A1\u09C7\u09B2\u09BF\u09AD\u09BE\u09B0\u09BF",
+      "\u09ED \u09A6\u09BF\u09A8\u09C7\u09B0 \u09B0\u09BF\u099F\u09BE\u09B0\u09CD\u09A8 \u09B8\u09C1\u09AC\u09BF\u09A7\u09BE"
+    ],
+    "variants": [
+      {
+        "label": "\u09B8\u09CD\u099F\u09CD\u09AF\u09BE\u09A8\u09CD\u09A1\u09BE\u09B0\u09CD\u09A1",
+        "price": 2250,
+        "originalPrice": 2660,
+        "stock": 44,
+        "sku": "ASBI-GAD-330-V1"
+      }
+    ],
+    "reviews": [
+      {
+        "id": "rev-gadgets_essentials-beats-flex-wireless-earp-217-1",
+        "author": "\u09AE\u09BE\u09B9\u09AE\u09C1\u09A6 \u09B9\u09BE\u09B8\u09BE\u09A8",
+        "rating": 5,
+        "comment": "\u099B\u09AC\u09BF\u09B0 \u09B8\u09BE\u09A5\u09C7 \u09AA\u09CD\u09B0\u09CB\u09A1\u09BE\u0995\u09CD\u099F\u09C7\u09B0 \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF \u09B9\u09C1\u09AC\u09B9\u09C1 \u09AE\u09BF\u09B2\u09C7\u099B\u09C7, \u0985\u09B8\u09BE\u09A7\u09BE\u09B0\u09A3!",
+        "date": "2026-12-10"
+      }
+    ],
+    "stock": 54,
+    "sku": "ASBI-GAD-1099",
+    "barcode": "890123451099"
+  },
+  {
+    "id": "gadgets_essentials-iphone-12-silicone-case--218",
+    "name": "iPhone 12 Silicone Case with MagSafe Plum",
+    "banglaName": "iPhone 12 Silicone Case with MagSafe Plum",
+    "category": "gadgets_essentials",
+    "categoryBangla": "\u0997\u09CD\u09AF\u09BE\u099C\u09C7\u099F\u09B8 \u0993 \u099F\u09C7\u0995",
+    "isBestSeller": true,
+    "rating": 4.6,
+    "reviewsCount": 44,
+    "discountPercent": 15,
+    "image": "https://cdn.dummyjson.com/product-images/mobile-accessories/iphone-12-silicone-case-with-magsafe-plum/1.webp",
+    "gallery": [
+      "https://cdn.dummyjson.com/product-images/mobile-accessories/iphone-12-silicone-case-with-magsafe-plum/1.webp"
+    ],
+    "description": "The iPhone 12 Silicone Case with MagSafe in Plum is a stylish and protective case designed for the iPhone 12. It features MagSafe technology for easy attachment of accessories.",
+    "benefits": [
+      "\u09E7\u09E6\u09E6% \u0985\u09B0\u09BF\u099C\u09BF\u09A8\u09BE\u09B2 \u0993 \u09AA\u09CD\u09B0\u09BF\u09AE\u09BF\u09DF\u09BE\u09AE \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF",
+      "\u09B8\u09BE\u09B0\u09BE \u09A6\u09C7\u09B6\u09C7 \u09A6\u09CD\u09B0\u09C1\u09A4 \u09B9\u09CB\u09AE \u09A1\u09C7\u09B2\u09BF\u09AD\u09BE\u09B0\u09BF",
+      "\u09ED \u09A6\u09BF\u09A8\u09C7\u09B0 \u09B0\u09BF\u099F\u09BE\u09B0\u09CD\u09A8 \u09B8\u09C1\u09AC\u09BF\u09A7\u09BE"
+    ],
+    "variants": [
+      {
+        "label": "\u09B8\u09CD\u099F\u09CD\u09AF\u09BE\u09A8\u09CD\u09A1\u09BE\u09B0\u09CD\u09A1",
+        "price": 1350,
+        "originalPrice": 1590,
+        "stock": 25,
+        "sku": "ASBI-GAD-331-V1"
+      }
+    ],
+    "reviews": [
+      {
+        "id": "rev-gadgets_essentials-iphone-12-silicone-case--218-1",
+        "author": "\u09B0\u09BE\u0995\u09BF\u09AC\u09C1\u09B2 \u0987\u09B8\u09B2\u09BE\u09AE",
+        "rating": 5,
+        "comment": "\u099B\u09AC\u09BF\u09B0 \u09B8\u09BE\u09A5\u09C7 \u09AA\u09CD\u09B0\u09CB\u09A1\u09BE\u0995\u09CD\u099F\u09C7\u09B0 \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF \u09B9\u09C1\u09AC\u09B9\u09C1 \u09AE\u09BF\u09B2\u09C7\u099B\u09C7, \u0985\u09B8\u09BE\u09A7\u09BE\u09B0\u09A3!",
+        "date": "2026-12-10"
+      }
+    ],
+    "stock": 30,
+    "sku": "ASBI-GAD-1100",
+    "barcode": "890123451100"
+  },
+  {
+    "id": "gadgets_essentials-monopod-219",
+    "name": "Monopod",
+    "banglaName": "Monopod",
+    "category": "gadgets_essentials",
+    "categoryBangla": "\u0997\u09CD\u09AF\u09BE\u099C\u09C7\u099F\u09B8 \u0993 \u099F\u09C7\u0995",
+    "isBestSeller": false,
+    "rating": 4.7,
+    "reviewsCount": 45,
+    "discountPercent": 15,
+    "image": "https://cdn.dummyjson.com/product-images/mobile-accessories/monopod/1.webp",
+    "gallery": [
+      "https://cdn.dummyjson.com/product-images/mobile-accessories/monopod/1.webp"
+    ],
+    "description": "The Monopod is a versatile camera accessory for stable and adjustable shooting. Perfect for capturing selfies, group photos, and videos with ease.",
+    "benefits": [
+      "\u09E7\u09E6\u09E6% \u0985\u09B0\u09BF\u099C\u09BF\u09A8\u09BE\u09B2 \u0993 \u09AA\u09CD\u09B0\u09BF\u09AE\u09BF\u09DF\u09BE\u09AE \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF",
+      "\u09B8\u09BE\u09B0\u09BE \u09A6\u09C7\u09B6\u09C7 \u09A6\u09CD\u09B0\u09C1\u09A4 \u09B9\u09CB\u09AE \u09A1\u09C7\u09B2\u09BF\u09AD\u09BE\u09B0\u09BF",
+      "\u09ED \u09A6\u09BF\u09A8\u09C7\u09B0 \u09B0\u09BF\u099F\u09BE\u09B0\u09CD\u09A8 \u09B8\u09C1\u09AC\u09BF\u09A7\u09BE"
+    ],
+    "variants": [
+      {
+        "label": "\u09B8\u09CD\u099F\u09CD\u09AF\u09BE\u09A8\u09CD\u09A1\u09BE\u09B0\u09CD\u09A1",
+        "price": 900,
+        "originalPrice": 1060,
+        "stock": 26,
+        "sku": "ASBI-GAD-332-V1"
+      }
+    ],
+    "reviews": [
+      {
+        "id": "rev-gadgets_essentials-monopod-219-1",
+        "author": "\u09AE\u09BE\u09B9\u09AE\u09C1\u09A6 \u09B9\u09BE\u09B8\u09BE\u09A8",
+        "rating": 5,
+        "comment": "\u099B\u09AC\u09BF\u09B0 \u09B8\u09BE\u09A5\u09C7 \u09AA\u09CD\u09B0\u09CB\u09A1\u09BE\u0995\u09CD\u099F\u09C7\u09B0 \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF \u09B9\u09C1\u09AC\u09B9\u09C1 \u09AE\u09BF\u09B2\u09C7\u099B\u09C7, \u0985\u09B8\u09BE\u09A7\u09BE\u09B0\u09A3!",
+        "date": "2026-12-10"
+      }
+    ],
+    "stock": 31,
+    "sku": "ASBI-GAD-1101",
+    "barcode": "890123451101"
+  },
+  {
+    "id": "gadgets_essentials-selfie-lamp-with-iphone-220",
+    "name": "Selfie Lamp with iPhone",
+    "banglaName": "Selfie Lamp with iPhone",
+    "category": "gadgets_essentials",
+    "categoryBangla": "\u0997\u09CD\u09AF\u09BE\u099C\u09C7\u099F\u09B8 \u0993 \u099F\u09C7\u0995",
+    "isBestSeller": false,
+    "rating": 4.8,
+    "reviewsCount": 46,
+    "discountPercent": 15,
+    "image": "https://cdn.dummyjson.com/product-images/mobile-accessories/selfie-lamp-with-iphone/1.webp",
+    "gallery": [
+      "https://cdn.dummyjson.com/product-images/mobile-accessories/selfie-lamp-with-iphone/1.webp"
+    ],
+    "description": "The Selfie Lamp with iPhone is a portable and adjustable LED light designed to enhance your selfies and video calls. Attach it to your iPhone for well-lit photos.",
+    "benefits": [
+      "\u09E7\u09E6\u09E6% \u0985\u09B0\u09BF\u099C\u09BF\u09A8\u09BE\u09B2 \u0993 \u09AA\u09CD\u09B0\u09BF\u09AE\u09BF\u09DF\u09BE\u09AE \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF",
+      "\u09B8\u09BE\u09B0\u09BE \u09A6\u09C7\u09B6\u09C7 \u09A6\u09CD\u09B0\u09C1\u09A4 \u09B9\u09CB\u09AE \u09A1\u09C7\u09B2\u09BF\u09AD\u09BE\u09B0\u09BF",
+      "\u09ED \u09A6\u09BF\u09A8\u09C7\u09B0 \u09B0\u09BF\u099F\u09BE\u09B0\u09CD\u09A8 \u09B8\u09C1\u09AC\u09BF\u09A7\u09BE"
+    ],
+    "variants": [
+      {
+        "label": "\u09B8\u09CD\u099F\u09CD\u09AF\u09BE\u09A8\u09CD\u09A1\u09BE\u09B0\u09CD\u09A1",
+        "price": 670,
+        "originalPrice": 790,
+        "stock": 27,
+        "sku": "ASBI-GAD-333-V1"
+      }
+    ],
+    "reviews": [
+      {
+        "id": "rev-gadgets_essentials-selfie-lamp-with-iphone-220-1",
+        "author": "\u09B0\u09BE\u0995\u09BF\u09AC\u09C1\u09B2 \u0987\u09B8\u09B2\u09BE\u09AE",
+        "rating": 5,
+        "comment": "\u099B\u09AC\u09BF\u09B0 \u09B8\u09BE\u09A5\u09C7 \u09AA\u09CD\u09B0\u09CB\u09A1\u09BE\u0995\u09CD\u099F\u09C7\u09B0 \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF \u09B9\u09C1\u09AC\u09B9\u09C1 \u09AE\u09BF\u09B2\u09C7\u099B\u09C7, \u0985\u09B8\u09BE\u09A7\u09BE\u09B0\u09A3!",
+        "date": "2026-12-10"
+      }
+    ],
+    "stock": 32,
+    "sku": "ASBI-GAD-1102",
+    "barcode": "890123451102"
+  },
+  {
+    "id": "gadgets_essentials-selfie-stick-monopod-221",
+    "name": "Selfie Stick Monopod",
+    "banglaName": "Selfie Stick Monopod",
+    "category": "gadgets_essentials",
+    "categoryBangla": "\u0997\u09CD\u09AF\u09BE\u099C\u09C7\u099F\u09B8 \u0993 \u099F\u09C7\u0995",
+    "isBestSeller": false,
+    "rating": 4.9,
+    "reviewsCount": 47,
+    "discountPercent": 15,
+    "image": "https://cdn.dummyjson.com/product-images/mobile-accessories/selfie-stick-monopod/1.webp",
+    "gallery": [
+      "https://cdn.dummyjson.com/product-images/mobile-accessories/selfie-stick-monopod/1.webp"
+    ],
+    "description": "The Selfie Stick Monopod is a extendable and foldable device for capturing the perfect selfie or group photo. Compatible with smartphones and cameras.",
+    "benefits": [
+      "\u09E7\u09E6\u09E6% \u0985\u09B0\u09BF\u099C\u09BF\u09A8\u09BE\u09B2 \u0993 \u09AA\u09CD\u09B0\u09BF\u09AE\u09BF\u09DF\u09BE\u09AE \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF",
+      "\u09B8\u09BE\u09B0\u09BE \u09A6\u09C7\u09B6\u09C7 \u09A6\u09CD\u09B0\u09C1\u09A4 \u09B9\u09CB\u09AE \u09A1\u09C7\u09B2\u09BF\u09AD\u09BE\u09B0\u09BF",
+      "\u09ED \u09A6\u09BF\u09A8\u09C7\u09B0 \u09B0\u09BF\u099F\u09BE\u09B0\u09CD\u09A8 \u09B8\u09C1\u09AC\u09BF\u09A7\u09BE"
+    ],
+    "variants": [
+      {
+        "label": "\u09B8\u09CD\u099F\u09CD\u09AF\u09BE\u09A8\u09CD\u09A1\u09BE\u09B0\u09CD\u09A1",
+        "price": 580,
+        "originalPrice": 680,
+        "stock": 28,
+        "sku": "ASBI-GAD-334-V1"
+      }
+    ],
+    "reviews": [
+      {
+        "id": "rev-gadgets_essentials-selfie-stick-monopod-221-1",
+        "author": "\u09AE\u09BE\u09B9\u09AE\u09C1\u09A6 \u09B9\u09BE\u09B8\u09BE\u09A8",
+        "rating": 5,
+        "comment": "\u099B\u09AC\u09BF\u09B0 \u09B8\u09BE\u09A5\u09C7 \u09AA\u09CD\u09B0\u09CB\u09A1\u09BE\u0995\u09CD\u099F\u09C7\u09B0 \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF \u09B9\u09C1\u09AC\u09B9\u09C1 \u09AE\u09BF\u09B2\u09C7\u099B\u09C7, \u0985\u09B8\u09BE\u09A7\u09BE\u09B0\u09A3!",
+        "date": "2026-12-10"
+      }
+    ],
+    "stock": 33,
+    "sku": "ASBI-GAD-1103",
+    "barcode": "890123451103"
+  },
+  {
+    "id": "gadgets_essentials-tv-studio-camera-pedesta-222",
+    "name": "TV Studio Camera Pedestal",
+    "banglaName": "TV Studio Camera Pedestal",
+    "category": "gadgets_essentials",
+    "categoryBangla": "\u0997\u09CD\u09AF\u09BE\u099C\u09C7\u099F\u09B8 \u0993 \u099F\u09C7\u0995",
+    "isBestSeller": true,
+    "rating": 4.6,
+    "reviewsCount": 48,
+    "discountPercent": 15,
+    "image": "https://cdn.dummyjson.com/product-images/mobile-accessories/tv-studio-camera-pedestal/1.webp",
+    "gallery": [
+      "https://cdn.dummyjson.com/product-images/mobile-accessories/tv-studio-camera-pedestal/1.webp"
+    ],
+    "description": "The TV Studio Camera Pedestal is a professional-grade camera support system for smooth and precise camera movements in a studio setting. Ideal for broadcast and production.",
+    "benefits": [
+      "\u09E7\u09E6\u09E6% \u0985\u09B0\u09BF\u099C\u09BF\u09A8\u09BE\u09B2 \u0993 \u09AA\u09CD\u09B0\u09BF\u09AE\u09BF\u09DF\u09BE\u09AE \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF",
+      "\u09B8\u09BE\u09B0\u09BE \u09A6\u09C7\u09B6\u09C7 \u09A6\u09CD\u09B0\u09C1\u09A4 \u09B9\u09CB\u09AE \u09A1\u09C7\u09B2\u09BF\u09AD\u09BE\u09B0\u09BF",
+      "\u09ED \u09A6\u09BF\u09A8\u09C7\u09B0 \u09B0\u09BF\u099F\u09BE\u09B0\u09CD\u09A8 \u09B8\u09C1\u09AC\u09BF\u09A7\u09BE"
+    ],
+    "variants": [
+      {
+        "label": "\u09B8\u09CD\u099F\u09CD\u09AF\u09BE\u09A8\u09CD\u09A1\u09BE\u09B0\u09CD\u09A1",
+        "price": 1750,
+        "originalPrice": 2060,
+        "stock": 29,
+        "sku": "ASBI-GAD-335-V1"
+      }
+    ],
+    "reviews": [
+      {
+        "id": "rev-gadgets_essentials-tv-studio-camera-pedesta-222-1",
+        "author": "\u09B0\u09BE\u0995\u09BF\u09AC\u09C1\u09B2 \u0987\u09B8\u09B2\u09BE\u09AE",
+        "rating": 5,
+        "comment": "\u099B\u09AC\u09BF\u09B0 \u09B8\u09BE\u09A5\u09C7 \u09AA\u09CD\u09B0\u09CB\u09A1\u09BE\u0995\u09CD\u099F\u09C7\u09B0 \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF \u09B9\u09C1\u09AC\u09B9\u09C1 \u09AE\u09BF\u09B2\u09C7\u099B\u09C7, \u0985\u09B8\u09BE\u09A7\u09BE\u09B0\u09A3!",
+        "date": "2026-12-10"
+      }
+    ],
+    "stock": 34,
+    "sku": "ASBI-GAD-1104",
+    "barcode": "890123451104"
+  },
+  {
+    "id": "personalcare-attitude-super-leaves-ha-223",
+    "name": "Attitude Super Leaves Hand Soap",
+    "banglaName": "Attitude Super Leaves Hand Soap",
+    "category": "personalcare",
+    "categoryBangla": "\u09AA\u09BE\u09B0\u09CD\u09B8\u09CB\u09A8\u09BE\u09B2 \u0995\u09C7\u09DF\u09BE\u09B0",
+    "isBestSeller": false,
+    "rating": 4.7,
+    "reviewsCount": 14,
+    "discountPercent": 15,
+    "image": "https://cdn.dummyjson.com/product-images/skin-care/attitude-super-leaves-hand-soap/1.webp",
+    "gallery": [
+      "https://cdn.dummyjson.com/product-images/skin-care/attitude-super-leaves-hand-soap/1.webp"
+    ],
+    "description": "Attitude Super Leaves Hand Soap is a natural and nourishing hand soap enriched with the goodness of super leaves. It cleanses and moisturizes your hands, leaving them feeling fresh and soft.",
+    "benefits": [
+      "\u09E7\u09E6\u09E6% \u0985\u09B0\u09BF\u099C\u09BF\u09A8\u09BE\u09B2 \u0993 \u09AA\u09CD\u09B0\u09BF\u09AE\u09BF\u09DF\u09BE\u09AE \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF",
+      "\u09B8\u09BE\u09B0\u09BE \u09A6\u09C7\u09B6\u09C7 \u09A6\u09CD\u09B0\u09C1\u09A4 \u09B9\u09CB\u09AE \u09A1\u09C7\u09B2\u09BF\u09AD\u09BE\u09B0\u09BF",
+      "\u09ED \u09A6\u09BF\u09A8\u09C7\u09B0 \u09B0\u09BF\u099F\u09BE\u09B0\u09CD\u09A8 \u09B8\u09C1\u09AC\u09BF\u09A7\u09BE"
+    ],
+    "variants": [
+      {
+        "label": "\u09B8\u09CD\u099F\u09CD\u09AF\u09BE\u09A8\u09CD\u09A1\u09BE\u09B0\u09CD\u09A1",
+        "price": 400,
+        "originalPrice": 470,
+        "stock": 30,
+        "sku": "ASBI-PER-336-V1"
+      }
+    ],
+    "reviews": [
+      {
+        "id": "rev-personalcare-attitude-super-leaves-ha-223-1",
+        "author": "\u09AE\u09BE\u09B9\u09AE\u09C1\u09A6 \u09B9\u09BE\u09B8\u09BE\u09A8",
+        "rating": 5,
+        "comment": "\u099B\u09AC\u09BF\u09B0 \u09B8\u09BE\u09A5\u09C7 \u09AA\u09CD\u09B0\u09CB\u09A1\u09BE\u0995\u09CD\u099F\u09C7\u09B0 \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF \u09B9\u09C1\u09AC\u09B9\u09C1 \u09AE\u09BF\u09B2\u09C7\u099B\u09C7, \u0985\u09B8\u09BE\u09A7\u09BE\u09B0\u09A3!",
+        "date": "2026-12-10"
+      }
+    ],
+    "stock": 35,
+    "sku": "ASBI-PER-1105",
+    "barcode": "890123451105"
+  },
+  {
+    "id": "personalcare-olay-ultra-moisture-shea-224",
+    "name": "Olay Ultra Moisture Shea Butter Body Wash",
+    "banglaName": "Olay Ultra Moisture Shea Butter Body Wash",
+    "category": "personalcare",
+    "categoryBangla": "\u09AA\u09BE\u09B0\u09CD\u09B8\u09CB\u09A8\u09BE\u09B2 \u0995\u09C7\u09DF\u09BE\u09B0",
+    "isBestSeller": false,
+    "rating": 4.8,
+    "reviewsCount": 15,
+    "discountPercent": 15,
+    "image": "https://cdn.dummyjson.com/product-images/skin-care/olay-ultra-moisture-shea-butter-body-wash/1.webp",
+    "gallery": [
+      "https://cdn.dummyjson.com/product-images/skin-care/olay-ultra-moisture-shea-butter-body-wash/1.webp"
+    ],
+    "description": "Olay Ultra Moisture Shea Butter Body Wash is a luxurious body wash that hydrates and nourishes your skin with the moisturizing power of shea butter. Enjoy a rich lather and silky-smooth skin.",
+    "benefits": [
+      "\u09E7\u09E6\u09E6% \u0985\u09B0\u09BF\u099C\u09BF\u09A8\u09BE\u09B2 \u0993 \u09AA\u09CD\u09B0\u09BF\u09AE\u09BF\u09DF\u09BE\u09AE \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF",
+      "\u09B8\u09BE\u09B0\u09BE \u09A6\u09C7\u09B6\u09C7 \u09A6\u09CD\u09B0\u09C1\u09A4 \u09B9\u09CB\u09AE \u09A1\u09C7\u09B2\u09BF\u09AD\u09BE\u09B0\u09BF",
+      "\u09ED \u09A6\u09BF\u09A8\u09C7\u09B0 \u09B0\u09BF\u099F\u09BE\u09B0\u09CD\u09A8 \u09B8\u09C1\u09AC\u09BF\u09A7\u09BE"
+    ],
+    "variants": [
+      {
+        "label": "\u09B8\u09CD\u099F\u09CD\u09AF\u09BE\u09A8\u09CD\u09A1\u09BE\u09B0\u09CD\u09A1",
+        "price": 580,
+        "originalPrice": 680,
+        "stock": 31,
+        "sku": "ASBI-PER-337-V1"
+      }
+    ],
+    "reviews": [
+      {
+        "id": "rev-personalcare-olay-ultra-moisture-shea-224-1",
+        "author": "\u09B0\u09BE\u0995\u09BF\u09AC\u09C1\u09B2 \u0987\u09B8\u09B2\u09BE\u09AE",
+        "rating": 5,
+        "comment": "\u099B\u09AC\u09BF\u09B0 \u09B8\u09BE\u09A5\u09C7 \u09AA\u09CD\u09B0\u09CB\u09A1\u09BE\u0995\u09CD\u099F\u09C7\u09B0 \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF \u09B9\u09C1\u09AC\u09B9\u09C1 \u09AE\u09BF\u09B2\u09C7\u099B\u09C7, \u0985\u09B8\u09BE\u09A7\u09BE\u09B0\u09A3!",
+        "date": "2026-12-10"
+      }
+    ],
+    "stock": 36,
+    "sku": "ASBI-PER-1106",
+    "barcode": "890123451106"
+  },
+  {
+    "id": "personalcare-vaseline-men-body-and-fa-225",
+    "name": "Vaseline Men Body and Face Lotion",
+    "banglaName": "Vaseline Men Body and Face Lotion",
+    "category": "personalcare",
+    "categoryBangla": "\u09AA\u09BE\u09B0\u09CD\u09B8\u09CB\u09A8\u09BE\u09B2 \u0995\u09C7\u09DF\u09BE\u09B0",
+    "isBestSeller": false,
+    "rating": 4.9,
+    "reviewsCount": 16,
+    "discountPercent": 15,
+    "image": "https://cdn.dummyjson.com/product-images/skin-care/vaseline-men-body-and-face-lotion/1.webp",
+    "gallery": [
+      "https://cdn.dummyjson.com/product-images/skin-care/vaseline-men-body-and-face-lotion/1.webp"
+    ],
+    "description": "Vaseline Men Body and Face Lotion is a specially formulated lotion designed to provide long-lasting moisture to men's skin. It absorbs quickly and helps keep the skin hydrated and healthy.",
+    "benefits": [
+      "\u09E7\u09E6\u09E6% \u0985\u09B0\u09BF\u099C\u09BF\u09A8\u09BE\u09B2 \u0993 \u09AA\u09CD\u09B0\u09BF\u09AE\u09BF\u09DF\u09BE\u09AE \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF",
+      "\u09B8\u09BE\u09B0\u09BE \u09A6\u09C7\u09B6\u09C7 \u09A6\u09CD\u09B0\u09C1\u09A4 \u09B9\u09CB\u09AE \u09A1\u09C7\u09B2\u09BF\u09AD\u09BE\u09B0\u09BF",
+      "\u09ED \u09A6\u09BF\u09A8\u09C7\u09B0 \u09B0\u09BF\u099F\u09BE\u09B0\u09CD\u09A8 \u09B8\u09C1\u09AC\u09BF\u09A7\u09BE"
+    ],
+    "variants": [
+      {
+        "label": "\u09B8\u09CD\u099F\u09CD\u09AF\u09BE\u09A8\u09CD\u09A1\u09BE\u09B0\u09CD\u09A1",
+        "price": 450,
+        "originalPrice": 530,
+        "stock": 32,
+        "sku": "ASBI-PER-338-V1"
+      }
+    ],
+    "reviews": [
+      {
+        "id": "rev-personalcare-vaseline-men-body-and-fa-225-1",
+        "author": "\u09AE\u09BE\u09B9\u09AE\u09C1\u09A6 \u09B9\u09BE\u09B8\u09BE\u09A8",
+        "rating": 5,
+        "comment": "\u099B\u09AC\u09BF\u09B0 \u09B8\u09BE\u09A5\u09C7 \u09AA\u09CD\u09B0\u09CB\u09A1\u09BE\u0995\u09CD\u099F\u09C7\u09B0 \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF \u09B9\u09C1\u09AC\u09B9\u09C1 \u09AE\u09BF\u09B2\u09C7\u099B\u09C7, \u0985\u09B8\u09BE\u09A7\u09BE\u09B0\u09A3!",
+        "date": "2026-12-10"
+      }
+    ],
+    "stock": 37,
+    "sku": "ASBI-PER-1107",
+    "barcode": "890123451107"
+  },
+  {
+    "id": "accessories-black-sun-glasses-226",
+    "name": "Black Sun Glasses",
+    "banglaName": "Black Sun Glasses",
+    "category": "accessories",
+    "categoryBangla": "\u0998\u09DC\u09BF \u0993 \u09AC\u09CD\u09AF\u09BE\u0997",
+    "isBestSeller": true,
+    "rating": 4.6,
+    "reviewsCount": 17,
+    "discountPercent": 15,
+    "image": "https://cdn.dummyjson.com/product-images/sunglasses/black-sun-glasses/1.webp",
+    "gallery": [
+      "https://cdn.dummyjson.com/product-images/sunglasses/black-sun-glasses/1.webp"
+    ],
+    "description": "The Black Sun Glasses are a classic and stylish choice, featuring a sleek black frame and tinted lenses. They provide both UV protection and a fashionable look.",
+    "benefits": [
+      "\u09E7\u09E6\u09E6% \u0985\u09B0\u09BF\u099C\u09BF\u09A8\u09BE\u09B2 \u0993 \u09AA\u09CD\u09B0\u09BF\u09AE\u09BF\u09DF\u09BE\u09AE \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF",
+      "\u09B8\u09BE\u09B0\u09BE \u09A6\u09C7\u09B6\u09C7 \u09A6\u09CD\u09B0\u09C1\u09A4 \u09B9\u09CB\u09AE \u09A1\u09C7\u09B2\u09BF\u09AD\u09BE\u09B0\u09BF",
+      "\u09ED \u09A6\u09BF\u09A8\u09C7\u09B0 \u09B0\u09BF\u099F\u09BE\u09B0\u09CD\u09A8 \u09B8\u09C1\u09AC\u09BF\u09A7\u09BE"
+    ],
+    "variants": [
+      {
+        "label": "\u09B8\u09CD\u099F\u09CD\u09AF\u09BE\u09A8\u09CD\u09A1\u09BE\u09B0\u09CD\u09A1",
+        "price": 1350,
+        "originalPrice": 1590,
+        "stock": 33,
+        "sku": "ASBI-ACC-339-V1"
+      }
+    ],
+    "reviews": [
+      {
+        "id": "rev-accessories-black-sun-glasses-226-1",
+        "author": "\u09B0\u09BE\u0995\u09BF\u09AC\u09C1\u09B2 \u0987\u09B8\u09B2\u09BE\u09AE",
+        "rating": 5,
+        "comment": "\u099B\u09AC\u09BF\u09B0 \u09B8\u09BE\u09A5\u09C7 \u09AA\u09CD\u09B0\u09CB\u09A1\u09BE\u0995\u09CD\u099F\u09C7\u09B0 \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF \u09B9\u09C1\u09AC\u09B9\u09C1 \u09AE\u09BF\u09B2\u09C7\u099B\u09C7, \u0985\u09B8\u09BE\u09A7\u09BE\u09B0\u09A3!",
+        "date": "2026-12-10"
+      }
+    ],
+    "stock": 38,
+    "sku": "ASBI-ACC-1108",
+    "barcode": "890123451108"
+  },
+  {
+    "id": "accessories-classic-sun-glasses-227",
+    "name": "Classic Sun Glasses",
+    "banglaName": "Classic Sun Glasses",
+    "category": "accessories",
+    "categoryBangla": "\u0998\u09DC\u09BF \u0993 \u09AC\u09CD\u09AF\u09BE\u0997",
+    "isBestSeller": false,
+    "rating": 4.7,
+    "reviewsCount": 18,
+    "discountPercent": 15,
+    "image": "https://cdn.dummyjson.com/product-images/sunglasses/classic-sun-glasses/1.webp",
+    "gallery": [
+      "https://cdn.dummyjson.com/product-images/sunglasses/classic-sun-glasses/1.webp"
+    ],
+    "description": "The Classic Sun Glasses offer a timeless design with a neutral frame and UV-protected lenses. These sunglasses are versatile and suitable for various occasions.",
+    "benefits": [
+      "\u09E7\u09E6\u09E6% \u0985\u09B0\u09BF\u099C\u09BF\u09A8\u09BE\u09B2 \u0993 \u09AA\u09CD\u09B0\u09BF\u09AE\u09BF\u09DF\u09BE\u09AE \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF",
+      "\u09B8\u09BE\u09B0\u09BE \u09A6\u09C7\u09B6\u09C7 \u09A6\u09CD\u09B0\u09C1\u09A4 \u09B9\u09CB\u09AE \u09A1\u09C7\u09B2\u09BF\u09AD\u09BE\u09B0\u09BF",
+      "\u09ED \u09A6\u09BF\u09A8\u09C7\u09B0 \u09B0\u09BF\u099F\u09BE\u09B0\u09CD\u09A8 \u09B8\u09C1\u09AC\u09BF\u09A7\u09BE"
+    ],
+    "variants": [
+      {
+        "label": "\u09B8\u09CD\u099F\u09CD\u09AF\u09BE\u09A8\u09CD\u09A1\u09BE\u09B0\u09CD\u09A1",
+        "price": 1120,
+        "originalPrice": 1320,
+        "stock": 34,
+        "sku": "ASBI-ACC-340-V1"
+      }
+    ],
+    "reviews": [
+      {
+        "id": "rev-accessories-classic-sun-glasses-227-1",
+        "author": "\u09AE\u09BE\u09B9\u09AE\u09C1\u09A6 \u09B9\u09BE\u09B8\u09BE\u09A8",
+        "rating": 5,
+        "comment": "\u099B\u09AC\u09BF\u09B0 \u09B8\u09BE\u09A5\u09C7 \u09AA\u09CD\u09B0\u09CB\u09A1\u09BE\u0995\u09CD\u099F\u09C7\u09B0 \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF \u09B9\u09C1\u09AC\u09B9\u09C1 \u09AE\u09BF\u09B2\u09C7\u099B\u09C7, \u0985\u09B8\u09BE\u09A7\u09BE\u09B0\u09A3!",
+        "date": "2026-12-10"
+      }
+    ],
+    "stock": 39,
+    "sku": "ASBI-ACC-1109",
+    "barcode": "890123451109"
+  },
+  {
+    "id": "accessories-green-and-black-glasses-228",
+    "name": "Green and Black Glasses",
+    "banglaName": "Green and Black Glasses",
+    "category": "accessories",
+    "categoryBangla": "\u0998\u09DC\u09BF \u0993 \u09AC\u09CD\u09AF\u09BE\u0997",
+    "isBestSeller": false,
+    "rating": 4.8,
+    "reviewsCount": 19,
+    "discountPercent": 15,
+    "image": "https://cdn.dummyjson.com/product-images/sunglasses/green-and-black-glasses/1.webp",
+    "gallery": [
+      "https://cdn.dummyjson.com/product-images/sunglasses/green-and-black-glasses/1.webp"
+    ],
+    "description": "The Green and Black Glasses feature a bold combination of green and black colors, adding a touch of vibrancy to your eyewear collection. They are both stylish and eye-catching.",
+    "benefits": [
+      "\u09E7\u09E6\u09E6% \u0985\u09B0\u09BF\u099C\u09BF\u09A8\u09BE\u09B2 \u0993 \u09AA\u09CD\u09B0\u09BF\u09AE\u09BF\u09DF\u09BE\u09AE \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF",
+      "\u09B8\u09BE\u09B0\u09BE \u09A6\u09C7\u09B6\u09C7 \u09A6\u09CD\u09B0\u09C1\u09A4 \u09B9\u09CB\u09AE \u09A1\u09C7\u09B2\u09BF\u09AD\u09BE\u09B0\u09BF",
+      "\u09ED \u09A6\u09BF\u09A8\u09C7\u09B0 \u09B0\u09BF\u099F\u09BE\u09B0\u09CD\u09A8 \u09B8\u09C1\u09AC\u09BF\u09A7\u09BE"
+    ],
+    "variants": [
+      {
+        "label": "\u09B8\u09CD\u099F\u09CD\u09AF\u09BE\u09A8\u09CD\u09A1\u09BE\u09B0\u09CD\u09A1",
+        "price": 1570,
+        "originalPrice": 1850,
+        "stock": 35,
+        "sku": "ASBI-ACC-341-V1"
+      }
+    ],
+    "reviews": [
+      {
+        "id": "rev-accessories-green-and-black-glasses-228-1",
+        "author": "\u09B0\u09BE\u0995\u09BF\u09AC\u09C1\u09B2 \u0987\u09B8\u09B2\u09BE\u09AE",
+        "rating": 5,
+        "comment": "\u099B\u09AC\u09BF\u09B0 \u09B8\u09BE\u09A5\u09C7 \u09AA\u09CD\u09B0\u09CB\u09A1\u09BE\u0995\u09CD\u099F\u09C7\u09B0 \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF \u09B9\u09C1\u09AC\u09B9\u09C1 \u09AE\u09BF\u09B2\u09C7\u099B\u09C7, \u0985\u09B8\u09BE\u09A7\u09BE\u09B0\u09A3!",
+        "date": "2026-12-10"
+      }
+    ],
+    "stock": 40,
+    "sku": "ASBI-ACC-1110",
+    "barcode": "890123451110"
+  },
+  {
+    "id": "accessories-party-glasses-229",
+    "name": "Party Glasses",
+    "banglaName": "Party Glasses",
+    "category": "accessories",
+    "categoryBangla": "\u0998\u09DC\u09BF \u0993 \u09AC\u09CD\u09AF\u09BE\u0997",
+    "isBestSeller": false,
+    "rating": 4.9,
+    "reviewsCount": 20,
+    "discountPercent": 15,
+    "image": "https://cdn.dummyjson.com/product-images/sunglasses/party-glasses/1.webp",
+    "gallery": [
+      "https://cdn.dummyjson.com/product-images/sunglasses/party-glasses/1.webp"
+    ],
+    "description": "The Party Glasses are designed to add flair to your party outfit. With unique shapes or colorful frames, they're perfect for adding a playful touch to your look during celebrations.",
+    "benefits": [
+      "\u09E7\u09E6\u09E6% \u0985\u09B0\u09BF\u099C\u09BF\u09A8\u09BE\u09B2 \u0993 \u09AA\u09CD\u09B0\u09BF\u09AE\u09BF\u09DF\u09BE\u09AE \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF",
+      "\u09B8\u09BE\u09B0\u09BE \u09A6\u09C7\u09B6\u09C7 \u09A6\u09CD\u09B0\u09C1\u09A4 \u09B9\u09CB\u09AE \u09A1\u09C7\u09B2\u09BF\u09AD\u09BE\u09B0\u09BF",
+      "\u09ED \u09A6\u09BF\u09A8\u09C7\u09B0 \u09B0\u09BF\u099F\u09BE\u09B0\u09CD\u09A8 \u09B8\u09C1\u09AC\u09BF\u09A7\u09BE"
+    ],
+    "variants": [
+      {
+        "label": "\u09B8\u09CD\u099F\u09CD\u09AF\u09BE\u09A8\u09CD\u09A1\u09BE\u09B0\u09CD\u09A1",
+        "price": 900,
+        "originalPrice": 1060,
+        "stock": 36,
+        "sku": "ASBI-ACC-342-V1"
+      }
+    ],
+    "reviews": [
+      {
+        "id": "rev-accessories-party-glasses-229-1",
+        "author": "\u09AE\u09BE\u09B9\u09AE\u09C1\u09A6 \u09B9\u09BE\u09B8\u09BE\u09A8",
+        "rating": 5,
+        "comment": "\u099B\u09AC\u09BF\u09B0 \u09B8\u09BE\u09A5\u09C7 \u09AA\u09CD\u09B0\u09CB\u09A1\u09BE\u0995\u09CD\u099F\u09C7\u09B0 \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF \u09B9\u09C1\u09AC\u09B9\u09C1 \u09AE\u09BF\u09B2\u09C7\u099B\u09C7, \u0985\u09B8\u09BE\u09A7\u09BE\u09B0\u09A3!",
+        "date": "2026-12-10"
+      }
+    ],
+    "stock": 41,
+    "sku": "ASBI-ACC-1111",
+    "barcode": "890123451111"
+  },
+  {
+    "id": "accessories-sunglasses-230",
+    "name": "Sunglasses",
+    "banglaName": "Sunglasses",
+    "category": "accessories",
+    "categoryBangla": "\u0998\u09DC\u09BF \u0993 \u09AC\u09CD\u09AF\u09BE\u0997",
+    "isBestSeller": true,
+    "rating": 4.6,
+    "reviewsCount": 21,
+    "discountPercent": 16,
+    "image": "https://cdn.dummyjson.com/product-images/sunglasses/sunglasses/1.webp",
+    "gallery": [
+      "https://cdn.dummyjson.com/product-images/sunglasses/sunglasses/1.webp"
+    ],
+    "description": "The Sunglasses offer a classic and simple design with a focus on functionality. These sunglasses provide essential UV protection while maintaining a timeless look.",
+    "benefits": [
+      "\u09E7\u09E6\u09E6% \u0985\u09B0\u09BF\u099C\u09BF\u09A8\u09BE\u09B2 \u0993 \u09AA\u09CD\u09B0\u09BF\u09AE\u09BF\u09DF\u09BE\u09AE \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF",
+      "\u09B8\u09BE\u09B0\u09BE \u09A6\u09C7\u09B6\u09C7 \u09A6\u09CD\u09B0\u09C1\u09A4 \u09B9\u09CB\u09AE \u09A1\u09C7\u09B2\u09BF\u09AD\u09BE\u09B0\u09BF",
+      "\u09ED \u09A6\u09BF\u09A8\u09C7\u09B0 \u09B0\u09BF\u099F\u09BE\u09B0\u09CD\u09A8 \u09B8\u09C1\u09AC\u09BF\u09A7\u09BE"
+    ],
+    "variants": [
+      {
+        "label": "\u09B8\u09CD\u099F\u09CD\u09AF\u09BE\u09A8\u09CD\u09A1\u09BE\u09B0\u09CD\u09A1",
+        "price": 1030,
+        "originalPrice": 1220,
+        "stock": 37,
+        "sku": "ASBI-ACC-343-V1"
+      }
+    ],
+    "reviews": [
+      {
+        "id": "rev-accessories-sunglasses-230-1",
+        "author": "\u09B0\u09BE\u0995\u09BF\u09AC\u09C1\u09B2 \u0987\u09B8\u09B2\u09BE\u09AE",
+        "rating": 5,
+        "comment": "\u099B\u09AC\u09BF\u09B0 \u09B8\u09BE\u09A5\u09C7 \u09AA\u09CD\u09B0\u09CB\u09A1\u09BE\u0995\u09CD\u099F\u09C7\u09B0 \u0995\u09CB\u09DF\u09BE\u09B2\u09BF\u099F\u09BF \u09B9\u09C1\u09AC\u09B9\u09C1 \u09AE\u09BF\u09B2\u09C7\u099B\u09C7, \u0985\u09B8\u09BE\u09A7\u09BE\u09B0\u09A3!",
+        "date": "2026-12-10"
+      }
+    ],
+    "stock": 42,
+    "sku": "ASBI-ACC-1112",
+    "barcode": "890123451112"
   }
 ];
 var AUTH_SECRET = "asbi_secret_key_super_secure_organic_mart_2026";
