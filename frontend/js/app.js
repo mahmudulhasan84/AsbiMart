@@ -1487,7 +1487,6 @@ function renderRelatedProductsSection(displayedProducts, catId, isSearchMode) {
   const section = document.getElementById('relatedProductsSection');
   const grid = document.getElementById('relatedProductsGrid');
   const headingEl = document.getElementById('relatedProductsHeading');
-  const subEl = document.getElementById('relatedProductsSubtext');
   if (!section || !grid || typeof PRODUCTS_DATA === 'undefined') return;
 
   const displayedIds = new Set((displayedProducts || []).map(p => p.id));
@@ -1499,11 +1498,6 @@ function renderRelatedProductsSection(displayedProducts, catId, isSearchMode) {
     headingEl.textContent = useSimilarLabel
       ? (isBn ? 'সিমিলার প্রোডাক্টস' : 'Similar Products')
       : (isBn ? 'আপনার জন্য (For You)' : 'For You');
-  }
-  if (subEl) {
-    subEl.textContent = useSimilarLabel
-      ? (isBn ? 'আপনার সার্চ ও পছন্দের সাথে সামঞ্জস্যপূর্ণ আরও পণ্য' : 'Related picks matching your search and selection')
-      : (isBn ? 'কাছাকাছি ক্যাটাগরি থেকে বাছাইকৃত জনপ্রিয় পণ্য' : 'Recommended picks from nearby categories');
   }
 
   // টার্গেট ক্যাটাগরি প্রায়োরিটি লিস্ট তৈরি
