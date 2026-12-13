@@ -1462,15 +1462,15 @@ function renderCategoryPage(catId, sortBy = 'featured', customProducts = null, s
 const RELATED_CATEGORY_MAP = {
   honey: ['ghee', 'oil', 'nuts', 'superfood', 'spices'],
   ghee: ['honey', 'oil', 'spices', 'nuts', 'superfood'],
-  oil: ['ghee', 'honey', 'spices', 'personalcare', 'superfood'],
+  oil: ['ghee', 'honey', 'spices', 'superfood', 'personalcare'],
   nuts: ['honey', 'superfood', 'ghee', 'spices', 'oil'],
   superfood: ['honey', 'nuts', 'oil', 'spices', 'personalcare'],
   spices: ['ghee', 'oil', 'honey', 'superfood', 'home_living'],
-  dress: ['accessories', 'personalcare', 'watches_bags'],
+  dress: ['accessories', 'personalcare'],
   accessories: ['dress', 'gadgets_essentials', 'personalcare'],
-  personalcare: ['oil', 'honey', 'superfood', 'accessories', 'dress'],
+  personalcare: ['accessories', 'oil', 'honey', 'superfood', 'dress'],
   home_living: ['gadgets_essentials', 'spices', 'ghee', 'oil'],
-  gadgets_essentials: ['accessories', 'home_living', 'dress'],
+  gadgets_essentials: ['accessories', 'home_living'],
   organic_grocery: ['honey', 'ghee', 'oil', 'nuts', 'superfood', 'spices'],
   fashion_dress: ['dress', 'accessories', 'personalcare'],
   watches_bags: ['accessories', 'dress', 'gadgets_essentials'],
@@ -1479,6 +1479,40 @@ const RELATED_CATEGORY_MAP = {
   gadgets_tech: ['gadgets_essentials', 'accessories', 'home_living'],
   all: ['honey', 'ghee', 'oil', 'nuts', 'dress', 'accessories', 'personalcare', 'home_living', 'gadgets_essentials']
 };
+
+let _relatedCandidatesCache = [];
+let _relatedVisibleCount = 10;
+
+function getRelatedInitialCount() {
+  return window.innerWidth < 640 ? 6 : 10; // মোবাইল: ৩×২=৬টি, ডেস্কটপ: ৫×২=১০টি (২ রো)
+}
+
+function renderRelatedGridSlice() {
+  const grid = document.getElementById('relatedProductsGrid');
+  const showMoreWrap = document.getElementById('relatedShowMoreWrap');
+  const showMoreBtn = document.getElementById('relatedShowMoreBtn');
+  if (!grid) return;
+
+  const visibleItems = _relatedCandidatesCache.slice(0, _relatedVisibleCount);
+  grid.innerHTML = visibleItems.map(p => generateSingleProductCardHtml(p)).join('');
+
+  if (showMoreWrap && showMoreBtn) {
+    if (_relatedVisibleCount < _relatedCandidatesCache.length) {
+      const isBn = getSiteLang() === 'bn';
+      showMoreBtn.textContent = isBn ? 'আরও দেখুন' : 'Show More';
+      showMoreWrap.classList.remove('hidden');
+    } else {
+      showMoreWrap.classList.add('hidden');
+    }
+  }
+  initBestsellerVideoHovers();
+}
+
+function showMoreRelatedProducts() {
+  const step = window.innerWidth < 640 ? 6 : 10;
+  _relatedVisibleCount = Math.min(_relatedCandidatesCache.length, _relatedVisibleCount + step);
+  renderRelatedGridSlice();
+}
 
 /**
  * সার্চ বা ক্যাটাগরি গ্রিডের নিচে সিমিলার প্রোডাক্টস / ফর ইউ সাজেশন সেকশন রেন্ডার করে।
@@ -1500,7 +1534,14 @@ function renderRelatedProductsSection(displayedProducts, catId, isSearchMode) {
       : (isBn ? 'আপনার জন্য (For You)' : 'For You');
   }
 
-  // টার্গেট ক্যাটাগরি প্রায়োরিটি লিস্ট তৈরি
+  // ব্যবহারকারীর সর্বশেষ দেখা বা সার্চ করা ক্যাটাগরি সংরক্ষণ
+  if (!isSearchMode && catId && catId !== 'all') {
+    try { localStorage.setItem('asbi_last_interest_cat', catId); } catch (e) {}
+  } else if (isSearchMode && displayedProducts && displayedProducts.length > 0 && displayedProducts[0].category) {
+    try { localStorage.setItem('asbi_last_interest_cat', displayedProducts[0].category); } catch (e) {}
+  }
+
+  // কাছাকাছি ক্যাটাগরি প্রায়োরিটি লিস্ট (সিমিলারিটি অনুযায়ী)
   const targetCategories = [];
   const pushUniqueCats = (cats) => {
     (cats || []).forEach(c => {
@@ -1523,38 +1564,45 @@ function renderRelatedProductsSection(displayedProducts, catId, isSearchMode) {
     }
     pushUniqueCats(RELATED_CATEGORY_MAP[currentCategorySubType]);
     pushUniqueCats(RELATED_CATEGORY_MAP[catId]);
-  } else {
+  } else if (catId && catId !== 'all') {
     pushUniqueCats(RELATED_CATEGORY_MAP[catId]);
+  } else {
+    let lastCat = 'honey';
+    try { lastCat = localStorage.getItem('asbi_last_interest_cat') || 'honey'; } catch (e) {}
+    pushUniqueCats(RELATED_CATEGORY_MAP[lastCat]);
   }
   pushUniqueCats(RELATED_CATEGORY_MAP.all);
 
-  // ডুপ্লিকেট বাদ দিয়ে প্রাসঙ্গিক প্রোডাক্ট সংগ্রহ
+  // প্রতিটি ক্যাটাগরির ভেতরে প্রোমো ভিডিও/বেস্টসেলার অগ্রাধিকার, কিন্তু কাছাকাছি ক্যাটাগরির ক্রম অটুট থাকবে
   const candidates = [];
   const addedIds = new Set(displayedIds);
   targetCategories.forEach(cat => {
     const matches = PRODUCTS_DATA.filter(p => p.category === cat && !addedIds.has(p.id));
-    matches.forEach(p => {
+    if (matches.length === 0) return;
+    const sortedMatches = sortPromoVideosFirst(
+      matches.slice().sort((a, b) => {
+        const scoreA = (a.isBestSeller ? 2 : 0) + (a.discountPercent ? 1 : 0);
+        const scoreB = (b.isBestSeller ? 2 : 0) + (b.discountPercent ? 1 : 0);
+        return scoreB - scoreA;
+      })
+    );
+    sortedMatches.forEach(p => {
       addedIds.add(p.id);
       candidates.push(p);
     });
   });
 
   if (candidates.length === 0) {
+    _relatedCandidatesCache = [];
     section.classList.add('hidden');
     grid.innerHTML = '';
     return;
   }
 
-  const prioritized = sortPromoVideosFirst(
-    candidates.slice().sort((a, b) => {
-      const scoreA = (a.isBestSeller ? 2 : 0) + (a.discountPercent ? 1 : 0);
-      const scoreB = (b.isBestSeller ? 2 : 0) + (b.discountPercent ? 1 : 0);
-      return scoreB - scoreA;
-    })
-  ).slice(0, 10);
-
-  grid.innerHTML = prioritized.map(p => generateSingleProductCardHtml(p)).join('');
+  _relatedCandidatesCache = candidates.slice(0, 30);
+  _relatedVisibleCount = getRelatedInitialCount();
   section.classList.remove('hidden');
+  renderRelatedGridSlice();
 }
 
 function handleCategorySortChange(sortBy) {

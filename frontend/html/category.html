@@ -611,8 +611,13 @@
           <div class="w-8 h-1.5 rounded-full bg-gradient-to-r from-[#1E3A8A] to-amber-500 shadow-sm"></div>
         </div>
       </div>
-      <div id="relatedProductsGrid" class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-3.5 sm:gap-4.5">
+      <div id="relatedProductsGrid" class="grid grid-cols-3 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-2 sm:gap-3.5 lg:gap-4.5">
         <!-- JS rendered using generateSingleProductCardHtml -->
+      </div>
+      <div id="relatedShowMoreWrap" class="hidden flex justify-center pt-2">
+        <button id="relatedShowMoreBtn" onclick="showMoreRelatedProducts()" class="px-7 py-2.5 rounded-full bg-white border border-[#1E3A8A]/25 text-[#1E3A8A] font-bold text-xs sm:text-sm shadow-xs hover:bg-[#1E3A8A] hover:text-white transition-all cursor-pointer">
+          Show More
+        </button>
       </div>
     </section>
 
