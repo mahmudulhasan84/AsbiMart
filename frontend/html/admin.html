@@ -880,6 +880,103 @@
             </div>
           </div>
 
+          <!-- 2.5 Automation & AI Agent Integration -->
+          <div class="bg-white p-5 rounded-2xl border border-slate-200 shadow-xs space-y-4">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-3 border-b border-slate-100">
+              <div>
+                <h4 class="font-bold text-slate-900 text-sm">🤖 Automation & AI Agent Integration</h4>
+                <p class="text-xs text-slate-500 mt-0.5">Connect your Facebook Page automation agent with live catalog, stock, and order webhooks</p>
+              </div>
+              <span class="inline-flex items-center px-2.5 py-1 rounded-full text-[11px] font-bold bg-emerald-50 text-emerald-700 border border-emerald-200">API Ready</span>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+              <div>
+                <label class="block text-xs font-bold text-slate-700 mb-1">Live Catalog Feed URL</label>
+                <div class="flex items-center gap-2">
+                  <input type="text" id="automationFeedUrlInput" readonly class="w-full text-xs px-3 py-2 rounded-xl bg-slate-50 border border-slate-200 text-slate-700 font-mono"/>
+                  <button type="button" onclick="copyAutomationFeedUrl()" class="px-3 py-2 rounded-xl bg-blue-50 hover:bg-blue-100 text-[#1E3A8A] border border-blue-200 text-xs font-bold whitespace-nowrap cursor-pointer">Copy</button>
+                </div>
+              </div>
+              <div>
+                <label class="block text-xs font-bold text-slate-700 mb-1">Orders API Endpoint (x-api-key)</label>
+                <input type="text" id="automationOrdersUrlInput" readonly class="w-full text-xs px-3 py-2 rounded-xl bg-slate-50 border border-slate-200 text-slate-700 font-mono"/>
+              </div>
+            </div>
+            <form id="adminAutomationForm" onsubmit="handleAutomationConfigSave(event)" class="grid grid-cols-1 md:grid-cols-2 gap-4 pt-1">
+              <div>
+                <label class="block text-xs font-bold text-slate-700 mb-1">Automation API Key (x-api-key)</label>
+                <div class="flex items-center gap-2">
+                  <input type="text" id="settingAutomationApiKey" placeholder="Enter or generate secret API key" class="w-full text-xs px-3.5 py-2 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-blue-500/20 font-mono"/>
+                  <button type="button" onclick="generateAutomationApiKey()" class="px-3 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-bold whitespace-nowrap cursor-pointer">Generate</button>
+                </div>
+              </div>
+              <div>
+                <label class="block text-xs font-bold text-slate-700 mb-1">Order Webhook URL (Optional)</label>
+                <input type="url" id="settingAutomationWebhookUrl" placeholder="https://your-agent.example.com/webhook" class="w-full text-xs px-3.5 py-2 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-blue-500/20"/>
+              </div>
+              <div class="md:col-span-2 flex flex-wrap items-center justify-between gap-3">
+                <div id="adminAutomationMessage" class="hidden text-xs font-bold px-3 py-2 rounded-xl"></div>
+                <button type="submit" id="btnSaveAutomationConfig" class="px-5 py-2.5 bg-[#1E3A8A] hover:bg-blue-900 text-white font-bold text-xs rounded-xl shadow-xs transition-all cursor-pointer">
+                  💾 Save Automation Settings
+                </button>
+              </div>
+            </form>
+          </div>
+          <script>
+            (function () {
+              const origin = window.location.origin;
+              const feedEl = document.getElementById('automationFeedUrlInput');
+              const ordersEl = document.getElementById('automationOrdersUrlInput');
+              if (feedEl) feedEl.value = origin + '/api/automation/catalog?inStock=true';
+              if (ordersEl) ordersEl.value = origin + '/api/automation/orders';
+            })();
+            function copyAutomationFeedUrl() {
+              const el = document.getElementById('automationFeedUrlInput');
+              if (!el) return;
+              navigator.clipboard?.writeText(el.value).catch(() => {});
+              const msg = document.getElementById('adminAutomationMessage');
+              if (msg) {
+                msg.textContent = 'Feed URL copied to clipboard!';
+                msg.className = 'text-xs font-bold px-3 py-2 rounded-xl bg-emerald-50 text-emerald-700 border border-emerald-200';
+              }
+            }
+            function generateAutomationApiKey() {
+              const arr = new Uint8Array(24);
+              crypto.getRandomValues(arr);
+              const key = 'asbi_auto_' + Array.from(arr).map(b => b.toString(16).padStart(2, '0')).join('');
+              const input = document.getElementById('settingAutomationApiKey');
+              if (input) input.value = key;
+            }
+            async function handleAutomationConfigSave(e) {
+              e.preventDefault();
+              const msg = document.getElementById('adminAutomationMessage');
+              const btn = document.getElementById('btnSaveAutomationConfig');
+              const apiKey = (document.getElementById('settingAutomationApiKey')?.value || '').trim();
+              const webhookUrl = (document.getElementById('settingAutomationWebhookUrl')?.value || '').trim();
+              const token = localStorage.getItem('asbi_admin_token') || '';
+              if (btn) btn.disabled = true;
+              try {
+                const res = await fetch('/api/automation/config', {
+                  method: 'POST',
+                  headers: { 'Content-Type': 'application/json', 'Authorization': 'Bearer ' + token },
+                  body: JSON.stringify({ automationApiKey: apiKey, automationWebhookUrl: webhookUrl })
+                });
+                const data = await res.json();
+                if (msg) {
+                  msg.textContent = data.message || (res.ok ? 'Automation settings saved!' : 'Failed to save settings');
+                  msg.className = 'text-xs font-bold px-3 py-2 rounded-xl ' + (res.ok ? 'bg-emerald-50 text-emerald-700 border border-emerald-200' : 'bg-rose-50 text-rose-700 border border-rose-200');
+                }
+              } catch (err) {
+                if (msg) {
+                  msg.textContent = 'Network error while saving automation settings.';
+                  msg.className = 'text-xs font-bold px-3 py-2 rounded-xl bg-rose-50 text-rose-700 border border-rose-200';
+                }
+              } finally {
+                if (btn) btn.disabled = false;
+              }
+            }
+          </script>
+
           <!-- 3. Quick System & Backup Controls -->
           <div class="bg-white p-5 rounded-2xl border border-slate-200 shadow-xs flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
             <div>
