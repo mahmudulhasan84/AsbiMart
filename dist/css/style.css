@@ -584,25 +584,50 @@ body.asbi-dark [id^="asbimart-banner-"] h2 {
   width: 1.75rem !important;
   height: 1.75rem !important;
 }
+#mainHeader #langMenuBtn,
+#mainHeader button[onclick="openCartDrawer()"],
+#mainHeader #moreMenuBtn,
+#mainHeader #headerSignInBtn {
+  padding: 0.125rem 0.25rem !important;
+  gap: 0 !important;
+  justify-content: center !important;
+  align-items: center !important;
+}
+#mainHeader #langMenuBtn > div:first-child,
+#mainHeader button[onclick="openCartDrawer()"] > div:first-child,
+#mainHeader #moreMenuBtn > div:first-child,
+#mainHeader #headerSignInBtn > div:first-child {
+  width: 1.5rem !important;
+  height: 1.5rem !important;
+  padding: 0 !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+}
 #mainHeader #langMenuBtn span.text-base {
-  font-size: 0.95rem !important;
+  font-size: 1.05rem !important;
+  line-height: 1 !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
 }
 #mainHeader #langMenuBtn span#headerLangLabel,
 #mainHeader button[onclick="openCartDrawer()"] > span,
 #mainHeader #moreMenuBtn > span,
-#mainHeader #headerAuthBtn span {
+#mainHeader #headerSignInBtn > span {
   font-size: 10.5px !important;
-  margin-top: 1px !important;
+  line-height: 1.15 !important;
+  margin-top: 2px !important;
 }
 #mainHeader button[onclick="openCartDrawer()"] svg,
-#mainHeader #moreMenuBtn svg {
+#mainHeader #moreMenuBtn svg,
+#mainHeader #headerSignInBtn svg {
   width: 1.2rem !important;
   height: 1.2rem !important;
 }
-#mainHeader #headerAuthBtn img,
-#mainHeader #headerAuthBtn .rounded-full {
-  width: 1.65rem !important;
-  height: 1.65rem !important;
+#mainHeader #headerProfileBtn > div {
+  width: 2rem !important;
+  height: 2rem !important;
 }
 #mainCategoryNav {
   padding-top: 0.25rem !important;
