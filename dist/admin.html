@@ -953,7 +953,7 @@
               const btn = document.getElementById('btnSaveAutomationConfig');
               const apiKey = (document.getElementById('settingAutomationApiKey')?.value || '').trim();
               const webhookUrl = (document.getElementById('settingAutomationWebhookUrl')?.value || '').trim();
-              const token = localStorage.getItem('asbi_admin_token') || '';
+              const token = sessionStorage.getItem('asbi_admin_token') || localStorage.getItem('asbi_admin_token') || '';
               if (btn) btn.disabled = true;
               try {
                 const res = await fetch('/api/automation/config', {
