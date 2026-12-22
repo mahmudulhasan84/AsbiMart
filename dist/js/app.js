@@ -3046,12 +3046,6 @@ function renderProductDetailView() {
       <!-- ৩. ডান পাশের প্রোডাক্টের বিবরণ, মূল্য, ভ্যারিয়েন্ট, কোয়ান্টিটি এবং শুধুই দুটি বাটন -->
       <div class="lg:col-span-4 order-3 flex flex-col justify-between space-y-4">
         <div>
-          <!-- ক্যাটাগরি ট্যাগ -->
-          <div class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-emerald-50 text-emerald-800 border border-emerald-200 text-xs font-bold mb-2">
-            <span>🌿</span>
-            <span>${p.categoryBangla}</span>
-          </div>
-
           <!-- বড় বাংলা নাম -->
           <h1 class="text-xl sm:text-2xl font-black font-bangla-title text-slate-900 leading-tight">
             ${p.banglaName}
