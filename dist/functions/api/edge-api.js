@@ -10514,17 +10514,25 @@ async function setStore(env, key, val) {
   }
 };
 
+const REMOVED_SEED_IDS = new Set([
+  'acc-bag-laptop-backpack-68',
+  'superfood-red-quinoa-141',
+  'superfood-white-quinoa-142',
+  'gadgets_essentials-tv-studio-camera-pedestal-220'
+]);
+
 async function getProductsStore(env) {
   const stored = await getStore(env, 'products', null);
   if (Array.isArray(stored) && stored.length > 0) {
-    const storedIds = new Set(stored.map(p => p.id));
-    const missing = EDGE_SEED_PRODUCTS.filter(p => !storedIds.has(p.id));
-    if (missing.length > 0) {
-      const merged = [...stored, ...missing];
+    const cleaned = stored.filter(p => !REMOVED_SEED_IDS.has(p.id));
+    const storedIds = new Set(cleaned.map(p => p.id));
+    const missing = EDGE_SEED_PRODUCTS.filter(p => !storedIds.has(p.id) && !REMOVED_SEED_IDS.has(p.id));
+    if (cleaned.length !== stored.length || missing.length > 0) {
+      const merged = [...cleaned, ...missing];
       await setStore(env, 'products', merged);
       return merged;
     }
-    return stored;
+    return cleaned;
   }
   const cloned = JSON.parse(JSON.stringify(EDGE_SEED_PRODUCTS));
   await setStore(env, 'products', cloned);
