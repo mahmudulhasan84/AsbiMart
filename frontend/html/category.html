@@ -953,8 +953,25 @@
             </select>
           </div>
           <div>
-            <label class="text-xs font-bold text-slate-700 block mb-1">Full Delivery Address (House, Road, Area, District) *</label>
-            <textarea id="custAddress" rows="2" required placeholder="e.g. House #12, Road #4, Satarkul, Badda, Dhaka" class="w-full text-xs py-2.5 px-3 bg-slate-50 border border-slate-300 rounded-xl focus:outline-none focus:border-[#1E3A8A]"></textarea>
+            <label class="text-xs font-bold text-slate-700 block mb-1.5">Full Delivery Address *</label>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              <!-- বাম বক্স: জেলা -> থানা -> ইউনিয়ন ড্রপডাউন -->
+              <div class="space-y-2 p-2.5 bg-slate-50 border border-slate-300 rounded-xl">
+                <select id="custDistrict" required onchange="onCustDistrictChange()" class="w-full text-xs py-2 px-2.5 bg-white border border-slate-300 rounded-lg font-semibold text-slate-800 focus:outline-none focus:border-[#1E3A8A]">
+                  <option value="">-- Select District (জেলা) --</option>
+                </select>
+                <select id="custThana" required disabled onchange="onCustThanaChange()" class="w-full text-xs py-2 px-2.5 bg-white border border-slate-300 rounded-lg font-semibold text-slate-800 focus:outline-none focus:border-[#1E3A8A] disabled:opacity-60">
+                  <option value="">-- Select Thana / Upazila (থানা) --</option>
+                </select>
+                <select id="custUnion" disabled class="w-full text-xs py-2 px-2.5 bg-white border border-slate-300 rounded-lg font-semibold text-slate-800 focus:outline-none focus:border-[#1E3A8A] disabled:opacity-60">
+                  <option value="">-- Select Union / Area (ইউনিয়ন) --</option>
+                </select>
+              </div>
+              <!-- ডান বক্স: নিজস্ব ডেলিভারি অ্যাড্রেস (হাউজ, রোড, এরিয়া) -->
+              <div class="flex flex-col">
+                <textarea id="custAddress" rows="4" required placeholder="House, Road, Area / Village (e.g. House #12, Road #4, Satarkul)" class="w-full h-full min-h-[112px] text-xs py-2.5 px-3 bg-slate-50 border border-slate-300 rounded-xl focus:outline-none focus:border-[#1E3A8A]"></textarea>
+              </div>
+            </div>
           </div>
         </div>
 
@@ -1923,6 +1940,7 @@
 
   <!-- স্ক্রিপ্টস -->
   <script src="../js/products.js?v=2.5"></script>
+  <script src="../js/bd-locations.js?v=2.6" defer></script>
   <script src="../js/app.js?v=2.6"></script>
 </body>
 </html>

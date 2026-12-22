@@ -3471,10 +3471,88 @@ function openCheckoutModal() {
   const modal = document.getElementById('checkoutModal');
   if (!modal) return;
   resetCheckoutCouponState();
+  initCheckoutLocationDropdowns();
   autofillCheckoutFromProfile();
   renderCheckoutSummary();
   onPaymentMethodChange('cod'); // ডিফল্ট ক্যাশ অন ডেলিভারি
   modal.classList.remove('hidden');
+}
+
+function initCheckoutLocationDropdowns() {
+  const distSel = document.getElementById('custDistrict');
+  const thanaSel = document.getElementById('custThana');
+  const unionSel = document.getElementById('custUnion');
+  if (!distSel || typeof window.BD_LOCATIONS === 'undefined') return;
+  if (distSel.options.length > 1) return;
+
+  const districts = Object.keys(window.BD_LOCATIONS);
+  districts.forEach(d => {
+    const opt = document.createElement('option');
+    opt.value = d;
+    opt.textContent = d;
+    distSel.appendChild(opt);
+  });
+  if (thanaSel) {
+    thanaSel.innerHTML = '<option value="">-- Select Thana / Upazila --</option>';
+    thanaSel.disabled = true;
+  }
+  if (unionSel) {
+    unionSel.innerHTML = '<option value="">-- Select Union / Area --</option>';
+    unionSel.disabled = true;
+  }
+}
+
+function onCustDistrictChange() {
+  const distSel = document.getElementById('custDistrict');
+  const thanaSel = document.getElementById('custThana');
+  const unionSel = document.getElementById('custUnion');
+  if (!distSel || !thanaSel || typeof window.BD_LOCATIONS === 'undefined') return;
+
+  const dist = distSel.value;
+  thanaSel.innerHTML = '<option value="">-- Select Thana / Upazila --</option>';
+  if (unionSel) {
+    unionSel.innerHTML = '<option value="">-- Select Union / Area --</option>';
+    unionSel.disabled = true;
+  }
+
+  if (!dist || !window.BD_LOCATIONS[dist]) {
+    thanaSel.disabled = true;
+    return;
+  }
+
+  const thanas = Object.keys(window.BD_LOCATIONS[dist]);
+  thanas.forEach(t => {
+    const opt = document.createElement('option');
+    opt.value = t;
+    opt.textContent = t;
+    thanaSel.appendChild(opt);
+  });
+  thanaSel.disabled = false;
+}
+
+function onCustThanaChange() {
+  const distSel = document.getElementById('custDistrict');
+  const thanaSel = document.getElementById('custThana');
+  const unionSel = document.getElementById('custUnion');
+  if (!distSel || !thanaSel || !unionSel || typeof window.BD_LOCATIONS === 'undefined') return;
+
+  const dist = distSel.value;
+  const thana = thanaSel.value;
+  unionSel.innerHTML = '<option value="">-- Select Union / Area --</option>';
+
+  const unions = (window.BD_LOCATIONS[dist] && window.BD_LOCATIONS[dist][thana]) || [];
+  if (unions.length === 0) {
+    unionSel.disabled = true;
+    return;
+  }
+
+  unions.forEach(u => {
+    const opt = document.createElement('option');
+    opt.value = u;
+    opt.textContent = u;
+    unionSel.appendChild(opt);
+  });
+  unionSel.disabled = false;
 }
 
 function closeCheckoutModal() {
@@ -3586,11 +3664,15 @@ async function handleCheckoutSubmit(e) {
   e.preventDefault();
   const name = document.getElementById('custName').value.trim();
   const phone = document.getElementById('custPhone').value.trim();
-  const address = document.getElementById('custAddress').value.trim();
+  const distVal = document.getElementById('custDistrict')?.value.trim() || '';
+  const thanaVal = document.getElementById('custThana')?.value.trim() || '';
+  const unionVal = document.getElementById('custUnion')?.value.trim() || '';
+  const rawAddress = document.getElementById('custAddress').value.trim();
+  const address = [rawAddress, unionVal, thanaVal, distVal].filter(Boolean).join(', ');
   const area = document.getElementById('checkoutAreaSelect').value;
 
-  if (!name || !phone || !address) {
-    alert("অনুগ্রহ করে আপনার নাম, মোবাইল নম্বর এবং সম্পূর্ণ ডেলিভারি ঠিকানা পূরণ করুন।");
+  if (!name || !phone || !rawAddress || (document.getElementById('custDistrict') && (!distVal || !thanaVal))) {
+    alert("অনুগ্রহ করে আপনার নাম, মোবাইল নম্বর এবং জেলা/থানা ও সম্পূর্ণ ডেলিভারি ঠিকানা পূরণ করুন।");
     return;
   }
 
