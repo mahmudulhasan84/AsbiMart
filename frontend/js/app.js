@@ -187,7 +187,7 @@ function goToSlide(index) {
 
 function startCarouselAutoPlay() {
   stopCarouselAutoPlay();
-  carouselTimer = setInterval(nextSlide, 4500);
+  carouselTimer = setInterval(nextSlide, 2000);
 }
 
 function stopCarouselAutoPlay() {
