@@ -49,6 +49,9 @@
   }
 
   /* ১. কমপ্যাক্ট হেডার ও লোগো */
+  .video-play-tap-btn {
+    display: none !important;
+  }
   #mainHeader .asbi-container {
     padding-top: 0.55rem !important;
     padding-bottom: 0.55rem !important;
