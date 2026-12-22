@@ -134,6 +134,15 @@
   </footer>
 
   <script>
+    function escapeTrackHtml(str) {
+      return String(str ?? '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
+    }
+
     function renderTrackedOrder(order) {
       document.getElementById('trackingResultCard').classList.remove('hidden');
       document.getElementById('displayOrderId').textContent = '#' + order.orderId;
@@ -167,8 +176,8 @@
       const itemsEl = document.getElementById('trackItemsList');
       itemsEl.innerHTML = (order.items || []).map(i => `
         <div class="flex justify-between">
-          <span>${i.name} (${i.variant || i.size || 'Standard'}) × ${i.quantity || 1}</span>
-          <strong>৳${i.price || 0}</strong>
+          <span>${escapeTrackHtml(i.name)} (${escapeTrackHtml(i.variant || i.size || 'Standard')}) × ${Number(i.quantity) || 1}</span>
+          <strong>৳${Number(i.price) || 0}</strong>
         </div>
       `).join('');
 

@@ -640,22 +640,30 @@ body.asbi-dark [id^="asbimart-banner-"] h2 {
 }
 
 /* ==============================================================
-   Smart Sticky Header: Hide on Scroll Down, Show Header+Nav on Scroll Up
+   Smart Fixed Header: Hide on Scroll Down, Show Header+Nav on Scroll Up
    ============================================================== */
+body.asbi-has-smart-header {
+  padding-top: calc(var(--asbi-header-h, 58px) + var(--asbi-nav-h, 44px));
+}
 #mainHeader {
-  position: sticky !important;
+  position: fixed !important;
   top: 0;
+  left: 0;
+  right: 0;
   z-index: 50;
-  transition: top 0.25s ease, box-shadow 0.25s ease !important;
+  transform: translateY(0);
+  transition: transform 0.25s ease, box-shadow 0.25s ease !important;
 }
 #mainCategoryNav {
-  position: sticky !important;
+  position: fixed !important;
   top: var(--asbi-header-h, 58px);
+  left: 0;
+  right: 0;
   z-index: 40;
   transition: top 0.25s ease !important;
 }
 body.asbi-header-hidden #mainHeader {
-  top: calc(-1 * var(--asbi-header-h, 58px));
+  transform: translateY(-100%);
   pointer-events: none;
 }
 body.asbi-header-hidden #mainCategoryNav {

@@ -5215,11 +5215,15 @@ function closeMobileTypesMenu() {
 
 function initSmartStickyHeader() {
   const header = document.getElementById('mainHeader');
+  const nav = document.getElementById('mainCategoryNav');
   if (!header) return;
 
   const syncHeaderHeight = () => {
     const h = header.offsetHeight || 58;
+    const nh = nav ? (nav.offsetHeight || 44) : 0;
     document.documentElement.style.setProperty('--asbi-header-h', `${h}px`);
+    document.documentElement.style.setProperty('--asbi-nav-h', `${nh}px`);
+    document.body.classList.add('asbi-has-smart-header');
   };
   syncHeaderHeight();
   window.addEventListener('resize', syncHeaderHeight, { passive: true });

@@ -126,12 +126,14 @@
       const v = p.variants[0];
       let cart = [];
       try { cart = JSON.parse(localStorage.getItem('asbi_cart')) || []; } catch (e) {}
-      const existing = cart.find(c => c.id === p.id && c.size === v.size);
+      const existing = cart.find(c => (c.productId === p.id || c.id === p.id) && (c.variantIndex === 0 || c.size === v.size));
       if (existing) {
         existing.quantity += 1;
       } else {
         cart.push({
+          productId: p.id,
           id: p.id,
+          variantIndex: 0,
           name: p.name,
           banglaName: p.banglaName,
           image: p.image,
