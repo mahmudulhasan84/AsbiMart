@@ -3550,7 +3550,18 @@ function onCustDistrictChange(preservePrev = false) {
 
   if (!dist || !window.BD_LOCATIONS[dist]) {
     thanaSel.disabled = true;
+    const areaEl = document.getElementById('checkoutAreaSelect');
+    if (areaEl) {
+      areaEl.value = 'dhaka_inside';
+      if (typeof renderCheckoutSummary === 'function') renderCheckoutSummary();
+    }
     return;
+  }
+
+  const areaEl = document.getElementById('checkoutAreaSelect');
+  if (areaEl) {
+    areaEl.value = dist.startsWith('Dhaka (') ? 'dhaka_inside' : 'dhaka_outside';
+    if (typeof renderCheckoutSummary === 'function') renderCheckoutSummary();
   }
 
   const thanas = Object.keys(window.BD_LOCATIONS[dist]);
@@ -3712,10 +3723,11 @@ async function handleCheckoutSubmit(e) {
   const unionVal = document.getElementById('custUnion')?.value.trim() || '';
   const rawAddress = document.getElementById('custAddress').value.trim();
   const address = [rawAddress, unionVal, thanaVal, distVal].filter(Boolean).join(', ');
-  const area = document.getElementById('checkoutAreaSelect').value;
+  const areaEl = document.getElementById('checkoutAreaSelect');
+  const area = areaEl ? areaEl.value : (distVal.startsWith('Dhaka (') ? 'dhaka_inside' : 'dhaka_outside');
 
-  if (!name || !phone || !rawAddress || (document.getElementById('custDistrict') && (!distVal || !thanaVal))) {
-    alert("অনুগ্রহ করে আপনার নাম, মোবাইল নম্বর এবং জেলা/থানা ও সম্পূর্ণ ডেলিভারি ঠিকানা পূরণ করুন।");
+  if (!name || !phone || !address || (document.getElementById('custDistrict') && (!distVal || !thanaVal))) {
+    alert("অনুগ্রহ করে আপনার নাম, মোবাইল নম্বর এবং জেলা ও থানা নির্বাচন করুন।");
     return;
   }
 
