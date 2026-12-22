@@ -468,6 +468,7 @@ function getSiteLang() {
 }
 
 function syncSiteLangUi() {
+  if (typeof initCheckoutLocationDropdowns === 'function') initCheckoutLocationDropdowns(true);
   const lang = getSiteLang();
   const isBn = lang === 'bn';
   const labelEl = document.getElementById('headerLangLabel');
@@ -3472,41 +3473,79 @@ function openCheckoutModal() {
   modal.classList.remove('hidden');
 }
 
-function initCheckoutLocationDropdowns() {
+function formatBdLocationLabel(rawKey) {
+  if (!rawKey) return '';
+  const m = String(rawKey).match(/^(.*?)\s*\(([^)]+)\)\s*$/);
+  const isBn = getSiteLang() === 'bn';
+  if (m) {
+    return isBn ? m[2].trim() : m[1].trim();
+  }
+  return String(rawKey).trim();
+}
+
+function applyLocationSelectFont(el) {
+  if (!el) return;
+  if (getSiteLang() === 'bn') {
+    el.classList.add('font-bangla-classic');
+  } else {
+    el.classList.remove('font-bangla-classic');
+  }
+}
+
+function initCheckoutLocationDropdowns(forceRefresh = false) {
   const distSel = document.getElementById('custDistrict');
   const thanaSel = document.getElementById('custThana');
   const unionSel = document.getElementById('custUnion');
   if (!distSel || typeof window.BD_LOCATIONS === 'undefined') return;
-  if (distSel.options.length > 1) return;
+  if (!forceRefresh && distSel.options.length > 1 && distSel.dataset.lang === getSiteLang()) return;
+
+  const isBn = getSiteLang() === 'bn';
+  const prevDist = distSel.value;
+  distSel.dataset.lang = getSiteLang();
+  distSel.innerHTML = `<option value="">${isBn ? '-- জেলা নির্বাচন করুন --' : '-- Select District --'}</option>`;
+  applyLocationSelectFont(distSel);
 
   const districts = Object.keys(window.BD_LOCATIONS);
   districts.forEach(d => {
     const opt = document.createElement('option');
     opt.value = d;
-    opt.textContent = d;
+    opt.textContent = formatBdLocationLabel(d);
     distSel.appendChild(opt);
   });
-  if (thanaSel) {
-    thanaSel.innerHTML = '<option value="">-- Select Thana / Upazila --</option>';
-    thanaSel.disabled = true;
-  }
-  if (unionSel) {
-    unionSel.innerHTML = '<option value="">-- Select Union / Area --</option>';
-    unionSel.disabled = true;
+
+  if (prevDist && window.BD_LOCATIONS[prevDist]) {
+    distSel.value = prevDist;
+    onCustDistrictChange(true);
+  } else {
+    if (thanaSel) {
+      thanaSel.innerHTML = `<option value="">${isBn ? '-- থানা / উপজেলা নির্বাচন করুন --' : '-- Select Thana / Upazila --'}</option>`;
+      thanaSel.disabled = true;
+      applyLocationSelectFont(thanaSel);
+    }
+    if (unionSel) {
+      unionSel.innerHTML = `<option value="">${isBn ? '-- ইউনিয়ন / এলাকা নির্বাচন করুন --' : '-- Select Union / Area --'}</option>`;
+      unionSel.disabled = true;
+      applyLocationSelectFont(unionSel);
+    }
   }
 }
 
-function onCustDistrictChange() {
+function onCustDistrictChange(preservePrev = false) {
   const distSel = document.getElementById('custDistrict');
   const thanaSel = document.getElementById('custThana');
   const unionSel = document.getElementById('custUnion');
   if (!distSel || !thanaSel || typeof window.BD_LOCATIONS === 'undefined') return;
 
+  const isBn = getSiteLang() === 'bn';
   const dist = distSel.value;
-  thanaSel.innerHTML = '<option value="">-- Select Thana / Upazila --</option>';
-  if (unionSel) {
-    unionSel.innerHTML = '<option value="">-- Select Union / Area --</option>';
+  const prevThana = preservePrev ? thanaSel.value : '';
+  thanaSel.innerHTML = `<option value="">${isBn ? '-- থানা / উপজেলা নির্বাচন করুন --' : '-- Select Thana / Upazila --'}</option>`;
+  applyLocationSelectFont(thanaSel);
+
+  if (unionSel && !preservePrev) {
+    unionSel.innerHTML = `<option value="">${isBn ? '-- ইউনিয়ন / এলাকা নির্বাচন করুন --' : '-- Select Union / Area --'}</option>`;
     unionSel.disabled = true;
+    applyLocationSelectFont(unionSel);
   }
 
   if (!dist || !window.BD_LOCATIONS[dist]) {
@@ -3518,21 +3557,28 @@ function onCustDistrictChange() {
   thanas.forEach(t => {
     const opt = document.createElement('option');
     opt.value = t;
-    opt.textContent = t;
+    opt.textContent = formatBdLocationLabel(t);
     thanaSel.appendChild(opt);
   });
   thanaSel.disabled = false;
+  if (prevThana && window.BD_LOCATIONS[dist][prevThana]) {
+    thanaSel.value = prevThana;
+    onCustThanaChange(true);
+  }
 }
 
-function onCustThanaChange() {
+function onCustThanaChange(preservePrev = false) {
   const distSel = document.getElementById('custDistrict');
   const thanaSel = document.getElementById('custThana');
   const unionSel = document.getElementById('custUnion');
   if (!distSel || !thanaSel || !unionSel || typeof window.BD_LOCATIONS === 'undefined') return;
 
+  const isBn = getSiteLang() === 'bn';
   const dist = distSel.value;
   const thana = thanaSel.value;
-  unionSel.innerHTML = '<option value="">-- Select Union / Area --</option>';
+  const prevUnion = preservePrev ? unionSel.value : '';
+  unionSel.innerHTML = `<option value="">${isBn ? '-- ইউনিয়ন / এলাকা নির্বাচন করুন --' : '-- Select Union / Area --'}</option>`;
+  applyLocationSelectFont(unionSel);
 
   const unions = (window.BD_LOCATIONS[dist] && window.BD_LOCATIONS[dist][thana]) || [];
   if (unions.length === 0) {
@@ -3543,10 +3589,13 @@ function onCustThanaChange() {
   unions.forEach(u => {
     const opt = document.createElement('option');
     opt.value = u;
-    opt.textContent = u;
+    opt.textContent = formatBdLocationLabel(u);
     unionSel.appendChild(opt);
   });
   unionSel.disabled = false;
+  if (prevUnion && unions.includes(prevUnion)) {
+    unionSel.value = prevUnion;
+  }
 }
 
 function closeCheckoutModal() {
