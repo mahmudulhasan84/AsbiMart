@@ -630,13 +630,13 @@ body.asbi-dark [id^="asbimart-banner-"] h2 {
   height: 2rem !important;
 }
 #mainCategoryNav {
-  padding-top: 0.25rem !important;
-  padding-bottom: 0.25rem !important;
+  padding-top: 0.5rem !important;
+  padding-bottom: 0.5rem !important;
 }
 #mainCategoryNav [data-nav-cat] {
-  padding-top: 0.25rem !important;
-  padding-bottom: 0.25rem !important;
-  font-size: 0.8125rem !important;
+  padding-top: 0.4rem !important;
+  padding-bottom: 0.4rem !important;
+  font-size: 0.875rem !important;
 }
 @media (max-width: 639px) {
   #mainHeader > .asbi-container {
