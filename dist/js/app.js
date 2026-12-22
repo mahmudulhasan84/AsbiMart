@@ -4983,6 +4983,7 @@ document.addEventListener('DOMContentLoaded', () => {
   checkPaymentCallbackReturn();
   initMobileBottomNav();
   initMainNavScrollArrows();
+  initSmartStickyHeader();
 
   // OAuth লগইন রিডাইরেক্ট টোকেন হ্যান্ডলিং (Cloudflare Pages & Real OAuth Callback)
   try {
@@ -5210,4 +5211,49 @@ function toggleMobileTypesMenu(e) {
 function closeMobileTypesMenu() {
   const dd = document.getElementById('mobileTypesDropdown');
   if (dd) dd.classList.add('hidden');
+}
+
+function initSmartStickyHeader() {
+  const header = document.getElementById('mainHeader');
+  if (!header) return;
+
+  const syncHeaderHeight = () => {
+    const h = header.offsetHeight || 58;
+    document.documentElement.style.setProperty('--asbi-header-h', `${h}px`);
+  };
+  syncHeaderHeight();
+  window.addEventListener('resize', syncHeaderHeight, { passive: true });
+
+  let lastScrollY = window.scrollY || window.pageYOffset || 0;
+  let ticking = false;
+
+  const updateScrollState = () => {
+    const currentY = Math.max(0, window.scrollY || window.pageYOffset || 0);
+    const delta = currentY - lastScrollY;
+    const headerH = header.offsetHeight || 58;
+
+    const hasOpenOverlay = !!document.querySelector(
+      '#langDropdownMenu:not(.hidden), #moreDropdownMenu:not(.hidden), #mainSearchSuggestions:not(.hidden), #mobileSearchSuggestions:not(.hidden)'
+    );
+
+    if (currentY <= headerH || hasOpenOverlay) {
+      document.body.classList.remove('asbi-header-hidden');
+    } else if (delta > 5) {
+      // নিচের দিকে স্ক্রল করলে হেডার হাইড হবে, নেভিগেশন বার স্টিক থাকবে
+      document.body.classList.add('asbi-header-hidden');
+    } else if (delta < -5) {
+      // উপরের দিকে স্ক্রল করলে হেডার এবং নেভিগেশন বার দুইটাই চলে আসবে
+      document.body.classList.remove('asbi-header-hidden');
+    }
+
+    lastScrollY = currentY;
+    ticking = false;
+  };
+
+  window.addEventListener('scroll', () => {
+    if (!ticking) {
+      window.requestAnimationFrame(updateScrollState);
+      ticking = true;
+    }
+  }, { passive: true });
 }
