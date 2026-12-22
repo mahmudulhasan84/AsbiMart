@@ -699,6 +699,20 @@ body.asbi-header-hidden #mainHeader {
 body.asbi-header-hidden #mainCategoryNav {
   top: 0px;
 }
+
+/* পপআপ/মোডাল খোলা থাকলে পেছনের মেইন পেইজ স্ক্রল লক থাকবে */
+html:has(#checkoutModal:not(.hidden), #paymentGatewayModal:not(.hidden), #authModal:not(.hidden), #profileModal:not(.hidden), #trackOrderModal:not(.hidden), #wishlistModal:not(.hidden), #contactModal:not(.hidden), #aboutModal:not(.hidden), #faqModal:not(.hidden), #returnPolicyModal:not(.hidden), #cartDrawer:not(.translate-x-full)),
+body:has(#checkoutModal:not(.hidden), #paymentGatewayModal:not(.hidden), #authModal:not(.hidden), #profileModal:not(.hidden), #trackOrderModal:not(.hidden), #wishlistModal:not(.hidden), #contactModal:not(.hidden), #aboutModal:not(.hidden), #faqModal:not(.hidden), #returnPolicyModal:not(.hidden), #cartDrawer:not(.translate-x-full)),
+html.asbi-modal-open,
+body.asbi-modal-open {
+  overflow: hidden !important;
+}
+.modal-backdrop,
+#checkoutModal form,
+#paymentGatewayModal > div,
+#cartDrawerItems {
+  overscroll-behavior: contain;
+}
 @media (max-width: 639px) {
   #mainHeader > .asbi-container {
     padding-top: 0.35rem !important;

@@ -3471,6 +3471,8 @@ function openCheckoutModal() {
   renderCheckoutSummary();
   onPaymentMethodChange('cod'); // ডিফল্ট ক্যাশ অন ডেলিভারি
   modal.classList.remove('hidden');
+  document.documentElement.classList.add('asbi-modal-open');
+  document.body.classList.add('asbi-modal-open');
 }
 
 function formatBdLocationLabel(rawKey) {
@@ -3612,6 +3614,8 @@ function onCustThanaChange(preservePrev = false) {
 function closeCheckoutModal() {
   const modal = document.getElementById('checkoutModal');
   if (modal) modal.classList.add('hidden');
+  document.documentElement.classList.remove('asbi-modal-open');
+  document.body.classList.remove('asbi-modal-open');
   checkoutProduct = null;
   resetCheckoutCouponState();
 }
