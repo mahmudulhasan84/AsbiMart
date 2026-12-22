@@ -48,13 +48,7 @@
     max-width: 100vw !important;
   }
 
-  /* ১. কমপ্যাক্ট হেডার ও লোগো (মোবাইলে স্ক্রল করলে হেডার ও ক্যাটাগরি বার উপরে উঠে যাবে; নিচে বটম বার থাকবে) */
-  #mainHeader,
-  #mainCategoryNav {
-    position: relative !important;
-    top: auto !important;
-  }
-
+  /* ১. কমপ্যাক্ট হেডার ও লোগো */
   #mainHeader .asbi-container {
     padding-top: 0.55rem !important;
     padding-bottom: 0.55rem !important;
