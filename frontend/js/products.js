@@ -3274,48 +3274,6 @@ var PRODUCTS_DATA = [
     "barcode": "880999329922"
   },
   {
-    "id": "acc-bag-laptop-backpack-68",
-    "name": "Waterproof Anti-Theft Laptop Backpack",
-    "video": "../assets/videos/acc-bag-laptop-backpack-68.mp4",
-    "videoFallback": "",
-    "banglaName": "ওয়াটারপ্রুফ ল্যাপটপ ব্যাকপ্যাক",
-    "category": "accessories",
-    "categoryBangla": "ব্যাগ, ঘড়ি ও অ্যাক্সেসরিজ",
-    "isBestSeller": false,
-    "rating": 4.9,
-    "reviewsCount": 135,
-    "discountPercent": 16,
-    "image": "https://images.unsplash.com/photo-1523469202498-5aca1ea1184b?auto=format&fit=crop&w=1600&q=90",
-    "gallery": [
-      "https://images.unsplash.com/photo-1523469202498-5aca1ea1184b?auto=format&fit=crop&w=1600&q=90"
-    ],
-    "description": "১৫.৬ ইঞ্চি ল্যাপটপ কম্পার্টমেন্ট, ইউএসবি চার্জিং পোর্ট এবং ওয়াটারপ্রুফ অক্সফোর্ড কাপড়ের আধুনিক ব্যাকপ্যাক। অফিস, ভার্সিটি ও ট্রাভেলের জন্য সেরা।",
-    "benefits": [
-      "বৃষ্টি প্রতিরোধী ওয়াটারপ্রুফ ফেব্রিক",
-      "প্যাডেড ল্যাপটপ স্লিভ ও আরামদায়ক ব্যাক সাপোর্ট",
-      "এক্সটার্নাল ইউএসবি চার্জিং পোর্ট"
-    ],
-    "variants": [
-      {
-        "size": "25L (15.6\" Laptop)",
-        "price": 1550,
-        "originalPrice": 1850,
-        "stock": 35
-      }
-    ],
-    "reviews": [
-      {
-        "name": "সায়েম চৌধুরী",
-        "rating": 5,
-        "date": "১ দিন আগে",
-        "comment": "ল্যাপটপ ও বইপত্র নিয়ে যাতায়াতের জন্য খুব মজবুত।"
-      }
-    ],
-    "stock": 35,
-    "sku": "ASBI-ACC-BAG-LA",
-    "barcode": "880537917586"
-  },
-  {
     "id": "acc-bag-leather-tote-69",
     "name": "Women's Classic Leather Tote Handbag",
     "banglaName": "উইমেন্স লেদার টোট হ্যান্ডব্যাগ",

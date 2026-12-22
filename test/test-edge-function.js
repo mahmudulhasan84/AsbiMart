@@ -54,13 +54,13 @@ async function testNativeEdgeBackend() {
   console.log('  ✓ Native Edge /api/health returns 200 OK');
 
   // --------------------------------------------------------------------------
-  console.log('\n📌 2. Product Catalog API (All 226 Catalog Products)');
+  console.log('\n📌 2. Product Catalog API (All 225 Catalog Products)');
   // --------------------------------------------------------------------------
   const prodRes = await callEdge('/api/products');
   assert.strictEqual(prodRes.status, 200, 'GET /api/products returns 200');
   assert.strictEqual(prodRes.data.success, true, 'Products success is true');
-  assert.strictEqual(prodRes.data.products.length, 226, 'Full catalog loads all 226 catalog products');
-  console.log('  ✓ Catalog returns exactly 226 products natively at the Cloudflare Edge');
+  assert.strictEqual(prodRes.data.products.length, 225, 'Full catalog loads all 225 catalog products');
+  console.log('  ✓ Catalog returns exactly 225 products natively at the Cloudflare Edge');
 
   const singleRes = await callEdge('/api/products/honey-sundarban-01');
   assert.strictEqual(singleRes.status, 200, 'Single product returns 200');
